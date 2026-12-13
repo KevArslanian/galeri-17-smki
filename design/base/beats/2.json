@@ -1,0 +1,12 @@
+{"desk": 2, "room": "B2",
+ "note": "Every beat sets a (likelihood index 0..4), b (impact index 0..4) and clause (0 = cards seated, 4..10 = that card pulled) because the runtime default a 2, b 2 is the quiz cell 4 x 50. CAM_B26_s02 and CAM_B26_s03 ride on B26_Layer6 and frame the card only with clause 6. No beat sets part.",
+ "beats": [
+  [ {"cam": "CAM_B26_s02", "play": [], "set": {"a": 0, "b": 0, "clause": 6}, "why": "card 6 pulled from the stand: 6.1 with 6.1.1, 6.1.2 Information security risk assessment and 6.1.3"},
+    {"cam": "CAM_B21_s03", "play": [], "set": {"a": 0, "b": 0, "clause": 0}, "why": "reference sheet, left half: the Risk Analysis list (hlm. 9) and two rows of the information security risk table (hlm. 16)"} ],
+  [ {"cam": "CAM_B21_s01", "play": [], "set": {"a": 3, "b": 1, "clause": 0}, "why": "the 25 cells with factors and scores, both label plates; Often (8) x Minor (10) = 80 Medium lifted, sliders on row 8 and column 10"} ],
+  [ {"cam": "CAM_B24_s01", "play": [], "set": {"a": 0, "b": 2, "clause": 0}, "why": "gauge: four sectors with ranges 1-50, >50 - 200, >200 - 500, >500 - 2000; 1 x 50 = 50 keeps the needle on LOW"},
+    {"cam": "CAM_B24_s01", "play": [], "set": {"a": 4, "b": 4, "clause": 0}, "why": "same view: 10 x 200 = 2000 swings the needle to VERY HIGH; legend rows within 2 days, 3 - 14 days, above 14 days, can be accepted"} ],
+  [ {"cam": "CAM_B26_s02", "play": [], "set": {"a": 4, "b": 4, "clause": 6}, "why": "card 6 again: 6.1.3 Information security risk treatment under the orange bar of 6.1"},
+    {"cam": "CAM_B25_s01", "play": ["UnfoldScale"], "set": {"a": 4, "b": 4, "clause": 0}, "why": "parallel ruler opens: RISIKO AWAL facing RISIKO SISA with the four treatments Avoidance, Reduction, Transfer, Acceptance"} ],
+  [ {"cam": "CAM_B26_s03", "play": [], "set": {"a": 4, "b": 4, "clause": 6}, "why": "card 6, right column: 6.2 ISMS objectives with the SMART letters Specific, Measurable, Assignable, Realistic, Time"} ]
+ ]}

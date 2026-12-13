@@ -1,0 +1,106 @@
+{
+ "desk": 5,
+ "room": "B5",
+ "beats": [
+  [
+   {
+    "cam": "CAM_B5_s01",
+    "play": [],
+    "set": {
+     "align": 0,
+     "lens": 0
+    },
+    "why": "Evidence-based approach: the whole desk with every source still closed and the comparison board at rest, nothing verified yet."
+   },
+   {
+    "cam": "CAM_B54_s01",
+    "play": [],
+    "set": {
+     "align": 0,
+     "lens": 0
+    },
+    "why": "Information before it becomes evidence: three strips of raw values (Identitas, Waktu, Status) side by side but not yet aligned or checked."
+   }
+  ],
+  [
+   {
+    "cam": "CAM_B51_s02",
+    "play": [
+     "DrawHR"
+    ],
+    "set": {
+     "align": 0,
+     "lens": 0
+    },
+    "why": "Relevance, reliability, sufficiency: AC-03 pulled from the HR folder with its title, owner Unit SDM and the three termination rows readable."
+   },
+   {
+    "cam": "CAM_B51_s03",
+    "play": [
+     "DrawHR"
+    ],
+    "why": "Objectivity and traceability: the EMP-014 row from ID to the date 21 September 2026, traceable to source and time."
+   }
+  ],
+  [
+   {
+    "cam": "CAM_B51_s01",
+    "play": [
+     "DrawHR"
+    ],
+    "why": "Document inspection: the HR folder opened, strap released and the AC-03 sheet drawn out for reading."
+   },
+   {
+    "cam": "CAM_B53_s01",
+    "play": [
+     "WakeTerminal"
+    ],
+    "why": "Technical testing such as checking account status: the terminal screen square on with the AC-02 Status daftar column."
+   }
+  ],
+  [
+   {
+    "cam": "CAM_B52_s01",
+    "play": [
+     "RevealRequest"
+    ],
+    "why": "Existence, adequacy, implementation: AC-01 on the divider exists, while the compartment for the revocation form holds only the MENUNGGU KONFIRMASI card."
+   },
+   {
+    "cam": "CAM_B52_s02",
+    "play": [
+     "RevealRequest"
+    ],
+    "why": "Access Control Policy example: AC-01 item 3, accounts of departing staff deactivated at most 1x24 hours after the effective date."
+   }
+  ],
+  [
+   {
+    "cam": "CAM_B5_s02",
+    "play": [
+     "DrawHR",
+     "RevealRequest",
+     "WakeTerminal"
+    ],
+    "set": {
+     "align": 0,
+     "lens": 0
+    },
+    "why": "Three sources side by side: HR data in the folder, the revocation form tray still empty, and the system status on the terminal."
+   },
+   {
+    "cam": "CAM_B55_s01",
+    "play": [
+     "DrawHR",
+     "RevealRequest",
+     "WakeTerminal"
+    ],
+    "set": {
+     "align": 1,
+     "lens": 1
+    },
+    "why": "Cross verification: strips aligned and the lens over EMP-014, where HR says Selesai on 21 September 2026 while Dosen-014 is still Active."
+   }
+  ]
+ ]
+}

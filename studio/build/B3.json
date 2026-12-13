@@ -1,0 +1,1335 @@
+{
+ "room": "B3",
+ "unitsPerMm": 0.002,
+ "glb": "models/B3.glb",
+ "blend": "studio/B3.blend",
+ "clips": {
+  "OpenRail": 500,
+  "LiftFolio": 680,
+  "SlideDecision": 380
+ },
+ "ids": {
+  "B31": {
+   "engine": "GLB",
+   "clip": "OpenRail",
+   "durationMs": 500,
+   "targetNode": "B31_Rail5",
+   "nodes": {
+    "B31_Rail5": {
+     "pivot": [
+      -0.733,
+      0.072,
+      -0.08
+     ],
+     "motion": "+Z 110 mm, 110-500 ms"
+    },
+    "B31_Rail6": {
+     "pivot": [
+      -0.16,
+      0.072,
+      -0.08
+     ],
+     "motion": "same rig, retarget OpenRail"
+    },
+    "B31_Rail7": {
+     "pivot": [
+      0.16,
+      0.072,
+      -0.08
+     ],
+     "motion": "same rig, retarget OpenRail"
+    },
+    "B31_Rail8": {
+     "pivot": [
+      0.766,
+      0.072,
+      -0.08
+     ],
+     "motion": "same rig, retarget OpenRail"
+    },
+    "B31_Lock5": {
+     "pivot": [
+      -0.343,
+      0.148,
+      -0.077
+     ],
+     "axis": [
+      0,
+      0,
+      -1
+     ],
+     "motion": "turns 90 deg clockwise seen from the front, 0-140 ms"
+    },
+    "B31_Lock6": {
+     "pivot": [
+      -0.089,
+      0.148,
+      -0.077
+     ],
+     "axis": [
+      0,
+      0,
+      -1
+     ],
+     "motion": "same rig"
+    },
+    "B31_Lock7": {
+     "pivot": [
+      0.297,
+      0.148,
+      -0.077
+     ],
+     "axis": [
+      0,
+      0,
+      -1
+     ],
+     "motion": "same rig"
+    },
+    "B31_Lock8": {
+     "pivot": [
+      1.123,
+      0.148,
+      -0.077
+     ],
+     "axis": [
+      0,
+      0,
+      -1
+     ],
+     "motion": "same rig"
+    }
+   },
+   "note": "Only A.5 opens. Rails sit under B31_MountN with rest (0,0,0), so the clip can be retargeted to B31_RailN/B31_LockN unchanged."
+  },
+  "B32": {
+   "engine": "RT",
+   "track": "fanControls",
+   "nodes": {
+    "B32_Folio_000": {
+     "pivot": [
+      -1.129,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail5",
+     "code": "A.5.1"
+    },
+    "B32_Folio_001": {
+     "pivot": [
+      -1.107,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail5",
+     "code": "A.5.2"
+    },
+    "B32_Folio_002": {
+     "pivot": [
+      -1.085,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail5",
+     "code": "A.5.3"
+    },
+    "B32_Folio_003": {
+     "pivot": [
+      -1.063,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail5",
+     "code": "A.5.4"
+    },
+    "B32_Folio_004": {
+     "pivot": [
+      -1.041,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail5",
+     "code": "A.5.5"
+    },
+    "B32_Folio_005": {
+     "pivot": [
+      -1.019,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail5",
+     "code": "A.5.6"
+    },
+    "B32_Folio_006": {
+     "pivot": [
+      -0.997,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail5",
+     "code": "A.5.7"
+    },
+    "B32_Folio_007": {
+     "pivot": [
+      -0.975,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail5",
+     "code": "A.5.8"
+    },
+    "B32_Folio_008": {
+     "pivot": [
+      -0.953,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail5",
+     "code": "A.5.9"
+    },
+    "B32_Folio_009": {
+     "pivot": [
+      -0.931,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail5",
+     "code": "A.5.10"
+    },
+    "B32_Folio_010": {
+     "pivot": [
+      -0.909,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail5",
+     "code": "A.5.11"
+    },
+    "B32_Folio_011": {
+     "pivot": [
+      -0.887,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail5",
+     "code": "A.5.12"
+    },
+    "B32_Folio_012": {
+     "pivot": [
+      -0.865,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail5",
+     "code": "A.5.13"
+    },
+    "B32_Folio_013": {
+     "pivot": [
+      -0.843,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail5",
+     "code": "A.5.14"
+    },
+    "B32_Folio_014": {
+     "pivot": [
+      -0.821,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail5",
+     "code": "A.5.15"
+    },
+    "B32_Folio_015": {
+     "pivot": [
+      -0.799,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail5",
+     "code": "A.5.16"
+    },
+    "B32_Folio_016": {
+     "pivot": [
+      -0.777,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail5",
+     "code": "A.5.17"
+    },
+    "B32_Folio_017": {
+     "pivot": [
+      -0.755,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail5",
+     "code": "A.5.18"
+    },
+    "B32_Folio_018": {
+     "pivot": [
+      -0.733,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail5",
+     "code": "A.5.19"
+    },
+    "B32_Folio_019": {
+     "pivot": [
+      -0.711,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail5",
+     "code": "A.5.20"
+    },
+    "B32_Folio_020": {
+     "pivot": [
+      -0.689,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail5",
+     "code": "A.5.21"
+    },
+    "B32_Folio_021": {
+     "pivot": [
+      -0.667,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail5",
+     "code": "A.5.22"
+    },
+    "B32_Folio_022": {
+     "pivot": [
+      -0.645,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail5",
+     "code": "A.5.23"
+    },
+    "B32_Folio_023": {
+     "pivot": [
+      -0.623,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail5",
+     "code": "A.5.24"
+    },
+    "B32_Folio_024": {
+     "pivot": [
+      -0.601,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail5",
+     "code": "A.5.25"
+    },
+    "B32_Folio_025": {
+     "pivot": [
+      -0.579,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail5",
+     "code": "A.5.26"
+    },
+    "B32_Folio_026": {
+     "pivot": [
+      -0.557,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail5",
+     "code": "A.5.27"
+    },
+    "B32_Folio_027": {
+     "pivot": [
+      -0.535,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail5",
+     "code": "A.5.28"
+    },
+    "B32_Folio_028": {
+     "pivot": [
+      -0.513,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail5",
+     "code": "A.5.29"
+    },
+    "B32_Folio_029": {
+     "pivot": [
+      -0.491,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail5",
+     "code": "A.5.30"
+    },
+    "B32_Folio_030": {
+     "pivot": [
+      -0.469,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail5",
+     "code": "A.5.31"
+    },
+    "B32_Folio_031": {
+     "pivot": [
+      -0.447,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail5",
+     "code": "A.5.32"
+    },
+    "B32_Folio_032": {
+     "pivot": [
+      -0.425,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail5",
+     "code": "A.5.33"
+    },
+    "B32_Folio_033": {
+     "pivot": [
+      -0.403,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail5",
+     "code": "A.5.34"
+    },
+    "B32_Folio_034": {
+     "pivot": [
+      -0.381,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail5",
+     "code": "A.5.35"
+    },
+    "B32_Folio_035": {
+     "pivot": [
+      -0.359,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail5",
+     "code": "A.5.36"
+    },
+    "B32_Folio_036": {
+     "pivot": [
+      -0.337,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail5",
+     "code": "A.5.37"
+    },
+    "B32_Folio_037": {
+     "pivot": [
+      -0.237,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail6",
+     "code": "A.6.1"
+    },
+    "B32_Folio_038": {
+     "pivot": [
+      -0.215,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail6",
+     "code": "A.6.2"
+    },
+    "B32_Folio_039": {
+     "pivot": [
+      -0.193,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail6",
+     "code": "A.6.3"
+    },
+    "B32_Folio_040": {
+     "pivot": [
+      -0.171,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail6",
+     "code": "A.6.4"
+    },
+    "B32_Folio_041": {
+     "pivot": [
+      -0.149,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail6",
+     "code": "A.6.5"
+    },
+    "B32_Folio_042": {
+     "pivot": [
+      -0.127,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail6",
+     "code": "A.6.6"
+    },
+    "B32_Folio_043": {
+     "pivot": [
+      -0.105,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail6",
+     "code": "A.6.7"
+    },
+    "B32_Folio_044": {
+     "pivot": [
+      -0.083,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail6",
+     "code": "A.6.8"
+    },
+    "B32_Folio_045": {
+     "pivot": [
+      0.017,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail7",
+     "code": "A.7.1"
+    },
+    "B32_Folio_046": {
+     "pivot": [
+      0.039,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail7",
+     "code": "A.7.2"
+    },
+    "B32_Folio_047": {
+     "pivot": [
+      0.061,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail7",
+     "code": "A.7.3"
+    },
+    "B32_Folio_048": {
+     "pivot": [
+      0.083,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail7",
+     "code": "A.7.4"
+    },
+    "B32_Folio_049": {
+     "pivot": [
+      0.105,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail7",
+     "code": "A.7.5"
+    },
+    "B32_Folio_050": {
+     "pivot": [
+      0.127,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail7",
+     "code": "A.7.6"
+    },
+    "B32_Folio_051": {
+     "pivot": [
+      0.149,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail7",
+     "code": "A.7.7"
+    },
+    "B32_Folio_052": {
+     "pivot": [
+      0.171,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail7",
+     "code": "A.7.8"
+    },
+    "B32_Folio_053": {
+     "pivot": [
+      0.193,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail7",
+     "code": "A.7.9"
+    },
+    "B32_Folio_054": {
+     "pivot": [
+      0.215,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail7",
+     "code": "A.7.10"
+    },
+    "B32_Folio_055": {
+     "pivot": [
+      0.237,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail7",
+     "code": "A.7.11"
+    },
+    "B32_Folio_056": {
+     "pivot": [
+      0.259,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail7",
+     "code": "A.7.12"
+    },
+    "B32_Folio_057": {
+     "pivot": [
+      0.281,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail7",
+     "code": "A.7.13"
+    },
+    "B32_Folio_058": {
+     "pivot": [
+      0.303,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail7",
+     "code": "A.7.14"
+    },
+    "B32_Folio_059": {
+     "pivot": [
+      0.403,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail8",
+     "code": "A.8.1"
+    },
+    "B32_Folio_060": {
+     "pivot": [
+      0.425,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail8",
+     "code": "A.8.2"
+    },
+    "B32_Folio_061": {
+     "pivot": [
+      0.447,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail8",
+     "code": "A.8.3"
+    },
+    "B32_Folio_062": {
+     "pivot": [
+      0.469,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail8",
+     "code": "A.8.4"
+    },
+    "B32_Folio_063": {
+     "pivot": [
+      0.491,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail8",
+     "code": "A.8.5"
+    },
+    "B32_Folio_064": {
+     "pivot": [
+      0.513,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail8",
+     "code": "A.8.6"
+    },
+    "B32_Folio_065": {
+     "pivot": [
+      0.535,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail8",
+     "code": "A.8.7"
+    },
+    "B32_Folio_066": {
+     "pivot": [
+      0.557,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail8",
+     "code": "A.8.8"
+    },
+    "B32_Folio_067": {
+     "pivot": [
+      0.579,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail8",
+     "code": "A.8.9"
+    },
+    "B32_Folio_068": {
+     "pivot": [
+      0.601,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail8",
+     "code": "A.8.10"
+    },
+    "B32_Folio_069": {
+     "pivot": [
+      0.623,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail8",
+     "code": "A.8.11"
+    },
+    "B32_Folio_070": {
+     "pivot": [
+      0.645,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail8",
+     "code": "A.8.12"
+    },
+    "B32_Folio_071": {
+     "pivot": [
+      0.667,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail8",
+     "code": "A.8.13"
+    },
+    "B32_Folio_072": {
+     "pivot": [
+      0.689,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail8",
+     "code": "A.8.14"
+    },
+    "B32_Folio_073": {
+     "pivot": [
+      0.711,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail8",
+     "code": "A.8.15"
+    },
+    "B32_Folio_074": {
+     "pivot": [
+      0.733,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail8",
+     "code": "A.8.16"
+    },
+    "B32_Folio_075": {
+     "pivot": [
+      0.755,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail8",
+     "code": "A.8.17"
+    },
+    "B32_Folio_076": {
+     "pivot": [
+      0.777,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail8",
+     "code": "A.8.18"
+    },
+    "B32_Folio_077": {
+     "pivot": [
+      0.799,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail8",
+     "code": "A.8.19"
+    },
+    "B32_Folio_078": {
+     "pivot": [
+      0.821,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail8",
+     "code": "A.8.20"
+    },
+    "B32_Folio_079": {
+     "pivot": [
+      0.843,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail8",
+     "code": "A.8.21"
+    },
+    "B32_Folio_080": {
+     "pivot": [
+      0.865,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail8",
+     "code": "A.8.22"
+    },
+    "B32_Folio_081": {
+     "pivot": [
+      0.887,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail8",
+     "code": "A.8.23"
+    },
+    "B32_Folio_082": {
+     "pivot": [
+      0.909,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail8",
+     "code": "A.8.24"
+    },
+    "B32_Folio_083": {
+     "pivot": [
+      0.931,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail8",
+     "code": "A.8.25"
+    },
+    "B32_Folio_084": {
+     "pivot": [
+      0.953,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail8",
+     "code": "A.8.26"
+    },
+    "B32_Folio_085": {
+     "pivot": [
+      0.975,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail8",
+     "code": "A.8.27"
+    },
+    "B32_Folio_086": {
+     "pivot": [
+      0.997,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail8",
+     "code": "A.8.28"
+    },
+    "B32_Folio_087": {
+     "pivot": [
+      1.019,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail8",
+     "code": "A.8.29"
+    },
+    "B32_Folio_088": {
+     "pivot": [
+      1.041,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail8",
+     "code": "A.8.30"
+    },
+    "B32_Folio_089": {
+     "pivot": [
+      1.063,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail8",
+     "code": "A.8.31"
+    },
+    "B32_Folio_090": {
+     "pivot": [
+      1.085,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail8",
+     "code": "A.8.32"
+    },
+    "B32_Folio_091": {
+     "pivot": [
+      1.107,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail8",
+     "code": "A.8.33"
+    },
+    "B32_Folio_092": {
+     "pivot": [
+      1.129,
+      0.075,
+      -0.095
+     ],
+     "parent": "B31_Rail8",
+     "code": "A.8.34"
+    }
+   },
+   "note": "See notes.B32_fan. Cameras CAM_B32_s01..05 are children of folios 0, 37, 45, 59, 75."
+  },
+  "B33": {
+   "engine": "GLB",
+   "clip": "LiftFolio",
+   "durationMs": 680,
+   "targetNode": "B33_Clamp",
+   "nodes": {
+    "B33_Clamp": {
+     "pivot": [
+      0.662,
+      0.0715,
+      0.52
+     ],
+     "axis": [
+      0,
+      0,
+      1
+     ],
+     "motion": "spring bar lifts 28 deg, 0-260 ms"
+    },
+    "B33_Page_Rig": {
+     "bones": [
+      "B33_Page_00",
+      "B33_Page_01",
+      "B33_Page_02",
+      "B33_Page_03",
+      "B33_Page_04",
+      "B33_Page_05",
+      "B33_Page_06",
+      "B33_Page_07"
+     ],
+     "motion": "top sheet A.8.5 flips over the bar (bones 1-2, 180-520 ms) and settles face down on the deck (bones 3 and 5, 420-680 ms)"
+    }
+   },
+   "note": "End state reveals the A.8.17 control sheet underneath."
+  },
+  "B34": {
+   "engine": "GLB",
+   "clip": "SlideDecision",
+   "durationMs": 380,
+   "targetNode": "B34_Plate",
+   "nodes": {
+    "B34_Plate": {
+     "pivot": [
+      -0.258,
+      0.084,
+      0.345
+     ],
+     "motion": "+X 38 mm from the name column to the decision column, ease-out quart"
+    }
+   },
+   "note": "Does not move B35_Marker."
+  },
+  "B35": {
+   "engine": "RT",
+   "track": "setImplementation",
+   "nodes": {
+    "B35_Marker": {
+     "pivot": [
+      0.178,
+      0.0738,
+      0.47
+     ]
+    },
+    "B35_Track": {
+     "pivot": [
+      0.178,
+      0.0738,
+      0.47
+     ]
+    }
+   },
+   "note": "See notes.B35_impl."
+  },
+  "B36": {
+   "engine": "RT",
+   "track": "compareControl",
+   "nodes": {
+    "B36_Folio": {
+     "pivot": [
+      -0.812,
+      0.0632,
+      0.584
+     ],
+     "axis": [
+      0,
+      0,
+      1
+     ]
+    }
+   },
+   "note": "See notes.B36_cmp."
+  }
+ },
+ "notes": {
+  "orientation": "glTF +Y up, front +Z. Base 1260 x 690 mm on y = 0; rails at the back, documents on the linoleum deck in front (y = 30 mm).",
+  "scale": "Real millimetres times 0.002.",
+  "B32_fan": {
+   "param": "sel",
+   "range": "0..92, -1 = none",
+   "selected": "translate local +Y by 96 mm = 0.192 units, no rotation",
+   "neighbours": "same rail only: rotate about local +Z by -sign(d) * 4 deg * exp(-(|d|-1)/6) for 1 <= |d| <= 18; tops lean away from the selected folio",
+   "easing": "240 ms smoothstep",
+   "origin": "bottom-front centre of each folio (local +Y up, +Z front)"
+  },
+  "B35_impl": {
+   "param": "impl",
+   "values": {
+    "none": "rest (park) 0 mm",
+    "0": "Belum Diterapkan +25 mm",
+    "1": "Sebagian Diterapkan +50 mm",
+    "2": "Sudah Diterapkan Penuh +75 mm"
+   },
+   "axis": "local +Z (toward the viewer)",
+   "formula_mm": "z = 25 * (impl + 1)",
+   "easing": "280 ms smoothstep"
+  },
+  "B36_cmp": {
+   "param": "cmp",
+   "range": "0..1",
+   "axis": "local +Z through the spine (node origin)",
+   "formula": "rotation about +Z = 180 deg * (1 - cmp); rest = 180 deg (closed), 1 = open flat",
+   "easing": "450 ms smoothstep"
+  },
+  "cameras": {
+   "CAM_B3_s01": {
+    "target": "CAM_B3_s01_t",
+    "parent": "B3",
+    "frame_mm": [
+     1640,
+     922
+    ],
+    "distance_mm": 886.1,
+    "use": "whole desk, reference",
+    "camera_gl": [
+     0.0,
+     1.16162,
+     1.62366
+    ],
+    "target_gl": [
+     0.0,
+     0.12,
+     0.19
+    ]
+   },
+   "CAM_B31_s01": {
+    "target": "CAM_B31_s01_t",
+    "parent": "B3",
+    "frame_mm": [
+     1420,
+     799
+    ],
+    "distance_mm": 767.2,
+    "use": "bagian 1 p1: 93 kontrol dalam empat tema",
+    "camera_gl": [
+     -0.04,
+     0.87479,
+     1.48266
+    ],
+    "target_gl": [
+     -0.04,
+     0.3,
+     0.06
+    ]
+   },
+   "CAM_B31_s02": {
+    "target": "CAM_B31_s02_t",
+    "parent": "B3",
+    "frame_mm": [
+     760,
+     428
+    ],
+    "distance_mm": 410.6,
+    "use": "bagian 2 p1: Organisasi dan Orang, sel 0",
+    "camera_gl": [
+     -0.36193,
+     0.76554,
+     0.76961
+    ],
+    "target_gl": [
+     -0.586,
+     0.38,
+     0.08
+    ]
+   },
+   "CAM_B31_s03": {
+    "target": "CAM_B31_s03_t",
+    "parent": "B3",
+    "frame_mm": [
+     760,
+     428
+    ],
+    "distance_mm": 410.6,
+    "use": "bagian 3 p1: Fisik dan Teknologi, sel 59",
+    "camera_gl": [
+     0.81707,
+     0.76554,
+     0.63961
+    ],
+    "target_gl": [
+     0.593,
+     0.38,
+     -0.05
+    ]
+   },
+   "CAM_B32_s01": {
+    "target": "CAM_B32_s01_t",
+    "parent": "B32_Folio_000",
+    "frame_mm": [
+     300,
+     169
+    ],
+    "distance_mm": 162.1,
+    "use": "folio 0 raised (sel 0); runtime tour and folio clicks",
+    "camera_gl": [
+     -0.8439,
+     0.6031,
+     -0.15697
+    ],
+    "target_gl": [
+     -1.121,
+     0.461,
+     -0.247
+    ]
+   },
+   "CAM_B32_s02": {
+    "target": "CAM_B32_s02_t",
+    "parent": "B32_Folio_037",
+    "frame_mm": [
+     300,
+     169
+    ],
+    "distance_mm": 162.1,
+    "use": "folio 37 raised (sel 37); runtime tour and folio clicks",
+    "camera_gl": [
+     0.0481,
+     0.6031,
+     -0.15697
+    ],
+    "target_gl": [
+     -0.229,
+     0.461,
+     -0.247
+    ]
+   },
+   "CAM_B32_s03": {
+    "target": "CAM_B32_s03_t",
+    "parent": "B32_Folio_045",
+    "frame_mm": [
+     300,
+     169
+    ],
+    "distance_mm": 162.1,
+    "use": "folio 45 raised (sel 45); runtime tour and folio clicks",
+    "camera_gl": [
+     0.3021,
+     0.6031,
+     -0.15697
+    ],
+    "target_gl": [
+     0.025,
+     0.461,
+     -0.247
+    ]
+   },
+   "CAM_B32_s04": {
+    "target": "CAM_B32_s04_t",
+    "parent": "B32_Folio_059",
+    "frame_mm": [
+     300,
+     169
+    ],
+    "distance_mm": 162.1,
+    "use": "folio 59 raised (sel 59); runtime tour and folio clicks",
+    "camera_gl": [
+     0.6881,
+     0.6031,
+     -0.15697
+    ],
+    "target_gl": [
+     0.411,
+     0.461,
+     -0.247
+    ]
+   },
+   "CAM_B32_s05": {
+    "target": "CAM_B32_s05_t",
+    "parent": "B32_Folio_075",
+    "frame_mm": [
+     300,
+     169
+    ],
+    "distance_mm": 162.1,
+    "use": "folio 75 raised (sel 75); runtime tour and folio clicks",
+    "camera_gl": [
+     1.0401,
+     0.6031,
+     -0.15697
+    ],
+    "target_gl": [
+     0.763,
+     0.461,
+     -0.247
+    ]
+   },
+   "CAM_B33_s01": {
+    "target": "CAM_B33_s01_t",
+    "parent": "B3",
+    "frame_mm": [
+     272,
+     153
+    ],
+    "distance_mm": 147.0,
+    "use": "bagian 6 p2: contoh kontrol 8.17, sel 75",
+    "camera_gl": [
+     0.878,
+     0.32591,
+     0.55698
+    ],
+    "target_gl": [
+     0.878,
+     0.0664,
+     0.419
+    ]
+   },
+   "CAM_B34_s01": {
+    "target": "CAM_B34_s01_t",
+    "parent": "B3",
+    "frame_mm": [
+     410,
+     231
+    ],
+    "distance_mm": 221.5,
+    "use": "bagian 4 p1: isi SoA",
+    "camera_gl": [
+     -0.072,
+     0.44771,
+     0.78877
+    ],
+    "target_gl": [
+     -0.072,
+     0.072,
+     0.554
+    ]
+   },
+   "CAM_B34_s02": {
+    "target": "CAM_B34_s02_t",
+    "parent": "B3",
+    "frame_mm": [
+     330,
+     186
+    ],
+    "distance_mm": 178.3,
+    "use": "bagian 5 p2 (impl 1) and bagian 6 p1 (impl 0)",
+    "camera_gl": [
+     0.036,
+     0.38081,
+     0.72029
+    ],
+    "target_gl": [
+     0.036,
+     0.072,
+     0.542
+    ]
+   },
+   "CAM_B36_s01": {
+    "target": "CAM_B36_s01_t",
+    "parent": "B3",
+    "frame_mm": [
+     420,
+     236
+    ],
+    "distance_mm": 226.7,
+    "use": "bagian 5 p1: FintechPintar, cmp 1",
+    "camera_gl": [
+     -0.812,
+     0.48901,
+     0.73906
+    ],
+    "target_gl": [
+     -0.812,
+     0.063,
+     0.584
+    ]
+   }
+  }
+ }
+}

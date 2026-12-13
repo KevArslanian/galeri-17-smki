@@ -1,0 +1,28 @@
+<!doctype html><html lang="id"><head><title>Galeri 17 • SMKI dan Etika Profesi TI</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>
+*{box-sizing:border-box}body{margin:0;background:#171610;color:#f7ecd9;font:15px/1.45 -apple-system,BlinkMacSystemFont,Arial,sans-serif;overflow:hidden}
+canvas#walk,main,#shade,iframe{width:100%;height:100%;inset:0;position:fixed;border:0;outline:0}canvas#walk{touch-action:none;cursor:grab}canvas#walk:active{cursor:grabbing}
+main{pointer-events:none;background:linear-gradient(#100c099e,transparent 15%,transparent 78%,#0b0905ba);text-shadow:0 1px 5px #160f0c}
+button{font:inherit;cursor:pointer;border:0;background:none;text-shadow:inherit;color:inherit;padding:12px;pointer-events:auto}button:hover,button:focus-visible{color:#ffcf90;text-decoration:underline;text-underline-offset:5px}button:focus-visible{outline:1px solid}
+header,footer{display:flex;position:absolute;justify-content:space-between;align-items:center;left:3%;right:3%;gap:10px;flex-wrap:wrap}
+header{top:2%}footer{bottom:3%;align-items:end}strong{font:25px Georgia;letter-spacing:-.02em}small{font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:#edcd9e}h1{font:clamp(22px,3.3vw,55px)/1 Georgia;margin:8px 0}#hint{font-size:13px}
+#pair{display:flex;gap:12px}#pair button,#back{border:1px solid #ebd8aa9a;background:#100d0982;border-radius:2px;padding:12px 22px;backdrop-filter:blur(5px)}
+#shade{background:#100d09;pointer-events:none;transition:opacity .36s;z-index:6}#shade:before{content:'XVII';position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font:54px Georgia}
+#back{position:fixed;top:0;left:0;height:44px;border:0;background:#191913;color:#fff7e6;width:100%;text-align:left;z-index:4;padding:10px 3vw}#back span{float:right;color:#ddc799}
+iframe{top:44px;height:calc(100% - 44px);background:#131512;z-index:3}
+dialog{width:min(805px,96%);padding:24px;background:#1e211e;color:#efe4ca;border:1px solid #af966e}dialog::backdrop{background:#111b;backdrop-filter:blur(8px)}
+#grid{display:grid;grid-template-columns:1fr 1fr;gap:0 18px;margin-top:20px}#grid button{text-align:left;border-top:1px solid #93887966}#grid small{display:inline-block;margin-right:10px}
+#tip{position:fixed;left:50%;top:50%;padding:9px 16px;background:#1a1915dd;transform:translate(-50%,-115%);pointer-events:none}
+#dot{position:fixed;left:50%;top:50%;width:5px;height:5px;background:#fff7d6;border-radius:50%;box-shadow:0 0 3px #000}
+#end{position:fixed;right:2%;bottom:2%;color:#fff8;z-index:2}#close{float:right}#extra{color:#ebce9c}
+@media(max-width:760px){strong{font-size:20px}#hint{font-size:11px}header button{font-size:13px;padding:8px}#pair button{padding:10px 12px}footer{display:block}#pair{margin-top:13px;flex-wrap:wrap}#grid{gap:0 8px;font-size:13px}dialog{padding:16px}#grid button{padding:7px 4px}#grid small{display:block}#full{display:none}#back span{font-size:11px}}
+[hidden]{display:none!important}@media(prefers-reduced-motion:reduce){#shade{transition:none}}
+iframe.preparing{opacity:.001;pointer-events:none;z-index:0}iframe.arrived{opacity:1;z-index:3}#shade:before{display:none}#shade{background:#13120f}
+</style></head><body>
+<canvas id="walk" tabindex="0" aria-label="Koridor 3D dua mata kuliah"></canvas>
+<main id="hud"><header><strong>Galeri XVII</strong><nav><button id="tour">▷ Tur</button><button id="directory">14 ruang</button><button id="full" aria-label="Layar penuh">⛶</button></nav></header>
+<div id="dot"></div><div id="tip" hidden></div>
+<footer><div><small id="area"></small><h1 id="name"></h1><div id="hint"></div></div><div id="pair"></div></footer></main>
+<button id="end" hidden>Keluar tur ×</button>
+<dialog id="index"><button id="close">Tutup ×</button><strong>Indeks ruang</strong><div id="grid"></div><button id="extra">Atrium SMKI · Kartu P–17 ↗</button><p>WASD atau panah untuk berjalan, seret untuk melihat, klik pintu untuk masuk. Gulir untuk menyusuri koridor. H menyembunyikan kendali. Esc kembali.</p></dialog>
+<button id="back" hidden>← Kembali ke galeri <span></span></button>
+<div id="shade"></div><script>__CONTENT__</script><script>__GALERY__</script></body></html>

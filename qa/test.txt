@@ -1,0 +1,19 @@
+✔ risk matrix: all 25 cells match the lecturer example (week 2.pdf p. 10) (0.854625ms)
+✔ risk: 4 x 50 = 200 is Sedang, 4 x 100 = 400 is Tinggi; boundaries are inclusive (0.537875ms)
+✔ annex: 93 unique codes, 37/8/14/34, every control has text, page and Indonesian name (0.276542ms)
+✔ annex search: by code in several spellings and by English or Indonesian term (0.72125ms)
+✔ annex search: every example shown in the UI placeholders returns the expected controls (1.192542ms)
+✔ UCD: eight packets, four documents each, interview answers and auditor note (0.087792ms)
+✔ progress: steps, track weights, Ulangi clears only the current attempt (0.307708ms)
+✔ tour: covers all seven rooms, starts at room 05, every focus has a caption source (0.096959ms)
+✔ chapters: every chapter has an application question with feedback for each wrong option (0.110583ms)
+✔ V2 · 30 clips, with actual transforms and timing, no duplicate identifiers (4.361791ms)
+✔ V2 · 80 exercises, 32 documents, 31 activities, 36 tour stops (0.2755ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 70.5305

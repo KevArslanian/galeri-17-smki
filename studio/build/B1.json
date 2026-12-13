@@ -1,0 +1,439 @@
+{
+ "room": "B1",
+ "unitsPerMm": 0.0015,
+ "glb": "models/B1.glb",
+ "blend": "studio/B1.blend",
+ "clips": {
+  "ExtendTray": 560,
+  "RotateFilter": 480,
+  "AlignRecords": 580,
+  "StallReader": 900,
+  "RestoreFeed": 680
+ },
+ "ids": {
+  "B11": {
+   "engine": "GLB",
+   "clip": "ExtendTray",
+   "durationMs": 560,
+   "targetNode": "B11_Tray",
+   "nodes": {
+    "B11_Rail": {
+     "pivot": [
+      -1.26,
+      1.5,
+      0.0345
+     ],
+     "motion": "+Z glTF 120 mm, 0-400 ms ease-out"
+    },
+    "B11_Tray": {
+     "pivot": [
+      -1.26,
+      1.485,
+      0.0075
+     ],
+     "parent": "B11_Rail",
+     "motion": "+Z glTF 120 mm relative to the rail, 160-560 ms; tray 240 mm out at the end"
+    }
+   },
+   "note": "Rack levels carry the five forms of information (Week 1 hlm. 4); tray front carries the life-cycle line (hlm. 37)."
+  },
+  "B12": {
+   "engine": "GLB",
+   "clip": "RotateFilter",
+   "durationMs": 480,
+   "targetNode": "B12_Filter",
+   "nodes": {
+    "B12_Filter": {
+     "pivot": [
+      0.07425,
+      1.302,
+      -0.066
+     ],
+     "axis": [
+      0,
+      0,
+      1
+     ],
+     "motion": "90 deg counter-clockwise seen from the front (glTF +Z), 0-480 ms; parked beside the copy at rest, covers names and grades at the end"
+    }
+   },
+   "note": "Copy shows fictional students; the smoked pane carries the role sticker \"pihak yang tidak berhak\"."
+  },
+  "B13": {
+   "engine": "GLB",
+   "clip": "AlignRecords",
+   "durationMs": 580,
+   "targetNode": "B13_Sheet",
+   "nodes": {
+    "B13_Sheet": {
+     "pivot": [
+      0.5325,
+      1.19475,
+      0.045
+     ],
+     "motion": "+X 45 mm to the stop, 0-360 ms"
+    },
+    "B13_Latch": {
+     "pivot": [
+      0.732,
+      1.20015,
+      0.1965
+     ],
+     "axis": [
+      0,
+      0,
+      1
+     ],
+     "motion": "drops from 60 deg to 0 onto the film corner, 300-440 ms"
+    },
+    "B13_Guide": {
+     "pivot": [
+      0.63,
+      1.20225,
+      -0.132
+     ],
+     "motion": "+Z glTF 82.4 mm to row 3 (78 vs 87), 400-580 ms"
+    }
+   }
+  },
+  "B14": {
+   "engine": "GLB",
+   "clip": "StallReader",
+   "durationMs": 900,
+   "targetNode": "B14_Feed",
+   "nodes": {
+    "B14_Feed": {
+     "pivot": [
+      1.467,
+      1.182,
+      0.06
+     ],
+     "motion": "+X 39.5 mm with two stalls, 0-720 ms, then stopped"
+    },
+    "B14_RollerA": {
+     "pivot": [
+      1.341,
+      1.19959,
+      0.06
+     ],
+     "axis": [
+      0,
+      0,
+      1
+     ],
+     "motion": "turns with the sheet, radius 11 mm"
+    },
+    "B14_RollerB": {
+     "pivot": [
+      1.527,
+      1.19959,
+      0.06
+     ],
+     "axis": [
+      0,
+      0,
+      1
+     ],
+     "motion": "turns with the sheet, radius 11 mm"
+    },
+    "B14_Timer": {
+     "pivot": [
+      1.407,
+      1.236,
+      0.1695
+     ],
+     "axis": [
+      0,
+      0,
+      1
+     ],
+     "motion": "clockwise 0 to 120 deg linear over 900 ms; passes the service-time mark (90 deg) at 675 ms"
+    }
+   }
+  },
+  "B15": {
+   "engine": "GLB",
+   "clip": "RestoreFeed",
+   "durationMs": 680,
+   "targetNode": "B15_Sheet",
+   "nodes": {
+    "B14_Stop": {
+     "pivot": [
+      1.617,
+      1.182,
+      0.06
+     ],
+     "motion": "+Y 34 mm, 0-180 ms"
+    },
+    "B15_Sheet": {
+     "pivot": [
+      1.467,
+      1.182,
+      0.06
+     ],
+     "parent": "B14_Feed",
+     "motion": "+X 305 mm 160-640 ms, then down 5 mm into the tray 600-680 ms"
+    },
+    "B15_Roller": {
+     "pivot": [
+      1.656,
+      1.19959,
+      0.06
+     ],
+     "axis": [
+      0,
+      0,
+      1
+     ],
+     "motion": "turns with the feed"
+    },
+    "B14_RollerA_Spin": {
+     "pivot": [
+      1.341,
+      1.19959,
+      0.06
+     ],
+     "axis": [
+      0,
+      0,
+      1
+     ],
+     "motion": "turns while the sheet passes under the reader roller"
+    },
+    "B14_RollerB_Spin": {
+     "pivot": [
+      1.527,
+      1.19959,
+      0.06
+     ],
+     "axis": [
+      0,
+      0,
+      1
+     ],
+     "motion": "turns while the sheet passes under the reader roller"
+    }
+   }
+  },
+  "B16": {
+   "engine": "RT",
+   "track": "traceCycle",
+   "nodes": {
+    "B16_Seg0": {
+     "pivot": [
+      0.62969,
+      0.78031,
+      0.579
+     ],
+     "axis": [
+      0,
+      0,
+      1
+     ],
+     "stage": "PLAN",
+     "open": "translate f * 0.021 units along local +Z (glTF), f = clamp(cycle - 0, 0, 1)"
+    },
+    "B16_Seg1": {
+     "pivot": [
+      0.99031,
+      0.78031,
+      0.579
+     ],
+     "axis": [
+      0,
+      0,
+      1
+     ],
+     "stage": "DO",
+     "open": "translate f * 0.021 units along local +Z (glTF), f = clamp(cycle - 1, 0, 1)"
+    },
+    "B16_Seg2": {
+     "pivot": [
+      0.99031,
+      0.41969,
+      0.579
+     ],
+     "axis": [
+      0,
+      0,
+      1
+     ],
+     "stage": "CHECK",
+     "open": "translate f * 0.021 units along local +Z (glTF), f = clamp(cycle - 2, 0, 1)"
+    },
+    "B16_Seg3": {
+     "pivot": [
+      0.62969,
+      0.41969,
+      0.579
+     ],
+     "axis": [
+      0,
+      0,
+      1
+     ],
+     "stage": "ACT",
+     "open": "translate f * 0.021 units along local +Z (glTF), f = clamp(cycle - 3, 0, 1)"
+    }
+   },
+   "note": "Origins at the outer-arc midpoints on the back face; context tabs 4.1-4.4 are part of B16_Seg0."
+  }
+ },
+ "notes": {
+  "orientation": "glTF +Y up, front +Z, floor y = 0. Rack at -X, service counter at +X with B12, B13, B14/B15 on top from left to right and the B16 wheel on its front panel.",
+  "scale": "Real millimetres times 0.0015. Rack 1000 x 450 x 1900 mm, counter 1600 x 650 x 750 mm.",
+  "runtime": "Keep ExtendTray at its end on this desk. RestoreFeed is designed to be played with StallReader at rest (tour part 3); B15_Sheet is a child of B14_Feed.",
+  "cameras": {
+   "CAM_B11_s01": {
+    "pos": [
+     -0.59099,
+     1.73065,
+     3.02075
+    ],
+    "target": [
+     -1.26,
+     1.44,
+     0.3375
+    ],
+    "distanceMm": 1853.7,
+    "frameHeightMm": 1930.0,
+    "paragraphs": "1.1"
+   },
+   "CAM_B11_s02": {
+    "pos": [
+     -1.26,
+     2.11614,
+     1.31243
+    ],
+    "target": [
+     -1.26,
+     1.4775,
+     0.495
+    ],
+    "distanceMm": 691.6,
+    "frameHeightMm": 720.0,
+    "paragraphs": "1.2"
+   },
+   "CAM_B1_s01": {
+    "pos": [
+     0.855,
+     1.95155,
+     1.25781
+    ],
+    "target": [
+     0.855,
+     1.26,
+     0.06
+    ],
+    "distanceMm": 922.1,
+    "frameHeightMm": 960.0,
+    "paragraphs": "2.1, 6.1, 6.2"
+   },
+   "CAM_B1_s02": {
+    "pos": [
+     0.0,
+     2.06902,
+     3.17989
+    ],
+    "target": [
+     0.0,
+     1.425,
+     0.15
+    ],
+    "distanceMm": 2065.1,
+    "frameHeightMm": 2150.0,
+    "paragraphs": "room overview, review only"
+   },
+   "CAM_B16_s01": {
+    "pos": [
+     0.72,
+     0.63869,
+     1.15033
+    ],
+    "target": [
+     0.72,
+     0.6,
+     0.597
+    ],
+    "distanceMm": 369.8,
+    "frameHeightMm": 385.0,
+    "paragraphs": "2.2"
+   },
+   "CAM_B12_s01": {
+    "pos": [
+     -0.03,
+     1.42229,
+     0.24549
+    ],
+    "target": [
+     -0.03,
+     1.3875,
+     -0.0855
+    ],
+    "distanceMm": 221.9,
+    "frameHeightMm": 231.0,
+    "paragraphs": "3.1"
+   },
+   "CAM_B13_s01": {
+    "pos": [
+     0.654,
+     1.35877,
+     0.07488
+    ],
+    "target": [
+     0.654,
+     1.1934,
+     -0.01305
+    ],
+    "distanceMm": 124.9,
+    "frameHeightMm": 130.0,
+    "paragraphs": "4.1"
+   },
+   "CAM_B14_s01": {
+    "pos": [
+     1.31328,
+     1.46036,
+     0.40372
+    ],
+    "target": [
+     1.422,
+     1.212,
+     0.105
+    ],
+    "distanceMm": 268.9,
+    "frameHeightMm": 280.0,
+    "paragraphs": "5.1"
+   },
+   "CAM_B15_s01": {
+    "pos": [
+     1.87263,
+     1.35425,
+     0.25829
+    ],
+    "target": [
+     1.8195,
+     1.182,
+     0.06
+    ],
+    "distanceMm": 178.7,
+    "frameHeightMm": 186.0,
+    "paragraphs": "tour step Uji pemulihan"
+   }
+  },
+  "B16_cycle": {
+   "parameter": "cycle",
+   "range": [
+    0,
+    4
+   ],
+   "per_segment": "f_i = clamp(cycle - i, 0, 1) for B16_Seg0 (PLAN), Seg1 (DO), Seg2 (CHECK), Seg3 (ACT)",
+   "motion": "translate each segment f_i * 14 mm = f_i * 0.021 model units along its local +Z (glTF, toward the viewer); no rotation",
+   "suggested": {
+    "clause 4-7": 1,
+    "clause 8": 2,
+    "clause 9": 3,
+    "clause 10 or whole cycle": 4
+   }
+  }
+ }
+}

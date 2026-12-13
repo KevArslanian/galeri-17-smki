@@ -1,0 +1,89 @@
+{
+  "id": 4,
+  "title": "Perencanaan Audit Keamanan Informasi",
+  "inti": "Meja ini menunjukkan cara menyusun rencana audit keamanan informasi untuk kasus Universitas Digital Nusantara, mulai dari memahami konsep audit sampai menetapkan tujuan, ruang lingkup, kriteria, metode, sampel, dan jadwal pemeriksaan.",
+  "bagian": [
+    {
+      "h": "Apa itu audit keamanan informasi",
+      "kind": "dosen",
+      "part": null,
+      "p": [
+        "Audit keamanan sistem informasi adalah proses pemeriksaan yang sistematis, independen, dan terdokumentasi untuk mengumpulkan serta mengevaluasi bukti secara objektif, guna menentukan sejauh mana sistem, proses, dan kontrol keamanan informasi memenuhi kriteria yang telah ditetapkan. Kriteria itu dapat berupa kebijakan dan prosedur organisasi, persyaratan hukum atau kontrak, persyaratan *ISO/IEC 27001*, atau kontrol keamanan yang telah dipilih organisasi.",
+        "Inti kegiatannya adalah membandingkan kondisi aktual dengan kriteria tersebut memakai bukti yang dapat diverifikasi, lalu menyimpulkan apakah persyaratan sudah dipenuhi, bukan hanya mencari kesalahan atau kelemahan sistem.",
+        "Pada kasus yang dipakai di meja ini, Universitas Digital Nusantara (UDN) memakai Sistem Informasi Akademik (SIA) untuk sekitar 1.500 akun pengguna yang dikelola *UPT* Teknologi Informasi dengan tiga administrator. Manajemen meminta audit internal karena seorang pegawai yang sudah mengundurkan diri diduga masih memiliki akun aktif, dan audit sebelumnya pernah mencatat masalah penonaktifan akun."
+      ],
+      "sumber": [
+        { "k": "audit8", "at": "slide 2 sampai 3" },
+        { "k": "audit10", "at": "slide 4 sampai 5" }
+      ]
+    },
+    {
+      "h": "Program audit, prosedur audit, dan rencana audit",
+      "kind": "dosen",
+      "part": null,
+      "p": [
+        "Audit programme adalah seluruh kegiatan audit dalam satu siklus audit: mengatur prioritas, cakupan, jadwal, dan sumber daya, dengan memperhatikan status proses, perubahan besar, serta ketidaksesuaian yang pernah ditemukan sebelumnya.",
+        "Audit procedure adalah urutan langkah yang dipakai auditor untuk melaksanakan audit, mencakup peran dan tanggung jawab, kebutuhan kompetensi, metode, serta format pencatatan hasil. Audit plan hanya mengatur satu kegiatan audit tertentu: siapa mengaudit apa, kapan, dan di mana."
+      ],
+      "poin": [
+        "Audit programme menjawab apa yang diaudit dan kapan.",
+        "Audit procedure menjawab bagaimana audit dilakukan.",
+        "Audit plan menjawab siapa mengaudit apa, kapan, dan di mana."
+      ],
+      "sumber": [{ "k": "audit9", "at": "slide 2, 8" }]
+    },
+    {
+      "h": "Menentukan tujuan audit",
+      "kind": "dosen",
+      "part": 0,
+      "p": [
+        "Tujuan audit menjelaskan hasil yang ingin dicapai melalui pemeriksaan, dan harus dirumuskan secara spesifik serta dapat diperiksa. Contoh tujuan yang dipakai dosen antara lain menilai kesesuaian pengelolaan akun pengguna dengan kebijakan keamanan informasi, mengevaluasi pelaksanaan pencadangan dan pemulihan data, menilai penerapan pengendalian akses terhadap data akademik, dan mengevaluasi pengelolaan insiden keamanan informasi.",
+        "Slide dosen membandingkan rumusan yang kurang tepat dengan yang lebih tepat. Rumusan 'memeriksa backup' dianggap kurang tepat karena terlalu umum dan sulit diperiksa hasilnya. Rumusan 'menilai kesesuaian pelaksanaan pencadangan data akademik dengan prosedur yang ditetapkan' dianggap lebih tepat karena menyebutkan proses yang dinilai dan acuan yang dipakai."
+      ],
+      "sumber": [{ "k": "audit10", "at": "slide 9 sampai 10" }]
+    },
+    {
+      "h": "Menentukan ruang lingkup audit",
+      "kind": "dosen",
+      "part": 1,
+      "p": [
+        "Ruang lingkup audit menjelaskan batasan pemeriksaan, yaitu unit organisasi, sistem informasi, proses, lokasi, periode, serta jenis data atau aset informasi yang menjadi sasaran pemeriksaan. Penetapan batasan ini penting agar auditor tidak memeriksa hal yang berada di luar kewenangan atau waktu yang tersedia.",
+        "Pada kasus yang dipakai di meja ini, pemeriksaan dibatasi pada periode Januari sampai Oktober 2026, berlokasi di pusat data dan kantor *UPT* *TIK*, dan secara tegas tidak melakukan pengujian penetrasi terhadap server produksi. Batasan semacam ini penting supaya pemeriksaan tidak mengganggu layanan yang sedang berjalan."
+      ],
+      "sumber": [{ "k": "audit10", "at": "slide 29 sampai 31" }]
+    },
+    {
+      "h": "Menentukan kriteria audit",
+      "kind": "dosen",
+      "part": 2,
+      "p": [
+        "Kriteria audit adalah acuan yang dipakai auditor untuk membandingkan bukti yang diperoleh. Sumbernya dapat berupa *ISO/IEC 27001:2022*, kebijakan keamanan informasi organisasi, *SOP* dan prosedur internal, persyaratan hukum atau regulasi yang relevan, serta kontrak atau persyaratan lain yang telah disepakati.",
+        "Setiap area pemeriksaan dapat memiliki kriteria yang berbeda. Misalnya untuk area hak istimewa, slide dosen menetapkan kriteria bahwa akses administrator harus dibatasi dan dikendalikan, dengan sumber *ISO/IEC 27001* Annex A dan prosedur internal organisasi. Auditor memilih kriteria ini sebelum memeriksa bukti, bukan menyusunnya setelah menemukan kondisi di lapangan."
+      ],
+      "sumber": [{ "k": "audit10", "at": "slide 32 sampai 33" }]
+    },
+    {
+      "h": "Metode, sampel, dan jadwal pemeriksaan",
+      "kind": "dosen",
+      "part": null,
+      "p": [
+        "Auditor menentukan metode pemeriksaan untuk setiap area, biasanya memakai *interview*, *observation*, dan *document review* secara bersamaan agar keterangan lisan dapat dicocokkan dengan dokumen dan pengamatan langsung. Karena auditor tidak dapat memeriksa seluruh data, dipakai teknik sampling seperti *random sampling*, *judgmental sampling*, *risk-based sampling*, dan *stratified sampling*.",
+        "Pada kasus yang dipakai di meja ini, dari 1.500 akun SIA, auditor memilih 10 akun mahasiswa, 10 akun dosen, 5 akun staf, dan 5 akun administrator, sehingga jumlah sampelnya 30 akun, ditambah seluruh akun milik 12 pegawai yang sudah tidak bekerja karena kelompok ini memiliki risiko lebih tinggi.",
+        "Auditor menyusun jadwal agar setiap area pemeriksaan memiliki waktu yang cukup, misalnya sesi pembukaan pukul 08.00 sampai 08.30, dilanjutkan pemeriksaan pengelolaan akun dan hak akses administrator, sampai rapat penutupan pada sore hari. Bila ada dokumen yang belum lengkap diserahkan auditee, slide dosen mengingatkan agar auditor memeriksa lebih lanjut dulu sebelum mengambil kesimpulan tentang kontrolnya."
+      ],
+      "sumber": [{ "k": "audit10", "at": "slide 34 sampai 40" }]
+    }
+  ],
+  "istilah": [
+    { "t": "Audit programme", "d": "Seluruh kegiatan audit dalam satu siklus audit, termasuk prioritas, cakupan, jadwal, dan sumber daya.", "k": "audit9", "at": "slide 2" },
+    { "t": "Audit procedure", "d": "Urutan langkah yang dipakai auditor agar proses audit konsisten dan bukti dapat diverifikasi.", "k": "audit9", "at": "slide 6" },
+    { "t": "Audit plan", "d": "Rencana satu kegiatan audit tertentu: siapa mengaudit apa, kapan, dan di mana.", "k": "audit9", "at": "slide 8" },
+    { "t": "Audit objectives", "d": "Hasil yang ingin dicapai melalui pemeriksaan audit, dirumuskan secara spesifik dan dapat diperiksa.", "k": "audit10", "at": "slide 9" },
+    { "t": "Audit scope", "d": "Batasan pemeriksaan: unit, sistem, proses, pengguna, periode, lokasi, dan jenis data yang diperiksa.", "k": "audit10", "at": "slide 29" },
+    { "t": "Audit criteria", "d": "Acuan pembanding bukti, misalnya standar, kebijakan, SOP, atau persyaratan hukum yang relevan.", "k": "audit10", "at": "slide 32" },
+    { "t": "Auditee", "d": "Unit atau pihak yang diperiksa dalam kegiatan audit.", "k": "audit10", "at": "slide 11" },
+    { "t": "Document review", "d": "Kegiatan menelaah dokumen organisasi sebelum pemeriksaan langsung untuk memahami kontrol yang seharusnya diterapkan.", "k": "audit10", "at": "slide 16" },
+    { "t": "Sampling", "d": "Teknik memilih sebagian data untuk diperiksa karena seluruh populasi tidak dapat diperiksa semua.", "k": "audit10", "at": "slide 36" }
+  ],
+  "lanjut": "Meja berikutnya menjelaskan bagaimana auditor mengumpulkan dan memverifikasi bukti saat audit berlangsung di lapangan."
+}

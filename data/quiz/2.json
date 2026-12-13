@@ -1,0 +1,2328 @@
+[
+ {
+  "id": "w5-001",
+  "desk": 2,
+  "bagian": "Klausul 6.1.1 dan 6.3 · Tindakan umum dan perencanaan perubahan",
+  "type": "pg",
+  "q": "Menurut klausul 6 ISO/IEC 27001:2022, tiga hal yang direncanakan organisasi adalah ...",
+  "o": [
+   "Ruang lingkup SMKI, kebijakan keamanan informasi, serta pembagian peran dan wewenang",
+   "Program audit internal, agenda tinjauan manajemen, serta prosedur tindakan korektif dan pencegahan",
+   "Tindakan atas risiko dan peluang, sasaran beserta cara mencapainya, dan perubahan SMKI",
+   "Sumber daya SMKI, kompetensi personel, serta komunikasi internal dan eksternal"
+  ],
+  "a": 2,
+  "e": "Klausul 6 terdiri atas 6.1 (tindakan menangani risiko dan peluang), 6.2 (sasaran dan perencanaan pencapaiannya), dan 6.3 (perencanaan perubahan). Ruang lingkup, kebijakan, dan peran adalah isi klausul 4 dan 5.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 3 sampai 5"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 4"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "tugas Klausul 6-10 no. 1"
+ },
+ {
+  "id": "w5-002",
+  "desk": 2,
+  "bagian": "Klausul 6.1.1 dan 6.3 · Tindakan umum dan perencanaan perubahan",
+  "type": "pg",
+  "q": "Dokumen manakah yang diwajibkan oleh klausul 6 ISO/IEC 27001:2022?",
+  "o": [
+   "Catatan proses penilaian dan penanganan risiko, SoA, serta sasaran keamanan informasi",
+   "Pernyataan ruang lingkup SMKI dan dokumen kebijakan keamanan informasi yang disahkan pimpinan",
+   "Hasil penilaian risiko berkala dan hasil penanganan risiko yang sudah dijalankan",
+   "Bukti hasil pemantauan, bukti program audit, dan bukti hasil tinjauan manajemen"
+  ],
+  "a": 0,
+  "e": "Klausul 6.1.2 dan 6.1.3 meminta informasi terdokumentasi tentang proses penilaian dan penanganan risiko, 6.1.3 d meminta SoA disusun (bersama rencana penanganan risiko pada 6.1.3 e), dan 6.2 meminta sasaran keamanan informasi tersedia sebagai informasi terdokumentasi. Hasil penilaian dan penanganan risiko yang sudah dijalankan adalah dokumen klausul 8.2 dan 8.3.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 4 sampai 5"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "tugas Klausul 6-10 no. 2"
+ },
+ {
+  "id": "w5-003",
+  "desk": 2,
+  "bagian": "Klausul 6.1.1 dan 6.3 · Tindakan umum dan perencanaan perubahan",
+  "type": "pg",
+  "q": "Saat merencanakan cara mencapai sasaran keamanan informasi, klausul 6.2 meminta organisasi menentukan hal berikut, KECUALI ...",
+  "o": [
+   "Apa yang akan dikerjakan dan sumber daya yang dibutuhkan",
+   "Siapa penanggung jawabnya dan kapan pekerjaan selesai",
+   "Bagaimana hasil pekerjaan itu akan dievaluasi",
+   "Pemasok mana yang akan menyediakan perangkat keamanan"
+  ],
+  "a": 3,
+  "e": "Klausul 6.2 butir h sampai l menyebut lima hal: apa yang dikerjakan, sumber daya, penanggung jawab, waktu selesai, dan cara mengevaluasi hasil. Pemilihan pemasok tidak termasuk daftar itu.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 5"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 22"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "tugas Klausul 6-10 no. 5"
+ },
+ {
+  "id": "w5-004",
+  "desk": 2,
+  "bagian": "Klausul 6.1.1 dan 6.3 · Tindakan umum dan perencanaan perubahan",
+  "type": "bs",
+  "q": "Klausul 6.3 ISO/IEC 27001:2022 mewajibkan organisasi menyimpan informasi terdokumentasi untuk setiap perubahan SMKI.",
+  "o": [
+   "Benar",
+   "Salah"
+  ],
+  "a": 1,
+  "e": "Klausul 6.3 hanya meminta perubahan SMKI dilaksanakan secara terencana. Teks klausul itu tidak menyebut kewajiban informasi terdokumentasi.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 5"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 22"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w5-005",
+  "desk": 2,
+  "bagian": "Klausul 6.1.1 dan 6.3 · Tindakan umum dan perencanaan perubahan",
+  "type": "pg",
+  "q": "Menurut klausul 6.1.1, isu dari klausul 4.1 dan persyaratan dari klausul 4.2 dipertimbangkan saat merencanakan SMKI untuk menentukan ...",
+  "o": [
+   "Batas dan keberlakuan ruang lingkup SMKI",
+   "Kriteria penerimaan risiko organisasi",
+   "Risiko dan peluang yang perlu ditangani",
+   "Kontrol Annex A yang tidak berlaku"
+  ],
+  "a": 2,
+  "e": "Klausul 6.1.1 memakai isu 4.1 dan persyaratan 4.2 untuk menentukan risiko dan peluang yang perlu ditangani agar SMKI mencapai hasilnya, mencegah efek yang tidak diinginkan, dan mencapai peningkatan berkelanjutan. Batas ruang lingkup memang juga memakai 4.1 dan 4.2, tetapi ditentukan pada klausul 4.3.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 3"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 6"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w5-006",
+  "desk": 2,
+  "bagian": "Klausul 7 · Dukungan",
+  "type": "pg",
+  "q": "Untuk memastikan kompetensi personel, klausul 7.2 mewajibkan organisasi melakukan hal berikut, KECUALI ...",
+  "o": [
+   "Menentukan kompetensi yang dibutuhkan dari orang yang memengaruhi kinerja keamanan informasi",
+   "Mewajibkan setiap personel memiliki sertifikat ISO/IEC 27001 dari lembaga resmi",
+   "Memastikan orang tersebut kompeten atas dasar pendidikan, pelatihan, atau pengalaman",
+   "Menyimpan informasi terdokumentasi yang sesuai sebagai bukti kompetensi"
+  ],
+  "a": 1,
+  "e": "Butir a sampai d klausul 7.2 adalah menentukan kompetensi, memastikan orang kompeten, mengambil tindakan bila perlu lalu mengevaluasi efektivitasnya, dan menyimpan bukti kompetensi. Klausul itu tidak mewajibkan sertifikat tertentu; pelatihan, pembimbingan, atau perekrutan hanya contoh tindakan.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 6"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 38"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "tugas Klausul 6-10 no. 6"
+ },
+ {
+  "id": "w5-007",
+  "desk": 2,
+  "bagian": "Klausul 7 · Dukungan",
+  "type": "pg",
+  "q": "Klausul 7.3 meminta orang yang bekerja di bawah kendali organisasi menyadari tiga hal. Manakah yang termasuk di dalamnya?",
+  "o": [
+   "Hasil penilaian risiko terbaru organisasi",
+   "Jadwal audit internal dan audit eksternal tahun berjalan",
+   "Isi lengkap seluruh kontrol Annex A",
+   "Akibat bila tidak memenuhi persyaratan SMKI"
+  ],
+  "a": 3,
+  "e": "Kesadaran menurut 7.3 mencakup kebijakan keamanan informasi, kontribusi orang itu terhadap efektivitas SMKI, dan akibat bila tidak memenuhi persyaratan SMKI. Hasil penilaian risiko tidak termasuk daftar itu; hasil tersebut menjadi masukan tinjauan manajemen pada 9.3.2.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 6"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 39"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "tugas Klausul 6-10 no. 7"
+ },
+ {
+  "id": "w5-008",
+  "desk": 2,
+  "bagian": "Klausul 7 · Dukungan",
+  "type": "pg",
+  "q": "Informasi terdokumentasi yang secara tegas diwajibkan oleh klausul 7 ISO/IEC 27001:2022 adalah ...",
+  "o": [
+   "Bukti kompetensi (7.2) dan dokumen yang ditetapkan organisasi sebagai perlu (7.5.1)",
+   "Rencana komunikasi internal dan eksternal (7.4) serta daftar sumber daya SMKI (7.1)",
+   "Daftar hadir sosialisasi kebijakan (7.3) serta rencana komunikasi eksternal tertulis (7.4)",
+   "Struktur organisasi SMKI (7.1) dan catatan kesadaran setiap personel (7.3)"
+  ],
+  "a": 0,
+  "e": "Klausul 7.2 d meminta bukti kompetensi disimpan, dan 7.5.1 b memasukkan informasi terdokumentasi yang ditetapkan organisasi sebagai perlu untuk efektivitas SMKI. Teks 7.1, 7.3, dan 7.4 tidak mewajibkan dokumen, sehingga rencana komunikasi tertulis menjadi pilihan organisasi.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 6"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 38, 41"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "tugas Klausul 6-10 no. 8"
+ },
+ {
+  "id": "w5-009",
+  "desk": 2,
+  "bagian": "Klausul 7 · Dukungan",
+  "type": "pg",
+  "q": "Kegiatan yang termasuk pengendalian informasi terdokumentasi menurut klausul 7.5.3 adalah ...",
+  "o": [
+   "Distribusi, akses, penyimpanan, kontrol perubahan, serta retensi dan disposisi",
+   "Identifikasi dan deskripsi, format dan media, serta tinjauan dan persetujuan dokumen",
+   "Penentuan kompetensi, pelatihan, dan evaluasi efektivitas pelatihan",
+   "Penentuan apa, kapan, dengan siapa, dan bagaimana berkomunikasi"
+  ],
+  "a": 0,
+  "e": "Klausul 7.5.3 menyebut distribusi, akses, pengambilan, dan penggunaan; penyimpanan dan pemeliharaan; pengendalian perubahan; serta retensi dan disposisi. Identifikasi, format, media, tinjauan, dan persetujuan adalah ketentuan 7.5.2 saat dokumen dibuat atau diperbarui.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 7"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 42 sampai 43"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "tugas Klausul 6-10 no. 9"
+ },
+ {
+  "id": "w5-010",
+  "desk": 2,
+  "bagian": "Klausul 7 · Dukungan",
+  "type": "pg",
+  "q": "Menurut klausul 7.5.3, informasi terdokumentasi dikendalikan dengan tujuan ...",
+  "o": [
+   "Agar jumlah dokumen SMKI sama di semua organisasi yang bergerak di bidang sejenis",
+   "Agar setiap perubahan dokumen disetujui auditor internal",
+   "Agar dokumen tersedia saat diperlukan dan terlindungi secara memadai",
+   "Agar lembaga sertifikasi dapat menerbitkan sertifikat lebih cepat"
+  ],
+  "a": 2,
+  "e": "Klausul 7.5.3 a dan b menyebut dua tujuan: dokumen tersedia dan layak dipakai di tempat dan waktu yang diperlukan, serta terlindungi dari hilangnya kerahasiaan, penggunaan yang tidak semestinya, atau hilangnya integritas. Catatan 7.5.1 justru menyatakan banyaknya dokumen dapat berbeda antarorganisasi.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 6 sampai 7"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 43"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "tugas Klausul 6-10 no. 10"
+ },
+ {
+  "id": "w5-011",
+  "desk": 2,
+  "bagian": "Klausul 8 · Operasi",
+  "type": "bs",
+  "q": "Menurut klausul 8.2, penilaian risiko keamanan informasi cukup dilakukan pada interval yang direncanakan, sehingga perubahan signifikan di antara dua jadwal tidak memerlukan penilaian tambahan.",
+  "o": [
+   "Benar",
+   "Salah"
+  ],
+  "a": 1,
+  "e": "Klausul 8.2 menyebut dua pemicu: interval yang direncanakan, atau saat perubahan signifikan diusulkan atau terjadi. Perubahan signifikan di antara dua jadwal tetap memerlukan penilaian risiko dengan kriteria dari 6.1.2 a.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 8"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 45"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "tugas Klausul 6-10 no. 11"
+ },
+ {
+  "id": "w5-012",
+  "desk": 2,
+  "bagian": "Klausul 8 · Operasi",
+  "type": "pg",
+  "q": "Informasi terdokumentasi yang diwajibkan klausul 8 ISO/IEC 27001:2022 adalah ...",
+  "o": [
+   "Proses penilaian risiko, proses penanganan risiko, *Statement of Applicability*, dan sasaran keamanan informasi",
+   "Hasil penilaian risiko, hasil penanganan risiko, dan dokumen yang meyakinkan proses berjalan sesuai rencana",
+   "Bukti hasil pemantauan, bukti program dan hasil audit internal, serta hasil tinjauan manajemen",
+   "Ruang lingkup SMKI, kebijakan keamanan informasi, dan bukti kompetensi personel yang terlibat"
+  ],
+  "a": 1,
+  "e": "Klausul 8.1 meminta informasi terdokumentasi sejauh diperlukan untuk yakin proses berjalan sesuai rencana, 8.2 meminta hasil penilaian risiko disimpan, dan 8.3 meminta hasil penanganan risiko disimpan. Proses penilaian dan penanganan risiko beserta SoA adalah dokumen klausul 6.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 7 sampai 8"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 44 sampai 45"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "tugas Klausul 6-10 no. 12"
+ },
+ {
+  "id": "w5-013",
+  "desk": 2,
+  "bagian": "Klausul 8 · Operasi",
+  "type": "bs",
+  "q": "Klausul 8.3 meminta organisasi menerapkan rencana penanganan risiko dan menyimpan informasi terdokumentasi tentang hasil penanganan risiko.",
+  "o": [
+   "Benar",
+   "Salah"
+  ],
+  "a": 0,
+  "e": "Teks 8.3 berisi dua kalimat: organisasi menerapkan rencana penanganan risiko, dan organisasi menyimpan informasi terdokumentasi tentang hasil penanganan risiko. Penyusunan rencananya sendiri adalah ketentuan 6.1.3 e.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 8"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 45"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w5-014",
+  "desk": 2,
+  "bagian": "Klausul 8 · Operasi",
+  "type": "pg",
+  "q": "Menurut klausul 8.1, informasi terdokumentasi harus tersedia sejauh diperlukan untuk ...",
+  "o": [
+   "Memberi keyakinan bahwa proses telah dijalankan sesuai rencana",
+   "Membuktikan setiap personel sudah mengikuti pelatihan keamanan",
+   "Menunjukkan hasil tinjauan manajemen kepada lembaga sertifikasi",
+   "Mencatat seluruh kontrol Annex A yang tidak dipilih organisasi"
+  ],
+  "a": 0,
+  "e": "Klausul 8.1 meminta informasi terdokumentasi tersedia sejauh diperlukan untuk memberi keyakinan bahwa proses telah dijalankan sesuai rencana. Bukti pelatihan termasuk 7.2, dan hasil tinjauan manajemen termasuk 9.3.3.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 7"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 44"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w5-015",
+  "desk": 2,
+  "bagian": "Klausul 9 · Evaluasi kinerja",
+  "type": "pg",
+  "q": "Hal-hal yang harus ditentukan organisasi menurut klausul 9.1 meliputi ...",
+  "o": [
+   "Kriteria dan ruang lingkup tiap audit, pemilihan auditor, serta pelaporan hasil audit kepada manajemen terkait",
+   "Status tindakan sebelumnya, perubahan isu, umpan balik kinerja, dan peluang peningkatan SMKI",
+   "Apa yang dipantau dan diukur, metodenya, kapan dan oleh siapa, serta kapan dan oleh siapa dianalisis",
+   "Apa yang dikerjakan, sumber daya, penanggung jawab, waktu selesai, dan cara evaluasi hasilnya"
+  ],
+  "a": 2,
+  "e": "Klausul 9.1 butir a sampai f meminta organisasi menentukan apa yang dipantau dan diukur, metode, kapan dan siapa yang memantau, serta kapan dan siapa yang menganalisis dan mengevaluasi hasilnya. Opsi lain adalah isi 9.2.2, 9.3.2, dan 6.2.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 8"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 48"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "tugas Klausul 6-10 no. 13"
+ },
+ {
+  "id": "w5-016",
+  "desk": 2,
+  "bagian": "Klausul 9 · Evaluasi kinerja",
+  "type": "pg",
+  "q": "Sebuah universitas menjalankan audit internal SMKI setiap semester. Menurut klausul 9.2.1, informasi yang ingin diperoleh dari audit itu adalah ...",
+  "o": [
+   "Apakah SMKI memenuhi persyaratan organisasi dan standar serta efektif diterapkan dan dipelihara",
+   "Apakah SMKI masih sesuai, memadai, dan efektif menurut hasil penilaian manajemen puncak organisasi",
+   "Apakah seluruh risiko keamanan informasi sudah turun ke kategori rendah",
+   "Apakah organisasi sudah layak memperoleh sertifikat ISO/IEC 27001 dari lembaga sertifikasi"
+  ],
+  "a": 0,
+  "e": "Klausul 9.2.1 menyebut dua hal: kesesuaian SMKI dengan persyaratan organisasi sendiri dan persyaratan standar, serta penerapan dan pemeliharaan yang efektif. Menilai apakah SMKI tetap sesuai, memadai, dan efektif adalah tujuan tinjauan manajemen pada 9.3.1.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 8"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 49"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "tugas Klausul 6-10 no. 14"
+ },
+ {
+  "id": "w5-017",
+  "desk": 2,
+  "bagian": "Klausul 9 · Evaluasi kinerja",
+  "type": "pg",
+  "q": "Menurut klausul 9.2.2, kewajiban organisasi terkait audit internal mencakup ...",
+  "o": [
+   "Menyerahkan seluruh audit internal kepada lembaga sertifikasi agar hasilnya langsung dipakai untuk sertifikasi",
+   "Menunjuk pemilik proses sebagai auditor bagi prosesnya sendiri karena paling memahami cara kerjanya",
+   "Menetapkan kriteria dan ruang lingkup tiap audit, memilih auditor yang objektif, dan melaporkan hasilnya",
+   "Menjalankan audit hanya setelah insiden terjadi dan melaporkan hasilnya langsung kepada pemilik risiko"
+  ],
+  "a": 2,
+  "e": "Klausul 9.2.2 meminta program audit yang memuat frekuensi, metode, tanggung jawab, persyaratan perencanaan, dan pelaporan, lalu butir a sampai c: kriteria dan ruang lingkup tiap audit, auditor yang menjamin objektivitas dan ketidakberpihakan, serta pelaporan hasil kepada manajemen terkait. Mengaudit proses sendiri bertentangan dengan butir b.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 9"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 50"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "tugas Klausul 6-10 no. 15"
+ },
+ {
+  "id": "w5-018",
+  "desk": 2,
+  "bagian": "Klausul 9 · Evaluasi kinerja",
+  "type": "pg",
+  "q": "Menurut klausul 9.3.1, manajemen puncak meninjau SMKI pada interval terencana untuk memastikan ...",
+  "o": [
+   "SMKI sesuai persyaratan standar serta diterapkan dan dipelihara secara efektif",
+   "Seluruh ketidaksesuaian sudah ditutup sebelum audit eksternal dimulai",
+   "Seluruh kontrol Annex A sudah berstatus diterapkan penuh di SoA",
+   "SMKI tetap sesuai, memadai, dan efektif secara berkelanjutan"
+  ],
+  "a": 3,
+  "e": "Klausul 9.3.1 menyebut tujuan tinjauan manajemen: SMKI tetap sesuai (*suitability*), memadai (*adequacy*), dan efektif (*effectiveness*). Kesesuaian dengan persyaratan serta penerapan yang efektif adalah informasi yang dicari audit internal pada 9.2.1.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 9"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 53"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "tugas Klausul 6-10 no. 16"
+ },
+ {
+  "id": "w5-019",
+  "desk": 2,
+  "bagian": "Klausul 9 · Evaluasi kinerja",
+  "type": "pg",
+  "q": "Dokumen yang wajib disiapkan organisasi untuk memenuhi klausul 9 adalah ...",
+  "o": [
+   "Daftar hadir rapat tinjauan manajemen, notulen setiap audit, dan foto kegiatan pemantauan setiap bulan",
+   "Bukti hasil pemantauan, bukti program audit beserta hasilnya, dan bukti hasil tinjauan manajemen",
+   "Hasil penilaian risiko, hasil penanganan risiko, dan bukti bahwa proses berjalan sesuai rencana",
+   "Sifat ketidaksesuaian, tindakan lanjutan yang diambil, dan hasil setiap tindakan korektif"
+  ],
+  "a": 1,
+  "e": "Klausul 9.1 meminta bukti hasil pemantauan dan pengukuran, 9.2.2 meminta bukti pelaksanaan program audit dan hasil audit, dan 9.3.3 meminta bukti hasil tinjauan manajemen. Sifat ketidaksesuaian dan hasil tindakan korektif adalah dokumen klausul 10.2.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 8 sampai 9"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 48, 54"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "tugas Klausul 6-10 no. 17"
+ },
+ {
+  "id": "w5-020",
+  "desk": 2,
+  "bagian": "Klausul 10 · Peningkatan",
+  "type": "pg",
+  "q": "Menurut klausul 10.1, organisasi terus meningkatkan SMKI dengan sasaran ...",
+  "o": [
+   "Jumlah kontrol Annex A yang diterapkan organisasi terus bertambah",
+   "Kesesuaian, kecukupan, dan efektivitas SMKI terus membaik",
+   "Skor risiko seluruh aset turun ke kategori Low",
+   "Biaya pengelolaan keamanan informasi terus berkurang"
+  ],
+  "a": 1,
+  "e": "Klausul 10.1 meminta organisasi terus meningkatkan kesesuaian (*suitability*), kecukupan (*adequacy*), dan efektivitas SMKI. Standar tidak menjadikan jumlah kontrol atau kategori skor risiko sebagai ukuran peningkatan.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 10"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 57"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "tugas Klausul 6-10 no. 18"
+ },
+ {
+  "id": "w5-021",
+  "desk": 2,
+  "bagian": "Klausul 10 · Peningkatan",
+  "type": "pg",
+  "q": "Saat terjadi ketidaksesuaian, urutan tindakan menurut klausul 10.2 adalah ...",
+  "o": [
+   "Mencari akar penyebab lebih dahulu, menunda koreksi sampai analisis selesai, lalu melaporkannya pada tinjauan manajemen berikutnya",
+   "Menunggu audit internal berikutnya, mencatat temuan, lalu meminta auditor menetapkan tindakan korektif yang dijalankan",
+   "Mengganti kebijakan keamanan informasi, mengumumkannya kepada personel, lalu menutup ketidaksesuaian tanpa pemeriksaan",
+   "Bereaksi dan mengoreksi, mengevaluasi perlunya menghilangkan penyebab, menjalankan tindakan, lalu meninjau efektivitasnya"
+  ],
+  "a": 3,
+  "e": "Klausul 10.2 a sampai e dimulai dengan bereaksi, yaitu mengendalikan dan mengoreksi serta menangani akibatnya, lalu mengevaluasi perlunya menghilangkan penyebab, menjalankan tindakan, meninjau efektivitas tindakan korektif, dan mengubah SMKI bila perlu. Menunda koreksi sampai analisis penyebab selesai berlawanan dengan butir a.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 10"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 57 sampai 58"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "tugas Klausul 6-10 no. 19"
+ },
+ {
+  "id": "w5-022",
+  "desk": 2,
+  "bagian": "Klausul 10 · Peningkatan",
+  "type": "pg",
+  "q": "Untuk klausul 10, informasi terdokumentasi yang harus tersedia sebagai bukti adalah ...",
+  "o": [
+   "Daftar seluruh peluang peningkatan yang pernah diusulkan personel dan pihak luar",
+   "Notulen rapat tinjauan manajemen beserta daftar hadirnya",
+   "Sifat ketidaksesuaian dan tindakan lanjutannya, serta hasil tindakan korektif",
+   "Prosedur tindakan pencegahan yang disahkan manajemen puncak"
+  ],
+  "a": 2,
+  "e": "Klausul 10.2 butir f dan g meminta bukti tentang sifat ketidaksesuaian dan tindakan yang diambil sesudahnya, serta hasil setiap tindakan korektif. Klausul 10.1 tidak meminta dokumen, dan istilah tindakan pencegahan hanya muncul pada slide.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 10"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 55, 58"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "tugas Klausul 6-10 no. 20"
+ },
+ {
+  "id": "w5-023",
+  "desk": 2,
+  "bagian": "Klausul 10 · Peningkatan",
+  "type": "bs",
+  "q": "Menurut klausul 10.2, memperbaiki kondisi yang tidak sesuai belum cukup; organisasi juga mengevaluasi perlunya tindakan untuk menghilangkan penyebabnya agar tidak terulang.",
+  "o": [
+   "Benar",
+   "Salah"
+  ],
+  "a": 0,
+  "e": "Memperbaiki kondisi hanya memenuhi butir a, yaitu bereaksi dan mengoreksi. Butir b sampai d juga meminta evaluasi penyebab, tindakan agar tidak terulang atau muncul di tempat lain, dan peninjauan efektivitas tindakan korektif.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 10"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 57 sampai 58"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w5-024",
+  "desk": 2,
+  "bagian": "Penilaian risiko menurut klausul 6.1.2",
+  "type": "pg",
+  "q": "Proses penilaian risiko keamanan informasi menurut klausul 6.1.2 mencakup ...",
+  "o": [
+   "Mengidentifikasi risiko, memilih kontrol Annex A, lalu menyusun *Statement of Applicability*",
+   "Menganalisis risiko, menjalankan rencana penanganan, lalu menerima risiko sisa",
+   "Mengidentifikasi aset, mengasuransikan risiko, lalu melaporkannya kepada auditor",
+   "Menetapkan kriteria risiko, lalu mengidentifikasi, menganalisis, dan mengevaluasi risiko"
+  ],
+  "a": 3,
+  "e": "Klausul 6.1.2 meminta proses yang menetapkan kriteria risiko (a), menjamin hasil konsisten, valid, dan dapat dibandingkan (b), mengidentifikasi risiko dan pemiliknya (c), menganalisis konsekuensi, kemungkinan, dan tingkat risiko (d), serta mengevaluasi dan memprioritaskan risiko (e). Memilih kontrol dan menyusun SoA adalah langkah penanganan risiko pada 6.1.3.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 4"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 7 sampai 8"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "tugas Klausul 6-10 no. 3"
+ },
+ {
+  "id": "w5-026",
+  "desk": 2,
+  "bagian": null,
+  "type": "pg",
+  "q": "Tim audit UPT TI memeriksa layanan SIA tanpa dokumen apa pun yang menetapkan frekuensi, metode, tanggung jawab, dan pelaporan audit; auditor memilih area pemeriksaan sendiri pada hari pelaksanaan. Klausul yang paling jelas tidak dipenuhi adalah ...",
+  "o": [
+   "9.2.2 Program audit internal",
+   "9.1 Pemantauan dan pengukuran",
+   "9.3.1 Tinjauan manajemen",
+   "7.2 Kompetensi"
+  ],
+  "a": 0,
+  "e": "Klausul 9.2.2 meminta organisasi merencanakan dan menjalankan program audit yang memuat frekuensi, metode, tanggung jawab, persyaratan perencanaan, dan pelaporan, serta menetapkan kriteria dan ruang lingkup tiap audit. Klausul 9.1 mengatur pemantauan dan pengukuran rutin yang terpisah dari program audit.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 9"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru"
+ },
+ {
+  "id": "w5-027",
+  "desk": 2,
+  "bagian": null,
+  "type": "pg",
+  "q": "Rektorat mengaku rutin membahas kinerja SMKI bersama direktur UPT TI, tetapi saat audit tidak ada notulen, daftar keputusan, atau catatan lain dari pertemuan tersebut. Ketentuan yang tidak dipenuhi adalah ...",
+  "o": [
+   "9.2.2 Program audit internal",
+   "7.5.2 Pembuatan dan pembaruan dokumen",
+   "9.3.3 Hasil tinjauan manajemen",
+   "10.2 Ketidaksesuaian dan tindakan korektif"
+  ],
+  "a": 2,
+  "e": "Klausul 9.3.3 meminta informasi terdokumentasi tersedia sebagai bukti hasil tinjauan manajemen. Klausul 7.5.2 mengatur identitas, format, dan persetujuan dokumen yang dibuat, sehingga tidak menjawab masalah catatan yang sama sekali tidak ada.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 9"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru"
+ },
+ {
+  "id": "w5-028",
+  "desk": 2,
+  "bagian": null,
+  "type": "pg",
+  "q": "UPT TI memutuskan memperluas SMKI ke kampus cabang. Perluasan itu langsung dijalankan minggu berikutnya tanpa jadwal, penanggung jawab, atau pembahasan dampaknya terhadap SMKI. Klausul yang paling terkait adalah ...",
+  "o": [
+   "4.3 Menentukan ruang lingkup SMKI",
+   "6.3 Perencanaan perubahan",
+   "10.1 Peningkatan berkelanjutan",
+   "9.3.2 Masukan tinjauan manajemen"
+  ],
+  "a": 1,
+  "e": "Klausul 6.3 meminta perubahan pada SMKI dilaksanakan secara terencana, dan masalah kasus ini terletak pada cara perubahan dijalankan. Klausul 4.3 mengatur penentuan batas ruang lingkup itu sendiri.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 5"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru"
+ },
+ {
+  "id": "w5-029",
+  "desk": 2,
+  "bagian": null,
+  "type": "pg",
+  "q": "Kampus mengganti cara masuk semua layanan menjadi *single sign-on* milik penyedia luar. Penilaian risiko tahun lalu tetap dipakai tanpa diperbarui. Klausul yang tidak dipenuhi adalah ...",
+  "o": [
+   "6.1.2 Proses penilaian risiko",
+   "8.3 Pelaksanaan penanganan risiko",
+   "8.2 Pelaksanaan penilaian risiko",
+   "9.1 Pemantauan dan pengukuran"
+  ],
+  "a": 2,
+  "e": "Klausul 8.2 meminta penilaian risiko dilakukan pada interval terencana dan saat perubahan signifikan diusulkan atau terjadi; penggantian sistem autentikasi adalah perubahan signifikan. Klausul 6.1.2 meminta proses penilaian beserta kriterianya ditetapkan dan diterapkan, dan proses itu sudah ada pada kasus ini; kewajiban mengulang penilaian saat terjadi perubahan signifikan disebut khusus pada 8.2.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 4, 8"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru"
+ },
+ {
+  "id": "w5-030",
+  "desk": 2,
+  "bagian": null,
+  "type": "pg",
+  "q": "Rencana penanganan risiko UPT TI sudah disetujui pemilik risiko pada awal tahun, termasuk pemasangan *firewall* baru untuk SIA. Sampai akhir tahun pemasangan belum dimulai dan tidak ada catatan hasil penanganan. Klausul yang tidak dipenuhi adalah ...",
+  "o": [
+   "8.3 Pelaksanaan penanganan risiko",
+   "6.1.3 Proses penanganan risiko",
+   "6.2 Sasaran keamanan informasi dan rencananya",
+   "5.1 Kepemimpinan dan komitmen"
+  ],
+  "a": 0,
+  "e": "Klausul 8.3 meminta organisasi menjalankan rencana penanganan risiko dan menyimpan hasilnya. Ketentuan 6.1.3 sudah terpenuhi karena rencana telah disusun dan disetujui pemilik risiko.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 4 sampai 5, 8"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru"
+ },
+ {
+  "id": "w5-031",
+  "desk": 2,
+  "bagian": null,
+  "type": "pg",
+  "q": "Dalam wawancara audit, beberapa staf administrasi fakultas tidak tahu bahwa kampus memiliki kebijakan keamanan informasi, padahal mereka terampil memakai SIA. Klausul yang paling terkait adalah ...",
+  "o": [
+   "7.2 Kompetensi",
+   "7.1 Sumber daya",
+   "7.3 Kesadaran",
+   "6.2 Sasaran keamanan informasi"
+  ],
+  "a": 2,
+  "e": "Klausul 7.3 a meminta orang yang bekerja di bawah kendali organisasi menyadari kebijakan keamanan informasi. Keterampilan memakai SIA menyangkut kompetensi (7.2), yang pada kasus ini tidak bermasalah.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 6"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru"
+ },
+ {
+  "id": "w5-032",
+  "desk": 2,
+  "bagian": null,
+  "type": "pg",
+  "q": "Bagian hukum kampus menyimpan salinan peraturan pemerintah yang menjadi acuan SMKI. Salinan itu tidak tercatat di daftar dokumen, dan beberapa unit masih memakai versi lama. Klausul yang tidak dipenuhi adalah ...",
+  "o": [
+   "7.5.2 Pembuatan dan pembaruan dokumen",
+   "7.5.3 Pengendalian informasi terdokumentasi",
+   "4.2 Kebutuhan dan harapan pihak berkepentingan",
+   "7.4 Komunikasi"
+  ],
+  "a": 1,
+  "e": "Klausul 7.5.3 meminta dokumen dari luar organisasi yang diperlukan untuk SMKI diidentifikasi dan dikendalikan, termasuk pengendalian perubahan atau versi. Klausul 7.5.2 berlaku untuk dokumen yang dibuat dan diperbarui organisasi sendiri.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 7"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru"
+ },
+ {
+  "id": "w5-033",
+  "desk": 2,
+  "bagian": null,
+  "type": "pg",
+  "q": "Auditor meminta bukti pelatihan administrator basis data. Kepala UPT TI menyatakan semua administrator sudah dilatih, tetapi tidak ada sertifikat, daftar hadir, atau catatan lain yang dapat diperiksa. Ketentuan yang tidak dipenuhi adalah ...",
+  "o": [
+   "7.3 Kesadaran",
+   "7.1 Sumber daya",
+   "9.1 Pemantauan dan pengukuran",
+   "7.2 Kompetensi"
+  ],
+  "a": 3,
+  "e": "Klausul 7.2 d meminta informasi terdokumentasi yang sesuai disimpan sebagai bukti kompetensi. Klausul 7.3 menyangkut kesadaran tentang kebijakan dan akibat ketidakpatuhan, yang tidak dipersoalkan auditor di sini.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 6"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru"
+ },
+ {
+  "id": "w5-034",
+  "desk": 2,
+  "bagian": null,
+  "type": "pg",
+  "q": "UPT TI memperbarui versi basis data SIA pada jam kerja tanpa jadwal dan tanpa rencana pemulihan. Layanan sempat terhenti, dan akibat perubahan itu tidak pernah ditinjau. Klausul ISO/IEC 27001 yang paling terkait adalah ...",
+  "o": [
+   "8.1 Perencanaan dan pengendalian operasional",
+   "6.3 Perencanaan perubahan sistem manajemen",
+   "9.1 Pemantauan, pengukuran, analisis, dan evaluasi",
+   "10.1 Peningkatan berkelanjutan"
+  ],
+  "a": 0,
+  "e": "Klausul 8.1 meminta organisasi mengendalikan perubahan yang direncanakan dan meninjau akibat perubahan yang tidak disengaja pada proses operasional. Klausul 6.3 berlaku untuk perubahan pada SMKI itu sendiri, misalnya perluasan ruang lingkup, sedangkan pembaruan basis data adalah perubahan operasional.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 5, 7"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru"
+ },
+ {
+  "id": "w5-035",
+  "desk": 2,
+  "bagian": null,
+  "type": "pg",
+  "q": "Audit internal SMKI kampus selesai dan seluruh temuannya disimpan di folder tim auditor, tetapi tidak pernah disampaikan kepada pimpinan unit maupun rektorat. Ketentuan yang tidak dipenuhi adalah ...",
+  "o": [
+   "9.3.3 Hasil tinjauan manajemen",
+   "10.2 Ketidaksesuaian dan tindakan korektif",
+   "7.4 Komunikasi",
+   "9.2.2 Program audit internal"
+  ],
+  "a": 3,
+  "e": "Klausul 9.2.2 c meminta organisasi memastikan hasil audit dilaporkan kepada manajemen terkait. Klausul 7.4 mengatur kebutuhan komunikasi SMKI secara umum, sedangkan pelaporan hasil audit disebut khusus pada 9.2.2.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 6, 9"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru"
+ },
+ {
+  "id": "w5-036",
+  "desk": 2,
+  "bagian": null,
+  "type": "pg",
+  "q": "UPT TI memantau jumlah percobaan *login* gagal di SIA setiap hari, tetapi angka itu hanya dibaca di layar dan tidak pernah disimpan. Saat audit tidak ada bukti hasil pemantauan setahun terakhir. Klausul yang tidak dipenuhi adalah ...",
+  "o": [
+   "9.1 Pemantauan dan pengukuran",
+   "9.3.3 Hasil tinjauan manajemen",
+   "8.1 Perencanaan dan pengendalian operasional",
+   "10.2 Ketidaksesuaian dan tindakan korektif"
+  ],
+  "a": 0,
+  "e": "Klausul 9.1 meminta informasi terdokumentasi tersedia sebagai bukti hasil pemantauan dan pengukuran. Klausul 8.1 juga menyebut dokumen, tetapi untuk keyakinan bahwa proses operasional berjalan sesuai rencana.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 7 sampai 8"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru"
+ },
+ {
+  "id": "w5-037",
+  "desk": 2,
+  "bagian": null,
+  "type": "pg",
+  "q": "Auditor menemukan akun pegawai yang sudah keluar masih aktif. UPT TI menonaktifkan akun itu hari itu juga, tetapi tidak mencari penyebabnya dan tidak memeriksa akun lain yang mungkin bermasalah sama. Klausul yang belum dipenuhi sepenuhnya adalah ...",
+  "o": [
+   "10.1 Peningkatan berkelanjutan SMKI",
+   "10.2 Ketidaksesuaian dan tindakan korektif",
+   "9.2.1 Audit internal",
+   "6.1.3 Proses penanganan risiko keamanan informasi"
+  ],
+  "a": 1,
+  "e": "Klausul 10.2 b meminta organisasi meninjau ketidaksesuaian, menentukan penyebabnya, dan memeriksa apakah ketidaksesuaian serupa ada atau dapat terjadi. Menonaktifkan akun baru memenuhi butir a, yaitu mengoreksi ketidaksesuaian.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 10"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru"
+ },
+ {
+  "id": "w5-038",
+  "desk": 2,
+  "bagian": null,
+  "type": "pg",
+  "q": "Agenda tinjauan manajemen kampus hanya membahas anggaran TI. Hasil audit, status rencana penanganan risiko, dan status tindakan dari tinjauan sebelumnya tidak pernah dibahas. Klausul yang tidak dipenuhi adalah ...",
+  "o": [
+   "9.3.3 Hasil dan keputusan tinjauan manajemen",
+   "9.2.2 Program audit internal",
+   "7.1 Sumber daya",
+   "9.3.2 Masukan tinjauan manajemen"
+  ],
+  "a": 3,
+  "e": "Klausul 9.3.2 menetapkan hal yang harus dipertimbangkan dalam tinjauan manajemen, antara lain status tindakan sebelumnya, hasil audit, serta hasil penilaian risiko dan status rencana penanganan risiko. Klausul 9.3.3 mengatur keluaran tinjauan, yaitu keputusan dan bukti hasilnya.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 9"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru"
+ },
+ {
+  "id": "w5-039",
+  "desk": 2,
+  "bagian": null,
+  "type": "pg",
+  "q": "Seorang staf UPT TI menyusun prosedur baru pencadangan data SIA. Prosedur itu mulai berlaku tanpa judul, tanggal, dan nama penyusun, serta tanpa tinjauan dan persetujuan atasan. Ketentuan yang paling terkait adalah ...",
+  "o": [
+   "7.5.3 Pengendalian informasi terdokumentasi",
+   "7.5.2 Pembuatan dan pembaruan dokumen",
+   "7.4 Komunikasi",
+   "8.1 Perencanaan dan pengendalian operasional"
+  ],
+  "a": 1,
+  "e": "Klausul 7.5.2 meminta dokumen yang dibuat atau diperbarui memiliki identitas dan deskripsi seperti judul, tanggal, penulis, atau nomor rujukan, serta melalui tinjauan dan persetujuan atas kesesuaian dan kecukupannya. Klausul 7.5.3 mengatur kegiatan pengendalian seperti distribusi, penyimpanan, dan kontrol versi, sedangkan semua kekurangan pada kasus ini adalah butir 7.5.2.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 7"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru"
+ },
+ {
+  "id": "bank-03",
+  "desk": 2,
+  "bagian": "Penanganan risiko menurut klausul 6.1.3",
+  "type": "pg",
+  "q": "Setelah firewall dan antivirus dipasang, masih ada sedikit kemungkinan data bocor. Risiko yang tersisa ini disebut ...",
+  "o": [
+   "Residual risk",
+   "Vulnerability",
+   "Risk criteria",
+   "Threat"
+  ],
+  "a": 0,
+  "e": "Residual risk adalah risiko yang masih tersisa setelah perlakuan risiko. Klausul 6.1.3 f meminta persetujuan pemilik risiko atas rencana perlakuan sekaligus penerimaan risiko sisa. Vulnerability adalah titik lemah, threat adalah penyebab potensial kejadian, dan risk criteria adalah ukuran penilaian. Definisi residual risk tidak tertulis di file mata kuliah, sehingga soal ini bersifat penalaran.",
+  "src": [
+   {
+    "k": "week2",
+    "at": "hlm. 12"
+   },
+   {
+    "k": "iso27001",
+    "at": "hlm. 5"
+   }
+  ],
+  "kind": "penalaran",
+  "asal": "Bank Soal no. 3"
+ },
+ {
+  "id": "bank-20",
+  "desk": 2,
+  "bagian": "Klausul 9 · Evaluasi kinerja",
+  "type": "pg",
+  "q": "Auditor menemukan direksi tidak pernah meninjau kinerja SMKI selama dua tahun. Klausul yang dilanggar ...",
+  "o": [
+   "9.2 Internal audit",
+   "9.3 Management review",
+   "5.3 Roles",
+   "10.1 Continual improvement"
+  ],
+  "a": 1,
+  "e": "Tinjauan berkala atas SMKI oleh manajemen puncak diatur pada klausul 9.3. Klausul 9.2 mengatur audit internal yang dilakukan auditor, bukan tinjauan oleh direksi.",
+  "src": [
+   {
+    "k": "week2",
+    "at": "hlm. 53"
+   },
+   {
+    "k": "iso27001",
+    "at": "hlm. 9"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "Bank Soal no. 20"
+ },
+ {
+  "id": "bank-21",
+  "desk": 2,
+  "bagian": "Klausul 7 · Dukungan",
+  "type": "pg",
+  "q": "Prosedur keamanan beredar dalam beberapa versi, tanpa nomor versi dan tanpa tanda persetujuan. Klausul yang paling terkait ...",
+  "o": [
+   "7.4 Communication",
+   "7.2 Competence",
+   "7.5 Documented information",
+   "8.1 Operational planning"
+  ],
+  "a": 2,
+  "e": "Klausul 7.5.2 mewajibkan peninjauan dan persetujuan saat dokumen dibuat atau diperbarui, dan 7.5.3 mewajibkan kontrol perubahan seperti version control. Keduanya bagian dari 7.5 tentang informasi terdokumentasi.",
+  "src": [
+   {
+    "k": "week2",
+    "at": "hlm. 42 sampai 43"
+   },
+   {
+    "k": "iso27001",
+    "at": "hlm. 7"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "Bank Soal no. 21"
+ },
+ {
+  "id": "bank-22",
+  "desk": 2,
+  "bagian": "Klausul 7 · Dukungan",
+  "type": "pg",
+  "q": "Saat wawancara audit, banyak karyawan tidak tahu konsekuensinya kalau melanggar kebijakan keamanan informasi. Klausul yang tidak terpenuhi ...",
+  "o": [
+   "7.3 Awareness",
+   "5.2 Policy",
+   "7.2 Competence",
+   "6.2 Objectives"
+  ],
+  "a": 0,
+  "e": "7.3 mensyaratkan orang sadar akan tiga hal: kebijakan KI, kontribusinya pada efektivitas ISMS, dan akibat kalau tidak patuh. Yang hilang di sini poin ketiga.",
+  "src": [
+   {
+    "k": "week2",
+    "at": "hlm. 39"
+   },
+   {
+    "k": "iso27001",
+    "at": "hlm. 6"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "Bank Soal no. 22"
+ },
+ {
+  "id": "bank-23",
+  "desk": 2,
+  "bagian": "Klausul 8 · Operasi",
+  "type": "pg",
+  "q": "Perusahaan memindahkan seluruh sistemnya ke cloud, tetapi risk assessment terakhir dilakukan dua tahun lalu dan tidak diulang. Klausul yang dilanggar ...",
+  "o": [
+   "6.3 Planning of changes",
+   "8.2 Information security risk assessment",
+   "9.1 Monitoring",
+   "4.3 Scope"
+  ],
+  "a": 1,
+  "e": "8.2 mewajibkan RA pada interval terencana dan saat ada perubahan signifikan. Migrasi ke cloud jelas perubahan signifikan.",
+  "src": [
+   {
+    "k": "week2",
+    "at": "hlm. 45"
+   },
+   {
+    "k": "iso27001",
+    "at": "hlm. 8"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "Bank Soal no. 23"
+ },
+ {
+  "id": "bank-24",
+  "desk": 2,
+  "bagian": "Klausul 8 · Operasi",
+  "type": "pg",
+  "q": "Rencana perlakuan risiko sudah disusun dan disetujui, tetapi setahun kemudian tidak satu pun tindakannya dijalankan. Klausul yang dilanggar ...",
+  "o": [
+   "6.1.3 Risk treatment",
+   "10.2 Nonconformity",
+   "8.3 Information security risk treatment",
+   "5.1 Leadership"
+  ],
+  "a": 2,
+  "e": "Klausul 6.1.3 mengatur perencanaan perlakuan risiko, sedangkan 8.3 mengatur pelaksanaan rencana itu. Rencananya sudah ada, yang gagal adalah pelaksanaannya.",
+  "src": [
+   {
+    "k": "week2",
+    "at": "hlm. 13"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 45"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "Bank Soal no. 24"
+ },
+ {
+  "id": "bank-25",
+  "desk": 2,
+  "bagian": "Klausul 9 · Evaluasi kinerja",
+  "type": "pg",
+  "q": "Organisasi tidak pernah menentukan apa yang dipantau, metode pengukurannya, kapan, dan siapa yang melakukannya. Klausul yang dilanggar ...",
+  "o": [
+   "9.1",
+   "9.2",
+   "7.1",
+   "8.1"
+  ],
+  "a": 0,
+  "e": "Klausul 9.1 meminta organisasi menentukan apa yang dipantau dan diukur, metodenya, kapan dilakukan, siapa yang melakukan, kapan hasilnya dianalisis, dan siapa yang menganalisis.",
+  "src": [
+   {
+    "k": "week2",
+    "at": "hlm. 48"
+   },
+   {
+    "k": "iso27001",
+    "at": "hlm. 8"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "Bank Soal no. 25"
+ },
+ {
+  "id": "bank-26",
+  "desk": 2,
+  "bagian": "Klausul 8 · Operasi",
+  "type": "pg",
+  "q": "Organisasi memakai jasa pihak luar untuk mengelola pusat datanya, tetapi tidak ada pengendalian atas proses yang dikerjakan pihak luar itu. Klausul ISO 27001 yang paling terkait ...",
+  "o": [
+   "4.2",
+   "7.4",
+   "9.2",
+   "8.1"
+  ],
+  "a": 3,
+  "e": "8.1 mensyaratkan proses, produk, atau layanan dari pihak luar yang relevan dengan ISMS ikut dikendalikan. Di level kontrol Annex A, topik pemasok ada di 5.19 sampai 5.22.",
+  "src": [
+   {
+    "k": "week2",
+    "at": "hlm. 44"
+   },
+   {
+    "k": "iso27001",
+    "at": "hlm. 8"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "Bank Soal no. 26"
+ },
+ {
+  "id": "bank-27",
+  "desk": 2,
+  "bagian": "Klausul 10 · Peningkatan",
+  "type": "pg",
+  "q": "Temuan audit hanya diperbaiki langsung tanpa dicari penyebabnya, dan masalah yang sama muncul lagi bulan berikutnya. Klausul yang tidak terpenuhi ...",
+  "o": [
+   "10.1",
+   "9.3",
+   "10.2",
+   "6.1.1"
+  ],
+  "a": 2,
+  "e": "10.2 mensyaratkan evaluasi perlunya menghilangkan penyebab supaya tidak terulang (corrective action), bukan sekadar memperbaiki gejalanya (correction).",
+  "src": [
+   {
+    "k": "week2",
+    "at": "hlm. 57"
+   },
+   {
+    "k": "iso27001",
+    "at": "hlm. 10"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "Bank Soal no. 27"
+ },
+ {
+  "id": "bank-30",
+  "desk": 2,
+  "bagian": "Klausul 9 · Evaluasi kinerja",
+  "type": "pg",
+  "q": "Output tinjauan manajemen (9.3.3) adalah ...",
+  "o": [
+   "Daftar temuan dari audit internal terakhir",
+   "Hasil risk assessment terbaru beserta status rencana perlakuan",
+   "Keputusan terkait peluang peningkatan dan kebutuhan perubahan ISMS",
+   "Status tindakan dari tinjauan manajemen sebelumnya"
+  ],
+  "a": 2,
+  "e": "Daftar temuan audit, hasil risk assessment, dan status tindakan dari tinjauan sebelumnya adalah masukan (input) tinjauan manajemen pada 9.3.2. Keluarannya (9.3.3) berupa keputusan tentang peluang peningkatan berkelanjutan dan kebutuhan perubahan SMKI.",
+  "src": [
+   {
+    "k": "week2",
+    "at": "hlm. 53 sampai 54"
+   },
+   {
+    "k": "iso27001",
+    "at": "hlm. 9"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Bank Soal no. 30"
+ },
+ {
+  "id": "bank-31",
+  "desk": 2,
+  "bagian": "Klausul 9 · Evaluasi kinerja",
+  "type": "pg",
+  "q": "Kepala TI ditunjuk mengaudit proses manajemen akses yang ia rancang dan jalankan sendiri. Masalahnya ...",
+  "o": [
+   "Tidak ada masalah selama ia kompeten",
+   "Melanggar 9.2: auditor harus objektif dan imparsial",
+   "Melanggar 7.4 tentang komunikasi",
+   "Melanggar 5.1 tentang kepemimpinan"
+  ],
+  "a": 1,
+  "e": "9.2.2 b: pilih auditor dan lakukan audit yang menjamin objektivitas dan imparsialitas. Mengaudit pekerjaan sendiri tidak imparsial, sekompeten apa pun orangnya.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 9"
+   },
+   {
+    "k": "audit8",
+    "at": "slide 11"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "Bank Soal no. 31"
+ },
+ {
+  "id": "bank-32",
+  "desk": 2,
+  "bagian": "Klausul 9 · Evaluasi kinerja",
+  "type": "pg",
+  "q": "Saat menyusun program audit internal, hal yang harus dipertimbangkan menurut 9.2.2 adalah ...",
+  "o": [
+   "Pentingnya proses yang diaudit dan hasil audit sebelumnya",
+   "Jumlah karyawan yang sedang cuti",
+   "Anggaran pemasaran tahun berjalan",
+   "Komentar pelanggan di media sosial"
+  ],
+  "a": 0,
+  "e": "Program audit mencakup frekuensi, metode, tanggung jawab, perencanaan, dan pelaporan. Program itu harus mempertimbangkan pentingnya proses dan hasil audit sebelumnya.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 9"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Bank Soal no. 32"
+ },
+ {
+  "id": "bank-33",
+  "desk": 2,
+  "bagian": "Klausul 7 · Dukungan",
+  "type": "pg",
+  "q": "Menurut 7.4, organisasi harus menentukan kebutuhan komunikasi internal dan eksternal, mencakup hal berikut, KECUALI ...",
+  "o": [
+   "Apa yang dikomunikasikan",
+   "Kapan dikomunikasikan",
+   "Berapa anggaran setiap komunikasi",
+   "Kepada siapa dan bagaimana caranya"
+  ],
+  "a": 2,
+  "e": "Klausul 7.4 meminta organisasi menentukan apa, kapan, dengan siapa, dan bagaimana berkomunikasi. Anggaran komunikasi tidak termasuk.",
+  "src": [
+   {
+    "k": "week2",
+    "at": "hlm. 40"
+   },
+   {
+    "k": "iso27001",
+    "at": "hlm. 6"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Bank Soal no. 33"
+ },
+ {
+  "id": "bank-35",
+  "desk": 2,
+  "bagian": "Klausul 7 · Dukungan",
+  "type": "pg",
+  "q": "Manakah yang WAJIB berupa informasi terdokumentasi?",
+  "o": [
+   "Hasil penentuan isu internal dan eksternal (4.1)",
+   "Rencana komunikasi (7.4)",
+   "Ruang lingkup ISMS (4.3)",
+   "Bukti kepemimpinan manajemen (5.1)"
+  ],
+  "a": 2,
+  "e": "Ruang lingkup (4.3) wajib didokumentasikan. 4.1, 5.1, dan 7.4 termasuk klausul yang tidak mewajibkan informasi terdokumentasi.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 2, 3, 6"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Bank Soal no. 35"
+ },
+ {
+  "id": "bank-36",
+  "desk": 2,
+  "bagian": "Klausul 7 · Dukungan",
+  "type": "pg",
+  "q": "Klausul mana yang TIDAK mewajibkan informasi terdokumentasi?",
+  "o": [
+   "6.2 Sasaran keamanan informasi",
+   "9.2 Program dan hasil audit",
+   "10.2 Ketidaksesuaian dan tindakan korektif",
+   "7.3 Awareness"
+  ],
+  "a": 3,
+  "e": "Sasaran (6.2), program dan hasil audit (9.2.2), serta ketidaksesuaian dan tindakan korektif (10.2) semuanya meminta informasi terdokumentasi. Klausul 7.3 tidak memuat kewajiban itu.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 5, 6, 9, 10"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Bank Soal no. 36"
+ },
+ {
+  "id": "bank-37",
+  "desk": 2,
+  "bagian": "Klausul 7 · Dukungan",
+  "type": "pg",
+  "q": "Sertifikat pelatihan dan CV personel yang menangani keamanan disimpan sebagai bukti untuk memenuhi klausul ...",
+  "o": [
+   "7.2 Competence",
+   "7.3 Awareness",
+   "7.1 Resources",
+   "9.1 Monitoring"
+  ],
+  "a": 0,
+  "e": "Klausul 7.2 d meminta organisasi menyimpan informasi terdokumentasi sebagai bukti kompetensi, seperti pendidikan, pelatihan, dan pengalaman.",
+  "src": [
+   {
+    "k": "week2",
+    "at": "hlm. 38"
+   },
+   {
+    "k": "iso27001",
+    "at": "hlm. 6"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "Bank Soal no. 37"
+ },
+ {
+  "id": "bank-38",
+  "desk": 2,
+  "bagian": "Penilaian risiko menurut klausul 6.1.2",
+  "type": "pg",
+  "q": "\"Malware masuk lewat komputer yang belum di-patch sehingga data pelanggan bocor.\" Dalam kalimat ini, \"komputer yang belum di-patch\" adalah ...",
+  "o": [
+   "Threat",
+   "Vulnerability",
+   "Impact",
+   "Control"
+  ],
+  "a": 1,
+  "e": "Malware adalah ancaman (threat), komputer yang belum di-patch adalah kelemahan (vulnerability), dan data pelanggan yang bocor adalah dampak (impact).",
+  "src": [
+   {
+    "k": "week2",
+    "at": "hlm. 15 sampai 16"
+   },
+   {
+    "k": "week1",
+    "at": "hlm. 15"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "Bank Soal no. 38"
+ },
+ {
+  "id": "bank-39",
+  "desk": 2,
+  "bagian": "Matriks 5 × 5 dan perhitungan skor",
+  "type": "pg",
+  "q": "Berdasarkan contoh matriks pada slide Pertemuan 2, risiko dengan likelihood Often (8) dan impact Medium (50) memiliki level ...",
+  "o": [
+   "Low",
+   "Medium",
+   "High",
+   "Very High"
+  ],
+  "a": 2,
+  "e": "Skor risiko adalah 8 × 50 = 400. Kriteria pada slide: Low 1 sampai 50, Medium lebih dari 50 sampai 200, High lebih dari 200 sampai 500, dan Very High lebih dari 500 sampai 2000. Jadi 400 termasuk High.",
+  "src": [
+   {
+    "k": "week2",
+    "at": "hlm. 10"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "Bank Soal no. 39"
+ },
+ {
+  "id": "bank-40",
+  "desk": 2,
+  "bagian": "Matriks 5 × 5 dan perhitungan skor",
+  "type": "pg",
+  "q": "Dengan matriks yang sama, risiko dengan likelihood Rare (2) dan impact Large (100) berlevel ...",
+  "o": [
+   "Medium",
+   "High",
+   "Low",
+   "Very High"
+  ],
+  "a": 0,
+  "e": "Skor 2 × 100 = 200. Medium mencakup nilai lebih dari 50 sampai 200, jadi 200 masih Medium. High baru mulai dari lebih dari 200.",
+  "src": [
+   {
+    "k": "week2",
+    "at": "hlm. 10"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "Bank Soal no. 40"
+ },
+ {
+  "id": "bank-41",
+  "desk": 2,
+  "bagian": "Empat kategori skor dan batas waktu tindakan",
+  "type": "pg",
+  "q": "Menurut contoh status risiko pada slide Pertemuan 2, risiko level High harus dikoreksi dalam waktu ...",
+  "o": [
+   "Paling lama 2 hari",
+   "3 sampai 14 hari",
+   "Lebih dari 14 hari",
+   "Boleh tidak dikoreksi"
+  ],
+  "a": 1,
+  "e": "Slide status risiko memberi batas Very High dalam 2 hari, High dalam 3 sampai 14 hari, Moderate di atas 14 hari, sedangkan Low dapat diterima dengan kontrol yang ada.",
+  "src": [
+   {
+    "k": "week2",
+    "at": "hlm. 11"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Bank Soal no. 41"
+ },
+ {
+  "id": "bank-42",
+  "desk": 2,
+  "bagian": "Penanganan risiko menurut klausul 6.1.3",
+  "type": "pg",
+  "q": "Perusahaan memasang firewall dan enkripsi untuk menurunkan kemungkinan kebocoran data. Opsi perlakuan risiko ini disebut ...",
+  "o": [
+   "Avoid",
+   "Transfer",
+   "Accept",
+   "Reduce"
+  ],
+  "a": 3,
+  "e": "Reduce berarti memasang kontrol untuk menurunkan risiko, misalnya firewall dan enkripsi (slide 14). Avoid berarti menghentikan aktivitas yang berisiko, transfer berarti mengalihkan kerugian, misalnya lewat asuransi, dan accept berarti menerima risiko.",
+  "src": [
+   {
+    "k": "week2",
+    "at": "hlm. 14"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "Bank Soal no. 42"
+ },
+ {
+  "id": "bank-43",
+  "desk": 2,
+  "bagian": "Penanganan risiko menurut klausul 6.1.3",
+  "type": "pg",
+  "q": "Risiko rusaknya printer di ruang tamu berlevel Low. Biaya kontrol tambahan jauh lebih mahal dari kerugiannya, jadi manajemen memutuskan tidak menambah kontrol. Opsi ini ...",
+  "o": [
+   "Accept",
+   "Avoid",
+   "Reduce",
+   "Transfer"
+  ],
+  "a": 0,
+  "e": "Risiko dengan level Low boleh diterima dengan kontrol yang ada, dan slide opsi accept menyebut kerugian yang kecil sebagai alasannya. Risiko di atas Low yang terpaksa diterima harus dinyatakan dan disetujui pimpinan beserta rencana perbaikan baru.",
+  "src": [
+   {
+    "k": "week2",
+    "at": "hlm. 11"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 14"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "Bank Soal no. 43"
+ },
+ {
+  "id": "bank-45",
+  "desk": 2,
+  "bagian": "Penanganan risiko menurut klausul 6.1.3",
+  "type": "pg",
+  "q": "Urutan perlakuan risiko (6.1.3) yang benar adalah ...",
+  "o": [
+   "Buat SoA → pilih opsi perlakuan → tentukan kontrol → bandingkan Annex A → persetujuan pemilik risiko",
+   "Pilih opsi perlakuan → tentukan kontrol → bandingkan dengan Annex A → buat SoA → susun rencana perlakuan → persetujuan pemilik risiko",
+   "Persetujuan pemilik risiko → buat SoA → pilih opsi → tentukan kontrol",
+   "Tentukan kontrol → persetujuan direksi → buat SoA → pilih opsi"
+  ],
+  "a": 1,
+  "e": "Urutan pada 6.1.3 adalah memilih opsi perlakuan, menentukan kontrol, membandingkan dengan Annex A, menyusun SoA, merumuskan rencana perlakuan risiko, lalu memperoleh persetujuan pemilik risiko beserta penerimaan risiko sisa.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 4 sampai 5"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 13"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Bank Soal no. 45"
+ },
+ {
+  "id": "sim-18",
+  "desk": 2,
+  "bagian": "Penilaian risiko menurut klausul 6.1.2",
+  "type": "pg",
+  "q": "Proses penilaian risiko (6.1.2) harus memastikan bahwa penilaian risiko yang diulang menghasilkan ...",
+  "o": [
+   "Nilai risiko yang selalu menurun dari penilaian sebelumnya",
+   "Hasil yang konsisten, valid, dan dapat dibandingkan",
+   "Persetujuan manajemen puncak atas setiap risiko",
+   "Jumlah risiko yang sama dengan tahun sebelumnya"
+  ],
+  "a": 1,
+  "e": "6.1.2 b: repeated information security risk assessments produce consistent, valid and comparable results. Nilai risiko bisa naik atau turun mengikuti kondisi.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 4"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 7"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Simulasi no. 18"
+ },
+ {
+  "id": "sim-19",
+  "desk": 2,
+  "bagian": "Penilaian risiko menurut klausul 6.1.2",
+  "type": "pg",
+  "q": "Urutan tahap penilaian risiko keamanan informasi pada klausul 6.1.2 yang benar adalah ...",
+  "o": [
+   "Analisis, identifikasi, evaluasi",
+   "Identifikasi, analisis, evaluasi",
+   "Identifikasi, evaluasi, perlakuan, analisis",
+   "Evaluasi, identifikasi, analisis"
+  ],
+  "a": 1,
+  "e": "6.1.2 c identifikasi risiko, d analisis (konsekuensi, kemungkinan, level risiko), e evaluasi (bandingkan dengan kriteria, prioritaskan). Perlakuan risiko ada di 6.1.3.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 4"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 7 sampai 8"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Simulasi no. 19"
+ },
+ {
+  "id": "sim-20",
+  "desk": 2,
+  "bagian": "Penilaian risiko menurut klausul 6.1.2",
+  "type": "pg",
+  "q": "Pada tahap identifikasi risiko (6.1.2 c), selain mengidentifikasi risiko hilangnya kerahasiaan, integritas, dan ketersediaan, organisasi juga harus ...",
+  "o": [
+   "Menyusun Pernyataan Keberlakuan (SoA)",
+   "Menghitung nilai aset dalam rupiah",
+   "Memilih kontrol dari Annex A",
+   "Mengidentifikasi pemilik risiko"
+  ],
+  "a": 3,
+  "e": "6.1.2 c 2 mewajibkan identify the risk owners. Pemilihan kontrol dan SoA termasuk perlakuan risiko (6.1.3).",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 4"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 7"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Simulasi no. 20"
+ },
+ {
+  "id": "sim-21",
+  "desk": 2,
+  "bagian": "Sasaran keamanan informasi dan prinsip SMART",
+  "type": "pg",
+  "q": "Sasaran keamanan informasi (6.2) harus terukur ...",
+  "o": [
+   "Dalam bentuk persentase",
+   "Hanya untuk sasaran di tingkat direksi",
+   "Jika memungkinkan",
+   "Dalam setiap kondisi tanpa pengecualian"
+  ],
+  "a": 2,
+  "e": "6.2 b: be measurable (if practicable), artinya terukur jika memungkinkan. Sasaran juga harus konsisten dengan kebijakan, dipantau, dikomunikasikan, diperbarui, dan tersedia sebagai informasi terdokumentasi.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 5"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 21"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Simulasi no. 21"
+ },
+ {
+  "id": "sim-22",
+  "desk": 2,
+  "bagian": "Klausul 6.1.1 dan 6.3 · Tindakan umum dan perencanaan perubahan",
+  "type": "pg",
+  "q": "Klausul ISO/IEC 27001:2022 yang mensyaratkan perubahan pada SMKI dilakukan secara terencana adalah ...",
+  "o": [
+   "8.1 Perencanaan dan pengendalian operasional",
+   "10.1 Peningkatan berkelanjutan",
+   "6.3 Perencanaan perubahan",
+   "9.3 Tinjauan manajemen"
+  ],
+  "a": 2,
+  "e": "Klausul 6.3 Planning of changes meminta perubahan pada SMKI dilaksanakan secara terencana. 8.1 juga menyebut pengendalian perubahan, tetapi untuk perubahan terencana pada proses operasional dan dampak perubahan yang tidak disengaja.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 5"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 22"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Simulasi no. 22"
+ },
+ {
+  "id": "sim-23",
+  "desk": 2,
+  "bagian": "Klausul 7 · Dukungan",
+  "type": "pg",
+  "q": "Organisasi memberi pelatihan kepada admin jaringan yang belum kompeten, lalu menguji kemampuannya setelah pelatihan. Kegiatan menguji setelah pelatihan memenuhi persyaratan 7.2 tentang ...",
+  "o": [
+   "Menentukan kompetensi yang diperlukan",
+   "Menyimpan bukti kompetensi",
+   "Kepedulian (awareness)",
+   "Mengevaluasi efektivitas tindakan yang diambil"
+  ],
+  "a": 3,
+  "e": "7.2 c: ambil tindakan untuk memperoleh kompetensi dan evaluate the effectiveness of the actions taken. Bukti kompetensi (7.2 d) adalah catatan terdokumentasinya.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 6"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 38"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "Simulasi no. 23"
+ },
+ {
+  "id": "sim-26",
+  "desk": 2,
+  "bagian": "Klausul 9 · Evaluasi kinerja",
+  "type": "pg",
+  "q": "Ketentuan bahwa metode yang dipilih sebaiknya menghasilkan hasil yang dapat dibandingkan dan direproduksi agar dianggap valid terdapat pada klausul ...",
+  "o": [
+   "9.1 Pemantauan, pengukuran, analisis, dan evaluasi",
+   "6.1.2 Penilaian risiko keamanan informasi",
+   "7.5 Informasi terdokumentasi",
+   "9.2 Audit internal"
+  ],
+  "a": 0,
+  "e": "9.1 b: methods selected should produce comparable and reproducible results. Jangan tertukar dengan 6.1.2 b yang meminta hasil penilaian risiko konsisten, valid, dan dapat dibandingkan.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 8"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 48"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Simulasi no. 26"
+ },
+ {
+  "id": "sim-27",
+  "desk": 2,
+  "bagian": "Klausul 9 · Evaluasi kinerja",
+  "type": "pg",
+  "q": "Audit internal (9.2) bertujuan memberi informasi apakah SMKI ...",
+  "o": [
+   "Sudah bebas dari seluruh risiko",
+   "Sesuai persyaratan organisasi sendiri dan standar, serta diterapkan dan dipelihara secara efektif",
+   "Menghasilkan keuntungan finansial",
+   "Sudah menerapkan seluruh kontrol Annex A dan siap diaudit lembaga sertifikasi"
+  ],
+  "a": 1,
+  "e": "9.2.1: audit internal menilai kesesuaian terhadap persyaratan organisasi sendiri dan persyaratan standar, serta apakah SMKI diterapkan dan dipelihara secara efektif.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 8 sampai 9"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 49"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Simulasi no. 27"
+ },
+ {
+  "id": "sim-30",
+  "desk": 2,
+  "bagian": "Klausul 10 · Peningkatan",
+  "type": "pg",
+  "q": "Ketika terjadi ketidaksesuaian, hal pertama yang disyaratkan klausul 10.2 adalah ...",
+  "o": [
+   "Mengganti kebijakan keamanan informasi",
+   "Bereaksi: mengendalikan dan mengoreksinya, serta menangani konsekuensinya",
+   "Menunggu audit internal berikutnya",
+   "Menganalisis akar penyebab terlebih dahulu sebelum mengambil tindakan apa pun"
+  ],
+  "a": 1,
+  "e": "10.2 a: react to the nonconformity, take action to control and correct it, deal with the consequences. Setelah itu evaluasi penyebab, laksanakan tindakan, tinjau efektivitasnya, dan ubah SMKI bila perlu.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 10"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 57"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Simulasi no. 30"
+ },
+ {
+  "id": "sim-31",
+  "desk": 2,
+  "bagian": "Penanganan risiko menurut klausul 6.1.3",
+  "type": "pg",
+  "q": "Pihak yang menyetujui rencana perlakuan risiko dan menerima risiko residual adalah ...",
+  "o": [
+   "Auditor internal (internal auditor)",
+   "Manajemen puncak (top management)",
+   "Koordinator SMKI (ISMS coordinator)",
+   "Pemilik risiko (risk owner)"
+  ],
+  "a": 3,
+  "e": "6.1.3 f meminta persetujuan pemilik risiko atas rencana perlakuan risiko dan penerimaan risiko sisa. Manajemen puncak adalah pilihan keliru yang umum: slide status risiko menyebut persetujuan pimpinan untuk risiko di atas Low yang tidak dapat ditangani tepat waktu, tetapi untuk rencana perlakuan, standar menunjuk pemilik risiko.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 5"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 12"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 11"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Simulasi no. 31"
+ },
+ {
+  "id": "sim-32",
+  "desk": 2,
+  "bagian": "Penanganan risiko menurut klausul 6.1.3",
+  "type": "pg",
+  "q": "Organisasi melarang penggunaan flashdisk di seluruh kantor untuk menghilangkan risiko penyebaran malware dari media lepas. Opsi perlakuan risiko ini adalah ...",
+  "o": [
+   "Mengalihkan risiko (transfer)",
+   "Menerima risiko (accept)",
+   "Mengurangi risiko (reduce)",
+   "Menghindari risiko (avoid)"
+  ],
+  "a": 3,
+  "e": "Menghentikan aktivitas yang menimbulkan risiko termasuk avoidance. Contoh di materi persis seperti ini: tidak menggunakan flash drive, menutup akses jaringan publik.",
+  "src": [
+   {
+    "k": "week2",
+    "at": "hlm. 14"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "Simulasi no. 32"
+ },
+ {
+  "id": "sim-33",
+  "desk": 2,
+  "bagian": "Penanganan risiko menurut klausul 6.1.3",
+  "type": "pg",
+  "q": "Perusahaan membeli asuransi siber untuk menanggung kerugian finansial akibat kebocoran data. Opsi perlakuan risiko ini adalah ...",
+  "o": [
+   "Menerima risiko (accept)",
+   "Mengalihkan risiko (transfer)",
+   "Mengurangi risiko (reduce)",
+   "Menghindari risiko (avoid)"
+  ],
+  "a": 1,
+  "e": "Mengasuransikan kerugian kepada pihak lain termasuk opsi transfer. Risikonya tetap ada, tetapi dampak finansialnya ditanggung pihak lain, sehingga ini berbeda dari mengurangi risiko dengan kontrol teknis.",
+  "src": [
+   {
+    "k": "week2",
+    "at": "hlm. 14"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "Simulasi no. 33"
+ },
+ {
+  "id": "sim-34",
+  "desk": 2,
+  "bagian": "Matriks 5 × 5 dan perhitungan skor",
+  "type": "pg",
+  "q": "Berdasarkan contoh matriks risiko pada materi (skor = kemungkinan × dampak), risiko dengan kemungkinan Moderate (4) dan dampak Large (100) masuk kategori ...",
+  "o": [
+   "Low",
+   "Medium",
+   "High",
+   "Very High"
+  ],
+  "a": 2,
+  "e": "4 × 100 = 400. Kriterianya: Low 1–50, Medium >50–200, High >200–500, Very High >500–2000. Jadi 400 masuk High.",
+  "src": [
+   {
+    "k": "week2",
+    "at": "hlm. 10"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "Simulasi no. 34"
+ },
+ {
+  "id": "sim-35",
+  "desk": 2,
+  "bagian": "Empat kategori skor dan batas waktu tindakan",
+  "type": "pg",
+  "q": "Menurut contoh status risiko pada materi, risiko berkategori Very High memerlukan tindakan korektif dalam waktu ...",
+  "o": [
+   "Paling lama 2 hari",
+   "3 sampai 14 hari",
+   "Lebih dari 14 hari",
+   "Tidak perlu tindakan, cukup dipantau"
+  ],
+  "a": 0,
+  "e": "Very High: very immediate corrective action (within 2 days). High: 3–14 hari. Moderate: jangka menengah (>14 hari). Low: dapat diterima dengan kontrol yang ada.",
+  "src": [
+   {
+    "k": "week2",
+    "at": "hlm. 11"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Simulasi no. 35"
+ },
+ {
+  "id": "sim-38",
+  "desk": 2,
+  "bagian": "Penanganan risiko menurut klausul 6.1.3",
+  "type": "pg",
+  "q": "Setelah menentukan kontrol yang diperlukan, organisasi membandingkannya dengan Annex A (6.1.3 c). Tujuannya adalah ...",
+  "o": [
+   "Memastikan seluruh 93 kontrol diterapkan",
+   "Menghitung biaya penerapan kontrol",
+   "Mengganti kontrol buatan sendiri dengan kontrol Annex A",
+   "Memverifikasi tidak ada kontrol yang diperlukan yang terlewat"
+  ],
+  "a": 3,
+  "e": "6.1.3 c: compare the controls with those in Annex A and verify that no necessary controls have been omitted. Annex A tidak exhaustive, jadi kontrol tambahan di luar Annex A tetap boleh.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 4"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 13"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Simulasi no. 38"
+ },
+ {
+  "desk": 2,
+  "bagian": "Penilaian risiko menurut klausul 6.1.2",
+  "type": "pg",
+  "q": "Tim UPT TI sudah menghitung nilai setiap risiko pada sistem akademik. Langkah berikutnya pada tahap evaluasi risiko menurut 6.1.2 e adalah ...",
+  "o": [
+   "Menentukan pemilik risiko untuk setiap risiko yang sudah dihitung nilainya",
+   "Memilih kontrol dari Annex A untuk setiap risiko yang tercatat di daftar",
+   "Membandingkan nilai risiko dengan kriteria risiko dan menyusun prioritas",
+   "Mengidentifikasi ancaman baru terhadap aset yang berada dalam ruang lingkup"
+  ],
+  "a": 2,
+  "e": "Tahap evaluasi pada 6.1.2 e membandingkan hasil analisis dengan kriteria risiko, lalu memprioritaskan risiko untuk penanganan. Menentukan pemilik risiko termasuk tahap identifikasi (6.1.2 c), dan memilih kontrol termasuk penanganan risiko (6.1.3).",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 4"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 8"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru",
+  "id": "w8-001"
+ },
+ {
+  "desk": 2,
+  "bagian": "Penilaian risiko menurut klausul 6.1.2",
+  "type": "pg",
+  "q": "Kriteria risiko yang harus ditetapkan dan dipelihara menurut 6.1.2 a memuat ...",
+  "o": [
+   "Daftar kontrol Annex A yang dipilih untuk setiap risiko",
+   "Kriteria penerimaan risiko",
+   "Jadwal audit internal tahunan",
+   "Sasaran keamanan informasi pada setiap fungsi"
+  ],
+  "a": 1,
+  "e": "Pada 6.1.2 a, kriteria risiko mencakup kriteria penerimaan risiko dan kriteria penilaian risiko (menurut slide: waktu atau kondisi pelaksanaan penilaian). Daftar kontrol dihasilkan oleh 6.1.3, sedangkan sasaran diatur di 6.2.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 4"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 7"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru",
+  "id": "w8-002"
+ },
+ {
+  "desk": 2,
+  "bagian": "Matriks 5 × 5 dan perhitungan skor",
+  "type": "pg",
+  "q": "Pada matriks contoh dosen, Laboratorium Komputer menilai risiko pencurian data praktikum dengan kemungkinan Often (8) dan dampak Minor (10). Nilai dan kategori risikonya adalah ...",
+  "o": [
+   "18, Low",
+   "80, Medium",
+   "80, High",
+   "800, Very High"
+  ],
+  "a": 1,
+  "e": "Skor adalah hasil kali kemungkinan dan dampak: 8 × 10 = 80. Rentang di atas 50 sampai 200 adalah Medium. Angka 18 muncul bila kedua nilai dijumlahkan, padahal matriks memakai perkalian.",
+  "src": [
+   {
+    "k": "week2",
+    "at": "hlm. 10"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru",
+  "id": "w8-003"
+ },
+ {
+  "desk": 2,
+  "bagian": "Matriks 5 × 5 dan perhitungan skor",
+  "type": "pg",
+  "q": "Kemungkinan akun dosen lama tidak dinonaktifkan dinilai Very rare (1) dan dampaknya Medium (50) pada matriks contoh dosen. Skor dan kategorinya adalah ...",
+  "o": [
+   "50, Medium",
+   "51, Medium",
+   "50, Low",
+   "5, Low"
+  ],
+  "a": 2,
+  "e": "Skor 1 × 50 = 50. Kriteria Low adalah 1 sampai 50 dan batas atasnya termasuk dalam kategori itu, sehingga skor 50 masih Low. Medium baru dimulai di atas 50.",
+  "src": [
+   {
+    "k": "week2",
+    "at": "hlm. 10"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru",
+  "id": "w8-004"
+ },
+ {
+  "desk": 2,
+  "bagian": "Matriks 5 × 5 dan perhitungan skor",
+  "type": "pg",
+  "q": "Selama ujian online, kemungkinan server e-learning tersendat dinilai Very often (10) dengan dampak Medium (50). Skor dan kategorinya menurut matriks contoh dosen adalah ...",
+  "o": [
+   "500, Very High",
+   "500, High",
+   "60, Medium",
+   "1000, Very High"
+  ],
+  "a": 1,
+  "e": "Skor 10 × 50 = 500. Kategori High mencakup di atas 200 sampai 500 dan batas atasnya termasuk, sehingga 500 masih High. Very High dimulai di atas 500.",
+  "src": [
+   {
+    "k": "week2",
+    "at": "hlm. 10"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru",
+  "id": "w8-005"
+ },
+ {
+  "desk": 2,
+  "bagian": "Empat kategori skor dan batas waktu tindakan",
+  "type": "pg",
+  "q": "Risiko server SIAKAD tidak dapat diakses saat pengisian KRS dinilai Moderate (4) dengan dampak Very large (200). Menurut slide dosen, kategori dan batas waktu tindakan korektifnya adalah ...",
+  "o": [
+   "High, dalam 3 sampai 14 hari",
+   "Very High, lebih dari 14 hari",
+   "Very High, dalam 2 hari",
+   "High, dalam 2 hari"
+  ],
+  "a": 2,
+  "e": "Skor 4 × 200 = 800, yang berada di atas 500 sampai 2000 dan masuk Very High. Slide status risiko meminta tindakan korektif yang paling segera untuk kategori ini, yaitu dalam 2 hari. Batas 3 sampai 14 hari berlaku untuk High.",
+  "src": [
+   {
+    "k": "week2",
+    "at": "hlm. 10 sampai 11"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru",
+  "id": "w8-006"
+ },
+ {
+  "desk": 2,
+  "bagian": "Empat kategori skor dan batas waktu tindakan",
+  "type": "pg",
+  "q": "Risiko akun dosen lama tidak dinonaktifkan dinilai Very rare (1) dengan dampak Large (100). Pada slide status risiko, kategori hasil perhitungannya disebut Moderate. Tindakan yang diperlukan adalah ...",
+  "o": [
+   "Tindakan korektif dalam 2 hari",
+   "Tindakan korektif segera dalam 3 sampai 14 hari",
+   "Tindakan korektif jangka menengah, lebih dari 14 hari",
+   "Diterima dengan menjalankan kontrol yang sudah ada"
+  ],
+  "a": 2,
+  "e": "Skor 1 × 100 = 100, yaitu Medium (di atas 50 sampai 200), yang pada slide status risiko disebut Moderate. Kategori ini memerlukan tindakan korektif jangka menengah, yaitu lebih dari 14 hari. Batas 3 sampai 14 hari berlaku untuk High.",
+  "src": [
+   {
+    "k": "week2",
+    "at": "hlm. 10 sampai 11"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru",
+  "id": "w8-007"
+ },
+ {
+  "desk": 2,
+  "bagian": "Empat kategori skor dan batas waktu tindakan",
+  "type": "pg",
+  "q": "Risiko dengan kemungkinan Moderate (4) dan dampak Minor (10) diperiksa pada slide status risiko. Hasilnya, risiko ini ...",
+  "o": [
+   "Perlu tindakan korektif jangka menengah, lebih dari 14 hari",
+   "Perlu tindakan korektif segera dalam 3 sampai 14 hari",
+   "Dapat diterima dengan tetap menjalankan atau memperbaiki kontrol yang ada",
+   "Perlu tindakan korektif yang paling mendesak, dalam 2 hari"
+  ],
+  "a": 2,
+  "e": "Skor 4 × 10 = 40 dan termasuk Low (1 sampai 50). Slide status risiko menyatakan risiko Low dapat diterima dengan tetap menjalankan atau memperbaiki kontrol yang ada. Tindakan jangka menengah berlaku untuk Medium, yang disebut Moderate pada slide status.",
+  "src": [
+   {
+    "k": "week2",
+    "at": "hlm. 10 sampai 11"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru",
+  "id": "w8-008"
+ },
+ {
+  "desk": 2,
+  "bagian": "Empat kategori skor dan batas waktu tindakan",
+  "type": "pg",
+  "q": "Risiko berkategori High belum dapat ditangani dalam 14 hari karena perangkat penggantinya masih dalam pengadaan. Menurut catatan pengecualian pada slide status risiko, hal yang harus dilakukan adalah ...",
+  "o": [
+   "Skor risiko diturunkan menjadi Low agar tidak melewati batas waktu",
+   "Risiko dikeluarkan dari daftar sampai perangkat penggantinya tiba",
+   "Kepala unit menerima risiko itu sendiri tanpa persetujuan siapa pun",
+   "Penerimaan risiko dinyatakan dan disetujui pimpinan beserta rencana perbaikan baru"
+  ],
+  "a": 3,
+  "e": "Catatan pengecualian menyatakan bahwa risiko di atas Low yang tidak dapat ditangani dalam batas waktunya harus dinyatakan diterima dan disetujui pimpinan, disertai rencana perbaikan yang baru. Menurunkan skor atau menghapus risiko dari daftar tidak mengubah kondisi risikonya.",
+  "src": [
+   {
+    "k": "week2",
+    "at": "hlm. 11"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru",
+  "id": "w8-009"
+ },
+ {
+  "desk": 2,
+  "bagian": "Penanganan risiko menurut klausul 6.1.3",
+  "type": "pg",
+  "q": "Fakultas memasang antivirus, firewall, dan pemantauan log akses jaringan untuk menekan risiko malware pada komputer laboratorium. Opsi penanganan risiko ini adalah ...",
+  "o": [
+   "Menghindari risiko (avoid)",
+   "Mengurangi risiko (reduce)",
+   "Mengalihkan risiko (transfer)",
+   "Menerima risiko (accept)"
+  ],
+  "a": 1,
+  "e": "Memasang kontrol seperti antivirus, firewall, dan pemantauan log menurunkan kemungkinan atau dampak risiko, yaitu opsi mengurangi. Menghindari berarti menghentikan kegiatan penyebab risiko, misalnya melarang flash drive.",
+  "src": [
+   {
+    "k": "week2",
+    "at": "hlm. 14"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru",
+  "id": "w8-010"
+ },
+ {
+  "desk": 2,
+  "bagian": "Penanganan risiko menurut klausul 6.1.3",
+  "type": "pg",
+  "q": "Perpustakaan kampus memutuskan membiarkan risiko salah cetak kartu anggota karena kerugiannya tidak signifikan, tanpa menambah kontrol apa pun. Opsi penanganan risiko ini adalah ...",
+  "o": [
+   "Mengurangi risiko (reduce)",
+   "Mengalihkan risiko (transfer)",
+   "Menghindari risiko (avoid)",
+   "Menerima risiko (accept)"
+  ],
+  "a": 3,
+  "e": "Membiarkan risiko terjadi karena kerugiannya kecil adalah opsi menerima risiko menurut contoh dosen. Mengurangi berarti menambah kontrol, dan mengalihkan berarti memindahkan kerugian ke pihak lain, misalnya lewat asuransi.",
+  "src": [
+   {
+    "k": "week2",
+    "at": "hlm. 14"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru",
+  "id": "w8-011"
+ },
+ {
+  "desk": 2,
+  "bagian": "Penanganan risiko menurut klausul 6.1.3",
+  "type": "bs",
+  "q": "Risiko yang diputuskan untuk diterima tidak perlu disetujui siapa pun karena tidak ada kontrol tambahan yang dipasang.",
+  "o": [
+   "Benar",
+   "Salah"
+  ],
+  "a": 1,
+  "e": "6.1.3 f meminta pemilik risiko menyetujui rencana perlakuan risiko dan menerima risiko sisa. Slide status risiko juga menyatakan bahwa risiko di atas Low yang terpaksa diterima karena tidak dapat ditangani tepat waktu harus dinyatakan dan disetujui pimpinan. Memutuskan menerima risiko tetap memerlukan persetujuan.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 5"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 11 sampai 12"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru",
+  "id": "w8-012"
+ },
+ {
+  "desk": 2,
+  "bagian": "Sasaran keamanan informasi dan prinsip SMART",
+  "type": "pg",
+  "q": "Sasaran keamanan informasi berbunyi: \"Kepala UPT TI menurunkan jumlah akun dosen yang haknya belum ditinjau menjadi nol.\" Unsur SMART yang belum terpenuhi adalah ...",
+  "o": [
+   "Specific",
+   "Measurable",
+   "Assignable",
+   "Time"
+  ],
+  "a": 3,
+  "e": "Sasaran itu sudah menyebut apa yang dikerjakan (Specific), ukurannya yaitu nol akun (Measurable), dan penanggung jawabnya yaitu Kepala UPT TI (Assignable). Unsur Time belum ada karena tidak ada rentang waktu pencapaian.",
+  "src": [
+   {
+    "k": "week2",
+    "at": "hlm. 23"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru",
+  "id": "w8-013"
+ },
+ {
+  "desk": 2,
+  "bagian": "Sasaran keamanan informasi dan prinsip SMART",
+  "type": "pg",
+  "q": "Sasaran keamanan informasi berbunyi: \"Pelatihan kewaspadaan phishing bagi seluruh staf administrasi fakultas selesai dilaksanakan sebelum akhir Desember 2026.\" Unsur SMART yang belum terpenuhi adalah ...",
+  "o": [
+   "Specific",
+   "Assignable",
+   "Measurable",
+   "Time"
+  ],
+  "a": 1,
+  "e": "Sasaran itu sudah jelas isinya (Specific), terukur karena mencakup seluruh staf (Measurable), dan punya batas waktu (Time). Tidak ada individu atau kelompok yang ditugaskan mengerjakannya, sehingga unsur Assignable belum terpenuhi.",
+  "src": [
+   {
+    "k": "week2",
+    "at": "hlm. 23"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru",
+  "id": "w8-014"
+ },
+ {
+  "desk": 2,
+  "bagian": "Sasaran keamanan informasi dan prinsip SMART",
+  "type": "pg",
+  "q": "Saat merencanakan cara mencapai sasaran keamanan informasi menurut 6.2, organisasi harus menentukan hal berikut, KECUALI ...",
+  "o": [
+   "Sumber daya yang diperlukan",
+   "Siapa yang bertanggung jawab",
+   "Jumlah kontrol Annex A yang akan dikecualikan di SoA",
+   "Kapan sasaran itu selesai dicapai"
+  ],
+  "a": 2,
+  "e": "6.2 h sampai l meminta organisasi menentukan apa yang akan dilakukan, sumber daya, penanggung jawab, waktu penyelesaian, dan cara mengevaluasi hasil. Jumlah kontrol yang dikecualikan adalah isi SoA pada 6.1.3 d.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 5"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 22"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru",
+  "id": "w8-015"
+ },
+ {
+  "desk": 2,
+  "bagian": "Sasaran keamanan informasi dan prinsip SMART",
+  "type": "pg",
+  "q": "Sasaran keamanan informasi berbunyi: \"Satu staf paruh waktu menyelesaikan penilaian risiko seluruh unit kampus dalam dua hari kerja, dan Kepala UPT TI melaporkan hasilnya.\" Unsur SMART yang paling lemah adalah ...",
+  "o": [
+   "Specific",
+   "Measurable",
+   "Time",
+   "Realistic"
+  ],
+  "a": 3,
+  "e": "Isi, ukuran, penanggung jawab, dan waktu sudah disebut. Beban pekerjaan itu terlalu besar untuk satu staf paruh waktu dalam dua hari, sehingga unsur Realistic, yaitu layak menurut sumber daya yang ada, tidak terpenuhi.",
+  "src": [
+   {
+    "k": "week2",
+    "at": "hlm. 23"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru",
+  "id": "w8-016"
+ }
+]

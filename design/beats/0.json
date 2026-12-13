@@ -1,0 +1,46 @@
+{
+ "desk": 0,
+ "room": "H",
+ "note": "part = bagian.part of data/lesson/0.json (readout step). answer stays 0 in every beat: stageOf() sets answer 1 on part 2, which would move the log marker to 28 h while the lesson still says the system time is unknown.",
+ "beats": [
+  [
+   {
+    "cam": "CAM_H_s01",
+    "part": 0,
+    "play": [
+     "ReleaseCard"
+    ],
+    "set": {
+     "answer": 0
+    },
+    "why": "Kartu P-17 (Pegawai P-17, Staf Arsip, Biro Administrasi) dan penggaris: 3 Mei pukul 08.00, 4 Mei pukul 08.00, BATAS 24 JAM"
+   }
+  ],
+  [
+   {
+    "cam": "CAM_H06_s01",
+    "part": 1,
+    "play": [
+     "ReleaseCard"
+    ],
+    "set": {
+     "answer": 0
+    },
+    "why": "Tiga lajur bercetak Surat keluar, Persetujuan, Log akun; ketiga penanda masih di 0 jam karena waktu di sistem belum diketahui"
+   }
+  ],
+  [
+   {
+    "cam": "CAM_H_s02",
+    "part": 2,
+    "play": [
+     "ReleaseCard"
+    ],
+    "set": {
+     "answer": 0
+    },
+    "why": "Seluruh meja untuk tiga pertanyaan: aturan (batas 24 jam), catatan (tiga lajur), waktu (skala jam)"
+   }
+  ]
+ ]
+}

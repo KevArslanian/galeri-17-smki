@@ -1,0 +1,483 @@
+{
+ "id": 3,
+ "title": "Annex A dan Statement of Applicability",
+ "inti": "Annex A memuat 93 kontrol dalam empat tema sebagai daftar periksa untuk klausul 6.1.3. *Statement of Applicability* (SoA) mencatat setiap kontrol yang berlaku atau tidak berlaku, alasannya, dan sejauh mana kontrol itu sudah diterapkan. Keempat tema dibahas satu kontrol demi satu kontrol, dari A.5.1 sampai A.8.34.",
+ "bagian": [
+  {
+   "h": "Annex A sebagai daftar periksa klausul 6.1.3",
+   "kind": "dosen",
+   "part": null,
+   "p": [
+    "Annex A adalah lampiran normatif ISO/IEC 27001:2022 yang berisi Tabel A.1, yaitu rujukan kontrol keamanan informasi yang diturunkan dari ISO/IEC 27002:2022 klausul 5 sampai 8 dan dipakai bersama klausul 6.1.3. Pada klausul itu organisasi lebih dahulu menentukan kontrol yang diperlukan, lalu membandingkannya dengan Annex A untuk memastikan tidak ada kontrol penting yang terlewat. Daftar Annex A tidak lengkap, sehingga kontrol tambahan boleh dimasukkan. Seluruhnya terdapat 93 kontrol dalam empat tema: *Organizational*, *People*, *Physical*, dan *Technological*."
+   ],
+   "sumber": [
+    {
+     "k": "annexa",
+     "at": "hlm. 1"
+    },
+    {
+     "k": "iso27001",
+     "at": "hlm. 4"
+    },
+    {
+     "k": "week2",
+     "at": "hlm. 13"
+    },
+    {
+     "k": "studisoa",
+     "at": "hlm. 2"
+    }
+   ]
+  },
+  {
+   "h": "Tema Organisasi dan tema Orang",
+   "kind": "dosen",
+   "part": 0,
+   "p": [
+    "Tema Organisasi (nomor 5) mencakup kontrol 5.1 sampai 5.37, antara lain kebijakan, peran dan tanggung jawab, inventaris aset, klasifikasi informasi, pengendalian akses, hubungan dengan pemasok, penggunaan layanan *cloud*, penanganan insiden, kelangsungan bisnis, dan kepatuhan hukum. Tema Orang (nomor 6) mencakup kontrol 6.1 sampai 6.8: penyaringan calon pegawai, syarat kerja, pelatihan, proses disipliner, tanggung jawab setelah hubungan kerja berakhir, perjanjian kerahasiaan, kerja jarak jauh, dan pelaporan peristiwa."
+   ],
+   "sumber": [
+    {
+     "k": "annexa",
+     "at": "hlm. 1 sampai 4"
+    }
+   ]
+  },
+  {
+   "h": "Tema Fisik dan tema Teknologi",
+   "kind": "dosen",
+   "part": 2,
+   "p": [
+    "Tema Fisik (nomor 7) mencakup kontrol 7.1 sampai 7.14: batas keamanan fisik, akses masuk, pengamanan ruangan, pemantauan, perlindungan dari ancaman lingkungan, meja bersih dan layar bersih, penempatan peralatan, media penyimpanan, utilitas pendukung, pemeliharaan, dan pembuangan peralatan. Tema Teknologi (nomor 8) mencakup kontrol 8.1 sampai 8.34, antara lain perangkat pengguna, hak akses istimewa, autentikasi, perlindungan terhadap *malware*, pencadangan, pencatatan log, keamanan jaringan, kriptografi, pengembangan yang aman, dan manajemen perubahan."
+   ],
+   "sumber": [
+    {
+     "k": "annexa",
+     "at": "hlm. 4 sampai 8"
+    }
+   ]
+  },
+  {
+   "h": "A.5.1 sampai A.5.8 · Kebijakan, peran, dan pihak luar",
+   "kind": "dosen",
+   "part": 0,
+   "p": [
+    "Delapan kontrol pertama tema Organisasi mengatur arah keamanan informasi dari pimpinan, pembagian peran di dalam organisasi, hubungan dengan pihak luar, dan keamanan dalam proyek. Slide dosen umumnya menampilkan kalimat *Control* dan *Purpose* dalam bahasa Inggris, lalu menambahkan bagan, contoh, atau penjelasan berbahasa Indonesia.",
+    "**A.5.1 Kebijakan keamanan informasi** (*Policies for information security*). Kontrol ini meminta organisasi menetapkan kebijakan keamanan informasi beserta kebijakan per topik (*topic-specific policies*). Kebijakan itu disetujui manajemen, diterbitkan, dikomunikasikan kepada personel dan pihak berkepentingan yang relevan, diakui oleh mereka, serta ditinjau pada interval terencana dan ketika terjadi perubahan signifikan. Menurut slide dosen, isi kebijakan berangkat dari strategi bisnis, peraturan, undang-undang, kontrak, serta proyeksi risiko dan ancaman. Slide berikutnya membagi kebijakan menjadi tiga tingkat: kebijakan umum tingkat atas, kebijakan per topik yang memberi panduan khusus, dan kebijakan rinci yang menjabarkan persyaratan kebijakan lain untuk kelompok pembaca tertentu. Contoh yang tercantum antara lain *Corporate Policy*, *ISMS Policy*, *Asset Policy*, dan *Supplier Policy*.",
+    "**A.5.2 Peran dan tanggung jawab keamanan informasi** (*Information security roles and responsibilities*). Organisasi menetapkan dan mengalokasikan peran serta tanggung jawab keamanan informasi sesuai kebutuhannya, sehingga terbentuk struktur yang jelas, disetujui, dan dipahami untuk menjalankan keamanan informasi. Slide dosen menggambarkan struktur itu dalam bagan yang dimulai dari *Top Management* SMKI dan Koordinator SMKI, lalu Koordinator Audit SMKI, koordinator unit kerja, dan koordinator per bidang, misalnya pengelolaan aset, manajemen risiko, akses *logical*, insiden keamanan informasi, dan *business continuity plan*. Bagan itu berakhir pada personel organisasi. Sebuah kampus yang belum menunjuk siapa pun untuk mengurus keamanan informasi belum memenuhi kontrol ini.",
+    "**A.5.3 Pemisahan tugas** (*Segregation of duties*). Tugas dan area tanggung jawab yang saling bertentangan dipisahkan, untuk mengurangi risiko kecurangan, kesalahan, dan upaya melewati kontrol keamanan. Slide dosen memberi matriks empat peran. Programmer memegang akses ke *source code*, administrator server produksi memegang akses administrator ke sistem operasi server aplikasi, dan DBA produksi memegang akses administrator ke basis data produksi. Ketiga peran itu boleh mengajukan perubahan sistem, tetapi hanya Manager IT yang mengotorisasi perubahan. Dengan pembagian seperti ini, tidak ada satu orang yang dapat menulis kode, memasangnya di server produksi, dan menyetujuinya sendiri.",
+    "**A.5.4 Tanggung jawab manajemen** (*Management responsibilities*). Manajemen mewajibkan seluruh personel menerapkan keamanan informasi sesuai kebijakan keamanan informasi, kebijakan per topik, dan prosedur organisasi. Tujuannya agar manajemen memahami perannya dan memastikan setiap personel sadar akan tanggung jawab keamanan informasinya lalu memenuhinya. Slide dosen menyebut empat metode: mengomunikasikan tugas dan tanggung jawab keamanan informasi, mengomunikasikan aturan dan panduan pengamanan informasi, memastikan tingkat kesadaran (*awareness*), kompetensi, dan keterampilan, serta memastikan pemantauan, pengukuran, dan evaluasi kinerja keamanan informasi. A.5.2 menentukan siapa memegang peran apa, sedangkan A.5.4 menuntut pimpinan memastikan aturan yang sudah ada dijalankan oleh semua orang.",
+    "**A.5.5 Hubungan atau komunikasi dengan otoritas terkait** (*Contact with authorities*). Organisasi menjalin dan memelihara kontak dengan otoritas yang relevan, agar arus informasi yang berkaitan dengan keamanan informasi berjalan dengan tepat. Slide dosen menggambarkan organisasi yang terhubung dengan empat pihak: penyedia jaringan telekomunikasi, pemadam kebakaran, kepolisian, serta regulator atau pemerintah. Proses kontaknya perlu menjawab kapan kontak dilakukan, siapa yang menghubungi, dan bagaimana caranya. Di sebuah kampus, contohnya berupa daftar kontak resmi yang dipegang UPT TI untuk melapor kepada kepolisian atau penyedia internet ketika SIA diserang.",
+    "**A.5.6 Hubungan dengan kelompok atau komunitas khusus yang relevan** (*Contact with special interest groups*). Kontrol ini meminta organisasi membangun dan menjaga kontak dengan kelompok minat khusus, forum keamanan, dan asosiasi profesional. Penjelasan berbahasa Indonesia pada slide dosen menyebut tujuannya, yaitu memperoleh informasi terkini tentang *best practice*, teknologi, ancaman, dan kelemahan di bidang keamanan informasi dan sistem informasi. Kalimat *Control* pada slide ini ternyata mengulang kalimat kontrol A.5.5 tentang otoritas, sehingga bacaan ini mengikuti teks resmi Annex A. Otoritas pada A.5.5 memiliki kewenangan, seperti kepolisian dan regulator, sedangkan komunitas pada A.5.6 menjadi tempat praktisi berbagi pengetahuan, misalnya forum keamanan antarperguruan tinggi.",
+    "**A.5.7 Intelijen ancaman** (*Threat intelligence*). Informasi tentang ancaman keamanan informasi dikumpulkan dan dianalisis untuk menghasilkan intelijen ancaman, sehingga organisasi memahami lingkungan ancamannya dan dapat mengambil tindakan mitigasi yang sesuai. Slide dosen membaginya menjadi tiga lapis: strategis (jenis penyerang atau jenis serangan), taktis (metode, alat, dan teknologi penyerang), dan operasional (rincian serangan tertentu beserta indikator teknisnya). Kegiatannya mencakup penetapan tujuan, pemilihan sumber internal dan eksternal, pengumpulan, pemrosesan, analisis makna informasi bagi organisasi, dan penyampaian hasilnya kepada pihak yang relevan dalam format yang dapat dipahami. Rumusan kontrol pada slide sedikit berbeda dari teks resmi, dan bacaan ini memakai teks resmi.",
+    "**A.5.8 Keamanan informasi dalam manajemen proyek** (*Information security in project management*). Keamanan informasi diintegrasikan ke dalam manajemen proyek, agar risiko keamanan yang berkaitan dengan proyek dan hasil proyek ditangani sepanjang siklus hidup proyek. Slide dosen menyatakan bahwa persyaratan keamanan informasi dimasukkan ke dalam kebutuhan sistem informasi baru maupun pengembangan sistem yang sudah ada. Diagram pada slide itu memuat contoh persyaratan teknis, antara lain sertifikat SSL, enkripsi sistem berkas, *strong password*, *event logging*, pembatasan akses, *backup*, dan pengaturan *firewall*. Dalam proyek aplikasi KRS daring, misalnya, persyaratan seperti ini dibahas sejak tahap perencanaan, sebelum tim mulai membangun aplikasinya."
+   ],
+   "sumber": [
+    {
+     "k": "annexa",
+     "at": "hlm. 1"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 6 sampai 15"
+    }
+   ]
+  },
+  {
+   "h": "A.5.9 sampai A.5.14 · Aset dan pertukaran informasi",
+   "kind": "dosen",
+   "part": 0,
+   "p": [
+    "**A.5.9 Inventarisasi informasi dan aset terkait lainnya** (*Inventory of information and other associated assets*). Organisasi menyusun dan memelihara daftar inventaris informasi beserta aset pendukungnya, lengkap dengan pemilik setiap aset. Tabel contoh pada slide dosen memuat kolom jenis aset, nama aset, merek dan model, kode aset, lokasi, pemilik, dan klasifikasi, dengan baris contoh seperti server, *notebook*, *core switch*, UPS, dan dokumen topologi jaringan. Slide berikutnya menjelaskan pemilik aset sebagai individu atau unit bisnis yang bertanggung jawab atas aset sepanjang siklus hidupnya. Pemilik memastikan inventarisasi, klasifikasi, dan perlindungan, menetapkan serta meninjau hak akses, dan mengawasi penanganan saat aset dihapus atau dihancurkan. Tugas rutin boleh didelegasikan, sedangkan tanggung jawab akhir tetap pada pemilik aset.",
+    "**A.5.10 Penggunaan informasi dan aset terkait yang dapat diterima** (*Acceptable use of information and other associated assets*). Aturan penggunaan yang dapat diterima dan prosedur penanganan informasi serta aset terkait diidentifikasi, didokumentasikan, dan diterapkan. Slide dosen memakai ikon laptop, *flash drive*, kartu identitas, peramban web, media sosial, dan email sebagai contoh aset yang penggunaannya diatur. Penanganan aset berlaku saat informasi disimpan, diolah, dan dikirim, melalui pengaturan hak akses, teknik kriptografi, dan *backup*, dengan prosedur yang mengikuti skema klasifikasi organisasi. Daftar pertimbangannya mencakup catatan pengguna yang berwenang, perlindungan salinan yang setara dengan informasi aslinya, dan otorisasi pemusnahan. Larangan memakai akun email kampus untuk mendaftar layanan pribadi termasuk aturan jenis ini.",
+    "**A.5.11 Pengembalian aset** (*Return of assets*). Personel dan pihak berkepentingan lain mengembalikan semua aset organisasi yang mereka pegang ketika hubungan kerja, kontrak, atau perjanjiannya berubah atau berakhir. Slide dosen menggambarkan alur dari karyawan atau kontraktor yang berhenti menuju proses pengembalian aset. Yang dikembalikan mencakup informasi dalam berbagai format; komputer, *notebook*, media penyimpanan, dan kartu akses; serta hak akses ke sistem dan aplikasi organisasi. Proses ini perlu didokumentasikan, misalnya dengan berita acara serah terima. Teks resmi juga menyebut perubahan hubungan kerja, sehingga pegawai yang pindah unit tetap menyerahkan aset milik unit lamanya.",
+    "**A.5.12 Klasifikasi informasi** (*Classification of information*). Informasi diklasifikasikan sesuai kebutuhan keamanan organisasi berdasarkan kerahasiaan, integritas, ketersediaan, dan persyaratan pihak berkepentingan yang relevan, agar kebutuhan perlindungannya dipahami sesuai tingkat kepentingannya. Teks Indonesia di slide dosen mendasarkan klasifikasi pada persyaratan hukum, nilai, tingkat kekritisan, dan sensitivitas, untuk mencegah pengungkapan atau perubahan tanpa izin. Hasil klasifikasi menentukan kontrol penanganannya: pelabelan, penyimpanan, pengiriman, akses, dan pemusnahan. Sebagai gambaran, kampus dapat menggolongkan transkrip nilai sebagai rahasia dan kalender akademik sebagai informasi publik.",
+    "**A.5.13 Pelabelan informasi** (*Labelling of information*). Organisasi mengembangkan dan menerapkan prosedur pelabelan informasi yang sesuai dengan skema klasifikasi yang dipakainya. Label memudahkan orang mengetahui klasifikasi sebuah informasi dan mendukung pemrosesan informasi secara otomatis. Tabel pada slide dosen memuat tiga tingkat. Dokumen Rahasia dan Internal diberi label tulisan pada salinan cetak maupun tampilan di layar, dan klasifikasinya dicantumkan pada metadata berkas, sedangkan dokumen Publik tidak perlu dilabel. A.5.12 menentukan tingkat sebuah informasi, dan A.5.13 membuat tingkat itu terlihat pada dokumennya. Kampus yang sudah memiliki skema klasifikasi tetapi mengirim berkas nilai tanpa tanda apa pun belum menjalankan pelabelan.",
+    "**A.5.14 Transfer informasi** (*Information transfer*). Aturan, prosedur, atau perjanjian transfer informasi tersedia untuk semua jenis fasilitas transfer, baik di dalam organisasi maupun antara organisasi dan pihak lain. Slide pertama kontrol ini memuat aturan pengiriman email, antara lain memastikan alamat tujuan sudah benar, tidak menaruh informasi rahasia di badan email, memakai akun email institusi, memberi *password* atau enkripsi dengan *password* yang disampaikan terpisah, dan hanya mengizinkan pemilik informasi meneruskannya. Slide kedua membahas perjanjian pertukaran informasi dengan pihak eksternal, yang mengatur verifikasi penerima, tanggung jawab bila informasi hilang atau bocor, kesepakatan pelabelan, dan pemakaian kontrol seperti *password* atau kriptografi."
+   ],
+   "sumber": [
+    {
+     "k": "annexa",
+     "at": "hlm. 1 sampai 2"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 16 sampai 25"
+    }
+   ]
+  },
+  {
+   "h": "A.5.15 sampai A.5.18 · Akses dan identitas",
+   "kind": "dosen",
+   "part": 0,
+   "p": [
+    "Empat kontrol pada bagian ini berurutan dalam praktik. Aturan akses ditetapkan lebih dahulu, kemudian identitas pengguna dibuat, informasi autentikasinya diserahkan, dan hak aksesnya dialokasikan serta ditinjau. Keempatnya mudah tertukar karena sama-sama membicarakan akun pengguna; identitas menyangkut keberadaan akun, sedangkan hak akses menyangkut wewenang yang melekat pada akun itu.",
+    "**A.5.15 Pengendalian akses** (*Access control*). Aturan untuk mengendalikan akses fisik dan logis terhadap informasi dan aset terkait ditetapkan dan diterapkan berdasarkan persyaratan bisnis dan keamanan informasi. Tujuannya memastikan akses yang sah dan mencegah akses yang tidak sah. Slide dosen memberi contoh pada akses jaringan: pengguna hanya diberi akses ke jaringan dan layanan jaringan yang diizinkan bagi mereka. Kontrol ini bekerja pada tingkat aturan. Pembatasan teknis di dalam sistem sesuai aturan itu diatur A.8.3, sedangkan pengelolaan hak akses istimewa seperti akun administrator diatur A.8.2. Kebijakan kampus yang menetapkan siapa saja yang boleh memasuki ruang server dan membuka data kepegawaian adalah contoh penerapan A.5.15.",
+    "**A.5.16 Manajemen identitas** (*Identity management*). Seluruh siklus hidup identitas dikelola, agar setiap individu dan sistem yang mengakses aset organisasi dapat dikenali secara unik dan diberi hak akses yang tepat. Slide dosen menguraikan registrasi dan de-registrasi pengguna dalam enam langkah: pengajuan, verifikasi, persetujuan, pembuatan, pencabutan *user ID*, dan peninjauan. Hal yang diperhatikan adalah *user ID* yang unik sehingga setiap pengguna dapat dihubungkan dengan akunnya, *shared user ID* yang diminimalkan dan, bila tetap ada, disetujui serta didokumentasikan, penonaktifan segera bagi pengguna yang meninggalkan organisasi, dan peninjauan berkala untuk menemukan *user ID* yang berlebih (*redundant*).",
+    "**A.5.17 Informasi autentikasi** (*Authentication information*). Pemberian dan pengelolaan informasi autentikasi, misalnya *password*, dikendalikan melalui proses manajemen, termasuk arahan kepada personel tentang cara menanganinya dengan aman. Menurut slide dosen, proses itu memperhatikan pernyataan pengguna bahwa ia bertanggung jawab atas informasi autentikasinya, *password* sementara yang unik untuk login pertama, verifikasi identitas sebelum informasi autentikasi diberikan atau diganti, cara penyerahan yang aman, dan penggantian informasi autentikasi bawaan (*default*) pada perangkat atau sistem sebelum dipakai. Kontrol ini mengurus rahasia yang dipakai untuk masuk ke sistem, sedangkan teknologi dan prosedur login yang aman, seperti autentikasi multifaktor, termasuk A.8.5.",
+    "**A.5.18 Hak akses** (*Access rights*). Hak akses atas informasi beserta aset pendukungnya diberikan, ditinjau, diubah, dan dicabut sesuai kebijakan per topik dan aturan pengendalian akses organisasi. Slide dosen membaginya menjadi dua kegiatan. Pengalokasian hak akses mengikuti langkah yang serupa dengan registrasi pengguna, ditambah persetujuan dari pemilik sistem atau manajemen yang berwenang, verifikasi terhadap panduan seperti UAM dan SAM, pendokumentasian, dan masa berlaku yang terbatas. Peninjauan hak akses dilakukan pemilik aset secara berkala, misalnya sebulan sekali dengan frekuensi yang mengikuti tingkat kekritisan sistem, dan juga ketika status kepegawaian berubah, seperti pemberhentian, mutasi, promosi, atau demosi."
+   ],
+   "sumber": [
+    {
+     "k": "annexa",
+     "at": "hlm. 2, 5 sampai 6"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 26 sampai 30"
+    }
+   ]
+  },
+  {
+   "h": "A.5.19 sampai A.5.23 · Pemasok dan layanan cloud",
+   "kind": "dosen",
+   "part": 0,
+   "p": [
+    "Kelima kontrol pada bagian ini mengatur pihak luar yang menyediakan produk atau layanan bagi organisasi, mulai dari proses umum untuk pemasok, isi perjanjian, rantai pasok TIK, dan pemantauan layanan, sampai pemakaian layanan *cloud*. Slide dosen memberi tujuan yang sama untuk A.5.19, A.5.20, dan A.5.21, yaitu menjaga tingkat keamanan informasi yang telah disepakati dalam hubungan dengan pemasok.",
+    "**A.5.19 Keamanan informasi dalam hubungan dengan pemasok** (*Information security in supplier relationships*). Organisasi wajib menetapkan dan menjalankan proses serta prosedur untuk mengelola risiko keamanan informasi yang muncul dari pemakaian produk atau layanan pemasok. Slide dosen menjabarkan isinya, yaitu kebijakan keamanan informasi untuk hubungan dengan pemasok, pembatasan akses pemasok sesuai jenis informasi dan jenis pemasoknya, evaluasi latar belakang pemasok, mekanisme pemeriksaan integritas informasi yang diterima dari pemasok, aturan penanganan insiden dan kontingensi, program *awareness*, perjanjian yang terdokumentasi, serta mekanisme pertukaran informasi. Kontrol ini mengatur proses untuk semua pemasok secara umum, sementara isi kontrak dengan tiap pemasok dirinci oleh A.5.20.",
+    "**A.5.20 Penanganan keamanan informasi dalam perjanjian dengan pemasok** (*Addressing information security within supplier agreements*). Persyaratan keamanan informasi yang relevan harus ditetapkan dan disepakati dengan setiap pemasok sesuai jenis hubungannya. Menurut dosen, persyaratan ini berlaku bagi setiap pemasok yang mengakses, memproses, menyimpan, atau mengomunikasikan informasi organisasi, maupun yang menyediakan komponen infrastruktur TI. Dua contoh diberikan, yaitu NDA untuk organisasi pemasok atau setiap personelnya dan klausul kerahasiaan dalam kontrak. Contoh Pasal 14 Kerahasiaan menyatakan bahwa kewajiban merahasiakan tetap berlaku walaupun perjanjian berakhir atau diputus lebih awal, dan pemasok wajib mengganti kerugian akibat kelalaiannya. Buku ini mengikuti pembagian pada slide dosen. NDA yang ditandatangani organisasi pemasok atau personelnya, termasuk konsultan dari perusahaan konsultan yang dikontrak, dijawab dengan A.5.20, begitu pula pasal kerahasiaan dalam kontrak pemasok seperti Pasal 14 itu. NDA yang ditandatangani pegawai organisasi sendiri dan pertanyaan tentang isi sebuah NDA dijawab dengan A.6.6. Perlu diingat bahwa teks resmi ISO tidak menyebut NDA pada A.5.20 dan memberlakukan A.6.6 bagi personel maupun pihak luar, sehingga pembagian ini bersumber dari slide dosen.",
+    "**A.5.21 Pengelolaan keamanan informasi dalam rantai pasok teknologi informasi dan komunikasi (TIK)** (*Managing information security in the information and communication technology (ICT) supply chain*). Kontrol ini meminta proses dan prosedur yang mengendalikan risiko keamanan informasi pada rantai pasok produk dan layanan TIK. Pada slide, perjanjian dengan pemasok perlu memuat persyaratan yang memperhitungkan risiko itu, lalu dijabarkan menjadi kebutuhan keamanan untuk produk TIK yang dipakai dalam kerja sama, perhatian pada produk dari subkontraktor, proses pemantauan dan metode validasi produk terhadap spesifikasi keamanannya, kepastian kualitas fungsi produk, dan proses yang menjamin siklus hidup produk. A.5.19 melihat pemasok langsung, sedangkan A.5.21 menelusuri juga komponen TIK yang berasal dari pihak di belakang pemasok itu, misalnya perangkat jaringan yang dirakit subkontraktor.",
+    "**A.5.22 Pemantauan, peninjauan, dan pengelolaan perubahan layanan pemasok** (*Monitoring, review and change management of supplier services*). Organisasi harus secara rutin memantau, meninjau, mengevaluasi, dan mengelola perubahan pada praktik keamanan informasi serta penyampaian layanan pemasok, agar layanan tetap sesuai perjanjian. Hal yang dipantau menurut slide adalah SLA, produk, kapabilitas atau performa, dan jadwal, ditambah audit pemasok oleh individu atau tim yang ditunjuk. Perubahan bisa berasal dari perjanjian, dari organisasi sendiri (pengembangan aplikasi, pembaruan kebijakan, atau perubahan kontrol sebagai tindak lanjut insiden), maupun dari pemasok (teknologi baru, versi produk baru, lokasi layanan baru, penggantian pemasok, atau subkontraktor lain). Setiap perubahan itu dikelola melalui penilaian ulang risiko yang memperhitungkan kritikalitas informasi dan sistem bisnis.",
+    "**A.5.23 Keamanan informasi untuk penggunaan layanan cloud** (*Information security for use of cloud services*). Proses untuk memperoleh, memakai, mengelola, dan keluar dari layanan *cloud* harus ditetapkan sesuai persyaratan keamanan informasi organisasi. Slide kontrol ini ditulis dalam bahasa Inggris dan memuat empat langkah: menetapkan serta mengomunikasikan kebijakan khusus penggunaan *cloud*, menentukan cara mengelola risiko keamanan informasinya, mengidentifikasi pembagian tanggung jawab keamanan antara pelanggan dan penyedia layanan, serta membuat perjanjian antara pelanggan layanan *cloud* (CSC) dan penyedia layanan *cloud* (CSP). Kalimat kontrol di slide berhenti pada kata *established*, sedangkan bacaan ini mengikuti teks resmi yang menambahkan syarat kesesuaian dengan persyaratan keamanan informasi organisasi. Tahap keluar juga perlu direncanakan, misalnya cara kampus mengambil kembali data Moodle ketika kontrak dengan penyedia berakhir."
+   ],
+   "sumber": [
+    {
+     "k": "annexa",
+     "at": "hlm. 2"
+    },
+    {
+     "k": "annexa",
+     "at": "hlm. 4"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 31 sampai 36"
+    }
+   ]
+  },
+  {
+   "h": "A.5.24 sampai A.5.30 · Insiden dan keberlangsungan",
+   "kind": "dosen",
+   "part": 0,
+   "p": [
+    "Kontrol A.5.24 sampai A.5.28 mengikuti urutan penanganan insiden, yaitu persiapan sebelum insiden, penilaian peristiwa, respons, pembelajaran sesudahnya, dan pengumpulan bukti yang menyertai penanganan. A.5.29 dan A.5.30 membahas gangguan yang lebih luas, seperti krisis atau bencana, ketika organisasi tetap harus menjaga keamanan informasi dan ketersediaan layanan TIK.",
+    "**A.5.24 Perencanaan dan persiapan manajemen insiden keamanan informasi** (*Information security incident management planning and preparation*). Organisasi harus merencanakan dan mempersiapkan pengelolaan insiden dengan mendefinisikan, menetapkan, dan mengomunikasikan proses, peran, serta tanggung jawab manajemen insiden, agar respons berjalan cepat, efektif, konsisten, dan tertata. Peran yang tercantum pada slide dosen adalah Manajemen Puncak, Koordinator Manajemen Insiden, dan pelaksana penanganan insiden. Prosedur terkaitnya meliputi penilaian dan keputusan atas kejadian keamanan, perencanaan dan persiapan respons, pemantauan, deteksi, analisis, dan pelaporan, pencatatan aktivitas manajemen, penanganan bukti forensik, serta respons yang mencakup eskalasi, pemulihan, dan komunikasi ke pihak internal maupun eksternal. Seluruhnya disiapkan sebelum insiden terjadi, sedangkan A.5.26 dijalankan ketika insiden sedang ditangani.",
+    "**A.5.25 Penilaian dan keputusan atas peristiwa keamanan informasi** (*Assessment and decision on information security events*). Setiap peristiwa keamanan informasi harus dinilai, lalu diputuskan apakah peristiwa itu tergolong insiden, sehingga kategori dan prioritasnya tepat. Slide dosen memakai matriks dampak dan urgensi yang menghasilkan lima tingkat prioritas. Prioritas 1 (*Major Incident*) diberi target respons 10 menit dan target penyelesaian 4 jam, sedangkan prioritas 5 (*Planning*) diberi 2 hari untuk respons dan 10 hari untuk penyelesaian. Slide yang sama memuat contoh jalur keputusan bila organisasi memiliki ISIRT, yang terhubung dengan Gov-CSIRT, ID-SIRTII/CC, ID-CERT, dan Academic-CERT. Puluhan percobaan *login* gagal ke satu akun SIA, misalnya, dinilai dahulu sebelum ditetapkan sebagai insiden.",
+    "**A.5.26 Respons terhadap insiden keamanan informasi** (*Response to information security incidents*). Insiden keamanan informasi harus ditanggapi sesuai prosedur yang terdokumentasi, agar responsnya efisien dan efektif. Diagram *Incident Response* pada slide menunjukkan langkahnya, yaitu mengumpulkan bukti segera setelah insiden terjadi, menganalisis insiden untuk menemukan sumbernya dengan analisis forensik bila diperlukan, menjalankan eskalasi, berkomunikasi dengan pihak terkait, menangani kelemahan yang memungkinkan insiden, lalu menutup dan mencatat insiden. Ketika server Moodle terkena *ransomware* dan tim UPT TI mengisolasi server sesuai SOP, lalu melapor kepada koordinator, tindakan itu merupakan penerapan A.5.26.",
+    "**A.5.27 Pembelajaran dari insiden keamanan informasi** (*Learning from information security incidents*). Pengetahuan yang diperoleh dari insiden harus dipakai untuk memperkuat dan memperbaiki kontrol keamanan informasi, sehingga kemungkinan atau akibat insiden berikutnya berkurang. Slide dosen merinci tiga hal yang dievaluasi, yaitu frekuensi kejadian, dampak kerusakan yang ditimbulkan, dan biaya yang dikeluarkan, baik berupa kerugian maupun biaya penanganan insiden. Kontrol ini bekerja setelah insiden ditutup. Rapat evaluasi yang menghasilkan kewajiban MFA bagi semua akun admin setelah sebuah pembobolan kata sandi merupakan contoh penerapannya.",
+    "**A.5.28 Pengumpulan bukti** (*Collection of evidence*). Organisasi harus menetapkan dan menjalankan prosedur untuk mengidentifikasi, mengumpulkan, memperoleh, dan menjaga bukti yang berkaitan dengan peristiwa keamanan informasi. Tujuannya agar bukti dikelola secara konsisten dan efektif untuk keperluan tindakan disipliner maupun tindakan hukum. Menurut slide, prosedur itu menyediakan proses identifikasi bukti, mekanisme pengumpulan, serta akuisisi dan penjagaan bukti. Bukti dilihat dari media, alat, dan status alat, yaitu menyala atau mati. Laptop staf yang diduga menyalin data nilai, misalnya, dicatat kondisinya dan disegel lebih dahulu sebelum diperiksa, agar hasil pemeriksaannya dapat dipakai dalam sidang disiplin.",
+    "**A.5.29 Keamanan informasi selama gangguan** (*Information security during disruption*). Organisasi harus merencanakan cara mempertahankan keamanan informasi pada tingkat yang sesuai selama gangguan, dengan tujuan melindungi informasi dan aset terkait. Slide dosen menyebut krisis atau bencana sebagai contoh gangguan dan menampilkan alur penyusunan BCP: *Risk Assessment*, *Business Impact Analysis* (BIA), *Recovery Strategy Development*, *DRP Development*, *Implementation*, *Testing & Training*, dan *Plan Maintenance*. Tahap yang disebut kritikal dalam pengembangan BCMS adalah BIA, karena di sana ditentukan proses bisnis kritikal yang perlu dipulihkan dalam kondisi darurat. Contoh penerapannya, aturan hak akses dan penyimpanan dokumen tetap berlaku ketika layanan administrasi dipindahkan ke gedung sementara.",
+    "**A.5.30 Kesiapan TIK untuk kelangsungan bisnis** (*ICT readiness for business continuity*). Kesiapan TIK harus direncanakan, diterapkan, dipelihara, dan diuji berdasarkan sasaran kelangsungan bisnis dan persyaratan kelangsungan TIK, agar informasi dan aset terkait tetap tersedia selama gangguan. Slide untuk A.5.30 hanya berbahasa Inggris, tanpa label *Control* dan tanpa teks Indonesia, dan kalimat kontrolnya sama dengan teks resmi. Langkah yang diminta adalah membuat BIA sebagai dasar persyaratan kelangsungan TIK, memakai besar dan lamanya dampak untuk menentukan aktivitas prioritas yang masing-masing diberi *recovery time objective* (RTO), menentukan sumber daya yang dibutuhkan, lalu memilih strategi kelangsungan TIK untuk sebelum, selama, dan sesudah gangguan. BCP yang lengkap tetapi uji pemulihan servernya tidak pernah dilakukan belum memenuhi A.5.30."
+   ],
+   "sumber": [
+    {
+     "k": "annexa",
+     "at": "hlm. 2 sampai 3"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 37 sampai 44"
+    }
+   ]
+  },
+  {
+   "h": "A.5.31 sampai A.5.37 · Kepatuhan dan prosedur",
+   "kind": "dosen",
+   "part": 0,
+   "p": [
+    "Kontrol A.5.31 sampai A.5.34 menyangkut kewajiban yang datang dari luar organisasi. Slide dosen memberi keempatnya tujuan yang serupa, yaitu memastikan kepatuhan terhadap ketentuan hukum, peraturan perundang-undangan, regulasi, dan kontrak, dengan objek yang berbeda-beda, yakni keamanan informasi secara umum, hak kekayaan intelektual dan produk berlisensi, rekaman, serta perlindungan data pribadi. Tiga kontrol terakhir memeriksa dan mendokumentasikan cara organisasi menjalankan keamanan informasinya sendiri.",
+    "**A.5.31 Persyaratan hukum, peraturan, regulasi, dan kontrak** (*Legal, statutory, regulatory and contractual requirements*). Persyaratan hukum, perundang-undangan, regulasi, dan kontrak yang relevan dengan keamanan informasi, beserta pendekatan organisasi untuk memenuhinya, harus diidentifikasi, didokumentasikan, dan selalu diperbarui. Penjelasan dosen menambahkan bahwa identifikasi itu dilakukan secara eksplisit untuk setiap sistem informasi dan untuk organisasi. Hasil kontrol ini dapat berupa daftar regulasi dan kewajiban kontrak, cara memenuhi tiap butir, dan tanggal pembaruan terakhirnya. Organisasi yang tidak mengetahui regulasi apa yang harus dipatuhinya, atau memakai daftar lama yang tidak pernah diperbarui, belum memenuhi A.5.31.",
+    "**A.5.32 Hak kekayaan intelektual** (*Intellectual property rights*). Organisasi harus menerapkan prosedur yang sesuai untuk melindungi hak kekayaan intelektual. Slide dosen mengaitkan prosedur ini dengan kepatuhan pada persyaratan hukum, peraturan, dan kontrak yang menyangkut hak kekayaan intelektual serta penggunaan produk perangkat lunak. Pokok bahasannya adalah kesesuaian produk berlisensi, meliputi kontrol agar jumlah pengguna tidak melebihi batas lisensi, mekanisme penyimpanan sertifikat lisensi, identifikasi perangkat yang membutuhkan lisensi, serta pemusnahan dan pengalihan lisensi. Laboratorium komputer yang memasang perangkat lunak berbayar di lebih banyak komputer daripada jumlah lisensinya melanggar kontrol ini.",
+    "**A.5.33 Perlindungan rekaman atau arsip** (*Protection of records*). Rekaman harus dilindungi dari kehilangan, perusakan, pemalsuan, akses tanpa izin, dan pengungkapan tanpa izin. Slide dosen membedakan penanganan arsip *hardcopy* dan *softcopy*. Arsip *hardcopy* memerlukan mekanisme penyimpanan (tata ruang, kardus, dan indeks arsip), identifikasi masa retensi, mekanisme pemusnahan, pemeriksaan suhu dan kelembapan, serta fumigasi berkala. Arsip *softcopy* memerlukan penyimpanan dengan folder dan aturan penamaan (*naming convention*), penentuan masa retensi, pemusnahan, *backup*, dan pemeliharaan media penyimpanan. Berita acara nilai dan log transaksi SIA adalah contoh rekaman di kampus. Kontrol ini melindungi rekaman apa pun isinya, sedangkan A.5.34 khusus mengatur data pribadi.",
+    "**A.5.34 Privasi dan perlindungan informasi pribadi** (*Privacy and protection of personal identifiable information (PII)*). Organisasi harus mengidentifikasi dan memenuhi persyaratan tentang privasi dan perlindungan PII menurut hukum, peraturan, dan ketentuan kontrak yang berlaku. Slide dosen menambahkan tiga hal, yaitu prosedur untuk menjaga privasi dan perlindungan PII, peran dan tanggung jawab yang sesuai, serta penanganan PII yang mempertimbangkan undang-undang terkait. Dua slide pendukung memperkenalkan ISO/IEC 27701, standar *Privacy Information Management System* (PIMS) yang memperluas ISO/IEC 27001 dan ISO/IEC 27002 dan dapat disertifikasi, serta contoh jenis PII seperti nama, alamat email, alamat IP, tanggal lahir, foto wajah, nomor paspor, rekam medis, dan data biometrik. Nama, NIM, dan foto pada kartu mahasiswa termasuk PII.",
+    "**A.5.35 Peninjauan independen terhadap keamanan informasi** (*Independent review of information security*). Pendekatan organisasi dalam mengelola keamanan informasi dan penerapannya, termasuk orang, proses, dan teknologi, harus ditinjau secara independen pada interval terencana atau ketika terjadi perubahan signifikan. Menurut slide, manajemen yang memulai tinjauan ini untuk memastikan kesesuaian, kecukupan, dan efektivitas pendekatan tersebut, termasuk menilai peluang perbaikan dan kebutuhan mengubah kebijakan serta sasaran keamanan. Contoh kajian independen yang disebut adalah audit internal, audit sertifikasi, dan audit TI oleh pihak kedua. Pemeriksanya tidak terlibat dalam pekerjaan yang diperiksa, sedangkan pada A.5.36 manajer meninjau area tanggung jawabnya sendiri.",
+    "**A.5.36 Kepatuhan terhadap kebijakan, aturan, dan standar keamanan informasi** (*Compliance with policies, rules and standards for information security*). Kepatuhan terhadap kebijakan keamanan informasi, kebijakan topik khusus, aturan, dan standar organisasi harus ditinjau secara rutin. Slide untuk kontrol ini tidak memuat kalimat *Control* dan *Purpose* berbahasa Inggris. Isinya menyebut bahwa manajer secara rutin meninjau kepatuhan pengolahan informasi dan prosedur di area tanggung jawabnya, sementara Manajemen Puncak meninjau apakah persyaratan keamanan dalam kebijakan, standar, dan peraturan lain telah terpenuhi. Pengukuran otomatis dan alat pelaporan perlu dipertimbangkan agar tinjauan rutin berjalan efisien. Kepala laboratorium yang setiap bulan memeriksa penerapan aturan kata sandi di komputer laboratorium sedang menjalankan kontrol ini.",
+    "**A.5.37 Prosedur operasional terdokumentasi** (*Documented operating procedures*). Prosedur operasional untuk fasilitas pengolahan informasi harus didokumentasikan dan tersedia bagi personel yang membutuhkannya. Slide dosen, yang juga tidak mencantumkan kedua kalimat itu, mencakup proses pembuatan, otorisasi, penyimpanan, dan distribusi dokumen serta proses peninjauan dan perubahannya. Prosedur yang perlu ditulis antara lain instalasi dan konfigurasi sistem, penanganan informasi dan media penyimpanan, *backup*, penjadwalan operasional sistem, penanganan *error* atau kejadian tidak normal, *restart*, *recovery*, *startup*, dan *shutdown* pada kondisi normal maupun darurat, penanganan log dan *audit trail*, serta pemantauan sistem. Langkah pemulihan server SIA yang hanya diingat oleh satu administrator menunjukkan kontrol ini belum berjalan."
+   ],
+   "sumber": [
+    {
+     "k": "annexa",
+     "at": "hlm. 3"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 45 sampai 53"
+    }
+   ]
+  },
+  {
+   "h": "A.6.1 sampai A.6.8 · Kontrol orang",
+   "kind": "dosen",
+   "part": 1,
+   "p": [
+    "Kontrol tema Orang disusun menurut tahap hubungan kerja, yaitu pemeriksaan sebelum seseorang diterima, perjanjian dan pelatihan selama ia bekerja, penanganan pelanggaran, kewajiban yang tersisa setelah ia keluar, serta aturan kerja dari luar kantor dan pelaporan kejadian yang mencurigakan. Setiap kontrol pada deck Annex 6-8 ditulis dengan teks kontrol dan tujuan berbahasa Inggris, lalu sebagian diberi penjelasan berbahasa Indonesia.",
+    "**A.6.1 Penyaringan atau pemeriksaan latar belakang** (*Screening*). Organisasi memeriksa latar belakang setiap calon personel sebelum ia bergabung, lalu mengulanginya secara berkelanjutan selama ia bekerja. Pemeriksaan itu harus mematuhi hukum, regulasi, dan etika, serta sebanding dengan kebutuhan bisnis, klasifikasi informasi yang akan diakses, dan risiko yang dirasakan. Slide dosen menuliskan tujuannya, yaitu memastikan setiap personel layak dan cocok untuk perannya dan tetap layak selama masa kerjanya. Dengan prinsip proporsional ini, calon staf UPT TI yang akan memegang akun administrator SIA dapat diperiksa lebih dalam daripada calon staf yang hanya mengurus papan pengumuman.",
+    "**A.6.2 Syarat dan ketentuan kerja** (*Terms and conditions of employment*). Perjanjian kerja wajib menyatakan tanggung jawab keamanan informasi, baik tanggung jawab personel maupun tanggung jawab organisasi. Tujuan yang tertera pada slide adalah agar personel memahami tanggung jawab keamanan informasi untuk peran yang akan ia jalani. Dalam audit, buktinya biasanya naskah kontrak itu sendiri, misalnya pasal kewajiban menjaga kerahasiaan dan aturan pemakaian aset TI. Kontrol ini mudah tertukar dengan A.6.6. Kontrak kerja mengikat pegawai sebagai bagian dari hubungan kerjanya, sedangkan NDA adalah perjanjian kerahasiaan tersendiri di luar kontrak kerja.",
+    "**A.6.3 Kesadaran, pendidikan, dan pelatihan keamanan informasi** (*Information security awareness, education and training*). Personel dan pihak berkepentingan yang relevan harus memperoleh *awareness*, pendidikan, dan pelatihan yang sesuai dengan fungsi kerjanya, ditambah pembaruan rutin tentang kebijakan, kebijakan topik khusus, dan prosedur organisasi. Deck dosen memberi contoh jadwal dalam bentuk tabel. Seluruh karyawan mengikuti pelatihan keamanan informasi satu kali setahun secara tatap muka atau daring, serta menerima *awareness* satu kali sebulan melalui *email blast* dan poster. Tim *network security*, tim *system security*, serta tim risiko dan kepatuhan mengikuti pelatihan dan sertifikasi tahunan dari penyedia eksternal. Program yang belum menjangkau pegawai baru tetap merupakan celah pada kontrol ini.",
+    "**A.6.4 Proses disipliner** (*Disciplinary process*). Organisasi memformalkan dan mengomunikasikan proses disipliner untuk menindak personel dan pihak berkepentingan lain yang melanggar kebijakan keamanan informasi. Diagram pada slide menelusuri kejadian keamanan informasi melalui verifikasi dan investigasi, lalu memisahkan insiden yang masuk penanganan insiden dari pelanggaran yang berujung pada sanksi sesuai aturan yang berlaku. Investigasi pelanggaran mempertimbangkan penyebab, tingkat dampak, apakah pelanggaran itu pertama kali atau perulangan, tingkat kompetensi pelanggar, serta prasyarat bisnis dan hukum. Teguran lisan tanpa prosedur dan catatan formal belum memenuhi kontrol ini. Perbedaannya dengan A.6.3 terletak pada isinya: pelatihan membekali personel dengan pengetahuan, sedangkan proses disipliner mengatur akibat bagi pelanggar. Tujuan kontrol ini menyebut bahwa akibat yang sudah dikomunikasikan itu juga membuat personel enggan melanggar (*deter*).",
+    "**A.6.5 Tanggung jawab keamanan setelah berakhirnya atau berubahnya hubungan kerja** (*Responsibilities after termination or change of employment*). Kewajiban keamanan informasi yang tetap berlaku sesudah seseorang berhenti atau berganti jabatan harus ditetapkan, dikomunikasikan kepada personel dan pihak terkait, lalu ditegakkan. Slide dosen memberi contoh kewajiban menjaga kerahasiaan informasi organisasi selama dua tahun ke depan, yang diinformasikan melalui perjanjian kerja. Mutasi, promosi, dan demosi juga mengubah hak dan tanggung jawab, antara lain hak akses ke sistem, otoritas pada proses, serta alat dan ruang kerja. A.5.11 Pengembalian aset mengurus hal lain, yaitu barang milik organisasi yang harus diserahkan kembali, seperti laptop inventaris atau kartu akses.",
+    "**A.6.6 Perjanjian kerahasiaan atau nondisclosure agreement (NDA)** (*Confidentiality or non-disclosure agreements*). Perjanjian kerahasiaan yang mencerminkan kebutuhan organisasi untuk melindungi informasi harus diidentifikasi, didokumentasikan, ditinjau secara berkala, dan ditandatangani oleh personel serta pihak berkepentingan lain yang relevan. Menurut slide, isi NDA mencakup jenis informasi yang dilindungi, durasi perjanjian, persetujuan dan audit penggunaan informasi rahasia, proses pelaporan bila terjadi kebocoran, persyaratan keamanan saat perjanjian berakhir, serta aturan pengembalian dan pemusnahan informasi. Sebagai ilustrasi, mahasiswa magang yang membantu migrasi data nilai di UPT TI dapat diminta menandatangani NDA walaupun ia tidak memiliki kontrak kerja. Slide dosen A.5.20 menaruh NDA organisasi pemasok dan personelnya di A.5.20, sehingga di buku ini A.6.6 dipakai untuk NDA personel organisasi sendiri dan untuk isi sebuah NDA.",
+    "**A.6.7 Kerja jarak jauh** (*Remote working*). Saat personel bekerja dari luar lokasi organisasi, langkah keamanan harus diterapkan untuk melindungi informasi yang diakses, diproses, atau disimpan di luar lokasi itu. Slide dosen membagi pengamanannya menjadi kebijakan dan kontrol teknis. Kebijakan mengatur apa yang boleh dan tidak boleh, panduan penggunaan yang aman untuk lokasi dan perangkat, perangkat pribadi, serta klasifikasi dan penanganan informasi. Kontrol teknis mencakup pengendalian akses jarak jauh (*remote access*), pengamanan fisik, *anti malware*, *remote disabling* dan penghapusan, *backup*, serta pencabutan hak akses dan pengembalian perangkat. A.8.1 Perangkat endpoint pengguna menyentuh hal serupa, tetapi pusat perhatiannya perangkat itu sendiri di mana pun ia dipakai.",
+    "**A.6.8 Pelaporan peristiwa keamanan informasi** (*Information security event reporting*). Organisasi wajib menyediakan mekanisme agar personel dapat melaporkan peristiwa keamanan informasi yang diamati atau dicurigai melalui saluran yang tepat dan tanpa menunda. Slide dosen menekankan bahwa setiap pihak perlu dibuat peka terhadap kewajiban melapor secepat mungkin agar dampak insiden dapat ditekan. Contoh yang disebutkan adalah kebocoran informasi, kontrol yang tidak efektif, kesalahan manusia, pelanggaran akses, dan celah perangkat lunak. Di kampus, mekanisme ini dapat berupa formulir helpdesk UPT TI untuk melaporkan email *phishing* yang mengatasnamakan bagian keuangan."
+   ],
+   "sumber": [
+    {
+     "k": "annexa",
+     "at": "hlm. 1, 4 sampai 5"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 3 sampai 11"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 32"
+    }
+   ]
+  },
+  {
+   "h": "A.7.1 sampai A.7.14 · Kontrol fisik",
+   "kind": "dosen",
+   "part": 2,
+   "p": [
+    "Tema Fisik melindungi tempat, peralatan, dan media. Kontrolnya diurutkan kira-kira dari lapisan terluar ke dalam, yaitu garis batas area, pintu masuk, ruangan, dan pemantauan, kemudian ancaman lingkungan, perilaku di area aman, peralatan dan media di dalamnya, sampai saat peralatan itu dibuang atau dipakai ulang.",
+    "**A.7.1 Batas keamanan fisik** (*Physical security perimeters*). Organisasi menetapkan perimeter keamanan dan memakainya untuk melindungi area yang berisi informasi dan aset terkait. Tujuannya mencegah akses fisik tanpa izin, kerusakan, dan gangguan. Terjemahan pada slide menyebut area yang dilindungi adalah area dengan informasi atau fasilitas pengolahan informasi yang sensitif dan kritikal. Perimeter menjawab di mana garis batasnya, misalnya pagar gedung pusat data dan dinding ruang server. Cara orang melewati garis itu diatur oleh kontrol berikutnya.",
+    "**A.7.2 Pengendalian akses masuk fisik** (*Physical entry*). Area aman dilindungi dengan pengendalian masuk dan titik akses yang sesuai, sehingga hanya akses fisik yang berwenang yang terjadi. Slide dosen menegaskan bahwa akses hanya diberikan kepada personel yang berwenang. Dalam praktik, pengendaliannya dapat berupa kartu akses, buku tamu, atau pendampingan tamu. Bila pintu ruang server kampus memakai kartu, kartu milik pegawai yang sudah keluar harus dinonaktifkan, karena kartu yang masih aktif membuat titik masuk itu tidak lagi membatasi akses pada orang yang berwenang.",
+    "**A.7.3 Pengamanan kantor, ruangan, dan fasilitas** (*Securing offices, rooms and facilities*). Keamanan fisik untuk kantor, ruangan, dan fasilitas perlu dirancang lalu dijalankan, agar informasi di dalamnya aman dari orang yang tidak berwenang, kerusakan, maupun gangguan. Slide dosen memakai foto dan denah sebuah Ruang Server 407 sebagai contoh. Kontrol ini memandang ruangan sebagai satu kesatuan, misalnya ruang arsip bagian akademik yang letaknya jauh dari lalu lintas umum, tidak diberi papan nama yang menyebut isinya, dan jendelanya tidak memperlihatkan isi ruangan dari koridor.",
+    "**A.7.4 Pemantauan keamanan fisik** (*Physical security monitoring*). Lokasi organisasi dipantau terus-menerus untuk mendeteksi dan mencegah akses fisik tanpa izin. Slide dosen memuat enam langkah: menyiapkan sistem pengawasan seperti penjaga, alarm penyusup, CCTV, dan perangkat lunak manajemen informasi keamanan fisik; merahasiakan desain sistem pemantauan karena pengungkapannya dapat memudahkan pembobolan yang tidak terdeteksi; melindungi sistem itu dari akses tanpa izin; menempatkan panel kontrol alarm di zona yang beralarm; menguji sistem secara berkala; serta memperhatikan hukum setempat tentang perlindungan data pribadi dan masa simpan rekaman video. CCTV yang tidak pernah dicek fungsinya belum memenuhi langkah pengujian berkala.",
+    "**A.7.5 Perlindungan terhadap ancaman fisik dan lingkungan** (*Protecting against physical and environmental threats*). Organisasi merancang dan menerapkan perlindungan dari ancaman fisik dan lingkungan, seperti bencana alam serta ancaman fisik lain terhadap infrastruktur, baik yang disengaja maupun yang tidak disengaja. Slide untuk kontrol ini hanya memuat teks kontrol dan tujuannya, yaitu mencegah atau mengurangi akibat dari peristiwa semacam itu. Ancaman yang dimaksud misalnya banjir, kebakaran, gempa, dan kebocoran air, dengan perlindungan berupa sensor air, detektor asap, atau alat pemadam. Cakupan A.7.8 lebih sempit karena hanya menyangkut letak dan perlindungan tiap peralatan.",
+    "**A.7.6 Bekerja di area aman** (*Working in secure areas*). Organisasi menyusun dan menjalankan langkah keamanan bagi orang yang bekerja di area aman, untuk melindungi informasi dan aset di area itu dari kerusakan dan campur tangan tanpa izin oleh orang yang berada di dalamnya. Slide dosen menerjemahkannya sebagai prosedur bekerja di area aman yang didesain dan diimplementasikan. Perbedaannya dengan A.7.2 ada pada urutan: A.7.2 mengatur siapa boleh masuk, sedangkan A.7.6 mengatur perilaku setelah orang berada di dalam, misalnya larangan memotret rak server atau larangan bekerja seorang diri.",
+    "**A.7.7 Meja bersih dan layar bersih** (*Clear desk and clear screen*). Aturan meja bersih untuk kertas dan media penyimpanan lepas, serta aturan layar bersih untuk fasilitas pengolahan informasi, harus ditetapkan dan ditegakkan. Tujuannya mengurangi risiko akses tanpa izin, kehilangan, dan kerusakan informasi di meja, di layar, dan di tempat lain yang mudah dijangkau, baik selama maupun di luar jam kerja. Deck dosen menyertakan halaman bergambar berjudul *20 Information Security Risks*. Penerapannya terlihat pada layar komputer staf keuangan yang terkunci otomatis saat ditinggal makan siang dan berkas nilai yang disimpan di laci terkunci setiap sore.",
+    "**A.7.8 Penempatan dan perlindungan peralatan** (*Equipment siting and protection*). Peralatan ditempatkan secara aman dan dilindungi. Slide dosen membaginya menjadi dua kelompok. Agar aman dari ancaman lingkungan, peralatan dijauhkan dari panas, api, cairan, bahan korosif, magnet kuat, getaran, dan interferensi, ditempatkan di ruangan dengan suhu, kelembapan, dan debu yang terkendali, dijauhkan dari kegiatan makan, minum, dan merokok, serta dilengkapi pencegah lonjakan arus listrik. Agar aman dari akses tanpa izin, peralatan yang mengolah informasi sensitif diletakkan di lokasi yang sulit dijangkau umum atau di ruang, lemari, dan rak yang dapat dikendalikan aksesnya, sedangkan printer dan mesin fotokopi bersama diberi kontrol tambahan.",
+    "**A.7.9 Keamanan aset di luar lokasi organisasi** (*Security of assets off-premises*). Aset yang berada di luar lokasi organisasi harus dilindungi, agar perangkat tidak hilang, rusak, dicuri, atau disusupi dan operasi organisasi tidak terganggu. Menurut slide, perlindungannya mempertimbangkan risiko lokasi dan petunjuk pembuat perangkat. Peralatan tidak ditinggal tanpa pengawasan, peralatan beserta lokasi dan penanggung jawabnya didokumentasikan, dan pengamanannya mencakup informasi yang tersimpan maupun yang sedang dikirimkan. Contohnya laptop inventaris yang dibawa dosen ke seminar di luar kota.",
+    "**A.7.10 Media penyimpanan** (*Storage media*). Media penyimpanan dikelola sepanjang siklus hidupnya, yaitu pengadaan, penggunaan, pengangkutan, dan pembuangan, sesuai skema klasifikasi dan persyaratan penanganan organisasi. Teks kontrol pada slide terpotong dan baru dimulai dari bagian pembuangan, sehingga rumusan lengkapnya mengikuti teks resmi Annex A. Slide menyebut contoh media seperti *USB drive*, *hard disk* eksternal, *micro USB*, dan penyimpanan *smartphone*. Media yang akan dimusnahkan dianalisis dulu; bila berisi informasi sensitif, media itu dimusnahkan secara aman dengan penghancuran fisik, dibakar, dijadikan bubur kertas, *secure format*, atau *degaussing*, lalu prosesnya didokumentasikan. Halaman lanjutannya membahas pemindahan aset ke luar lokasi, yang memerlukan otorisasi lebih dahulu.",
+    "**A.7.11 Utilitas pendukung** (*Supporting utilities*). Fasilitas pengolahan informasi dilindungi dari putusnya aliran listrik dan gangguan lain akibat kegagalan utilitas pendukung. Slide dosen memberi lima ketentuan: penggunaannya sesuai spesifikasi perangkat yang didukung, perangkat pendukung selalu diperiksa dan dipelihara, kapasitasnya terus dievaluasi, utilitas dipantau dan diberi peringatan bila terjadi kerusakan, dan bila perlu pasokannya lebih dari satu. UPS untuk server SIA yang baterainya diperiksa berkala termasuk penerapan kontrol ini.",
+    "**A.7.12 Keamanan pengabelan** (*Cabling security*). Kabel yang membawa listrik, data, atau layanan pendukung informasi dilindungi dari penyadapan, interferensi, dan kerusakan. Tujuannya mencegah kehilangan atau kebocoran informasi serta gangguan operasi yang berasal dari kabel listrik dan komunikasi. Slide dosen menampilkan foto pemasangan kabel sebagai ilustrasi. Kabel jaringan yang terbuka di lorong gedung kuliah dan mudah dicabut atau disadap merupakan kelemahan pada kontrol ini, sementara pengamanan lalu lintas jaringan secara logis diatur di tema Teknologi.",
+    "**A.7.13 Pemeliharaan peralatan** (*Equipment maintenance*). Peralatan dipelihara dengan benar untuk menjaga ketersediaan, integritas, dan kerahasiaan informasi. Slide dosen menyebut tiga syarat pemeliharaan: dilakukan oleh personel yang kompeten, terdokumentasi, serta terawasi dan terverifikasi, dan menampilkan gambar contoh jadwal dan catatan pemeliharaan. Sebagai contoh, servis berkala server laboratorium dicatat dalam laporan pemeliharaan, dan teknisi dari luar diawasi staf UPT TI selama bekerja.",
+    "**A.7.14 Pembuangan atau penggunaan kembali peralatan secara aman** (*Secure disposal or re-use of equipment*). Peralatan yang memiliki media penyimpanan diverifikasi sebelum dibuang atau dipakai ulang, untuk memastikan data sensitif dan perangkat lunak berlisensi sudah dihapus atau ditimpa secara aman. Tujuannya mencegah kebocoran informasi dari peralatan tersebut. Gambar pada slide membedakan jalur *disposal* dan digunakan kembali, dengan label *backup*, *secure format*, dan penghancuran media penyimpanan. A.7.10 mengurus media sepanjang siklus hidupnya, sedangkan A.7.14 memeriksa perangkat utuh pada akhir pemakaiannya, misalnya PC laboratorium yang akan dihibahkan."
+   ],
+   "sumber": [
+    {
+     "k": "annexa",
+     "at": "hlm. 4 sampai 5"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 14 sampai 29"
+    }
+   ]
+  },
+  {
+   "h": "A.8.1 sampai A.8.8 · Perangkat, akses teknis, dan kerentanan",
+   "kind": "dosen",
+   "part": 3,
+   "p": [
+    "Deck Annex 6-8 menampilkan setiap kontrol tema Teknologi dengan kalimat kontrol dan *Purpose* berbahasa Inggris, lalu pada sebagian besar slide diikuti butir penjelasan berbahasa Indonesia. Kalimat kontrol di slide memakai kata *should*, sedangkan teks resmi Annex A memakai *shall*. Karena itu isi kontrol pada paragraf berikut mengikuti teks resmi, dan rincian penerapannya diambil dari slide.",
+    "**A.8.1 Perangkat endpoint pengguna** (*User end point devices*). Informasi yang disimpan, diolah, atau dapat diakses melalui perangkat milik pengguna harus dilindungi. Materi dosen menyebut contoh perangkatnya, yaitu *smartphone*, *mobile hard disk*, dan *USB drive*. Perlindungannya dibagi menjadi kebijakan (apa yang boleh dan tidak boleh, panduan penggunaan aman, perangkat pribadi, klasifikasi dan penanganan informasi) dan kontrol teknis (pengendalian akses, kriptografi, anti *malware*, *remote disabling* dan *erasure*, serta *backup* informasi). Slide yang sama meminta pengguna mengamankan perangkat yang ditinggal tanpa pengawasan (*unattended*). Laptop dosen yang menyimpan rekap nilai, misalnya, perlu dienkripsi dan dapat dihapus dari jauh bila hilang.",
+    "**A.8.2 Hak akses istimewa** (*Privileged access rights*). Pemberian dan penggunaan hak akses istimewa dibatasi dan dikelola. Slide A.8.2 mendefinisikan hak akses khusus sebagai hak dengan kendali penuh atas sistem atau aplikasi, misalnya *administrator*, *super-admin*, dan *root*. Langkah yang dirinci dosen meliputi identifikasi sistem beserta pemegang hak khusus, proses alokasi dan otorisasi yang terdokumentasi, *userID* terpisah untuk pekerjaan operasional biasa, kontrol tambahan bagi hak khusus yang dipakai bersama seperti *dual control* dan *privileged access management tools*, serta peninjauan berkala. Kontrol A.5.18 mengatur hak akses semua pengguna, sedangkan A.8.2 hanya menyangkut akun dengan kewenangan tertinggi.",
+    "**A.8.3 Pembatasan akses terhadap informasi** (*Information access restriction*). Akses ke informasi dan aset terkait dibatasi sesuai kebijakan pengendalian akses yang sudah ditetapkan. Dosen mengaitkan kontrol ini dengan prinsip *need to know* dan *need to have*, lalu memberi tiga bentuk pembatasan, yaitu akses fisik maupun logis, jenis operasi pada informasi (*read*, *write*, *execute*, *copy*, *create*, *delete*), dan tampilan informasi di layar atau hasil cetakan. Kontrol A.5.15 menetapkan dan menerapkan aturan pengendalian akses secara umum, sedangkan A.8.3 membatasi akses ke informasi dan operasi tertentu di dalam sistem sesuai aturan itu. Staf keuangan yang menurut kebijakan hanya boleh membaca tagihan seharusnya tidak dapat menghapus tagihan di aplikasi.",
+    "**A.8.4 Akses ke kode sumber** (*Access to source code*). Akses baca dan tulis ke kode sumber, alat pengembangan, dan pustaka perangkat lunak dikelola dengan tepat, agar tidak masuk fungsi tanpa izin, tidak terjadi perubahan yang tidak disengaja atau berniat jahat, dan kekayaan intelektual tetap rahasia. Slide meminta pengamanan kode beserta dokumen terkaitnya (*requirements*, *specifications*, *design*, *testing*), prosedur resmi untuk otorisasi akses, otorisasi perubahan, dan *versioning*, penyimpanan di lokasi aman di luar sistem produksi, serta *backup*, *escrow*, *audit trail*, dan *checksum*. Mahasiswa magang yang hanya menulis dokumentasi tidak perlu diberi hak tulis ke repositori kode SIA.",
+    "**A.8.5 Autentikasi yang aman** (*Secure authentication*). Teknologi dan prosedur autentikasi yang aman diterapkan berdasarkan pembatasan akses informasi dan kebijakan pengendalian akses. Dosen menjabarkannya sebagai *secure logon*, yang mencakup peringatan bahwa sistem hanya untuk pengguna sah, batas jumlah kesalahan login untuk mencegah *brute force attack*, tidak adanya pesan bantuan saat login, larangan mengirim *password* dalam bentuk *cleartext* seperti pada *ftp* atau *telnet*, pencatatan percobaan akses yang berhasil maupun gagal, dan *password* yang tidak ditampilkan saat diketik. Contoh baris pada templat SoA FintechPintar memakai A.8.5 untuk akun *root* AWS yang belum memakai MFA. Pengelolaan *password* itu sendiri, seperti pembagian dan penggantiannya, termasuk A.5.17.",
+    "**A.8.6 Manajemen kapasitas** (*Capacity management*). Penggunaan sumber daya dipantau dan disesuaikan dengan kebutuhan kapasitas saat ini maupun yang diperkirakan. Menurut slide, sumber daya itu mencakup SDM, infrastruktur sistem, jaringan, lisensi, ruangan, dan sarana pendukung, sehingga jumlah lisensi dan ruang kerja pun ikut direncanakan. Langkahnya adalah mengidentifikasi kebutuhan kapasitas, memantau dan melakukan *tuning*, menyusun proyeksi, lalu melaksanakan dan mendokumentasikan *capacity planning*. Layanan KRS daring yang berhenti setiap awal semester karena pengguna melebihi kemampuan *server* merupakan masalah 8.6. Pemantauan pada A.8.16 juga melihat pemakaian sumber daya, tetapi tujuannya mendeteksi perilaku tidak wajar dan potensi insiden.",
+    "**A.8.7 Perlindungan terhadap malware** (*Protection against malware*). Perlindungan dari *malware* diterapkan dan didukung oleh kesadaran pengguna yang memadai, sehingga memasang antivirus saja belum memenuhi kontrol ini. Slide dosen memuat delapan langkah: meningkatkan *awareness* pengguna, memisahkan sistem berkritikalitas tinggi, memakai perangkat lunak pendeteksi dan pencegah *malware* beserta *updating* dan *scanning*, membatasi instalasi perangkat lunak dan pemakaian *removable media*, mengatur akses internet, mengurangi kelemahan teknis, menyiapkan prosedur pelaporan, penanganan, dan pemulihan, serta mencadangkan sistem dan informasi. Antivirus yang mati berbulan-bulan di komputer laboratorium menandakan perangkat lunaknya terpasang tetapi kontrol ini tidak berjalan efektif.",
+    "**A.8.8 Manajemen kerentanan teknis** (*Management of technical vulnerabilities*). Organisasi memperoleh informasi tentang kerentanan teknis pada sistem yang dipakainya, menilai seberapa jauh organisasi terpapar, lalu mengambil tindakan yang sesuai. Proses yang dijelaskan dosen meliputi penetapan target waktu perbaikan, analisis risiko dan rencana mitigasi, pengelolaan *patch* dengan menimbang dampak pemasangan terhadap kelemahan yang ada, prioritas bagi sistem berisiko tinggi, keterkaitan dengan proses manajemen insiden, serta pemantauan dan evaluasi berkala. Komputer yang dibiarkan tanpa *patch* keamanan selama berbulan-bulan, padahal tim TI sudah mengetahuinya, menunjukkan 8.8 tidak dijalankan. Antivirus yang mati termasuk wilayah A.8.7."
+   ],
+   "sumber": [
+    {
+     "k": "annexa",
+     "at": "hlm. 2, 5 sampai 6"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 32 sampai 40"
+    },
+    {
+     "k": "templatesoa",
+     "at": "sheet 1"
+    }
+   ]
+  },
+  {
+   "h": "A.8.9 sampai A.8.19 · Konfigurasi, data, log, dan pemantauan",
+   "kind": "dosen",
+   "part": 3,
+   "p": [
+    "**A.8.9 Manajemen konfigurasi** (*Configuration management*). Konfigurasi perangkat keras, perangkat lunak, layanan, dan jaringan, termasuk konfigurasi keamanannya, ditetapkan, didokumentasikan, diterapkan, dipantau, dan ditinjau. Kalimat kontrol di slide tidak memuat frasa *including security configurations*, sedangkan teks resmi memuatnya dan menjadi acuan paragraf ini. Menurut slide, organisasi menyusun templat konfigurasi standar, menentukan tingkat perlindungan yang cukup, meninjau templat secara berkala atau ketika muncul ancaman dan versi perangkat baru, serta mencatat setiap perubahan konfigurasi beserta pemilik, waktu perubahan terakhir, dan versinya. Dua *server* laboratorium yang dipasang dengan pengaturan berbeda karena tidak ada templat standar, tanpa catatan siapa yang terakhir mengubahnya, menandakan 8.9 belum dijalankan.",
+    "**A.8.10 Penghapusan informasi** (*Information deletion*). Informasi di sistem informasi, perangkat, atau media penyimpanan lain dihapus ketika tidak diperlukan lagi, untuk mencegah paparan informasi sensitif yang tidak perlu dan memenuhi kewajiban hukum, regulasi, dan kontrak. Slide menyebut tiga kewajiban organisasi: memilih metode penghapusan seperti *electronic overwriting* atau *cryptographic erasure*, mencatat hasil penghapusan sebagai bukti, dan meminta bukti penghapusan dari pemasok bila jasa penghapusan dipakai. Data pendaftar yang tidak lolos seleksi, misalnya, dihapus setelah masa simpannya berakhir. Kontrol A.7.14 mengurus pembuangan peralatan secara aman, sedangkan 8.10 mengurus informasinya di mana pun informasi itu tersimpan.",
+    "**A.8.11 Penyamaran data** (*Data masking*). *Data masking* dipakai sesuai kebijakan pengendalian akses dan kebijakan terkait lainnya, kebutuhan bisnis, serta peraturan yang berlaku. Kalimat kontrol pada slide berhenti di *topic-specific policy*, sedangkan teks resmi memuat lanjutan tersebut. Dosen menjelaskan bahwa data sensitif seperti PII disembunyikan dengan *masking*, *pseudonymization*, atau *anonymization*, sehingga kaitan antara data dan identitas pemiliknya terputus. Teknik yang disebut antara lain enkripsi, penggantian nilai dengan *hash*, dan substitusi. Laporan statistik untuk rapat jurusan yang mengganti nama mahasiswa dengan kode acak merupakan contoh penyamaran data.",
+    "**A.8.12 Pencegahan kebocoran data** (*Data leakage prevention*). Langkah pencegahan kebocoran data diterapkan pada sistem, jaringan, dan perangkat lain yang mengolah, menyimpan, atau mengirim informasi sensitif, untuk mendeteksi dan mencegah pengungkapan atau pengambilan informasi tanpa izin oleh orang maupun sistem. Slide merinci empat langkah: mengidentifikasi dan mengklasifikasi informasi yang perlu dilindungi, memantau saluran kebocoran seperti *email*, transfer berkas, perangkat *mobile*, dan media portabel, mencegah kebocoran misalnya dengan mengarantina *email* berisi informasi sensitif, serta memakai *tools* DLP. *Email* keluar yang melampirkan daftar nomor induk kependudukan dan ditahan otomatis sebelum terkirim merupakan penerapan 8.12.",
+    "**A.8.13 Pencadangan informasi** (*Information backup*). Salinan cadangan informasi, perangkat lunak, dan sistem dipelihara dan diuji secara berkala sesuai kebijakan *backup* yang disepakati. Slide dosen menguraikan isi kebijakan itu (informasi yang dicadangkan, periode, retensi, keamanan), prosedur *backup*, *restore*, dan pengujian hasilnya beserta penanggung jawab, penyimpanan salinan secara aman di *onsite* maupun *offsite*, serta uji *restore* untuk memastikan data dapat dipulihkan dalam jangka waktu yang ditetapkan. *Backup* harian tanpa satu pun bukti uji pemulihan selama setahun belum memenuhi frasa *regularly tested*, dan salinan yang disimpan di rak yang sama dengan *server* utamanya ikut hilang bila ruangan itu rusak.",
+    "**A.8.14 Redundansi fasilitas pemrosesan informasi** (*Redundancy of information processing facilities*). Fasilitas pemrosesan informasi diterapkan dengan redundansi yang cukup untuk memenuhi kebutuhan ketersediaan. Pertimbangan pada slide antara lain kontrak dengan dua atau lebih penyedia jaringan seperti *internet service provider*, jaringan redundan, dua pusat data yang terpisah secara geografis dengan sistem *mirrored*, catu daya redundan, beberapa *instance* perangkat lunak dengan *load balancing*, serta komponen ganda seperti CPU, *hard disk*, *firewall*, dan *router*. Kontrol A.8.13 menyimpan salinan data untuk dipulihkan setelah terjadi kehilangan, sedangkan 8.14 menjaga layanan tetap berjalan ketika satu komponen gagal.",
+    "**A.8.15 Pencatatan log** (*Logging*). Log yang merekam aktivitas, pengecualian, kesalahan, dan peristiwa relevan lainnya dihasilkan, disimpan, dilindungi, dan dianalisis. Deck kuliah membahasnya dalam tiga bagian. Bagian pertama adalah pengamanan log: akses ke berkas log dibatasi, *password* tidak ikut dicatat, log dilindungi dengan enkripsi atau *message digest*, dan log dicadangkan berkala. Bagian kedua berisi isi *event log*, antara lain *user ID*, waktu *login* dan *logout*, transaksi, percobaan akses, perubahan konfigurasi, alamat IP, dan kesalahan. Bagian ketiga meminta log administrator dan operator dilindungi serta ditinjau, karena pemegang hak khusus dapat memanipulasi log di sistem yang mereka kendalikan.",
+    "**A.8.16 Pemantauan aktivitas** (*Monitoring activities*). Jaringan, sistem, dan aplikasi dipantau untuk menemukan perilaku tidak wajar, dan tindakan yang sesuai diambil untuk mengevaluasi potensi insiden keamanan informasi. Slide memuat delapan butir, misalnya catatan pemantauan dengan masa simpan tertentu, lalu lintas jaringan masuk dan keluar, akses ke *server* dan aplikasi kritis, berkas konfigurasi tingkat admin, log dari *antivirus*, IDS, IPS, *web filter*, *firewall*, dan DLP, serta pemakaian CPU, memori, dan *bandwidth*. Pencatatan pada 8.15 menghasilkan dan menyimpan log, sedangkan 8.16 mengamati aktivitas untuk menemukan anomali, seperti lalu lintas keluar yang melonjak setiap malam dari satu *server* laboratorium.",
+    "**A.8.17 Sinkronisasi jam** (*Clock synchronization*). Jam semua sistem pengolahan informasi yang dipakai organisasi disinkronkan ke sumber waktu yang telah disetujui. Tujuannya agar peristiwa keamanan dan data yang tercatat di banyak perangkat dapat dikorelasikan, serta agar investigasi insiden terdukung. Slide menggambarkan satu referensi waktu tunggal, melalui NTP atau sinkronisasi manual, yang dipakai bersama oleh sistem, CCTV, perangkat jaringan, perangkat keamanan, dan aplikasi. Bila jam *server* Moodle dan *firewall* kampus berselisih beberapa menit, urutan kejadian pada log keduanya sulit disusun ulang saat insiden diperiksa.",
+    "**A.8.18 Penggunaan program utilitas dengan hak istimewa** (*Use of privileged utility programs*). Program utilitas yang mampu melewati kontrol sistem dan aplikasi dibatasi dan dikendalikan dengan ketat. Contoh pada slide adalah *antivirus*, pengelola berkas seperti *Total Commander*, pembersih berkas dan *registry*, *system monitor* seperti CPU-Z, serta utilitas jaringan seperti *network scanner* dan *ipconfig*. Pengelolaannya mencakup daftar utilitas yang diizinkan dan yang dilarang, aturan instalasi, *uninstall*, dan *disabling*, prosedur permintaan dan persetujuan, inventarisasi, serta pembatasan bagi personel yang memang membutuhkannya (*need to have*). Kontrol A.8.2 mengatur akun dengan hak tinggi, sedangkan 8.18 mengatur program yang dapat menembus kontrol.",
+    "**A.8.19 Instalasi perangkat lunak pada sistem operasional** (*Installation of software on operational systems*). Prosedur dan langkah pengamanan diterapkan agar pemasangan perangkat lunak pada sistem yang sedang beroperasi dikelola secara aman, demi menjaga integritas sistem dan mencegah eksploitasi kerentanan teknis. Contoh dari dosen berupa kebijakan instalasi yang memuat standar perangkat lunak yang diizinkan, perangkat lunak yang dilarang (untuk keperluan pribadi, tidak berlisensi, atau mengandung *malicious code*), tabel program yang diizinkan per jenis, dan daftar *unwanted programs* seperti *password cracker*. Aturan ini mencakup instalasi oleh pengguna maupun instalasi aplikasi pada sistem operasional. Komputer bagian keuangan yang dapat dipasangi aplikasi apa saja oleh penggunanya belum memenuhi 8.19."
+   ],
+   "sumber": [
+    {
+     "k": "annexa",
+     "at": "hlm. 5 sampai 7"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 41 sampai 55"
+    }
+   ]
+  },
+  {
+   "h": "A.8.20 sampai A.8.24 · Jaringan dan kriptografi",
+   "kind": "dosen",
+   "part": 3,
+   "p": [
+    "**A.8.20 Keamanan jaringan** (*Networks security*). Jaringan dan perangkat jaringan diamankan, dikelola, dan dikendalikan untuk melindungi informasi di sistem dan aplikasi. Slide dosen memuat pertimbangan berhuruf a sampai n, antara lain tanggung jawab dan prosedur pengelolaan perangkat jaringan, dokumentasi terbaru berupa diagram jaringan dan berkas konfigurasi *router* serta *switch*, perlindungan data yang melewati jaringan publik dan nirkabel, *logging* dan pemantauan, autentikasi sistem di jaringan, penyaringan koneksi dengan *firewall*, *hardening* perangkat jaringan, pemisahan kanal administrasi jaringan, isolasi sementara subjaringan kritis saat diserang, dan penonaktifan protokol yang rentan. Jaringan kampus tanpa diagram terbaru dan dengan *telnet* yang masih aktif pada *router* belum memenuhi kontrol ini.",
+    "**A.8.21 Keamanan layanan jaringan** (*Security of network services*). Mekanisme keamanan, tingkat layanan, dan persyaratan layanan jaringan diidentifikasi, diterapkan, dan dipantau, agar penggunaan layanan jaringan tetap aman. Pada deck dosen, halaman A.8.21 berisi kalimat *Control* dan *Purpose* saja, tanpa butir penjelasan. Kontrol ini relevan ketika kampus memakai layanan internet atau VPN dari penyedia, sehingga fitur keamanan dan tingkat layanannya perlu ditetapkan lalu dipantau pemenuhannya. Kontrol A.8.20 mengurus jaringan dan perangkatnya, sedangkan 8.21 mengurus layanan jaringan yang dipakai organisasi.",
+    "**A.8.22 Pemisahan jaringan** (*Segregation of networks*). Kelompok layanan informasi, pengguna, dan sistem informasi dipisahkan di dalam jaringan organisasi. Tujuan yang tertulis di slide adalah membagi jaringan menjadi batas-batas keamanan dan mengendalikan lalu lintas di antaranya berdasarkan kebutuhan bisnis. Sama seperti 8.21, slide ini hanya berisi kalimat kontrol dan tujuan. Di kampus, Wi-Fi tamu, jaringan laboratorium mahasiswa, dan jaringan *server* keuangan dapat dijadikan segmen terpisah dengan aturan *firewall* di antaranya. Gagasan segmentasi juga muncul pada slide A.8.7 untuk sistem berkritikalitas tinggi dan pada slide A.8.31 untuk memisahkan segmen pengembangan dari produksi.",
+    "**A.8.23 Penyaringan web** (*Web filtering*). Akses ke situs web eksternal dikelola untuk mengurangi paparan terhadap konten berbahaya, sehingga sistem terlindung dari *malware* dan akses ke sumber web yang tidak sah dapat dicegah. Slide meminta organisasi memblokir alamat IP atau domain situs yang memuat informasi ilegal, virus, atau *phishing*, situs dengan fungsi unggah informasi kecuali ada alasan bisnis yang sah, serta *server command and control*. Organisasi juga menetapkan jenis situs yang layak diakses personel dan jenis yang harus dihindari. *Proxy* kampus yang menolak situs *phishing* tiruan halaman *login* SIA adalah penerapan 8.23.",
+    "**A.8.24 Penggunaan kriptografi** (*Use of cryptography*). Aturan penggunaan kriptografi yang efektif, termasuk pengelolaan kunci kriptografi, ditetapkan dan diterapkan. Kebijakan kriptografi menurut slide menjawab kapan kriptografi dipakai, untuk informasi atau sistem apa, siapa pengelola dan penggunanya, teknologi apa yang dipakai, dan bagaimana *backup*-nya. Kerahasiaan dijaga dengan enkripsi informasi yang disimpan atau dikirim, sedangkan integritas dan keaslian dijaga dengan *digital signature* dan *hash code*. Contoh teknologinya meliputi enkripsi berkas, *disk*, dan basis data, enkripsi jaringan seperti IPSec, SSL/TLS, VPN, dan SSH, serta sertifikat digital yang memakai CA atau *certificate server*."
+   ],
+   "sumber": [
+    {
+     "k": "annexa",
+     "at": "hlm. 6 sampai 7"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 39, 56 sampai 62, 72"
+    }
+   ]
+  },
+  {
+   "h": "A.8.25 sampai A.8.34 · Pengembangan dan pengujian",
+   "kind": "dosen",
+   "part": 3,
+   "p": [
+    "**A.8.25 Siklus hidup pengembangan yang aman** (*Secure development life cycle*). Aturan pengembangan perangkat lunak dan sistem yang aman ditetapkan dan diterapkan, agar keamanan informasi masuk ke rancangan dan pelaksanaan setiap tahap pengembangan. Menurut slide, kebijakannya mencakup keamanan lingkungan pengembangan, pedoman keamanan dalam metodologi pengembangan dan bahasa pemrograman yang dipakai, persyaratan keamanan pada tahap desain yang diperiksa melalui QC dan QA, repositori yang aman, aturan kontrol versi, serta kemampuan pengembang untuk menghindari, menemukan, dan memperbaiki kerentanan. Kontrol 8.26 sampai 8.29 sesudahnya mengatur persyaratan, prinsip arsitektur, pengodean, dan pengujian secara terpisah.",
+    "**A.8.26 Persyaratan keamanan aplikasi** (*Application security requirements*). Persyaratan keamanan informasi diidentifikasi, dirinci, dan disetujui ketika organisasi mengembangkan atau membeli aplikasi. Slide menyebut persyaratan seperti autentikasi pengguna, otorisasi atas konten untuk menjaga integritas data, dan perlindungan kerahasiaan. Untuk transaksi melalui jaringan publik, dosen menambahkan kerahasiaan dan integritas informasi pembayaran dan alamat pengiriman, metode verifikasi pembayaran, proses *settlement*, dan pencegahan duplikasi transaksi, dengan dukungan *electronic signature*, enkripsi, dan protokol jaringan yang aman. Bila kampus membeli aplikasi pembayaran UKT, syarat seperti enkripsi transaksi dan autentikasi pengguna ditulis dan disetujui sebelum pengadaan diputuskan.",
+    "**A.8.27 Prinsip arsitektur dan rekayasa sistem yang aman** (*Secure system architecture and engineering principles*). Prinsip rekayasa sistem yang aman ditetapkan, didokumentasikan, dipelihara, dan diterapkan pada setiap kegiatan pengembangan sistem informasi. Slide menyatakan bahwa keamanan dirancang pada seluruh bagian arsitektur, yaitu bisnis, data, aplikasi, dan teknologi, dengan menyeimbangkan kebutuhan keamanan dan aksesibilitas. Teknologi baru dianalisis risiko keamanannya, dan desain ditinjau terhadap pola serangan yang sudah dikenal. Prinsip rekayasa yang tercantum adalah *Security Foundation*, *Risk Based*, *Ease of use*, dan *Reduce Vulnerabilities*. Kontrol ini mengatur prinsip rancangan dan rekayasa sistem, sedangkan A.8.28 mengatur cara kode ditulis.",
+    "**A.8.28 Pengodean yang aman** (*Secure coding*). Prinsip pengodean yang aman diterapkan pada pengembangan perangkat lunak, sehingga jumlah potensi kerentanan di dalamnya berkurang. Slide dosen merinci beberapa proses yang perlu diperhatikan. Sebelum pengodean, prinsip *secure coding* dipakai untuk pengembangan baru maupun penggunaan ulang kode, baik untuk sistem internal maupun produk yang dipasok kepada pihak lain. Selama pengodean, pengembang memakai praktik yang khusus untuk bahasa pemrogramannya, mendokumentasikan kode, dan menghapus cacat yang membuka peluang *exploit*. Butir terakhir meminta organisasi mengelola *update*, kerentanan, perlindungan kode sumber, dan pustaka. Formulir KRS yang rentan *SQL injection* karena masukan tidak divalidasi menunjukkan prinsip ini belum dipakai.",
+    "**A.8.29 Pengujian keamanan dalam pengembangan dan penerimaan** (*Security testing in development and acceptance*). Proses pengujian keamanan ditetapkan dan dijalankan di dalam siklus hidup pengembangan, untuk memastikan persyaratan keamanan terpenuhi sebelum aplikasi atau kode masuk ke lingkungan produksi. Slide menjelaskan jadwal pengujian, input berupa data dan skenario uji, serta output yang dibandingkan dengan spesifikasi kebutuhan. Pengujian awal dilakukan tim pengembang, sedangkan keputusan penerimaan diambil tim independen di luar tim pengembang. Dosen juga membedakan *System Integrated Test* (SIT), yang dijalankan tim pengembang sebagai *quality control* untuk fitur keamanan, algoritma, dan integritas basis data, dari *User Acceptance Test* (UAT) yang melibatkan pengguna sebagai *quality assurance*.",
+    "**A.8.30 Pengembangan yang dialihdayakan** (*Outsourced development*). Organisasi mengarahkan, memantau, dan meninjau kegiatan pengembangan sistem yang dialihdayakan kepada pihak luar. Hal yang diperhatikan menurut slide adalah perjanjian lisensi, kontrak pengembangan yang mengatur keamanan desain, pengodean, dan pengujian, proses kualitas berupa *acceptance criteria*, pengujian SIT dan UAT, *escrow agreement*, serta dokumentasi pengembangan. Bila aplikasi kartu mahasiswa digital dibuat oleh vendor, kampus tetap memeriksa bahwa persyaratan keamanannya dijalankan. Kontrol A.5.19 sampai A.5.22 mengatur hubungan dengan pemasok secara umum, sedangkan 8.30 khusus menyangkut pekerjaan pengembangan sistem.",
+    "**A.8.31 Pemisahan lingkungan pengembangan, pengujian, dan produksi** (*Separation of development, test and production environments*). Ketiga lingkungan itu dipisahkan dan diamankan, untuk melindungi lingkungan produksi dan datanya dari gangguan akibat kegiatan pengembangan dan pengujian. Tingkat pemisahan ditentukan dengan menimbang risiko, sensitivitas, dan kritikalitas, dan dapat diwujudkan secara fisik, logis, infrastruktur, jaringan, maupun hak akses. Slide juga meminta pembagian otoritas pengelolaan serta aturan pemindahan data dan perangkat lunak antarlingkungan. Lingkungan pengembangan yang aman memakai perangkat terpisah, akses terbatas, segmen jaringan sendiri, struktur yang sama dengan operasional, dan mekanisme *backup*. Skrip uji yang dijalankan di *server* SIA satu-satunya dapat mengubah data nilai yang sedang dipakai.",
+    "**A.8.32 Manajemen perubahan** (*Change management*). Perubahan pada fasilitas pemrosesan informasi dan sistem informasi tunduk pada prosedur manajemen perubahan, agar keamanan informasi tetap terjaga saat perubahan dijalankan. Gambar proses pada slide mencantumkan permintaan, penilaian, persetujuan, *review*, dan pelaksanaan perubahan. Rincian langkahnya antara lain inisiasi oleh pengguna berwenang, identifikasi komponen yang terdampak, persetujuan manajemen, pembaruan dokumentasi, kontrol versi, jejak audit setiap permintaan, verifikasi keberhasilan dan *rollback*, serta prosedur *emergency change*. Ketika sistem operasi diganti, aplikasi bisnis kritis dikaji dan diuji ulang. Pembaruan *server* Moodle di tengah jam kuliah tanpa persetujuan dan tanpa rencana *rollback* melanggar 8.32.",
+    "**A.8.33 Informasi untuk pengujian** (*Test information*). Informasi yang dipakai untuk pengujian dipilih, dilindungi, dan dikelola dengan tepat, agar pengujian relevan dan informasi operasional yang ikut dipakai tetap terlindungi. Butir pada slide meliputi persiapan dan identifikasi data, larangan memakai data pribadi atau data rahasia, pemusnahan laporan hasil pengujian, dan penghapusan data uji dari sistem setelah selesai. Kontrol A.8.31 memisahkan lingkungannya, sedangkan 8.33 mengatur data yang masuk ke lingkungan uji. Salinan utuh data mahasiswa asli di *server* uji tetap melanggar 8.33 walaupun *server* itu sudah terpisah dari produksi.",
+    "**A.8.34 Perlindungan sistem informasi selama pengujian audit** (*Protection of information systems during audit testing*). Pengujian audit dan kegiatan *assurance* lain yang menilai sistem operasional direncanakan dan disepakati antara penguji dan manajemen yang berwenang, sehingga dampaknya pada sistem dan proses bisnis sekecil mungkin. Slide merinci persetujuan atas kebutuhan akses dan ruang lingkup audit teknis, akses *read only* atau perlindungan data yang dipakai, pemusnahan data audit setelah selesai, audit sistem kritis setelah jam operasional, serta pencatatan dan pemantauan akses sebagai *audit trail*. Contoh ruang lingkup audit UDN pada materi audit membatasi pemeriksaan dengan larangan uji penetrasi ke *server* produksi, dan batasan itu sejalan dengan kontrol ini."
+   ],
+   "sumber": [
+    {
+     "k": "annexa",
+     "at": "hlm. 2, 7 sampai 8"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 63 sampai 77"
+    },
+    {
+     "k": "audit10",
+     "at": "slide 31"
+    }
+   ]
+  },
+  {
+   "h": "Isi dan dasar penyusunan SoA",
+   "kind": "dosen",
+   "part": 3,
+   "p": [
+    "Menurut klausul 6.1.3 d, SoA memuat kontrol yang diperlukan, alasan pemilihannya, status penerapannya, dan alasan bila ada kontrol Annex A yang tidak dipilih. Slide Pertemuan 7 menyebut SoA sebagai dokumen yang mendaftar seluruh kontrol Annex A dan menyatakan apakah tiap kontrol berlaku, dengan pembenaran untuk yang berlaku maupun yang tidak, serta apakah kontrol itu sudah diterapkan penuh, sebagian, atau belum sama sekali. Penyusunannya mempertimbangkan klausul 4.1 dan 4.2, hasil penilaian risiko, kebutuhan bisnis, dan kebutuhan hukum."
+   ],
+   "sumber": [
+    {
+     "k": "soa",
+     "at": "hlm. 2, 4"
+    },
+    {
+     "k": "iso27001",
+     "at": "hlm. 4 sampai 5"
+    }
+   ]
+  },
+  {
+   "h": "Templat SoA dan kasus FintechPintar",
+   "kind": "dosen",
+   "part": 3,
+   "p": [
+    "FintechPintar adalah perusahaan rintisan *peer-to-peer lending* di Jakarta yang memproses data pribadi sensitif seperti KTP, NPWP, dan slip gaji, dengan sistem yang berjalan di infrastruktur AWS. Perusahaan memiliki 35 karyawan, termasuk 12 pengembang dan 8 staf layanan pelanggan, dan memutuskan mengadopsi ISO/IEC 27001:2022. Kasusnya memuat lima kondisi: kerja jarak jauh, keamanan cloud dan aset, keamanan fisik, insiden dan kepatuhan hukum, serta hubungan dengan pemasok.",
+    "Mahasiswa memilih kontrol Annex A yang mewakili keempat tema, lalu mengisi templat dengan nomor dan judul kontrol, status penerapan, justifikasi yang dikaitkan langsung dengan kondisi perusahaan, dan status implementasi: Belum Diterapkan, Sebagian Diterapkan, atau Sudah Diterapkan Penuh. Sheet pertama templat memuat satu baris contoh yang sudah terisi, dengan justifikasi berupa tiga butir bernomor yang masing-masing menyebut kondisi nyata perusahaan. Sheet kedua memuat nama Indonesia seluruh kontrol."
+   ],
+   "sumber": [
+    {
+     "k": "studisoa",
+     "at": "hlm. 1 sampai 2"
+    },
+    {
+     "k": "templatesoa",
+     "at": "sheet 1 sampai 2"
+    }
+   ]
+  },
+  {
+   "h": "Dari kondisi nyata ke baris SoA",
+   "kind": "penalaran",
+   "part": 3,
+   "p": [
+    "Keberlakuan dan status implementasi menjawab dua pertanyaan yang berbeda. Keberlakuan menjawab apakah organisasi memerlukan kontrol itu, berdasarkan risiko, kebutuhan bisnis, dan kewajiban hukum. Status implementasi menjawab sejauh mana kontrol itu sudah berjalan saat ini. Karena itu kontrol yang diperlukan tetapi belum dijalankan tetap dicatat berlaku dengan status Belum Diterapkan.",
+    "Sebagai contoh, kontrol 8.17 meminta jam sistem pengolahan informasi diselaraskan dengan sumber waktu yang disetujui, agar peristiwa keamanan dari banyak sistem dapat dikorelasikan dan dianalisis, menurut slide Annex 8. Bila dua server sebuah organisasi memiliki jam berbeda sehingga urutan kejadian pada log tidak pasti, barisnya ditulis *Applicable*, justifikasinya menyebut kondisi itu, dan statusnya Belum Diterapkan sampai ada sumber waktu bersama. Kasus FintechPintar dikerjakan dengan langkah yang sama: baca kondisi, cari laci tema, baca teks dan tujuan kontrol, lalu isi keempat kolom."
+   ],
+   "sumber": [
+    {
+     "k": "annexa",
+     "at": "hlm. 6"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 52"
+    }
+   ]
+  }
+ ],
+ "istilah": [
+  {
+   "t": "Annex A",
+   "d": "Lampiran normatif ISO/IEC 27001:2022 berisi Tabel A.1, rujukan kontrol keamanan informasi yang dipakai bersama klausul 6.1.3.",
+   "k": "annexa",
+   "at": "hlm. 1"
+  },
+  {
+   "t": "Kontrol (*control*)",
+   "d": "Satu butir pada Tabel A.1 yang menyatakan apa yang harus dilakukan organisasi, misalnya 5.1 tentang kebijakan keamanan informasi.",
+   "k": "annexa",
+   "at": "hlm. 1"
+  },
+  {
+   "t": "Tema kontrol",
+   "d": "Pengelompokan kontrol Annex A: Organizational (5), People (6), Physical (7), dan Technological (8).",
+   "k": "annexa",
+   "at": "hlm. 1 sampai 8"
+  },
+  {
+   "t": "SoA (*Statement of Applicability*)",
+   "d": "Dokumen yang mendaftar kontrol Annex A, keberlakuannya, pembenarannya, dan status penerapannya, sesuai klausul 6.1.3 d.",
+   "k": "soa",
+   "at": "hlm. 2"
+  },
+  {
+   "t": "*Applicable* dan *Not Applicable*",
+   "d": "Keputusan apakah suatu kontrol berlaku bagi organisasi. Keduanya wajib disertai pembenaran.",
+   "k": "soa",
+   "at": "hlm. 2"
+  },
+  {
+   "t": "Justifikasi kelayakan (*rationale*)",
+   "d": "Alasan memilih kontrol, dikaitkan langsung dengan kondisi nyata organisasi.",
+   "k": "studisoa",
+   "at": "hlm. 2"
+  },
+  {
+   "t": "Status implementasi",
+   "d": "Sejauh mana kontrol berjalan: Belum Diterapkan, Sebagian Diterapkan, atau Sudah Diterapkan Penuh.",
+   "k": "studisoa",
+   "at": "hlm. 2"
+  }
+ ],
+ "lanjut": "Meja berikutnya memulai bagian audit: setelah SMKI dirancang, audit memeriksa apakah kontrol dijalankan sesuai pernyataannya, dimulai dari rencana audit yang berisi tujuan, ruang lingkup, dan kriteria."
+}

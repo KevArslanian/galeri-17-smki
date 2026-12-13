@@ -1,0 +1,16 @@
+{"same_idea":[
+{"simulasi":17,"bank":34,"idea":"Kebijakan 5.2 tersedia bagi pihak berkepentingan sesuai kebutuhan, bukan wajib dipublikasikan"},
+{"simulasi":28,"bank":30,"idea":"Keputusan peluang peningkatan adalah output (9.3.3), bukan input, tinjauan manajemen"},
+{"simulasi":37,"bank":47,"idea":"Kontrol Not Applicable tetap dicantumkan di SoA dengan justifikasi"},
+{"simulasi":24,"bank":21,"idea":"Version control dokumen (7.5)"},
+{"simulasi":29,"bank":27,"idea":"Koreksi berbeda dari tindakan korektif (10.2)"},
+{"simulasi":25,"bank":23,"idea":"Penilaian risiko ulang saat ada perubahan signifikan (8.2)"},
+{"simulasi":43,"bank":10,"idea":"Backup tidak pernah diuji restore, kontrol 8.13 (bank menanyakan aspek CIA, simulasi menanyakan kontrol)"},
+{"simulasi":5,"bank":38,"idea":"Kerentanan (vulnerability) dibedakan dari ancaman"}],
+"sibling_not_duplicate":[
+{"simulasi":11,"bank":14,"note":"Permenkominfo dan BSSN, kategori rendah, jawaban berbeda"},
+{"simulasi":34,"bank":[39,40],"note":"Matriks risiko sama, angka berbeda"},
+{"simulasi":35,"bank":41,"note":"Tabel status risiko sama, baris berbeda"},
+{"simulasi":39,"bank":51,"note":"93 kontrol 2022 dibandingkan 114 kontrol 2013"},
+{"simulasi":36,"bank":46,"note":"Isi SoA dibandingkan dasar penyusunan SoA"},
+{"simulasi":49,"bank":2,"note":"5.25 dan event dibandingkan incident"}]}

@@ -1,0 +1,1482 @@
+[
+ {
+  "id": "w5-040",
+  "desk": 1,
+  "bagian": "Istilah dasar menurut ISO/IEC 27000",
+  "type": "pg",
+  "q": "Sebuah skrip dari luar kampus mencoba mengunduh seluruh data mahasiswa dari server SIA, tetapi *firewall* memblokirnya sebelum skrip itu terhubung ke server. Menurut definisi pada slide istilah, kejadian ini termasuk ...",
+  "o": [
+   "Pelanggaran keamanan informasi (*breach*), karena data menjadi sasaran",
+   "Serangan (*attack*), karena definisinya mencakup upaya yang gagal",
+   "Gangguan (*disruption*), karena layanan SIA ikut terganggu",
+   "Belum termasuk istilah apa pun, karena tidak ada data yang keluar"
+  ],
+  "a": 1,
+  "e": "*Attack* adalah upaya tanpa izin, berhasil maupun tidak, untuk mengakses, mencuri, atau memakai aset tanpa hak. *Breach* mensyaratkan kompromi yang berujung pada perusakan, kehilangan, pengubahan, pengungkapan, atau akses terhadap informasi yang dilindungi, dan hal itu tidak terjadi di sini.",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 15"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru"
+ },
+ {
+  "id": "w5-041",
+  "desk": 1,
+  "bagian": "Istilah dasar menurut ISO/IEC 27000",
+  "type": "pg",
+  "q": "Menurut kontrol A.5.25, hubungan antara peristiwa (*event*) dan insiden (*incident*) keamanan informasi adalah ...",
+  "o": [
+   "Insiden dinilai lebih dahulu, lalu diputuskan apakah dilaporkan sebagai peristiwa",
+   "Peristiwa dan insiden adalah dua istilah dengan arti yang sama persis",
+   "Peristiwa dinilai lebih dahulu, lalu diputuskan apakah tergolong insiden",
+   "Peristiwa hanya mencakup serangan yang berhasil menembus sistem"
+  ],
+  "a": 2,
+  "e": "A.5.25 meminta organisasi menilai peristiwa keamanan informasi dan memutuskan apakah peristiwa itu dikategorikan sebagai insiden, sehingga tidak setiap peristiwa menjadi insiden. A.6.8 juga meminta personel melaporkan peristiwa yang teramati maupun yang baru dicurigai.",
+  "src": [
+   {
+    "k": "annexa",
+    "at": "hlm. 3 sampai 4"
+   },
+   {
+    "k": "annex5",
+    "at": "slide 38 sampai 39"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w5-042",
+  "desk": 1,
+  "bagian": "Istilah dasar menurut ISO/IEC 27000",
+  "type": "pg",
+  "q": "Menurut slide istilah, perbedaan *confidential information* dan *sensitive information* adalah ...",
+  "o": [
+   "*Sensitive* menyangkut kerahasiaan saja, sedangkan *confidential* juga mencakup ketersediaan serta pengubahan data",
+   "*Confidential* menyangkut kerahasiaan saja, sedangkan *sensitive* juga mencakup ketersediaan dan pengubahan",
+   "*Confidential* berlaku untuk data organisasi, sedangkan *sensitive* hanya untuk data pribadi individu",
+   "*Sensitive* wajib dipublikasikan kepada pihak berkepentingan, sedangkan *confidential* tidak boleh dibuka"
+  ],
+  "a": 1,
+  "e": "Slide mendefinisikan *confidential information* sebagai informasi yang tidak boleh dibuka bagi pihak yang tidak berwenang, jadi hanya aspek kerahasiaan. *Sensitive information* perlu dilindungi dari ketidaktersediaan, akses tanpa izin, pengubahan, dan pengungkapan ke publik karena dampak buruknya.",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 15"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w5-043",
+  "desk": 1,
+  "bagian": "Istilah dasar menurut ISO/IEC 27000",
+  "type": "pg",
+  "q": "Setelah UPT TI mewajibkan autentikasi dua faktor di SIA, masih ada kemungkinan kecil akun diambil alih lewat ponsel pengguna yang dicuri. Menurut ISO/IEC 27001:2022, istilah untuk kemungkinan ini dan pihak yang menerimanya adalah ...",
+  "o": [
+   "Risiko sisa (*residual risk*), diterima oleh auditor internal",
+   "Kerentanan (*vulnerability*), diterima oleh koordinator SMKI",
+   "Risiko sisa (*residual risk*), diterima oleh pemilik risiko",
+   "Ancaman (*threat*), diterima oleh manajemen puncak organisasi"
+  ],
+  "a": 2,
+  "e": "Risiko yang masih ada setelah penanganan adalah risiko sisa, dan klausul 6.1.3 f meminta pemilik risiko menerima risiko sisa itu serta menyetujui rencana penanganannya. Auditor internal tidak disebut pada 6.1.3 f.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 5"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 12"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru"
+ },
+ {
+  "id": "w5-044",
+  "desk": 1,
+  "bagian": "Istilah dasar menurut ISO/IEC 27000",
+  "type": "pg",
+  "q": "Dalam konsep 4P pada materi, pertanyaan 'apakah mitra mendukung kebijakan keamanan informasi organisasi?' termasuk unsur ...",
+  "o": [
+   "*People*",
+   "*Process*",
+   "*Products*",
+   "*Partners*"
+  ],
+  "a": 3,
+  "e": "Pada slide 4P, pertanyaan apakah mitra mendukung kebijakan keamanan informasi organisasi tercantum di bawah *Partners*. Pertanyaan untuk *People* adalah apakah keamanan informasi sudah menjadi bagian dari budaya perusahaan.",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 11"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 35"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w5-045",
+  "desk": 1,
+  "bagian": "Keluarga ISO/IEC 27000 dan regulasi di Indonesia",
+  "type": "pg",
+  "q": "Pada slide keluarga ISO/IEC 27000, ISO 31000:2018 dicantumkan sebagai standar tentang ...",
+  "o": [
+   "Manajemen risiko yang khusus untuk keamanan informasi",
+   "Metrik dan pengukuran kinerja SMKI",
+   "Prinsip dan pedoman manajemen risiko secara umum",
+   "Persyaratan bagi lembaga sertifikasi SMKI"
+  ],
+  "a": 2,
+  "e": "Slide mencantumkan 31000:2018 (ditulis dengan awalan ISO/IEC) sebagai *Risk Management-Principles and guidelines*, tanpa membatasi bidangnya. Manajemen risiko yang khusus untuk keamanan informasi adalah ISO/IEC 27005:2018.",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 23"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w5-046",
+  "desk": 1,
+  "bagian": "Keluarga ISO/IEC 27000 dan regulasi di Indonesia",
+  "type": "pg",
+  "q": "Tim tanggap insiden kampus mencari panduan pengelolaan insiden keamanan informasi. Standar pada slide keluarga ISO/IEC 27000 yang sesuai adalah ...",
+  "o": [
+   "ISO/IEC 27035:2016",
+   "ISO/IEC 27032:2012",
+   "ISO/IEC 27006:2015",
+   "ISO/IEC 27011:2016"
+  ],
+  "a": 0,
+  "e": "Slide mencantumkan ISO/IEC 27035:2016 untuk manajemen insiden keamanan informasi. ISO/IEC 27032:2012 berisi pedoman keamanan siber, dan ISO/IEC 27006:2015 berisi persyaratan bagi lembaga sertifikasi.",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 23"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w5-047",
+  "desk": 1,
+  "bagian": "Keluarga ISO/IEC 27000 dan regulasi di Indonesia",
+  "type": "bs",
+  "q": "Menurut slide keluarga standar, pedoman penerapan SMKI (*implementation guidelines*) terdapat pada ISO/IEC 27004:2016.",
+  "o": [
+   "Benar",
+   "Salah"
+  ],
+  "a": 1,
+  "e": "Slide mencantumkan pedoman penerapan SMKI pada ISO/IEC 27003:2017. ISO/IEC 27004:2016 membahas metrik dan pengukuran SMKI.",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 23"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w5-048",
+  "desk": 1,
+  "bagian": "Keluarga ISO/IEC 27000 dan regulasi di Indonesia",
+  "type": "pg",
+  "q": "Menurut Peraturan Menteri Kominfo Nomor 4 Tahun 2016 Pasal 7, penyelenggara sistem elektronik kategori strategis wajib menerapkan ...",
+  "o": [
+   "Pedoman Indeks Keamanan Informasi (Indeks KAMI) tanpa standar lain",
+   "SNI ISO/IEC 27001 atau standar keamanan siber lain yang ditetapkan BSSN",
+   "ISO/IEC 27002 dan ISO/IEC 27005 secara bersamaan tanpa SNI",
+   "SNI ISO/IEC 27001 ditambah ketentuan dari instansi pengawas sektor"
+  ],
+  "a": 3,
+  "e": "Pasal 7 ayat 1 Permenkominfo 4/2016 mewajibkan kategori strategis menerapkan SNI ISO/IEC 27001 ditambah ketentuan keamanan dari instansi pengawas dan pengatur sektor. Pedoman Indeks Keamanan Informasi adalah kewajiban kategori rendah pada peraturan yang sama.",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 21"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w5-049",
+  "desk": 1,
+  "bagian": "Keluarga ISO/IEC 27000 dan regulasi di Indonesia",
+  "type": "pg",
+  "q": "Menurut PP 71/2019 Pasal 8, perangkat lunak yang dipakai penyelenggara sistem elektronik wajib ...",
+  "o": [
+   "Menjamin keamanan dan keandalan operasi serta keberlangsungan layanan",
+   "Memiliki dukungan teknis, pemeliharaan, dan purnajual dari penjual atau penyedia",
+   "Memiliki perjanjian tingkat layanan dengan seluruh pengguna",
+   "Bersertifikat SNI ISO/IEC 27001 dari lembaga sertifikasi"
+  ],
+  "a": 0,
+  "e": "Pasal 8 PP 71/2019 meminta perangkat lunak menjamin keamanan dan keandalan operasi serta keberlangsungan layanan. Dukungan teknis, pemeliharaan, dan purnajual adalah syarat perangkat keras pada Pasal 7 ayat 1.",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 20"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w5-050",
+  "desk": 1,
+  "bagian": "Klausul 4 dan 5 dalam siklus PDCA",
+  "type": "pg",
+  "q": "Menurut slide struktur HLS ISO/IEC 27001:2022 pada Pertemuan 1, tahap *Plan* dalam siklus PDCA mencakup klausul ...",
+  "o": [
+   "4, 5, dan 6",
+   "4, 5, 6, dan 7",
+   "4, 5, 6, 7, dan 8",
+   "5, 6, dan 7"
+  ],
+  "a": 1,
+  "e": "Slide struktur menempatkan klausul 4, 5, 6, dan 7 pada *Plan*, klausul 8 pada *Do*, klausul 9 pada *Check*, dan klausul 10 pada *Act*. Bahan lain mengelompokkan secara berbeda: gambar kecil PDCA pada slide 4.1 menyatukan klausul 7 dengan klausul 8, dan Pertemuan 2 menyajikan materi klausul 7 dan 8 sesudah slide tahap DO, sehingga kunci ini berlaku untuk slide struktur yang disebut pada soal.",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 45, 49"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 32 sampai 36"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w5-051",
+  "desk": 1,
+  "bagian": "Klausul 4 dan 5 dalam siklus PDCA",
+  "type": "pg",
+  "q": "Menurut teks ISO/IEC 27001:2022 klausul 5.2 b, kebijakan keamanan informasi harus ...",
+  "o": [
+   "Memuat daftar seluruh kontrol Annex A yang dipilih beserta status penerapannya",
+   "Memuat hasil penilaian risiko terbaru beserta skornya",
+   "Disetujui lembaga sertifikasi sebelum diberlakukan",
+   "Memuat sasaran keamanan informasi atau kerangka untuk menetapkannya"
+  ],
+  "a": 3,
+  "e": "Klausul 5.2 b meminta kebijakan memuat sasaran keamanan informasi atau menyediakan kerangka untuk menetapkan sasaran itu. Slide hanya menulis bahwa kebijakan mencakup sasaran, sedangkan daftar kontrol dan status penerapannya termasuk isi SoA.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 3"
+   },
+   {
+    "k": "week1",
+    "at": "hlm. 57"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w5-052",
+  "desk": 1,
+  "bagian": "Klausul 4 dan 5 dalam siklus PDCA",
+  "type": "bs",
+  "q": "Klausul 5.3 meminta manajemen puncak menugaskan tanggung jawab dan wewenang untuk melaporkan kinerja SMKI kepada manajemen puncak.",
+  "o": [
+   "Benar",
+   "Salah"
+  ],
+  "a": 0,
+  "e": "Klausul 5.3 b menyebut tugas pelaporan kinerja SMKI kepada manajemen puncak, di samping tugas memastikan SMKI sesuai dengan persyaratan standar (5.3 a). Catatan klausul itu juga mengizinkan penugasan pelaporan kinerja di dalam organisasi.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 3"
+   },
+   {
+    "k": "week1",
+    "at": "hlm. 59"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w5-053",
+  "desk": 1,
+  "bagian": "Klausul 4 dan 5 dalam siklus PDCA",
+  "type": "pg",
+  "q": "Dokumen ruang lingkup SMKI kampus hanya menyebut layanan di gedung rektorat. Layanan Moodle yang dijalankan penyedia luar dan terhubung ke SIA tidak dipertimbangkan sama sekali saat ruang lingkup ditetapkan. Klausul yang paling terkait adalah ...",
+  "o": [
+   "8.1 Perencanaan dan pengendalian operasional",
+   "4.3 Menentukan ruang lingkup SMKI",
+   "4.1 Memahami organisasi dan konteksnya",
+   "5.2 Kebijakan"
+  ],
+  "a": 1,
+  "e": "Klausul 4.3 c meminta organisasi mempertimbangkan antarmuka dan ketergantungan antara kegiatannya dan kegiatan organisasi lain saat menetapkan ruang lingkup. Klausul 8.1 mengatur pengendalian layanan pihak luar dalam operasi sehari-hari, sedangkan kasus ini menyangkut cara ruang lingkup ditentukan.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 2"
+   },
+   {
+    "k": "week1",
+    "at": "hlm. 52"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru"
+ },
+ {
+  "id": "w5-054",
+  "desk": 1,
+  "bagian": "Klausul 4 dan 5 dalam siklus PDCA",
+  "type": "pg",
+  "q": "Menurut klausul 5.1, manajemen puncak menunjukkan kepemimpinan dan komitmen antara lain dengan ...",
+  "o": [
+   "Melaksanakan sendiri audit internal SMKI",
+   "Menyusun sendiri seluruh prosedur operasional",
+   "Memastikan sumber daya yang diperlukan SMKI tersedia",
+   "Menilai sendiri setiap risiko keamanan informasi organisasi"
+  ],
+  "a": 2,
+  "e": "Klausul 5.1 c meminta manajemen puncak memastikan sumber daya yang diperlukan SMKI tersedia. Audit internal, penyusunan prosedur, dan penilaian risiko diatur pada klausul lain dan tidak harus dijalankan sendiri oleh manajemen puncak.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 2"
+   },
+   {
+    "k": "week1",
+    "at": "hlm. 55"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "bank-01",
+  "desk": 1,
+  "bagian": "Istilah dasar menurut ISO/IEC 27000",
+  "type": "pg",
+  "q": "Seorang peretas mencoba menebak password admin server kampus, tetapi gagal dan akunnya terkunci. Menurut definisi ISO/IEC 27001:2022, kejadian ini ...",
+  "o": [
+   "Belum termasuk serangan karena tidak berhasil",
+   "Termasuk serangan (attack), karena upaya yang gagal pun dihitung",
+   "Termasuk pelanggaran keamanan informasi (breach)",
+   "Termasuk gangguan (disruption)"
+  ],
+  "a": 1,
+  "e": "Attack adalah upaya tidak sah, berhasil atau tidak, untuk merusak, mengubah, melumpuhkan, atau mengakses aset (slide istilah), jadi percobaan yang gagal pun termasuk serangan. Breach mensyaratkan kompromi yang sungguh terjadi, yaitu kerusakan, kehilangan, perubahan, atau pembukaan informasi. Disruption adalah penyimpangan negatif yang tidak terencana dari layanan yang diharapkan.",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 15"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "Bank Soal no. 1"
+ },
+ {
+  "id": "bank-02",
+  "desk": 1,
+  "bagian": "Istilah dasar menurut ISO/IEC 27000",
+  "type": "pg",
+  "q": "Sistem mencatat lima kali login gagal ke satu akun dalam satu menit. Belum diketahui apakah ada penyusupan. Kejadian ini paling tepat disebut ...",
+  "o": [
+   "Information security incident",
+   "Information security breach",
+   "Nonconformity",
+   "Information security event"
+  ],
+  "a": 3,
+  "e": "Menurut A.5.25, organisasi menilai sebuah event lebih dulu, lalu memutuskan apakah ia dikategorikan sebagai incident. Lima kali login gagal yang belum diketahui penyebabnya masih berada pada tahap sebelum penilaian itu, jadi disebut event. Breach berarti kompromi sudah terjadi, dan nonconformity adalah istilah audit untuk persyaratan yang tidak terpenuhi.",
+  "src": [
+   {
+    "k": "annexa",
+    "at": "hlm. 3"
+   },
+   {
+    "k": "annex5",
+    "at": "slide 38 sampai 39"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "Bank Soal no. 2"
+ },
+ {
+  "id": "bank-04",
+  "desk": 1,
+  "bagian": "Istilah dasar menurut ISO/IEC 27000",
+  "type": "pg",
+  "q": "\"Orang atau organisasi yang dapat memengaruhi, dipengaruhi, atau merasa dipengaruhi oleh keputusan atau aktivitas organisasi.\" Ini definisi ...",
+  "o": [
+   "Top management",
+   "Risk owner",
+   "Interested party",
+   "Information system"
+  ],
+  "a": 2,
+  "e": "Interested party adalah pihak berkepentingan (stakeholder). Kunci pada definisi slide adalah frasa memengaruhi, dipengaruhi, atau merasa dipengaruhi oleh keputusan atau aktivitas organisasi. Contohnya pelanggan, regulator, pemasok, dan karyawan.",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 15"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Bank Soal no. 4"
+ },
+ {
+  "id": "bank-05",
+  "desk": 1,
+  "bagian": "Istilah dasar menurut ISO/IEC 27000",
+  "type": "pg",
+  "q": "Informasi yang perlu dilindungi dari ketidaktersediaan, akses tidak sah, modifikasi, atau pembukaan ke publik karena bisa berdampak buruk pada individu, organisasi, keamanan nasional, atau keselamatan publik disebut ...",
+  "o": [
+   "Confidential information",
+   "Sensitive information",
+   "Documented information",
+   "Public information"
+  ],
+  "a": 1,
+  "e": "Dua istilah ini mirip. Confidential = tidak boleh dibuka ke pihak yang tidak berwenang, fokusnya kerahasiaan saja. Sensitive cakupannya lebih luas: ketersediaan, akses, modifikasi, pembukaan publik, plus dampaknya ke individu sampai keselamatan publik.",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 15"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Bank Soal no. 5"
+ },
+ {
+  "id": "bank-06",
+  "desk": 1,
+  "bagian": "Istilah dasar menurut ISO/IEC 27000",
+  "type": "pg",
+  "q": "Insiden, terduga atau tidak, yang menyebabkan penyimpangan negatif tak terencana dari layanan yang diharapkan disebut ...",
+  "o": [
+   "Disruption",
+   "Attack",
+   "Vulnerability",
+   "Nonconformity"
+  ],
+  "a": 0,
+  "e": "Disruption adalah gangguan layanan yang tidak terencana, misalnya banjir yang mematikan layanan daring. Kontrol Annex A untuk kondisi gangguan ada di A.5.29 dan A.5.30.",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 15"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Bank Soal no. 6"
+ },
+ {
+  "id": "bank-07",
+  "desk": 1,
+  "bagian": "Kerahasiaan menyangkut siapa yang boleh mengakses",
+  "type": "pg",
+  "q": "Karyawan meminjamkan kartu akses (ID card) kepada temannya dari divisi lain supaya bisa masuk ruang arsip. Aspek yang paling terancam ...",
+  "o": [
+   "Integrity",
+   "Availability",
+   "Confidentiality",
+   "Accountability"
+  ],
+  "a": 2,
+  "e": "Orang yang tidak berwenang memperoleh akses ke ruang arsip, sehingga yang terancam adalah kerahasiaan, yaitu informasi tidak boleh dibuka bagi pihak yang tidak berwenang (slide istilah). Isi arsip tetap utuh dan tetap tersedia, jadi integrity dan availability tidak berubah. Slide 19 Pertemuan 2 memuat situasi serupa sebagai latihan tanpa kunci, sehingga kunci ini diturunkan dari definisi.",
+  "src": [
+   {
+    "k": "week2",
+    "at": "hlm. 19"
+   },
+   {
+    "k": "week1",
+    "at": "hlm. 15"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "Bank Soal no. 7"
+ },
+ {
+  "id": "bank-08",
+  "desk": 1,
+  "bagian": "Menentukan aspek yang terganggu pada satu kejadian",
+  "type": "pg",
+  "q": "Ransomware mengenkripsi seluruh file di server keuangan. File tidak bisa dibuka sampai tebusan dibayar, dan tidak ada data yang dicuri keluar. Aspek yang terganggu ...",
+  "o": [
+   "Availability",
+   "Confidentiality",
+   "Integrity",
+   "Non-repudiation"
+  ],
+  "a": 0,
+  "e": "Tidak ada data yang keluar, jadi kerahasiaan tidak terganggu. Ransomware mengenkripsi data sehingga tidak dapat dipakai saat dibutuhkan, dan itu gangguan ketersediaan. Bila data juga dicuri atau disebar, kerahasiaan ikut terganggu.",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 15 sampai 16"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "Bank Soal no. 8"
+ },
+ {
+  "id": "bank-09",
+  "desk": 1,
+  "bagian": "Integritas dan pengubahan informasi",
+  "type": "pg",
+  "q": "Mahasiswa meretas sistem akademik dan mengubah nilainya dari C menjadi A. Aspek yang terganggu ...",
+  "o": [
+   "Availability",
+   "Integrity",
+   "Confidentiality",
+   "Authenticity"
+  ],
+  "a": 1,
+  "e": "Nilai diubah tanpa hak, sehingga isi data tidak lagi sama dengan yang sah. Slide istilah memasukkan pengubahan (alteration) informasi sebagai bentuk pelanggaran keamanan informasi, dan slide dosen mengaitkan integritas dengan turunnya kepercayaan mahasiswa. Memang ada akses tidak sah, tetapi akibat paling langsung adalah data yang berubah. Rumusan integritas sebagai isi yang tidak berubah tanpa hak adalah pembacaan buku ini.",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 15"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 20"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "Bank Soal no. 9"
+ },
+ {
+  "id": "bank-10",
+  "desk": 1,
+  "bagian": "Ketersediaan menyangkut informasi yang dapat dipakai",
+  "type": "pg",
+  "q": "Backup tidak pernah diuji. Saat hard disk server rusak, data tidak bisa dipulihkan dan layanan berhenti dua hari. Aspek yang paling terdampak ...",
+  "o": [
+   "Confidentiality",
+   "Integrity",
+   "Privacy",
+   "Availability"
+  ],
+  "a": 3,
+  "e": "Data dan layanan tidak dapat dipakai saat dibutuhkan, jadi aspek yang terdampak adalah ketersediaan. Kontrol A.8.13 meminta salinan cadangan dipelihara dan diuji secara berkala agar data dapat dipulihkan.",
+  "src": [
+   {
+    "k": "annex68",
+    "at": "hlm. 45"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 20"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "Bank Soal no. 10"
+ },
+ {
+  "id": "bank-11",
+  "desk": 1,
+  "bagian": "Keluarga ISO/IEC 27000 dan regulasi di Indonesia",
+  "type": "pg",
+  "q": "Organisasi butuh panduan khusus manajemen risiko keamanan informasi. Standar yang paling tepat ...",
+  "o": [
+   "ISO/IEC 27004",
+   "ISO/IEC 27006",
+   "ISO/IEC 27005",
+   "ISO/IEC 27035"
+  ],
+  "a": 2,
+  "e": "ISO/IEC 27005 membahas manajemen risiko keamanan informasi. ISO/IEC 27004 membahas metrik dan pengukuran, 27006 persyaratan lembaga sertifikasi, dan 27035 manajemen insiden. Untuk manajemen risiko secara umum, slide menyebut ISO 31000.",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 23"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Bank Soal no. 11"
+ },
+ {
+  "id": "bank-12",
+  "desk": 1,
+  "bagian": "Keluarga ISO/IEC 27000 dan regulasi di Indonesia",
+  "type": "pg",
+  "q": "Standar yang berisi persyaratan bagi lembaga yang mengaudit dan menerbitkan sertifikat ISO 27001 adalah ...",
+  "o": [
+   "ISO/IEC 27006",
+   "ISO/IEC 27003",
+   "ISO/IEC 27000",
+   "ISO/IEC 27011"
+  ],
+  "a": 0,
+  "e": "ISO/IEC 27006 memuat persyaratan bagi lembaga sertifikasi. ISO/IEC 27003 adalah panduan penerapan SMKI, 27000 memuat istilah dan gambaran umum, dan 27011 adalah panduan untuk organisasi telekomunikasi.",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 23"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Bank Soal no. 12"
+ },
+ {
+  "id": "bank-13",
+  "desk": 1,
+  "bagian": "Keluarga ISO/IEC 27000 dan regulasi di Indonesia",
+  "type": "pg",
+  "q": "Menurut slide Pertemuan 1, ISO/IEC 27002 dulunya dikenal sebagai ...",
+  "o": [
+   "ISO/IEC 27005:2008",
+   "ISO 9001:2015",
+   "ISO 31000:2018",
+   "ISO/IEC 17799:2005"
+  ],
+  "a": 3,
+  "e": "Slide menulis ISO/IEC 27002:2022 (code of practice) dengan nama lamanya, ISO/IEC 17799:2005. Isi 27002 adalah panduan rinci untuk kontrol Annex A.",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 23"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Bank Soal no. 13"
+ },
+ {
+  "id": "bank-14",
+  "desk": 1,
+  "bagian": "Keluarga ISO/IEC 27000 dan regulasi di Indonesia",
+  "type": "pg",
+  "q": "Menurut Peraturan BSSN No. 8 Tahun 2020, penyelenggara sistem elektronik kategori RENDAH wajib menerapkan ...",
+  "o": [
+   "Pedoman Indeks KAMI saja",
+   "SNI ISO/IEC 27001 atau standar keamanan siber lain yang ditetapkan BSSN",
+   "SNI ISO/IEC 27001 dan ketentuan regulator sektor",
+   "Tidak wajib menerapkan standar apa pun"
+  ],
+  "a": 1,
+  "e": "Aturan kategori rendah berbeda pada dua peraturan. Permenkominfo 4/2016 menyebut pedoman Indeks KAMI, sedangkan BSSN 8/2020 menyebut SNI ISO/IEC 27001 atau standar keamanan siber lain yang ditetapkan BSSN. Pilihan SNI ISO/IEC 27001 dan ketentuan regulator sektor adalah aturan kategori strategis di Permenkominfo.",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 21"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Bank Soal no. 14"
+ },
+ {
+  "id": "bank-15",
+  "desk": 1,
+  "bagian": "Keluarga ISO/IEC 27000 dan regulasi di Indonesia",
+  "type": "pg",
+  "q": "Menurut PP 71/2019 Pasal 11(1), tata kelola sistem elektronik mencakup hal berikut, KECUALI ...",
+  "o": [
+   "Tersedianya perjanjian tingkat layanan (SLA)",
+   "Tersedianya perjanjian keamanan informasi untuk layanan TI",
+   "Tersedianya fasilitas keamanan informasi dan komunikasi internal",
+   "Kewajiban memiliki sertifikat ISO 27001 dari lembaga asing"
+  ],
+  "a": 3,
+  "e": "Pasal 11(1) hanya menyebut tiga: SLA, perjanjian keamanan informasi untuk layanan TI, serta fasilitas keamanan informasi dan komunikasi internal. Kewajiban sertifikat dari lembaga asing tidak ada.",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 20"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Bank Soal no. 15"
+ },
+ {
+  "id": "bank-16",
+  "desk": 1,
+  "bagian": "Klausul 4 dan 5 dalam siklus PDCA",
+  "type": "pg",
+  "q": "Dalam pemetaan PDCA pada slide struktur HLS Pertemuan 1, klausul 7 (Support) termasuk tahap ...",
+  "o": [
+   "Do",
+   "Plan",
+   "Check",
+   "Act"
+  ],
+  "a": 1,
+  "e": "Slide struktur HLS menempatkan klausul 4, 5, 6, dan 7 pada tahap Plan, klausul 8 pada Do, klausul 9 pada Check, dan klausul 10 pada Act. Dukungan (klausul 7) karena itu masuk Plan, bukan Do.",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 45"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Bank Soal no. 16"
+ },
+ {
+  "id": "bank-17",
+  "desk": 1,
+  "bagian": "Klausul 4 dan 5 dalam siklus PDCA",
+  "type": "pg",
+  "q": "Audit internal dan tinjauan manajemen termasuk tahap PDCA ...",
+  "o": [
+   "Plan",
+   "Do",
+   "Act",
+   "Check"
+  ],
+  "a": 3,
+  "e": "Audit internal (9.2) dan tinjauan manajemen (9.3) berada di klausul 9, Performance evaluation, yang pada slide struktur HLS masuk tahap Check bersama 9.1 pemantauan dan pengukuran.",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 45"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 46"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Bank Soal no. 17"
+ },
+ {
+  "id": "bank-18",
+  "desk": 1,
+  "bagian": "SMKI menjaga tiga aspek melalui pengelolaan risiko",
+  "type": "pg",
+  "q": "Manfaat utama High Level Structure (HLS) adalah ...",
+  "o": [
+   "Menggantikan seluruh kontrol Annex A dengan daftar klausul",
+   "Kerangka klausul yang konsisten, jadi mudah diintegrasikan dengan sistem lain",
+   "Menghapus kewajiban audit internal bagi organisasi kecil",
+   "Membuat organisasi otomatis tersertifikasi tanpa audit"
+  ],
+  "a": 1,
+  "e": "Slide HLS menyebut bahwa struktur tingkat tinggi ini membuat penerapan lebih mudah dipahami dan diintegrasikan dengan sistem manajemen lain karena kerangkanya konsisten. HLS tidak menggantikan kontrol Annex A, tidak menghapus audit internal, dan tidak menjadikan organisasi tersertifikasi.",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 44"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Bank Soal no. 18"
+ },
+ {
+  "id": "bank-19",
+  "desk": 1,
+  "bagian": "Klausul 4 dan 5 dalam siklus PDCA",
+  "type": "pg",
+  "q": "Urutan klausul ISO 27001:2022 yang benar adalah ...",
+  "o": [
+   "Context → Leadership → Planning → Support → Operation → Performance evaluation → Improvement",
+   "Leadership → Context → Planning → Operation → Support → Improvement → Performance evaluation",
+   "Planning → Context → Leadership → Support → Operation → Improvement → Performance evaluation",
+   "Context → Planning → Leadership → Operation → Support → Performance evaluation → Improvement"
+  ],
+  "a": 0,
+  "e": "Urutan klausul 4 sampai 10 adalah Konteks organisasi, Kepemimpinan, Perencanaan, Dukungan, Operasi, Evaluasi kinerja, lalu Peningkatan.",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 44"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Bank Soal no. 19"
+ },
+ {
+  "id": "bank-28",
+  "desk": 1,
+  "bagian": "Klausul 4 dan 5 dalam siklus PDCA",
+  "type": "pg",
+  "q": "Organisasi tidak punya dokumen yang menjelaskan batas dan cakupan SMKI-nya. Klausul yang dilanggar ...",
+  "o": [
+   "4.1",
+   "4.3",
+   "4.4",
+   "5.2"
+  ],
+  "a": 1,
+  "e": "Klausul 4.3 mengatur ruang lingkup SMKI dan mewajibkannya tersedia sebagai informasi terdokumentasi. Klausul 4.1 mengatur isu internal dan eksternal, dan 4.4 mengatur pembangunan SMKI beserta prosesnya.",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 52"
+   },
+   {
+    "k": "iso27001",
+    "at": "hlm. 2"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "Bank Soal no. 28"
+ },
+ {
+  "id": "bank-29",
+  "desk": 1,
+  "bagian": "Klausul 4 dan 5 dalam siklus PDCA",
+  "type": "pg",
+  "q": "Siapa yang wajib menetapkan dan mengomunikasikan tanggung jawab serta wewenang terkait keamanan informasi?",
+  "o": [
+   "Auditor internal",
+   "Pemilik risiko",
+   "Konsultan ISO",
+   "Manajemen puncak"
+  ],
+  "a": 3,
+  "e": "Klausul 5.3 meminta manajemen puncak memastikan tanggung jawab dan wewenang terkait keamanan informasi ditetapkan dan dikomunikasikan. Tugas lain manajemen puncak adalah kepemimpinan (5.1), kebijakan (5.2), dan tinjauan manajemen (9.3).",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 59"
+   },
+   {
+    "k": "iso27001",
+    "at": "hlm. 3"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Bank Soal no. 29"
+ },
+ {
+  "id": "bank-34",
+  "desk": 1,
+  "bagian": "Klausul 4 dan 5 dalam siklus PDCA",
+  "type": "pg",
+  "q": "Kebijakan keamanan informasi menurut 5.2 harus tersedia bagi pihak berkepentingan ...",
+  "o": [
+   "Dengan dipublikasikan di website untuk umum",
+   "Hanya untuk auditor eksternal",
+   "Tidak perlu tersedia, cukup disimpan manajemen",
+   "Sesuai kebutuhan (as appropriate)"
+  ],
+  "a": 3,
+  "e": "Klausul 5.2 g meminta kebijakan tersedia bagi pihak berkepentingan sesuai kebutuhan (as appropriate), jadi tidak wajib diumumkan ke publik. Di dalam organisasi, kebijakan wajib dikomunikasikan (5.2 f).",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 57"
+   },
+   {
+    "k": "iso27001",
+    "at": "hlm. 3"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Bank Soal no. 34"
+ },
+ {
+  "id": "bank-78",
+  "desk": 1,
+  "bagian": "Klausul 4 dan 5 dalam siklus PDCA",
+  "type": "pg",
+  "q": "Dalam teks standar ISO, kata \"shall\" berarti ...",
+  "o": [
+   "Persyaratan wajib",
+   "Saran",
+   "Izin (boleh)",
+   "Kemungkinan"
+  ],
+  "a": 0,
+  "e": "Dalam teks standar ISO, shall menyatakan persyaratan wajib, should saran, may izin, dan can kemungkinan atau kemampuan. ISO/IEC 27001 menyatakan klausul 4 sampai 10 tidak boleh dikecualikan bila organisasi mengklaim kesesuaian. Arti kata-kata modal ini berasal dari aturan penulisan ISO, bukan dari file mata kuliah, sehingga soal ini bersifat penalaran.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 1"
+   }
+  ],
+  "kind": "penalaran",
+  "asal": "Bank Soal no. 78"
+ },
+ {
+  "id": "w7-007",
+  "desk": 1,
+  "bagian": "Informasi adalah aset yang punya siklus hidup",
+  "type": "pg",
+  "q": "Rekaman video sosialisasi kampus yang ditayangkan di layar lobi termasuk bentuk informasi yang ...",
+  "o": [
+   "Tampil dalam audio, video, atau gambar",
+   "Tercetak atau tertulis di atas kertas",
+   "Dikirim lewat pos atau sarana elektronik",
+   "Diucapkan dalam percakapan"
+  ],
+  "a": 0,
+  "e": "Slide Pertemuan 1 menyebut lima bentuk informasi: tercetak di kertas, tersimpan secara elektronik, dikirim lewat pos atau sarana elektronik, tampil dalam audio, video, atau gambar, dan diucapkan dalam percakapan. Rekaman video termasuk bentuk yang tampil sebagai media.",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 4"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru"
+ },
+ {
+  "id": "w7-008",
+  "desk": 1,
+  "bagian": "Informasi adalah aset yang punya siklus hidup",
+  "type": "pg",
+  "q": "Kampus menghancurkan arsip nilai lama dengan mesin penghancur kertas (*shredder*). Tahap siklus hidup informasi yang dijalankan adalah ...",
+  "o": [
+   "Penghapusan (*deleted*)",
+   "Pembuatan (*created*)",
+   "Penyalinan (*copied*)",
+   "Pengiriman (*transmitted*)"
+  ],
+  "a": 0,
+  "e": "Siklus hidup informasi pada slide berjalan dari pembuatan sampai pembuangan, dan tahap penghapusan memuat contoh *shredder*. Menghancurkan arsip mengakhiri siklus itu, bukan membuat, menyalin, atau mengirimnya.",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 37"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru"
+ },
+ {
+  "id": "w7-009",
+  "desk": 1,
+  "bagian": "SMKI menjaga tiga aspek melalui pengelolaan risiko",
+  "type": "pg",
+  "q": "Menurut slide Pertemuan 1, sistem manajemen keamanan informasi (SMKI) adalah ...",
+  "o": [
+   "Sistem yang menjaga kerahasiaan, integritas, dan ketersediaan lewat proses manajemen risiko serta memberi keyakinan kepada pihak berkepentingan",
+   "Sistem yang menjamin tidak akan ada serangan siber selama organisasi memasang antivirus dan firewall pada semua komputer",
+   "Sistem yang berisi seluruh kontrol Annex A dan wajib diterapkan tanpa pengecualian oleh setiap organisasi yang tersertifikasi",
+   "Sistem yang menggantikan audit internal dengan pemantauan otomatis atas seluruh aktivitas pegawai di jaringan"
+  ],
+  "a": 0,
+  "e": "Slide definisi menyebut SMKI menjaga kerahasiaan, integritas, dan ketersediaan informasi dengan menerapkan proses manajemen risiko, dan memberi keyakinan kepada pihak berkepentingan bahwa risiko dikelola secara memadai. SMKI tidak menjamin bebas serangan dan tidak menggantikan audit internal.",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 10"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w7-010",
+  "desk": 1,
+  "bagian": "SMKI menjaga tiga aspek melalui pengelolaan risiko",
+  "type": "pg",
+  "q": "Slide Pertemuan 1 menyebut penerapan ISO/IEC 27001 bertujuan menghindari kegagalan keamanan yang merugikan organisasi. Bidang kerugian yang disebut adalah ...",
+  "o": [
+   "Operasional, keuangan, reputasi, dan hukum",
+   "Operasional, pemasaran, reputasi, dan politik",
+   "Teknis, keuangan, personalia, dan lingkungan",
+   "Keuangan, hukum, pendidikan, dan kesehatan"
+  ],
+  "a": 0,
+  "e": "Slide tujuan ISO/IEC 27001 menuliskan empat bidang: *operational*, *finance*, *reputation*, dan *law*. Pilihan lain mencampur bidang yang tidak disebut slide.",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 27"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w7-011",
+  "desk": 1,
+  "bagian": "Kerahasiaan menyangkut siapa yang boleh mengakses",
+  "type": "pg",
+  "q": "Contoh dampak yang ditulis dosen untuk aspek kerahasiaan pada data mahasiswa adalah ...",
+  "o": [
+   "Data mahasiswa dapat diakses pihak yang tidak berwenang dan dipakai tanpa persetujuan",
+   "Data mahasiswa tidak diperbarui sehingga laporan akademik tertinggal",
+   "Kepercayaan mahasiswa menurun sampai reputasi institusi rusak",
+   "Data mahasiswa tidak tersedia ketika dosen memerlukannya"
+  ],
+  "a": 0,
+  "e": "Slide kegagalan keamanan menempatkan akses oleh pihak tidak berwenang dan pemakaian tanpa persetujuan pelanggan pada kolom kerahasiaan. Data yang tidak diperbarui dan tidak tersedia ada pada kolom ketersediaan, sedangkan turunnya kepercayaan ada pada kolom integritas.",
+  "src": [
+   {
+    "k": "week2",
+    "at": "hlm. 20"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w7-012",
+  "desk": 1,
+  "bagian": "Integritas dan pengubahan informasi",
+  "type": "pg",
+  "q": "Pada slide kegagalan keamanan, dampak yang dituliskan dosen untuk aspek integritas data mahasiswa adalah ...",
+  "o": [
+   "Tingkat kepercayaan mahasiswa menurun dan reputasi institusi rusak",
+   "Data mahasiswa dapat dipakai tanpa persetujuan pemiliknya",
+   "Data mahasiswa tidak tersedia saat layanan dibutuhkan",
+   "Data mahasiswa diakses oleh pihak yang tidak berwenang"
+  ],
+  "a": 0,
+  "e": "Pada slide itu kolom integritas berisi turunnya kepercayaan mahasiswa yang berujung pada kerusakan reputasi. Akses pihak tidak berwenang dan pemakaian tanpa persetujuan adalah dampak kerahasiaan, sedangkan data yang tidak tersedia adalah dampak ketersediaan.",
+  "src": [
+   {
+    "k": "week2",
+    "at": "hlm. 20"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w7-013",
+  "desk": 1,
+  "bagian": "Ketersediaan menyangkut informasi yang dapat dipakai",
+  "type": "pg",
+  "q": "Portal kuliah daring kampus mati dua jam karena gangguan jaringan. Menurut definisi pada slide istilah, kejadian ini paling tepat disebut ...",
+  "o": [
+   "Disruption (gangguan)",
+   "Attack (serangan)",
+   "Vulnerability (kerentanan)",
+   "Information security breach"
+  ],
+  "a": 0,
+  "e": "Disruption adalah kejadian, terduga atau tidak, yang menyebabkan penyimpangan negatif tak terencana dari penyampaian layanan. Slide masalah keamanan yang umum juga memasukkan kegagalan sistem atau jaringan ke dalam daftarnya. Attack mensyaratkan upaya tidak sah dan breach mensyaratkan kompromi informasi, dan keduanya tidak disebut dalam soal.",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 6"
+   },
+   {
+    "k": "week1",
+    "at": "hlm. 15"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru"
+ },
+ {
+  "id": "w7-014",
+  "desk": 1,
+  "bagian": "Menentukan aspek yang terganggu pada satu kejadian",
+  "type": "pg",
+  "q": "Folder bersama berisi rekam akademik terbuka bagi semua akun kampus. Isi berkasnya tetap benar dan layanan berjalan normal. Aspek utama yang terganggu adalah ...",
+  "o": [
+   "Kerahasiaan",
+   "Integritas",
+   "Ketersediaan",
+   "Akuntabilitas"
+  ],
+  "a": 0,
+  "e": "Yang berubah adalah siapa yang dapat membaca informasi: akun yang tidak berwenang dapat membukanya. Isi tidak berubah, jadi integritas aman, dan layanan tetap dapat dipakai, jadi ketersediaan aman.",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 15"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 20"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru"
+ },
+ {
+  "id": "sim-01",
+  "desk": 1,
+  "bagian": "Istilah dasar menurut ISO/IEC 27000",
+  "type": "pg",
+  "q": "Menurut ISO/IEC 27000, keamanan informasi adalah ...",
+  "o": [
+   "Perlindungan sistem TI dari serangan siber eksternal",
+   "Penerapan seluruh kontrol pada Annex A ISO 27001",
+   "Pemeliharaan kerahasiaan, integritas, dan ketersediaan informasi",
+   "Kepatuhan organisasi terhadap peraturan perundang-undangan"
+  ],
+  "a": 2,
+  "e": "Keamanan informasi didefinisikan sebagai preservation of confidentiality, integrity and availability (CIA) of information. Cakupannya semua bentuk informasi, tidak hanya sistem TI. Kontrol Annex A juga tidak wajib diterapkan semuanya.",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 24 sampai 25"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Simulasi no. 1"
+ },
+ {
+  "id": "sim-02",
+  "desk": 1,
+  "bagian": "Menentukan aspek yang terganggu pada satu kejadian",
+  "type": "pg",
+  "q": "Laporan gaji karyawan tertinggal di printer lorong dan sempat dibaca beberapa tamu. Aspek keamanan informasi yang terganggu adalah ...",
+  "o": [
+   "Akuntabilitas (accountability)",
+   "Kerahasiaan (confidentiality)",
+   "Integritas (integrity)",
+   "Ketersediaan (availability)"
+  ],
+  "a": 1,
+  "e": "Informasi terbuka kepada pihak yang tidak berwenang, jadi yang hilang adalah kerahasiaan. Isinya tidak berubah (integritas aman) dan dokumennya tetap ada (ketersediaan aman).",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 15"
+   },
+   {
+    "k": "week2",
+    "at": "hlm. 20"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "Simulasi no. 2"
+ },
+ {
+  "id": "sim-03",
+  "desk": 1,
+  "bagian": "Menentukan aspek yang terganggu pada satu kejadian",
+  "type": "pg",
+  "q": "Staf keuangan salah mengetik nominal transfer di sistem sehingga data pembayaran tidak lagi akurat. Aspek yang terganggu adalah ...",
+  "o": [
+   "Kerahasiaan",
+   "Ketersediaan",
+   "Integritas",
+   "Autentisitas"
+  ],
+  "a": 2,
+  "e": "Data pembayaran yang berubah menjadi tidak akurat berarti integritasnya terganggu. Kerahasiaan tetap aman karena tidak ada pihak tidak berwenang yang membaca data, dan ketersediaan tetap aman karena data masih dapat dipakai.",
+  "src": [
+   {
+    "k": "week2",
+    "at": "hlm. 20"
+   },
+   {
+    "k": "week1",
+    "at": "hlm. 15"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "Simulasi no. 3"
+ },
+ {
+  "id": "sim-04",
+  "desk": 1,
+  "bagian": "Menentukan aspek yang terganggu pada satu kejadian",
+  "type": "pg",
+  "q": "Server e-learning kampus tidak dapat diakses selama ujian online karena serangan DDoS. Aspek yang terganggu adalah ...",
+  "o": [
+   "Ketersediaan",
+   "Integritas",
+   "Kerahasiaan",
+   "Non-repudiation"
+  ],
+  "a": 0,
+  "e": "DDoS membuat layanan tidak dapat dipakai saat dibutuhkan, dan slide kegagalan keamanan menulis dampak ketersediaan sebagai data yang tidak tersedia. Datanya tidak bocor dan tidak berubah, jadi kerahasiaan dan integritas tidak terganggu.",
+  "src": [
+   {
+    "k": "week2",
+    "at": "hlm. 20"
+   },
+   {
+    "k": "week1",
+    "at": "hlm. 15"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "Simulasi no. 4"
+ },
+ {
+  "id": "sim-06",
+  "desk": 1,
+  "bagian": "Istilah dasar menurut ISO/IEC 27000",
+  "type": "pg",
+  "q": "Manakah yang merupakan ancaman (threat)?",
+  "o": [
+   "Tidak adanya prosedur backup",
+   "Karyawan baru yang belum mengikuti pelatihan awareness",
+   "Firewall yang salah konfigurasi",
+   "Ransomware yang menyebar lewat email phishing"
+  ],
+  "a": 3,
+  "e": "Ancaman adalah potensi penyebab insiden yang tidak diinginkan. Tiga pilihan lain adalah kerentanan: kelemahan yang bisa dimanfaatkan oleh ancaman seperti ransomware.",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 15 sampai 16"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "Simulasi no. 6"
+ },
+ {
+  "id": "sim-07",
+  "desk": 1,
+  "bagian": "Informasi adalah aset yang punya siklus hidup",
+  "type": "pg",
+  "q": "Informasi yang disampaikan secara lisan dalam rapat direksi ...",
+  "o": [
+   "Tetap merupakan aset informasi yang harus dilindungi",
+   "Menjadi tanggung jawab bagian TI",
+   "Tidak termasuk lingkup SMKI karena tidak terekam",
+   "Hanya perlu dilindungi jika ditulis dalam notulen"
+  ],
+  "a": 0,
+  "e": "Materi menyebut bentuk informasi: tercetak, elektronik, dikirim, ditampilkan di media, dan lisan (verbal). Apa pun bentuknya, informasi harus dilindungi sepanjang siklus hidupnya.",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 4"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Simulasi no. 7"
+ },
+ {
+  "id": "sim-08",
+  "desk": 1,
+  "bagian": "SMKI menjaga tiga aspek melalui pengelolaan risiko",
+  "type": "pg",
+  "q": "Konsep \"4P\" pengelolaan keamanan informasi pada materi terdiri dari ...",
+  "o": [
+   "People, Process, Products, Partners",
+   "Plan, Prepare, Protect, Prevent",
+   "Policy, Procedure, Practice, Performance",
+   "People, Process, Platform, Policy"
+  ],
+  "a": 0,
+  "e": "Materi membagi pengelolaan keamanan informasi menjadi People (budaya, kompetensi), Process, Products (teknologi), dan Partners (supplier, vendor, manufaktur).",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 11"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Simulasi no. 8"
+ },
+ {
+  "id": "sim-09",
+  "desk": 1,
+  "bagian": "Keluarga ISO/IEC 27000 dan regulasi di Indonesia",
+  "type": "pg",
+  "q": "Standar keluarga ISO/IEC 27000 yang memuat persyaratan SMKI dan digunakan sebagai dasar sertifikasi organisasi adalah ...",
+  "o": [
+   "ISO/IEC 27001",
+   "ISO/IEC 27005",
+   "ISO/IEC 27000",
+   "ISO/IEC 27002"
+  ],
+  "a": 0,
+  "e": "ISO/IEC 27001 berisi requirements dan menjadi standar yang diaudit. 27000 berisi kosakata, 27002 panduan kontrol, 27005 pedoman manajemen risiko.",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 23"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Simulasi no. 9"
+ },
+ {
+  "id": "sim-10",
+  "desk": 1,
+  "bagian": "Keluarga ISO/IEC 27000 dan regulasi di Indonesia",
+  "type": "pg",
+  "q": "ISO/IEC 27002:2022 berisi ...",
+  "o": [
+   "Persyaratan bagi lembaga sertifikasi SMKI",
+   "Kosakata dan definisi istilah SMKI",
+   "Persyaratan SMKI yang diaudit untuk sertifikasi",
+   "Panduan penerapan kontrol keamanan informasi"
+  ],
+  "a": 3,
+  "e": "27002 (judul 2022: Information security controls; di slide disebut code of practice) menjelaskan kontrol Annex A secara rinci. Persyaratan bagi lembaga sertifikasi ada di 27006, kosakata di 27000.",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 23"
+   },
+   {
+    "k": "annexa",
+    "at": "hlm. 1"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Simulasi no. 10"
+ },
+ {
+  "id": "sim-11",
+  "desk": 1,
+  "bagian": "Keluarga ISO/IEC 27000 dan regulasi di Indonesia",
+  "type": "pg",
+  "q": "Menurut Permenkominfo No. 4 Tahun 2016, penyelenggara sistem elektronik kategori rendah wajib menerapkan ...",
+  "o": [
+   "ISO 31000",
+   "SNI ISO/IEC 27001",
+   "Pedoman Indeks KAMI",
+   "SNI ISO/IEC 27001 dan ketentuan regulator sektor"
+  ],
+  "a": 2,
+  "e": "Kategori strategis wajib SNI ISO/IEC 27001 plus ketentuan regulator sektor, kategori tinggi wajib SNI ISO/IEC 27001, kategori rendah menerapkan pedoman Indeks KAMI.",
+  "src": [
+   {
+    "k": "week1",
+    "at": "hlm. 21"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Simulasi no. 11"
+ },
+ {
+  "id": "sim-12",
+  "desk": 1,
+  "bagian": "Klausul 4 dan 5 dalam siklus PDCA",
+  "type": "pg",
+  "q": "Klausul ISO/IEC 27001:2022 yang berisi persyaratan dan tidak boleh dikecualikan bila organisasi mengklaim kesesuaian adalah ...",
+  "o": [
+   "Klausul 4 sampai 10 dan seluruh kontrol Annex A",
+   "Klausul 1 sampai 3",
+   "Klausul 0 sampai 10",
+   "Klausul 4 sampai 10"
+  ],
+  "a": 3,
+  "e": "Klausul 1 menyatakan bahwa pengecualian persyaratan klausul 4 sampai 10 tidak dapat diterima bila organisasi menyatakan sesuai standar. Klausul 1 sampai 3 memuat lingkup, rujukan normatif, dan istilah, sehingga tidak berisi persyaratan. Kontrol Annex A boleh dikecualikan dengan justifikasi di SoA.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 1"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Simulasi no. 12"
+ },
+ {
+  "id": "sim-13",
+  "desk": 1,
+  "bagian": "Klausul 4 dan 5 dalam siklus PDCA",
+  "type": "pg",
+  "q": "Menentukan isu eksternal dan internal yang relevan dan memengaruhi kemampuan SMKI mencapai hasil yang diharapkan adalah persyaratan klausul ...",
+  "o": [
+   "4.3 Menentukan ruang lingkup SMKI",
+   "4.2 Memahami kebutuhan dan harapan pihak berkepentingan",
+   "4.1 Memahami organisasi dan konteksnya",
+   "6.1.2 Penilaian risiko keamanan informasi"
+  ],
+  "a": 2,
+  "e": "4.1 meminta organisasi menentukan isu eksternal (hukum, teknologi, pasar) dan internal (budaya, nilai, kinerja). 4.2 membahas pihak berkepentingan, 4.3 ruang lingkup.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 1"
+   },
+   {
+    "k": "week1",
+    "at": "hlm. 49"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Simulasi no. 13"
+ },
+ {
+  "id": "sim-14",
+  "desk": 1,
+  "bagian": "Klausul 4 dan 5 dalam siklus PDCA",
+  "type": "pg",
+  "q": "Persyaratan baru pada klausul 4.2 ISO/IEC 27001:2022 adalah organisasi menentukan ...",
+  "o": [
+   "Persyaratan yang relevan dari pihak berkepentingan",
+   "Persyaratan pihak berkepentingan mana yang akan ditangani melalui SMKI",
+   "Pihak berkepentingan yang relevan dengan SMKI",
+   "Isu eksternal dan internal organisasi"
+  ],
+  "a": 1,
+  "e": "Poin c pada 4.2, yaitu persyaratan yang akan ditangani melalui SMKI, adalah tambahan versi 2022, sedangkan poin a dan b sudah ada di versi 2013. Perbandingan versi ini tidak tertulis di file mata kuliah, dan catatan Added pada slide Pertemuan 1 hlm. 50 menyebut tambahan lain, yaitu persyaratan pihak berkepentingan yang terkait perubahan iklim. Isu eksternal dan internal ada di 4.1.",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 1"
+   },
+   {
+    "k": "week1",
+    "at": "hlm. 50"
+   }
+  ],
+  "kind": "penalaran",
+  "asal": "Simulasi no. 14"
+ },
+ {
+  "id": "sim-15",
+  "desk": 1,
+  "bagian": "Klausul 4 dan 5 dalam siklus PDCA",
+  "type": "pg",
+  "q": "Saat menentukan ruang lingkup SMKI (4.3), organisasi harus mempertimbangkan hal berikut, KECUALI ...",
+  "o": [
+   "Hasil audit internal tahun sebelumnya",
+   "Isu eksternal dan internal (4.1)",
+   "Persyaratan pihak berkepentingan (4.2)",
+   "Antarmuka dan ketergantungan antara aktivitas organisasi dan organisasi lain"
+  ],
+  "a": 0,
+  "e": "4.3 hanya menyebut tiga pertimbangan: isu pada 4.1, persyaratan pada 4.2, serta interfaces and dependencies. Hasil audit sebelumnya dipertimbangkan saat menyusun program audit (9.2.2).",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 2"
+   },
+   {
+    "k": "week1",
+    "at": "hlm. 52"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Simulasi no. 15"
+ },
+ {
+  "id": "sim-16",
+  "desk": 1,
+  "bagian": "Klausul 4 dan 5 dalam siklus PDCA",
+  "type": "pg",
+  "q": "Pihak yang wajib menetapkan kebijakan keamanan informasi menurut ISO/IEC 27001 adalah ...",
+  "o": [
+   "Koordinator SMKI",
+   "Manajemen puncak",
+   "Auditor internal",
+   "Pemilik risiko"
+  ],
+  "a": 1,
+  "e": "Klausul 5.2 menyatakan top management shall establish an information security policy. Manajemen puncak juga menetapkan peran (5.3) dan melakukan tinjauan manajemen (9.3).",
+  "src": [
+   {
+    "k": "iso27001",
+    "at": "hlm. 3"
+   },
+   {
+    "k": "week1",
+    "at": "hlm. 57"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "Simulasi no. 16"
+ }
+]

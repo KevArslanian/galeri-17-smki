@@ -1,0 +1,127 @@
+{
+ "id": 5,
+ "title": "Verifikasi Bukti Audit",
+ "inti": "Meja ini menunjukkan cara auditor pada kasus UCD mengumpulkan, menilai, dan membandingkan bukti audit dari beberapa sumber sebelum menyimpulkan apakah suatu kontrol keamanan informasi sungguh dijalankan.",
+ "bagian": [
+  {
+   "h": "Dari informasi menjadi bukti audit",
+   "kind": "dosen",
+   "part": null,
+   "p": [
+    "Pengumpulan bukti adalah salah satu kegiatan paling penting dalam pelaksanaan audit. Auditor mengumpulkan informasi yang relevan dengan tujuan, ruang lingkup, dan kriteria audit, lalu memverifikasinya agar dapat dipakai sebagai bukti. Pendekatan ini disebut *evidence-based approach*: informasi yang tidak dapat diverifikasi tidak boleh langsung dianggap sebagai bukti yang kuat.",
+    "Slide dosen membedakan tiga istilah yang sering tertukar. Informasi adalah segala keterangan atau data yang diperoleh auditor. *Audit evidence* adalah informasi yang relevan dengan kriteria audit dan dapat diverifikasi. *Audit finding* adalah hasil evaluasi bukti audit terhadap kriteria audit tersebut."
+   ],
+   "sumber": [
+    {
+     "k": "audit11",
+     "at": "slide 14 sampai 16"
+    }
+   ]
+  },
+  {
+   "h": "Ciri bukti audit yang kuat",
+   "kind": "dosen",
+   "part": 0,
+   "p": [
+    "Setelah bukti terkumpul, auditor perlu menilai apakah bukti itu cukup untuk menentukan kesesuaian terhadap kriteria audit. Slide dosen menyebutkan lima karakteristik yang perlu diperhatikan: relevansi, yaitu bukti berkaitan langsung dengan kriteria yang diperiksa; keandalan, yaitu bukti berasal dari sumber yang dapat dipercaya dan dapat diverifikasi; kecukupan, yaitu jumlah dan kualitas bukti memadai untuk mendukung kesimpulan.",
+    "Dua karakteristik lainnya adalah objektivitas, yaitu bukti tidak hanya berdasarkan opini atau asumsi auditor, dan ketertelusuran, yaitu bukti dapat ditelusuri ke sumber, waktu, dan proses asalnya. Kelima karakteristik ini dipakai bersama, karena satu sumber bukti yang kuat belum tentu cukup tanpa didukung sumber lain."
+   ],
+   "sumber": [
+    {
+     "k": "audit11",
+     "at": "slide 22"
+    }
+   ]
+  },
+  {
+   "h": "Empat metode mengumpulkan bukti",
+   "kind": "dosen",
+   "part": null,
+   "p": [
+    "Slide dosen menyebutkan empat metode pengumpulan bukti audit. *Interview* adalah mengajukan pertanyaan kepada personel yang bertanggung jawab atas proses keamanan informasi. *Observation* adalah mengamati secara langsung bagaimana aktivitas keamanan informasi dilakukan, misalnya mengamati apakah ruang server dikunci. *Document inspection* adalah memeriksa dokumen, catatan, laporan, dan bukti administratif seperti access log atau backup log.",
+    "*Technical testing* adalah pemeriksaan teknis untuk memverifikasi penerapan kontrol keamanan, misalnya memeriksa konfigurasi *MFA*, status akun, atau pengaturan firewall dengan izin yang sesuai. Slide dosen mengingatkan bahwa pengujian teknis harus sesuai ruang lingkup dan kewenangan audit; auditor tidak boleh melakukan tindakan yang berpotensi merusak sistem atau mengganggu layanan."
+   ],
+   "sumber": [
+    {
+     "k": "audit11",
+     "at": "slide 17 sampai 18"
+    }
+   ]
+  },
+  {
+   "h": "Memeriksa dokumen: ada, memadai, diterapkan",
+   "kind": "dosen",
+   "part": 1,
+   "p": [
+    "Saat memeriksa dokumen, auditor melakukan tiga jenis pemeriksaan. *Existence* menanyakan apakah dokumen itu tersedia. *Adequacy* menanyakan apakah isi dokumen sudah memadai dan sesuai kriteria. *Implementation* menanyakan apakah dokumen itu diterapkan dalam praktik sehari-hari, tidak sekadar tertulis di atas kertas.",
+    "Contoh dosen: organisasi memiliki *Access Control Policy* yang menetapkan bahwa hak akses karyawan harus dicabut ketika hubungan kerja berakhir. Auditor perlu memeriksa apakah kebijakan itu sudah disahkan, mencantumkan pihak yang bertanggung jawab, memiliki prosedur pencabutan akses, memiliki catatan pelaksanaan pencabutan akses, dan apakah praktik aktualnya sesuai dengan prosedur yang tertulis."
+   ],
+   "sumber": [
+    {
+     "k": "audit11",
+     "at": "slide 11 sampai 12"
+    }
+   ]
+  },
+  {
+   "h": "Triangulasi tiga sumber bukti",
+   "kind": "dosen",
+   "part": 2,
+   "p": [
+    "Triangulasi adalah teknik membandingkan beberapa sumber bukti untuk memperoleh keyakinan yang lebih baik terhadap suatu kondisi. Slide dosen memberi contoh memastikan akun pegawai yang telah keluar memang sudah dinonaktifkan dengan membandingkan tiga sumber bukti: data pegawai keluar dari *HR*, formulir pencabutan akses, dan log sistem yang menunjukkan akun telah dinonaktifkan.",
+    "Auditor kemudian melakukan verifikasi silang: apakah data pegawai, dokumen pencabutan akses, dan kondisi aktual sistem menunjukkan hasil yang konsisten? Bila ketiga sumber itu menunjukkan hasil yang konsisten, auditor memperoleh bukti yang lebih meyakinkan dibandingkan hanya mengandalkan satu sumber, misalnya wawancara saja."
+   ],
+   "sumber": [
+    {
+     "k": "audit11",
+     "at": "slide 20 sampai 21"
+    }
+   ]
+  }
+ ],
+ "istilah": [
+  {
+   "t": "Audit evidence",
+   "d": "Informasi yang relevan dengan kriteria audit dan dapat diverifikasi kebenarannya.",
+   "k": "audit11",
+   "at": "slide 15"
+  },
+  {
+   "t": "Audit finding",
+   "d": "Hasil evaluasi bukti audit terhadap kriteria audit.",
+   "k": "audit11",
+   "at": "slide 15"
+  },
+  {
+   "t": "Triangulasi",
+   "d": "Teknik membandingkan beberapa sumber bukti untuk memperoleh keyakinan yang lebih baik.",
+   "k": "audit11",
+   "at": "slide 20"
+  },
+  {
+   "t": "Reliability (keandalan bukti)",
+   "d": "Bukti berasal dari sumber yang dapat dipercaya dan dapat diverifikasi.",
+   "k": "audit11",
+   "at": "slide 22"
+  },
+  {
+   "t": "Sufficiency (kecukupan bukti)",
+   "d": "Jumlah dan kualitas bukti memadai untuk mendukung kesimpulan.",
+   "k": "audit11",
+   "at": "slide 22"
+  },
+  {
+   "t": "Traceability (ketertelusuran)",
+   "d": "Bukti dapat ditelusuri ke sumber, waktu, dan proses asalnya.",
+   "k": "audit11",
+   "at": "slide 22"
+  },
+  {
+   "t": "Technical testing",
+   "d": "Pemeriksaan teknis untuk memverifikasi penerapan kontrol keamanan, misalnya status akun atau konfigurasi.",
+   "k": "audit11",
+   "at": "slide 18"
+  }
+ ],
+ "lanjut": "Meja berikutnya menjelaskan bagaimana bukti yang sudah diperiksa disusun menjadi temuan audit yang dapat dipertanggungjawabkan."
+}

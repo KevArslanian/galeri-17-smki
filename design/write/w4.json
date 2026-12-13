@@ -1,0 +1,1472 @@
+{
+ "desk": 3,
+ "insert": [
+  {
+   "after": "Tema Fisik dan tema Teknologi",
+   "desk": 3,
+   "bagian": [
+    {
+     "h": "A.8.1 sampai A.8.8 · Perangkat, akses teknis, dan kerentanan",
+     "kind": "dosen",
+     "part": 3,
+     "p": [
+      "Deck Annex 6-8 menampilkan setiap kontrol tema Teknologi dengan kalimat kontrol dan *Purpose* berbahasa Inggris, lalu pada sebagian besar slide diikuti butir penjelasan berbahasa Indonesia. Kalimat kontrol di slide memakai kata *should*, sedangkan teks resmi Annex A memakai *shall*. Karena itu isi kontrol pada paragraf berikut mengikuti teks resmi, dan rincian penerapannya diambil dari slide.",
+      "**A.8.1 Perangkat endpoint pengguna** (*User end point devices*). Informasi yang disimpan, diolah, atau dapat diakses melalui perangkat milik pengguna harus dilindungi. Materi dosen menyebut contoh perangkatnya, yaitu *smartphone*, *mobile hard disk*, dan *USB drive*. Perlindungannya dibagi menjadi kebijakan (apa yang boleh dan tidak boleh, panduan penggunaan aman, perangkat pribadi, klasifikasi dan penanganan informasi) dan kontrol teknis (pengendalian akses, kriptografi, anti *malware*, *remote disabling* dan *erasure*, serta *backup* informasi). Slide yang sama meminta pengguna mengamankan perangkat yang ditinggal tanpa pengawasan (*unattended*). Laptop dosen yang menyimpan rekap nilai, misalnya, perlu dienkripsi dan dapat dihapus dari jauh bila hilang.",
+      "**A.8.2 Hak akses istimewa** (*Privileged access rights*). Pemberian dan penggunaan hak akses istimewa dibatasi dan dikelola. Slide A.8.2 mendefinisikan hak akses khusus sebagai hak dengan kendali penuh atas sistem atau aplikasi, misalnya *administrator*, *super-admin*, dan *root*. Langkah yang dirinci dosen meliputi identifikasi sistem beserta pemegang hak khusus, proses alokasi dan otorisasi yang terdokumentasi, *userID* terpisah untuk pekerjaan operasional biasa, kontrol tambahan bagi hak khusus yang dipakai bersama seperti *dual control* dan *privileged access management tools*, serta peninjauan berkala. Kontrol A.5.18 mengatur hak akses semua pengguna, sedangkan A.8.2 hanya menyangkut akun dengan kewenangan tertinggi.",
+      "**A.8.3 Pembatasan akses terhadap informasi** (*Information access restriction*). Akses ke informasi dan aset terkait dibatasi sesuai kebijakan pengendalian akses yang sudah ditetapkan. Dosen mengaitkan kontrol ini dengan prinsip *need to know* dan *need to have*, lalu memberi tiga bentuk pembatasan, yaitu akses fisik maupun logis, jenis operasi pada informasi (*read*, *write*, *execute*, *copy*, *create*, *delete*), dan tampilan informasi di layar atau hasil cetakan. Kontrol A.5.15 menetapkan dan menerapkan aturan pengendalian akses secara umum, sedangkan A.8.3 membatasi akses ke informasi dan operasi tertentu di dalam sistem sesuai aturan itu. Staf keuangan yang menurut kebijakan hanya boleh membaca tagihan seharusnya tidak dapat menghapus tagihan di aplikasi.",
+      "**A.8.4 Akses ke kode sumber** (*Access to source code*). Akses baca dan tulis ke kode sumber, alat pengembangan, dan pustaka perangkat lunak dikelola dengan tepat, agar tidak masuk fungsi tanpa izin, tidak terjadi perubahan yang tidak disengaja atau berniat jahat, dan kekayaan intelektual tetap rahasia. Slide meminta pengamanan kode beserta dokumen terkaitnya (*requirements*, *specifications*, *design*, *testing*), prosedur resmi untuk otorisasi akses, otorisasi perubahan, dan *versioning*, penyimpanan di lokasi aman di luar sistem produksi, serta *backup*, *escrow*, *audit trail*, dan *checksum*. Mahasiswa magang yang hanya menulis dokumentasi tidak perlu diberi hak tulis ke repositori kode SIA.",
+      "**A.8.5 Autentikasi yang aman** (*Secure authentication*). Teknologi dan prosedur autentikasi yang aman diterapkan berdasarkan pembatasan akses informasi dan kebijakan pengendalian akses. Dosen menjabarkannya sebagai *secure logon*, yang mencakup peringatan bahwa sistem hanya untuk pengguna sah, batas jumlah kesalahan login untuk mencegah *brute force attack*, tidak adanya pesan bantuan saat login, larangan mengirim *password* dalam bentuk *cleartext* seperti pada *ftp* atau *telnet*, pencatatan percobaan akses yang berhasil maupun gagal, dan *password* yang tidak ditampilkan saat diketik. Contoh baris pada templat SoA FintechPintar memakai A.8.5 untuk akun *root* AWS yang belum memakai MFA. Pengelolaan *password* itu sendiri, seperti pembagian dan penggantiannya, termasuk A.5.17.",
+      "**A.8.6 Manajemen kapasitas** (*Capacity management*). Penggunaan sumber daya dipantau dan disesuaikan dengan kebutuhan kapasitas saat ini maupun yang diperkirakan. Menurut slide, sumber daya itu mencakup SDM, infrastruktur sistem, jaringan, lisensi, ruangan, dan sarana pendukung, sehingga jumlah lisensi dan ruang kerja pun ikut direncanakan. Langkahnya adalah mengidentifikasi kebutuhan kapasitas, memantau dan melakukan *tuning*, menyusun proyeksi, lalu melaksanakan dan mendokumentasikan *capacity planning*. Layanan KRS daring yang berhenti setiap awal semester karena pengguna melebihi kemampuan *server* merupakan masalah 8.6. Pemantauan pada A.8.16 juga melihat pemakaian sumber daya, tetapi tujuannya mendeteksi perilaku tidak wajar dan potensi insiden.",
+      "**A.8.7 Perlindungan terhadap malware** (*Protection against malware*). Perlindungan dari *malware* diterapkan dan didukung oleh kesadaran pengguna yang memadai, sehingga memasang antivirus saja belum memenuhi kontrol ini. Slide dosen memuat delapan langkah: meningkatkan *awareness* pengguna, memisahkan sistem berkritikalitas tinggi, memakai perangkat lunak pendeteksi dan pencegah *malware* beserta *updating* dan *scanning*, membatasi instalasi perangkat lunak dan pemakaian *removable media*, mengatur akses internet, mengurangi kelemahan teknis, menyiapkan prosedur pelaporan, penanganan, dan pemulihan, serta mencadangkan sistem dan informasi. Antivirus yang mati berbulan-bulan di komputer laboratorium menandakan perangkat lunaknya terpasang tetapi kontrol ini tidak berjalan efektif.",
+      "**A.8.8 Manajemen kerentanan teknis** (*Management of technical vulnerabilities*). Organisasi memperoleh informasi tentang kerentanan teknis pada sistem yang dipakainya, menilai seberapa jauh organisasi terpapar, lalu mengambil tindakan yang sesuai. Proses yang dijelaskan dosen meliputi penetapan target waktu perbaikan, analisis risiko dan rencana mitigasi, pengelolaan *patch* dengan menimbang dampak pemasangan terhadap kelemahan yang ada, prioritas bagi sistem berisiko tinggi, keterkaitan dengan proses manajemen insiden, serta pemantauan dan evaluasi berkala. Komputer yang dibiarkan tanpa *patch* keamanan selama berbulan-bulan, padahal tim TI sudah mengetahuinya, menunjukkan 8.8 tidak dijalankan. Antivirus yang mati termasuk wilayah A.8.7."
+     ],
+     "sumber": [
+      {
+       "k": "annexa",
+       "at": "hlm. 2, 5 sampai 6"
+      },
+      {
+       "k": "annex68",
+       "at": "hlm. 32 sampai 40"
+      },
+      {
+       "k": "templatesoa",
+       "at": "sheet 1"
+      }
+     ]
+    },
+    {
+     "h": "A.8.9 sampai A.8.19 · Konfigurasi, data, log, dan pemantauan",
+     "kind": "dosen",
+     "part": 3,
+     "p": [
+      "**A.8.9 Manajemen konfigurasi** (*Configuration management*). Konfigurasi perangkat keras, perangkat lunak, layanan, dan jaringan, termasuk konfigurasi keamanannya, ditetapkan, didokumentasikan, diterapkan, dipantau, dan ditinjau. Kalimat kontrol di slide tidak memuat frasa *including security configurations*, sedangkan teks resmi memuatnya dan menjadi acuan paragraf ini. Menurut slide, organisasi menyusun templat konfigurasi standar, menentukan tingkat perlindungan yang cukup, meninjau templat secara berkala atau ketika muncul ancaman dan versi perangkat baru, serta mencatat setiap perubahan konfigurasi beserta pemilik, waktu perubahan terakhir, dan versinya. Dua *server* laboratorium yang dipasang dengan pengaturan berbeda karena tidak ada templat standar, tanpa catatan siapa yang terakhir mengubahnya, menandakan 8.9 belum dijalankan.",
+      "**A.8.10 Penghapusan informasi** (*Information deletion*). Informasi di sistem informasi, perangkat, atau media penyimpanan lain dihapus ketika tidak diperlukan lagi, untuk mencegah paparan informasi sensitif yang tidak perlu dan memenuhi kewajiban hukum, regulasi, dan kontrak. Slide menyebut tiga kewajiban organisasi: memilih metode penghapusan seperti *electronic overwriting* atau *cryptographic erasure*, mencatat hasil penghapusan sebagai bukti, dan meminta bukti penghapusan dari pemasok bila jasa penghapusan dipakai. Data pendaftar yang tidak lolos seleksi, misalnya, dihapus setelah masa simpannya berakhir. Kontrol A.7.14 mengurus pembuangan peralatan secara aman, sedangkan 8.10 mengurus informasinya di mana pun informasi itu tersimpan.",
+      "**A.8.11 Penyamaran data** (*Data masking*). *Data masking* dipakai sesuai kebijakan pengendalian akses dan kebijakan terkait lainnya, kebutuhan bisnis, serta peraturan yang berlaku. Kalimat kontrol pada slide berhenti di *topic-specific policy*, sedangkan teks resmi memuat lanjutan tersebut. Dosen menjelaskan bahwa data sensitif seperti PII disembunyikan dengan *masking*, *pseudonymization*, atau *anonymization*, sehingga kaitan antara data dan identitas pemiliknya terputus. Teknik yang disebut antara lain enkripsi, penggantian nilai dengan *hash*, dan substitusi. Laporan statistik untuk rapat jurusan yang mengganti nama mahasiswa dengan kode acak merupakan contoh penyamaran data.",
+      "**A.8.12 Pencegahan kebocoran data** (*Data leakage prevention*). Langkah pencegahan kebocoran data diterapkan pada sistem, jaringan, dan perangkat lain yang mengolah, menyimpan, atau mengirim informasi sensitif, untuk mendeteksi dan mencegah pengungkapan atau pengambilan informasi tanpa izin oleh orang maupun sistem. Slide merinci empat langkah: mengidentifikasi dan mengklasifikasi informasi yang perlu dilindungi, memantau saluran kebocoran seperti *email*, transfer berkas, perangkat *mobile*, dan media portabel, mencegah kebocoran misalnya dengan mengarantina *email* berisi informasi sensitif, serta memakai *tools* DLP. *Email* keluar yang melampirkan daftar nomor induk kependudukan dan ditahan otomatis sebelum terkirim merupakan penerapan 8.12.",
+      "**A.8.13 Pencadangan informasi** (*Information backup*). Salinan cadangan informasi, perangkat lunak, dan sistem dipelihara dan diuji secara berkala sesuai kebijakan *backup* yang disepakati. Slide dosen menguraikan isi kebijakan itu (informasi yang dicadangkan, periode, retensi, keamanan), prosedur *backup*, *restore*, dan pengujian hasilnya beserta penanggung jawab, penyimpanan salinan secara aman di *onsite* maupun *offsite*, serta uji *restore* untuk memastikan data dapat dipulihkan dalam jangka waktu yang ditetapkan. *Backup* harian tanpa satu pun bukti uji pemulihan selama setahun belum memenuhi frasa *regularly tested*, dan salinan yang disimpan di rak yang sama dengan *server* utamanya ikut hilang bila ruangan itu rusak.",
+      "**A.8.14 Redundansi fasilitas pemrosesan informasi** (*Redundancy of information processing facilities*). Fasilitas pemrosesan informasi diterapkan dengan redundansi yang cukup untuk memenuhi kebutuhan ketersediaan. Pertimbangan pada slide antara lain kontrak dengan dua atau lebih penyedia jaringan seperti *internet service provider*, jaringan redundan, dua pusat data yang terpisah secara geografis dengan sistem *mirrored*, catu daya redundan, beberapa *instance* perangkat lunak dengan *load balancing*, serta komponen ganda seperti CPU, *hard disk*, *firewall*, dan *router*. Kontrol A.8.13 menyimpan salinan data untuk dipulihkan setelah terjadi kehilangan, sedangkan 8.14 menjaga layanan tetap berjalan ketika satu komponen gagal.",
+      "**A.8.15 Pencatatan log** (*Logging*). Log yang merekam aktivitas, pengecualian, kesalahan, dan peristiwa relevan lainnya dihasilkan, disimpan, dilindungi, dan dianalisis. Deck kuliah membahasnya dalam tiga bagian. Bagian pertama adalah pengamanan log: akses ke berkas log dibatasi, *password* tidak ikut dicatat, log dilindungi dengan enkripsi atau *message digest*, dan log dicadangkan berkala. Bagian kedua berisi isi *event log*, antara lain *user ID*, waktu *login* dan *logout*, transaksi, percobaan akses, perubahan konfigurasi, alamat IP, dan kesalahan. Bagian ketiga meminta log administrator dan operator dilindungi serta ditinjau, karena pemegang hak khusus dapat memanipulasi log di sistem yang mereka kendalikan.",
+      "**A.8.16 Pemantauan aktivitas** (*Monitoring activities*). Jaringan, sistem, dan aplikasi dipantau untuk menemukan perilaku tidak wajar, dan tindakan yang sesuai diambil untuk mengevaluasi potensi insiden keamanan informasi. Slide memuat delapan butir, misalnya catatan pemantauan dengan masa simpan tertentu, lalu lintas jaringan masuk dan keluar, akses ke *server* dan aplikasi kritis, berkas konfigurasi tingkat admin, log dari *antivirus*, IDS, IPS, *web filter*, *firewall*, dan DLP, serta pemakaian CPU, memori, dan *bandwidth*. Pencatatan pada 8.15 menghasilkan dan menyimpan log, sedangkan 8.16 mengamati aktivitas untuk menemukan anomali, seperti lalu lintas keluar yang melonjak setiap malam dari satu *server* laboratorium.",
+      "**A.8.17 Sinkronisasi jam** (*Clock synchronization*). Jam semua sistem pengolahan informasi yang dipakai organisasi disinkronkan ke sumber waktu yang telah disetujui. Tujuannya agar peristiwa keamanan dan data yang tercatat di banyak perangkat dapat dikorelasikan, serta agar investigasi insiden terdukung. Slide menggambarkan satu referensi waktu tunggal, melalui NTP atau sinkronisasi manual, yang dipakai bersama oleh sistem, CCTV, perangkat jaringan, perangkat keamanan, dan aplikasi. Bila jam *server* Moodle dan *firewall* kampus berselisih beberapa menit, urutan kejadian pada log keduanya sulit disusun ulang saat insiden diperiksa.",
+      "**A.8.18 Penggunaan program utilitas dengan hak istimewa** (*Use of privileged utility programs*). Program utilitas yang mampu melewati kontrol sistem dan aplikasi dibatasi dan dikendalikan dengan ketat. Contoh pada slide adalah *antivirus*, pengelola berkas seperti *Total Commander*, pembersih berkas dan *registry*, *system monitor* seperti CPU-Z, serta utilitas jaringan seperti *network scanner* dan *ipconfig*. Pengelolaannya mencakup daftar utilitas yang diizinkan dan yang dilarang, aturan instalasi, *uninstall*, dan *disabling*, prosedur permintaan dan persetujuan, inventarisasi, serta pembatasan bagi personel yang memang membutuhkannya (*need to have*). Kontrol A.8.2 mengatur akun dengan hak tinggi, sedangkan 8.18 mengatur program yang dapat menembus kontrol.",
+      "**A.8.19 Instalasi perangkat lunak pada sistem operasional** (*Installation of software on operational systems*). Prosedur dan langkah pengamanan diterapkan agar pemasangan perangkat lunak pada sistem yang sedang beroperasi dikelola secara aman, demi menjaga integritas sistem dan mencegah eksploitasi kerentanan teknis. Contoh dari dosen berupa kebijakan instalasi yang memuat standar perangkat lunak yang diizinkan, perangkat lunak yang dilarang (untuk keperluan pribadi, tidak berlisensi, atau mengandung *malicious code*), tabel program yang diizinkan per jenis, dan daftar *unwanted programs* seperti *password cracker*. Aturan ini mencakup instalasi oleh pengguna maupun instalasi aplikasi pada sistem operasional. Komputer bagian keuangan yang dapat dipasangi aplikasi apa saja oleh penggunanya belum memenuhi 8.19."
+     ],
+     "sumber": [
+      {
+       "k": "annexa",
+       "at": "hlm. 5 sampai 7"
+      },
+      {
+       "k": "annex68",
+       "at": "hlm. 41 sampai 55"
+      }
+     ]
+    },
+    {
+     "h": "A.8.20 sampai A.8.24 · Jaringan dan kriptografi",
+     "kind": "dosen",
+     "part": 3,
+     "p": [
+      "**A.8.20 Keamanan jaringan** (*Networks security*). Jaringan dan perangkat jaringan diamankan, dikelola, dan dikendalikan untuk melindungi informasi di sistem dan aplikasi. Slide dosen memuat pertimbangan berhuruf a sampai n, antara lain tanggung jawab dan prosedur pengelolaan perangkat jaringan, dokumentasi terbaru berupa diagram jaringan dan berkas konfigurasi *router* serta *switch*, perlindungan data yang melewati jaringan publik dan nirkabel, *logging* dan pemantauan, autentikasi sistem di jaringan, penyaringan koneksi dengan *firewall*, *hardening* perangkat jaringan, pemisahan kanal administrasi jaringan, isolasi sementara subjaringan kritis saat diserang, dan penonaktifan protokol yang rentan. Jaringan kampus tanpa diagram terbaru dan dengan *telnet* yang masih aktif pada *router* belum memenuhi kontrol ini.",
+      "**A.8.21 Keamanan layanan jaringan** (*Security of network services*). Mekanisme keamanan, tingkat layanan, dan persyaratan layanan jaringan diidentifikasi, diterapkan, dan dipantau, agar penggunaan layanan jaringan tetap aman. Pada deck dosen, halaman A.8.21 berisi kalimat *Control* dan *Purpose* saja, tanpa butir penjelasan. Kontrol ini relevan ketika kampus memakai layanan internet atau VPN dari penyedia, sehingga fitur keamanan dan tingkat layanannya perlu ditetapkan lalu dipantau pemenuhannya. Kontrol A.8.20 mengurus jaringan dan perangkatnya, sedangkan 8.21 mengurus layanan jaringan yang dipakai organisasi.",
+      "**A.8.22 Pemisahan jaringan** (*Segregation of networks*). Kelompok layanan informasi, pengguna, dan sistem informasi dipisahkan di dalam jaringan organisasi. Tujuan yang tertulis di slide adalah membagi jaringan menjadi batas-batas keamanan dan mengendalikan lalu lintas di antaranya berdasarkan kebutuhan bisnis. Sama seperti 8.21, slide ini hanya berisi kalimat kontrol dan tujuan. Di kampus, Wi-Fi tamu, jaringan laboratorium mahasiswa, dan jaringan *server* keuangan dapat dijadikan segmen terpisah dengan aturan *firewall* di antaranya. Gagasan segmentasi juga muncul pada slide A.8.7 untuk sistem berkritikalitas tinggi dan pada slide A.8.31 untuk memisahkan segmen pengembangan dari produksi.",
+      "**A.8.23 Penyaringan web** (*Web filtering*). Akses ke situs web eksternal dikelola untuk mengurangi paparan terhadap konten berbahaya, sehingga sistem terlindung dari *malware* dan akses ke sumber web yang tidak sah dapat dicegah. Slide meminta organisasi memblokir alamat IP atau domain situs yang memuat informasi ilegal, virus, atau *phishing*, situs dengan fungsi unggah informasi kecuali ada alasan bisnis yang sah, serta *server command and control*. Organisasi juga menetapkan jenis situs yang layak diakses personel dan jenis yang harus dihindari. *Proxy* kampus yang menolak situs *phishing* tiruan halaman *login* SIA adalah penerapan 8.23.",
+      "**A.8.24 Penggunaan kriptografi** (*Use of cryptography*). Aturan penggunaan kriptografi yang efektif, termasuk pengelolaan kunci kriptografi, ditetapkan dan diterapkan. Kebijakan kriptografi menurut slide menjawab kapan kriptografi dipakai, untuk informasi atau sistem apa, siapa pengelola dan penggunanya, teknologi apa yang dipakai, dan bagaimana *backup*-nya. Kerahasiaan dijaga dengan enkripsi informasi yang disimpan atau dikirim, sedangkan integritas dan keaslian dijaga dengan *digital signature* dan *hash code*. Contoh teknologinya meliputi enkripsi berkas, *disk*, dan basis data, enkripsi jaringan seperti IPSec, SSL/TLS, VPN, dan SSH, serta sertifikat digital yang memakai CA atau *certificate server*."
+     ],
+     "sumber": [
+      {
+       "k": "annexa",
+       "at": "hlm. 6 sampai 7"
+      },
+      {
+       "k": "annex68",
+       "at": "hlm. 39, 56 sampai 62, 72"
+      }
+     ]
+    },
+    {
+     "h": "A.8.25 sampai A.8.34 · Pengembangan dan pengujian",
+     "kind": "dosen",
+     "part": 3,
+     "p": [
+      "**A.8.25 Siklus hidup pengembangan yang aman** (*Secure development life cycle*). Aturan pengembangan perangkat lunak dan sistem yang aman ditetapkan dan diterapkan, agar keamanan informasi masuk ke rancangan dan pelaksanaan setiap tahap pengembangan. Menurut slide, kebijakannya mencakup keamanan lingkungan pengembangan, pedoman keamanan dalam metodologi pengembangan dan bahasa pemrograman yang dipakai, persyaratan keamanan pada tahap desain yang diperiksa melalui QC dan QA, repositori yang aman, aturan kontrol versi, serta kemampuan pengembang untuk menghindari, menemukan, dan memperbaiki kerentanan. Kontrol 8.26 sampai 8.29 sesudahnya mengatur persyaratan, prinsip arsitektur, pengodean, dan pengujian secara terpisah.",
+      "**A.8.26 Persyaratan keamanan aplikasi** (*Application security requirements*). Persyaratan keamanan informasi diidentifikasi, dirinci, dan disetujui ketika organisasi mengembangkan atau membeli aplikasi. Slide menyebut persyaratan seperti autentikasi pengguna, otorisasi atas konten untuk menjaga integritas data, dan perlindungan kerahasiaan. Untuk transaksi melalui jaringan publik, dosen menambahkan kerahasiaan dan integritas informasi pembayaran dan alamat pengiriman, metode verifikasi pembayaran, proses *settlement*, dan pencegahan duplikasi transaksi, dengan dukungan *electronic signature*, enkripsi, dan protokol jaringan yang aman. Bila kampus membeli aplikasi pembayaran UKT, syarat seperti enkripsi transaksi dan autentikasi pengguna ditulis dan disetujui sebelum pengadaan diputuskan.",
+      "**A.8.27 Prinsip arsitektur dan rekayasa sistem yang aman** (*Secure system architecture and engineering principles*). Prinsip rekayasa sistem yang aman ditetapkan, didokumentasikan, dipelihara, dan diterapkan pada setiap kegiatan pengembangan sistem informasi. Slide menyatakan bahwa keamanan dirancang pada seluruh bagian arsitektur, yaitu bisnis, data, aplikasi, dan teknologi, dengan menyeimbangkan kebutuhan keamanan dan aksesibilitas. Teknologi baru dianalisis risiko keamanannya, dan desain ditinjau terhadap pola serangan yang sudah dikenal. Prinsip rekayasa yang tercantum adalah *Security Foundation*, *Risk Based*, *Ease of use*, dan *Reduce Vulnerabilities*. Kontrol ini mengatur prinsip rancangan dan rekayasa sistem, sedangkan A.8.28 mengatur cara kode ditulis.",
+      "**A.8.28 Pengodean yang aman** (*Secure coding*). Prinsip pengodean yang aman diterapkan pada pengembangan perangkat lunak, sehingga jumlah potensi kerentanan di dalamnya berkurang. Slide dosen merinci beberapa proses yang perlu diperhatikan. Sebelum pengodean, prinsip *secure coding* dipakai untuk pengembangan baru maupun penggunaan ulang kode, baik untuk sistem internal maupun produk yang dipasok kepada pihak lain. Selama pengodean, pengembang memakai praktik yang khusus untuk bahasa pemrogramannya, mendokumentasikan kode, dan menghapus cacat yang membuka peluang *exploit*. Butir terakhir meminta organisasi mengelola *update*, kerentanan, perlindungan kode sumber, dan pustaka. Formulir KRS yang rentan *SQL injection* karena masukan tidak divalidasi menunjukkan prinsip ini belum dipakai.",
+      "**A.8.29 Pengujian keamanan dalam pengembangan dan penerimaan** (*Security testing in development and acceptance*). Proses pengujian keamanan ditetapkan dan dijalankan di dalam siklus hidup pengembangan, untuk memastikan persyaratan keamanan terpenuhi sebelum aplikasi atau kode masuk ke lingkungan produksi. Slide menjelaskan jadwal pengujian, input berupa data dan skenario uji, serta output yang dibandingkan dengan spesifikasi kebutuhan. Pengujian awal dilakukan tim pengembang, sedangkan keputusan penerimaan diambil tim independen di luar tim pengembang. Dosen juga membedakan *System Integrated Test* (SIT), yang dijalankan tim pengembang sebagai *quality control* untuk fitur keamanan, algoritma, dan integritas basis data, dari *User Acceptance Test* (UAT) yang melibatkan pengguna sebagai *quality assurance*.",
+      "**A.8.30 Pengembangan yang dialihdayakan** (*Outsourced development*). Organisasi mengarahkan, memantau, dan meninjau kegiatan pengembangan sistem yang dialihdayakan kepada pihak luar. Hal yang diperhatikan menurut slide adalah perjanjian lisensi, kontrak pengembangan yang mengatur keamanan desain, pengodean, dan pengujian, proses kualitas berupa *acceptance criteria*, pengujian SIT dan UAT, *escrow agreement*, serta dokumentasi pengembangan. Bila aplikasi kartu mahasiswa digital dibuat oleh vendor, kampus tetap memeriksa bahwa persyaratan keamanannya dijalankan. Kontrol A.5.19 sampai A.5.22 mengatur hubungan dengan pemasok secara umum, sedangkan 8.30 khusus menyangkut pekerjaan pengembangan sistem.",
+      "**A.8.31 Pemisahan lingkungan pengembangan, pengujian, dan produksi** (*Separation of development, test and production environments*). Ketiga lingkungan itu dipisahkan dan diamankan, untuk melindungi lingkungan produksi dan datanya dari gangguan akibat kegiatan pengembangan dan pengujian. Tingkat pemisahan ditentukan dengan menimbang risiko, sensitivitas, dan kritikalitas, dan dapat diwujudkan secara fisik, logis, infrastruktur, jaringan, maupun hak akses. Slide juga meminta pembagian otoritas pengelolaan serta aturan pemindahan data dan perangkat lunak antarlingkungan. Lingkungan pengembangan yang aman memakai perangkat terpisah, akses terbatas, segmen jaringan sendiri, struktur yang sama dengan operasional, dan mekanisme *backup*. Skrip uji yang dijalankan di *server* SIA satu-satunya dapat mengubah data nilai yang sedang dipakai.",
+      "**A.8.32 Manajemen perubahan** (*Change management*). Perubahan pada fasilitas pemrosesan informasi dan sistem informasi tunduk pada prosedur manajemen perubahan, agar keamanan informasi tetap terjaga saat perubahan dijalankan. Gambar proses pada slide mencantumkan permintaan, penilaian, persetujuan, *review*, dan pelaksanaan perubahan. Rincian langkahnya antara lain inisiasi oleh pengguna berwenang, identifikasi komponen yang terdampak, persetujuan manajemen, pembaruan dokumentasi, kontrol versi, jejak audit setiap permintaan, verifikasi keberhasilan dan *rollback*, serta prosedur *emergency change*. Ketika sistem operasi diganti, aplikasi bisnis kritis dikaji dan diuji ulang. Pembaruan *server* Moodle di tengah jam kuliah tanpa persetujuan dan tanpa rencana *rollback* melanggar 8.32.",
+      "**A.8.33 Informasi untuk pengujian** (*Test information*). Informasi yang dipakai untuk pengujian dipilih, dilindungi, dan dikelola dengan tepat, agar pengujian relevan dan informasi operasional yang ikut dipakai tetap terlindungi. Butir pada slide meliputi persiapan dan identifikasi data, larangan memakai data pribadi atau data rahasia, pemusnahan laporan hasil pengujian, dan penghapusan data uji dari sistem setelah selesai. Kontrol A.8.31 memisahkan lingkungannya, sedangkan 8.33 mengatur data yang masuk ke lingkungan uji. Salinan utuh data mahasiswa asli di *server* uji tetap melanggar 8.33 walaupun *server* itu sudah terpisah dari produksi.",
+      "**A.8.34 Perlindungan sistem informasi selama pengujian audit** (*Protection of information systems during audit testing*). Pengujian audit dan kegiatan *assurance* lain yang menilai sistem operasional direncanakan dan disepakati antara penguji dan manajemen yang berwenang, sehingga dampaknya pada sistem dan proses bisnis sekecil mungkin. Slide merinci persetujuan atas kebutuhan akses dan ruang lingkup audit teknis, akses *read only* atau perlindungan data yang dipakai, pemusnahan data audit setelah selesai, audit sistem kritis setelah jam operasional, serta pencatatan dan pemantauan akses sebagai *audit trail*. Contoh ruang lingkup audit UDN pada materi audit membatasi pemeriksaan dengan larangan uji penetrasi ke *server* produksi, dan batasan itu sejalan dengan kontrol ini."
+     ],
+     "sumber": [
+      {
+       "k": "annexa",
+       "at": "hlm. 2, 7 sampai 8"
+      },
+      {
+       "k": "annex68",
+       "at": "hlm. 63 sampai 77"
+      },
+      {
+       "k": "audit10",
+       "at": "slide 31"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "w4-001",
+   "desk": 3,
+   "bagian": "A.8.1 sampai A.8.8 · Perangkat, akses teknis, dan kerentanan",
+   "type": "situasi",
+   "q": "Seorang dosen menyimpan rekap nilai ujian di laptop yang setiap hari dibawanya ke kelas dan ruang rapat. Laptop itu tidak dienkripsi dan tidak dapat dikunci atau dihapus dari jauh bila hilang. Kontrol yang paling tepat adalah ...",
+   "o": [
+    "A.8.24 Penggunaan kriptografi",
+    "A.8.1 Perangkat endpoint pengguna",
+    "A.7.10 Media penyimpanan",
+    "A.8.12 Pencegahan kebocoran data (data leakage prevention)"
+   ],
+   "a": 1,
+   "e": "A.8.1 meminta informasi pada perangkat pengguna dilindungi, dan slide A.8.1 menyebut kriptografi serta *remote disabling* dan *erasure* sebagai kontrol teknisnya. A.8.24 mengatur aturan penggunaan kriptografi bagi organisasi secara umum, sedangkan risiko di sini melekat pada perangkat pengguna.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 5"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 32 sampai 33"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-002",
+   "desk": 3,
+   "bagian": "A.8.1 sampai A.8.8 · Perangkat, akses teknis, dan kerentanan",
+   "type": "situasi",
+   "q": "Tiga staf UPT TI memakai akun administrator server untuk pekerjaan harian seperti membaca email dan mengetik laporan. Kampus juga tidak memiliki daftar siapa saja yang memegang akun administrator. Kontrol yang paling tepat adalah ...",
+   "o": [
+    "A.5.18 Hak akses",
+    "A.5.16 Manajemen identitas",
+    "A.8.2 Hak akses istimewa (privileged access rights)",
+    "A.8.18 Penggunaan program utilitas dengan hak istimewa"
+   ],
+   "a": 2,
+   "e": "A.8.2 membatasi dan mengelola hak akses istimewa, dan slide A.8.2 meminta identifikasi pemegang hak khusus serta *userID* terpisah untuk pekerjaan operasional biasa. A.5.18 mengatur hak akses pengguna pada umumnya, sedangkan masalah ini khusus menyangkut akun administrator.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 5"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 34"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-003",
+   "desk": 3,
+   "bagian": "A.8.1 sampai A.8.8 · Perangkat, akses teknis, dan kerentanan",
+   "type": "situasi",
+   "q": "Kebijakan akses kampus menyatakan staf loket keuangan hanya boleh membaca data tagihan mahasiswa. Ternyata peran staf loket di aplikasi keuangan dapat mengubah dan menghapus tagihan. Kontrol yang belum diterapkan dengan benar adalah ...",
+   "o": [
+    "A.8.3 Pembatasan akses terhadap informasi",
+    "A.8.11 Penyamaran data (data masking)",
+    "A.8.2 Hak akses istimewa (privileged access rights)",
+    "A.8.5 Autentikasi yang aman"
+   ],
+   "a": 0,
+   "e": "Aturannya sudah ada, tetapi sistem belum membatasi operasi sesuai aturan itu, sehingga yang gagal adalah A.8.3; slide A.8.3 menyebut pembatasan operasi seperti *read*, *write*, dan *delete*. A.8.2 hanya menyangkut hak akses istimewa seperti administrator, dan A.8.11 menyamarkan isi data, padahal masalahnya adalah hak ubah dan hapus yang melebihi kebijakan.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 5"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 35"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-004",
+   "desk": 3,
+   "bagian": "A.8.1 sampai A.8.8 · Perangkat, akses teknis, dan kerentanan",
+   "type": "situasi",
+   "q": "Semua mahasiswa magang di unit pengembang aplikasi diberi hak tulis ke repositori kode aplikasi pendaftaran beserta pustaka dan alat *build*-nya, padahal sebagian dari mereka hanya bertugas menulis dokumentasi. Kontrol yang paling terkait adalah ...",
+   "o": [
+    "A.8.32 Manajemen perubahan",
+    "A.8.25 Siklus hidup pengembangan yang aman (secure development life cycle)",
+    "A.8.31 Pemisahan lingkungan pengembangan, pengujian, dan produksi",
+    "A.8.4 Akses ke kode sumber"
+   ],
+   "a": 3,
+   "e": "A.8.4 mengelola akses baca dan tulis ke kode sumber, alat pengembangan, dan pustaka perangkat lunak, dan slide A.8.4 meminta pembatasan akses serta otorisasi pemberian akses. A.8.32 mengatur prosedur perubahan pada sistem, sedangkan masalah ini terletak pada siapa yang diberi akses ke kode.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 5"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 36"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-005",
+   "desk": 3,
+   "bagian": "A.8.1 sampai A.8.8 · Perangkat, akses teknis, dan kerentanan",
+   "type": "situasi",
+   "q": "Halaman *login* Moodle sebuah kampus tidak membatasi jumlah percobaan *login* yang gagal, menampilkan *password* saat diketik, dan mengirim *password* ke server tanpa enkripsi. Kontrol yang paling tepat adalah ...",
+   "o": [
+    "A.5.17 Informasi autentikasi",
+    "A.8.5 Autentikasi yang aman",
+    "A.8.24 Penggunaan kriptografi",
+    "A.8.15 Pencatatan log (logging)"
+   ],
+   "a": 1,
+   "e": "Ketiga kelemahan itu termasuk butir *secure logon* pada slide A.8.5, sehingga kontrolnya A.8.5. A.5.17 mengatur pengelolaan informasi autentikasi seperti pembagian dan penggantian *password*, sedangkan mekanisme login diatur A.8.5.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 6"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 37"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-006",
+   "desk": 3,
+   "bagian": "A.8.1 sampai A.8.8 · Perangkat, akses teknis, dan kerentanan",
+   "type": "situasi",
+   "q": "Setiap awal semester, layanan KRS daring berhenti karena jumlah pengguna melebihi kemampuan server. UPT TI tidak pernah memantau pemakaian sumber daya atau menyusun proyeksi kebutuhannya. Kontrol yang paling tepat adalah ...",
+   "o": [
+    "A.8.14 Redundansi fasilitas pemrosesan informasi",
+    "A.8.16 Pemantauan aktivitas (monitoring activities)",
+    "A.5.30 Kesiapan TIK untuk kelangsungan bisnis",
+    "A.8.6 Manajemen kapasitas"
+   ],
+   "a": 3,
+   "e": "A.8.6 meminta penggunaan sumber daya dipantau dan disesuaikan dengan kebutuhan kapasitas saat ini dan yang diperkirakan, dan slide A.8.6 menyebut proyeksi serta *capacity planning*. A.8.14 menyediakan komponen cadangan agar layanan tetap berjalan saat ada yang gagal, sedangkan di sini bebannya melebihi kapasitas.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 6"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 38"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-007",
+   "desk": 3,
+   "bagian": "A.8.1 sampai A.8.8 · Perangkat, akses teknis, dan kerentanan",
+   "type": "situasi",
+   "q": "Komputer laboratorium sudah dipasangi antivirus, tetapi mahasiswa bebas menjalankan program dari *flashdisk* dan kampus belum pernah menyosialisasikan bahaya lampiran *email* palsu. Kontrol yang paling tepat adalah ...",
+   "o": [
+    "A.8.7 Perlindungan terhadap malware",
+    "A.6.3 Kesadaran, pendidikan, dan pelatihan keamanan informasi",
+    "A.8.8 Manajemen kerentanan teknis",
+    "A.7.10 Media penyimpanan"
+   ],
+   "a": 0,
+   "e": "A.8.7 meminta perlindungan dari *malware* yang didukung kesadaran pengguna, dan slide A.8.7 juga menyebut aturan pemakaian *removable media*. A.6.3 mengatur program kesadaran dan pelatihan keamanan secara umum, sedangkan seluruh kelemahan di sini berkaitan dengan risiko *malware*.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 6"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 39"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-008",
+   "desk": 3,
+   "bagian": "A.8.1 sampai A.8.8 · Perangkat, akses teknis, dan kerentanan",
+   "type": "situasi",
+   "q": "Pembuat perangkat lunak mengumumkan celah keamanan kritis pada versi *web server* yang dipakai SIA. Tiga bulan kemudian tim TI belum menilai dampaknya dan belum memasang *patch*. Kontrol yang paling tepat adalah ...",
+   "o": [
+    "A.5.7 Intelijen ancaman (threat intelligence)",
+    "A.8.32 Manajemen perubahan",
+    "A.8.8 Manajemen kerentanan teknis",
+    "A.8.7 Perlindungan terhadap malware"
+   ],
+   "a": 2,
+   "e": "A.8.8 meminta informasi kerentanan teknis diperoleh, paparan organisasi dinilai, dan tindakan yang sesuai diambil; slide A.8.8 menyebut target waktu perbaikan dan pengelolaan *patch*. A.5.7 mengumpulkan dan menganalisis informasi ancaman untuk menghasilkan *threat intelligence*, sedangkan di sini kerentanannya sudah diketahui tetapi tidak ditangani.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 6"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 40"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-010",
+   "desk": 3,
+   "bagian": "A.8.1 sampai A.8.8 · Perangkat, akses teknis, dan kerentanan",
+   "type": "cnc",
+   "q": "Situasi audit: \"Organisasi telah menetapkan bahwa MFA wajib digunakan untuk seluruh sistem yang memproses data pribadi. Namun, hasil audit menunjukkan bahwa sistem HR masih menggunakan username dan password saja. IT manager mengatakan bahwa MFA belum diterapkan karena sistem tersebut sudah lama digunakan.\" Penilaian auditor yang tepat adalah ...",
+   "o": [
+    "Sesuai, A.8.5 Autentikasi yang aman",
+    "Tidak sesuai, A.5.17 Informasi autentikasi",
+    "Tidak sesuai, A.8.5 Autentikasi yang aman",
+    "Sesuai, A.5.17 Informasi autentikasi"
+   ],
+   "a": 2,
+   "e": "Ketentuan MFA sudah ditetapkan tetapi tidak dijalankan pada sistem HR, sehingga auditor mencatat ketidaksesuaian terhadap A.8.5, yang meminta teknologi autentikasi aman sesuai kebijakan pengendalian akses. Alasan sistem sudah lama dipakai tidak menghapus kewajiban itu, dan A.5.17 lebih tepat untuk pengelolaan informasi autentikasi seperti pembagian *password*.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 6"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 37"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Annex 6-8 no. 4"
+  },
+  {
+   "id": "w4-012",
+   "desk": 3,
+   "bagian": "A.8.1 sampai A.8.8 · Perangkat, akses teknis, dan kerentanan",
+   "type": "cnc",
+   "q": "Situasi audit: \"Dua puluh komputer perusahaan belum melakukan patch keamanan selama lebih dari enam bulan. IT mengetahui kondisi tersebut tetapi belum melakukan tindakan.\" Penilaian auditor yang tepat adalah ...",
+   "o": [
+    "Tidak sesuai, A.8.8 Manajemen kerentanan teknis",
+    "Sesuai, A.8.8 Manajemen kerentanan teknis",
+    "Tidak sesuai, A.8.7 Perlindungan terhadap malware",
+    "Sesuai, A.8.7 Perlindungan terhadap malware"
+   ],
+   "a": 0,
+   "e": "A.8.8 meminta organisasi menilai paparan terhadap kerentanan teknis dan mengambil tindakan yang sesuai, sedangkan di sini kerentanan sudah diketahui tetapi dibiarkan, sehingga situasinya tidak sesuai. *Patch* keamanan menutup kerentanan teknis, jadi kontrolnya A.8.8; A.8.7 khusus untuk perlindungan dari *malware*.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 6"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 40"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Annex 6-8 no. 10"
+  },
+  {
+   "id": "w4-014",
+   "desk": 3,
+   "bagian": "A.8.1 sampai A.8.8 · Perangkat, akses teknis, dan kerentanan",
+   "type": "cnc",
+   "q": "Situasi audit: \"Hak akses administrator database tidak pernah direview karena IT manager menganggap administrator tersebut sudah lama bekerja di perusahaan.\" Penilaian auditor yang tepat adalah ...",
+   "o": [
+    "Tidak sesuai, A.8.18 Penggunaan program utilitas dengan hak istimewa",
+    "Tidak sesuai, A.8.2 Hak akses istimewa (privileged access rights)",
+    "Sesuai, A.8.2 Hak akses istimewa (privileged access rights)",
+    "Sesuai, A.8.18 Penggunaan program utilitas dengan hak istimewa"
+   ],
+   "a": 1,
+   "e": "Slide A.8.2 mencantumkan peninjauan penggunaan hak akses khusus secara berkala, dan anggapan bahwa administrator sudah lama bekerja tidak menggantikan peninjauan itu, sehingga situasinya tidak sesuai. A.8.18 mengatur program utilitas yang dapat melewati kontrol sistem, sedangkan temuan ini menyangkut hak akses administrator.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 5"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 34"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Annex 6-8 no. 28"
+  },
+  {
+   "id": "w4-016",
+   "desk": 3,
+   "bagian": "A.8.1 sampai A.8.8 · Perangkat, akses teknis, dan kerentanan",
+   "type": "pg",
+   "q": "Menurut slide A.8.5 pada materi Annex 6-8, manakah yang termasuk praktik *secure logon*?",
+   "o": [
+    "Menampilkan pesan bantuan ketika *password* salah dimasukkan",
+    "Membatasi jumlah kesalahan *login* untuk mencegah *brute force*",
+    "Mencatat percobaan akses yang gagal saja, tanpa yang berhasil",
+    "Menampilkan karakter *password* agar pengguna tidak salah ketik"
+   ],
+   "a": 1,
+   "e": "Slide A.8.5 mencantumkan pembatasan jumlah kesalahan login untuk mencegah *brute force attack*. Slide yang sama melarang pesan bantuan saat login, meminta percobaan akses yang berhasil maupun gagal dicatat, dan meminta *password* yang diketik tidak ditampilkan.",
+   "src": [
+    {
+     "k": "annex68",
+     "at": "hlm. 37"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-017",
+   "desk": 3,
+   "bagian": "A.8.1 sampai A.8.8 · Perangkat, akses teknis, dan kerentanan",
+   "type": "bs",
+   "q": "Menurut slide A.8.2, akun dengan hak akses khusus sebaiknya juga dipakai pemegangnya untuk pekerjaan operasional dan bisnis sehari-hari.",
+   "o": [
+    "Benar",
+    "Salah"
+   ],
+   "a": 1,
+   "e": "Slide A.8.2 meminta penggunaan *userID* yang berbeda untuk kebutuhan operasional dan bisnis normal, sehingga akun dengan hak khusus dipakai hanya untuk tugas yang memerlukannya.",
+   "src": [
+    {
+     "k": "annex68",
+     "at": "hlm. 34"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-018",
+   "desk": 3,
+   "bagian": "A.8.1 sampai A.8.8 · Perangkat, akses teknis, dan kerentanan",
+   "type": "pg",
+   "q": "Menurut slide A.8.6, sumber daya yang kapasitasnya perlu dikelola mencakup ...",
+   "o": [
+    "Prosesor, memori, dan media penyimpanan *server* saja",
+    "Jumlah akun pengguna dan *bandwidth* internet saja",
+    "SDM, infrastruktur sistem, jaringan, lisensi, ruangan, dan sarana pendukung",
+    "Anggaran TI tahunan, jumlah komputer kantor, dan jumlah perangkat lunak berlisensi"
+   ],
+   "a": 2,
+   "e": "Slide A.8.6 menyebut kapasitas sumber daya mencakup SDM, infrastruktur sistem, jaringan, lisensi, ruangan, dan sarana pendukung. Pilihan yang hanya menyebut komponen *server* atau *bandwidth* terlalu sempit dibanding daftar pada slide.",
+   "src": [
+    {
+     "k": "annex68",
+     "at": "hlm. 38"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-019",
+   "desk": 3,
+   "bagian": "A.8.9 sampai A.8.19 · Konfigurasi, data, log, dan pemantauan",
+   "type": "situasi",
+   "q": "Setiap server baru di kampus dipasang oleh teknisi yang berbeda dengan pengaturan menurut kebiasaan masing-masing. Tidak ada templat konfigurasi standar, dan tidak ada catatan siapa yang terakhir mengubah pengaturan server. Kontrol yang paling tepat adalah ...",
+   "o": [
+    "A.8.8 Manajemen kerentanan teknis",
+    "A.8.9 Manajemen konfigurasi",
+    "A.8.32 Manajemen perubahan",
+    "A.8.19 Instalasi perangkat lunak pada sistem operasional"
+   ],
+   "a": 1,
+   "e": "A.8.9 meminta konfigurasi perangkat keras, perangkat lunak, layanan, dan jaringan ditetapkan, didokumentasikan, dan dipantau, dan slide A.8.9 menyebut templat konfigurasi standar serta catatan pemilik dan perubahan terakhir. A.8.32 mengatur prosedur perubahan, sedangkan di sini standar konfigurasinya sendiri belum ada.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 6"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 41"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-020",
+   "desk": 3,
+   "bagian": "A.8.9 sampai A.8.19 · Konfigurasi, data, log, dan pemantauan",
+   "type": "situasi",
+   "q": "Data calon mahasiswa yang tidak lolos seleksi beberapa tahun lalu masih tersimpan utuh di server pendaftaran, padahal aturan retensi kampus menyebut data itu dihapus setelah satu tahun. Kontrol yang paling tepat adalah ...",
+   "o": [
+    "A.7.14 Pembuangan atau penggunaan kembali peralatan secara aman",
+    "A.8.12 Pencegahan kebocoran data (data leakage prevention)",
+    "A.8.13 Pencadangan informasi (information backup)",
+    "A.8.10 Penghapusan informasi"
+   ],
+   "a": 3,
+   "e": "A.8.10 meminta informasi di sistem, perangkat, atau media penyimpanan dihapus ketika tidak diperlukan lagi. A.7.14 mengatur pembuangan atau pemakaian ulang peralatan, sedangkan di sini servernya masih dipakai dan yang tertinggal adalah informasinya.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 6"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 42"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-021",
+   "desk": 3,
+   "bagian": "A.8.9 sampai A.8.19 · Konfigurasi, data, log, dan pemantauan",
+   "type": "situasi",
+   "q": "Bagian akademik meminta data mahasiswa untuk laporan statistik rapat jurusan. UPT TI mengirimkan data dengan nama diganti kode acak dan nomor telepon yang hanya menampilkan empat angka terakhir. Praktik ini merupakan penerapan kontrol ...",
+   "o": [
+    "A.8.11 Penyamaran data (data masking)",
+    "A.8.12 Pencegahan kebocoran data (data leakage prevention)",
+    "A.5.12 Klasifikasi informasi",
+    "A.8.33 Informasi untuk pengujian"
+   ],
+   "a": 0,
+   "e": "Menyembunyikan sebagian data dan memutus kaitan data dengan identitas pemiliknya adalah *data masking* menurut slide A.8.11, sehingga kontrolnya A.8.11. A.8.12 mendeteksi dan mencegah informasi keluar tanpa izin, sedangkan di sini data dikirim dengan sengaja setelah disamarkan.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 6"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 43"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-022",
+   "desk": 3,
+   "bagian": "A.8.9 sampai A.8.19 · Konfigurasi, data, log, dan pemantauan",
+   "type": "situasi",
+   "q": "Sistem *email* kampus menahan otomatis pesan keluar yang melampirkan berkas berisi banyak nomor induk kependudukan, lalu meminta persetujuan atasan sebelum pesan diteruskan. Praktik ini merupakan penerapan kontrol ...",
+   "o": [
+    "A.5.14 Transfer informasi",
+    "A.8.12 Pencegahan kebocoran data (data leakage prevention)",
+    "A.8.11 Penyamaran data (data masking)",
+    "A.8.23 Penyaringan web (web filtering)"
+   ],
+   "a": 1,
+   "e": "Slide A.8.12 menyebut pemantauan saluran *email* dan karantina *email* berisi informasi sensitif sebagai langkah pencegahan kebocoran data, sehingga kontrolnya A.8.12. A.5.14 mengatur aturan dan prosedur transfer informasi, sedangkan penahanan otomatis ini adalah langkah teknis untuk mencegah kebocoran.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 6"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 44"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-023",
+   "desk": 3,
+   "bagian": "A.8.9 sampai A.8.19 · Konfigurasi, data, log, dan pemantauan",
+   "type": "situasi",
+   "q": "Satu-satunya salinan cadangan basis data SIA disimpan pada *hard disk* di rak yang sama dengan server utamanya. Kebijakan kampus juga tidak menyebut lokasi penyimpanan salinan maupun masa retensinya. Kontrol yang perlu diperbaiki adalah ...",
+   "o": [
+    "A.8.14 Redundansi fasilitas pemrosesan informasi",
+    "A.8.10 Penghapusan informasi",
+    "A.8.13 Pencadangan informasi (information backup)",
+    "A.5.30 Kesiapan TIK untuk kelangsungan bisnis"
+   ],
+   "a": 2,
+   "e": "A.8.13 mengatur salinan cadangan sesuai kebijakan *backup*, dan slide A.8.13 meminta kebijakan memuat retensi serta penyimpanan salinan secara aman *onsite* maupun *offsite*. A.8.14 menyediakan fasilitas ganda agar layanan tetap tersedia, sedangkan masalah ini menyangkut salinan data untuk pemulihan.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 6"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 45"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-024",
+   "desk": 3,
+   "bagian": "A.8.9 sampai A.8.19 · Konfigurasi, data, log, dan pemantauan",
+   "type": "situasi",
+   "q": "SIA berjalan di satu server tanpa komponen cadangan dan hanya memakai satu penyedia internet. Ketika *motherboard* server rusak, layanan berhenti seharian walaupun datanya utuh karena *backup* tersedia. Kontrol yang paling tepat adalah ...",
+   "o": [
+    "A.8.13 Pencadangan informasi (information backup)",
+    "A.8.6 Manajemen kapasitas",
+    "A.5.30 Kesiapan TIK untuk kelangsungan bisnis",
+    "A.8.14 Redundansi fasilitas pemrosesan informasi"
+   ],
+   "a": 3,
+   "e": "A.8.14 meminta fasilitas pemrosesan informasi memiliki redundansi yang cukup untuk kebutuhan ketersediaan, dan slide A.8.14 menyebut komponen ganda serta dua atau lebih penyedia jaringan. Pencadangan pada A.8.13 sudah berjalan karena datanya utuh, dan A.5.30 menyangkut rencana kesiapan TIK berdasarkan tujuan kelangsungan bisnis, sedangkan situasi ini menyoroti tidak adanya komponen dan penyedia cadangan, yang menjadi isi A.8.14.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 6"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 46 sampai 47"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-025",
+   "desk": 3,
+   "bagian": "A.8.9 sampai A.8.19 · Konfigurasi, data, log, dan pemantauan",
+   "type": "situasi",
+   "q": "Aplikasi keuangan kampus tidak mencatat siapa yang mengubah data pembayaran dan kapan perubahan itu terjadi. Ketika muncul selisih tagihan, tidak ada jejak yang dapat diperiksa. Kontrol yang paling tepat adalah ...",
+   "o": [
+    "A.8.15 Pencatatan log (logging)",
+    "A.8.16 Pemantauan aktivitas (monitoring activities)",
+    "A.8.17 Sinkronisasi jam (clock synchronization)",
+    "A.5.28 Pengumpulan bukti"
+   ],
+   "a": 0,
+   "e": "A.8.15 meminta log yang merekam aktivitas dan peristiwa relevan dihasilkan, disimpan, dilindungi, dan dianalisis, dan slide A.8.15 menyebut *user ID* serta transaksi pengguna sebagai isi *event log*. A.8.16 memantau aktivitas untuk menemukan anomali, padahal di sini catatannya sendiri belum ada.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 6"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 48 sampai 50"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-026",
+   "desk": 3,
+   "bagian": "A.8.9 sampai A.8.19 · Konfigurasi, data, log, dan pemantauan",
+   "type": "situasi",
+   "q": "Selama dua minggu, lalu lintas keluar dari satu server laboratorium melonjak ke alamat asing setiap malam. Tidak ada yang mengamati jaringan dan sistem, sehingga kejadian itu tidak pernah dievaluasi sebagai kemungkinan insiden. Kontrol yang paling tepat adalah ...",
+   "o": [
+    "A.8.15 Pencatatan log (logging)",
+    "A.8.16 Pemantauan aktivitas (monitoring activities)",
+    "A.8.20 Keamanan jaringan",
+    "A.8.6 Manajemen kapasitas"
+   ],
+   "a": 1,
+   "e": "A.8.16 meminta jaringan, sistem, dan aplikasi dipantau untuk perilaku tidak wajar lalu dievaluasi sebagai potensi insiden, dan slide A.8.16 menyebut pemantauan lalu lintas jaringan masuk dan keluar. A.8.15 menyangkut pembuatan dan penyimpanan log, sedangkan yang tidak berjalan di sini adalah pengamatan terhadap anomali.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 6"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 51"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-027",
+   "desk": 3,
+   "bagian": "A.8.9 sampai A.8.19 · Konfigurasi, data, log, dan pemantauan",
+   "type": "situasi",
+   "q": "Saat menyelidiki pembobolan akun, tim TI mendapati jam pada server SIA, *firewall*, dan perekam CCTV saling berbeda beberapa menit, sehingga urutan kejadian sulit disusun. Kontrol yang paling tepat adalah ...",
+   "o": [
+    "A.5.28 Pengumpulan bukti",
+    "A.8.15 Pencatatan log (logging)",
+    "A.7.4 Pemantauan keamanan fisik",
+    "A.8.17 Sinkronisasi jam (clock synchronization)"
+   ],
+   "a": 3,
+   "e": "A.8.17 meminta jam semua sistem pengolahan informasi disinkronkan ke sumber waktu yang disetujui, dan slide A.8.17 menggambarkan satu referensi waktu melalui NTP untuk sistem, CCTV, dan perangkat jaringan. A.8.15 memastikan log dibuat, tetapi log dengan jam berbeda tetap sulit dikorelasikan.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 6"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 52"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-028",
+   "desk": 3,
+   "bagian": "A.8.9 sampai A.8.19 · Konfigurasi, data, log, dan pemantauan",
+   "type": "situasi",
+   "q": "Alat yang dapat mengubah *registry* dan mematikan pengaturan keamanan sistem tersedia di semua komputer staf administrasi, dan siapa pun boleh menjalankannya tanpa permintaan atau persetujuan. Kontrol yang paling tepat adalah ...",
+   "o": [
+    "A.8.19 Instalasi perangkat lunak pada sistem operasional",
+    "A.8.2 Hak akses istimewa (privileged access rights)",
+    "A.8.18 Penggunaan program utilitas dengan hak istimewa",
+    "A.8.7 Perlindungan terhadap malware"
+   ],
+   "a": 2,
+   "e": "A.8.18 meminta program utilitas yang mampu melewati kontrol sistem dan aplikasi dibatasi dan dikendalikan dengan ketat, dan slide A.8.18 meminta prosedur permintaan, persetujuan, serta pembatasan bagi personel yang membutuhkan. A.8.19 mengatur prosedur instalasi perangkat lunak, sedangkan masalah ini menyangkut siapa yang boleh memakai utilitas itu.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 7"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 53"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-029",
+   "desk": 3,
+   "bagian": "A.8.9 sampai A.8.19 · Konfigurasi, data, log, dan pemantauan",
+   "type": "situasi",
+   "q": "Pengguna komputer di bagian keuangan dapat memasang aplikasi apa saja, termasuk permainan dan pengunduh berkas dari situs tidak dikenal, karena tidak ada daftar perangkat lunak yang diizinkan atau dilarang. Kontrol yang paling tepat adalah ...",
+   "o": [
+    "A.8.7 Perlindungan terhadap malware",
+    "A.5.10 Penggunaan informasi dan aset terkait yang dapat diterima",
+    "A.8.18 Penggunaan program utilitas dengan hak istimewa",
+    "A.8.19 Instalasi perangkat lunak pada sistem operasional"
+   ],
+   "a": 3,
+   "e": "A.8.19 meminta prosedur untuk mengelola instalasi perangkat lunak pada sistem operasional secara aman, dan slide A.8.19 memberi contoh daftar perangkat lunak yang diizinkan dan dilarang. A.8.7 melindungi dari *malware*, sedangkan akar masalah di sini adalah instalasi yang tidak dikendalikan.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 7"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 54 sampai 55"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-030",
+   "desk": 3,
+   "bagian": "A.8.9 sampai A.8.19 · Konfigurasi, data, log, dan pemantauan",
+   "type": "cnc",
+   "q": "Situasi audit: \"Backup database dilakukan setiap malam. Namun, perusahaan tidak memiliki bukti bahwa backup pernah diuji untuk proses restore selama satu tahun terakhir.\" Penilaian auditor yang tepat adalah ...",
+   "o": [
+    "Sesuai, A.8.13 Pencadangan informasi (information backup)",
+    "Tidak sesuai, A.8.14 Redundansi fasilitas pemrosesan informasi",
+    "Sesuai, A.8.14 Redundansi fasilitas pemrosesan informasi",
+    "Tidak sesuai, A.8.13 Pencadangan informasi (information backup)"
+   ],
+   "a": 3,
+   "e": "A.8.13 meminta salinan cadangan dipelihara dan diuji secara berkala, dan slide A.8.13 menyebut uji *restore* untuk memastikan data dapat dipulihkan. *Backup* setiap malam baru memenuhi sebagian kontrol, sehingga tanpa bukti uji pemulihan situasinya tidak sesuai; A.8.14 mengatur redundansi fasilitas.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 6"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 45"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Annex 6-8 no. 14"
+  },
+  {
+   "id": "w4-031",
+   "desk": 3,
+   "bagian": "A.8.9 sampai A.8.19 · Konfigurasi, data, log, dan pemantauan",
+   "type": "cnc",
+   "q": "Situasi audit: Auditor mendapati semua server, *firewall*, dan perekam CCTV kampus mengambil waktu dari satu server NTP yang ditetapkan UPT TI, dan pemeriksaan acak pada log ketiga jenis perangkat menunjukkan jam yang seragam. Penilaian auditor yang tepat adalah ...",
+   "o": [
+    "Tidak sesuai, A.8.17 Sinkronisasi jam (clock synchronization)",
+    "Sesuai, A.8.15 Pencatatan log (logging)",
+    "Sesuai, A.8.17 Sinkronisasi jam (clock synchronization)",
+    "Tidak sesuai, A.8.15 Pencatatan log (logging)"
+   ],
+   "a": 2,
+   "e": "A.8.17 meminta jam sistem pengolahan informasi disinkronkan ke sumber waktu yang disetujui, dan bukti menunjukkan semua perangkat memakai satu sumber NTP dengan hasil yang seragam, sehingga situasinya sesuai. Bukti ini menyangkut jam perangkat, sedangkan A.8.15 dinilai dari pembuatan, penyimpanan, perlindungan, dan analisis log.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 6"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 52"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-032",
+   "desk": 3,
+   "bagian": "A.8.9 sampai A.8.19 · Konfigurasi, data, log, dan pemantauan",
+   "type": "bs",
+   "q": "Menurut slide A.8.15, log sebaiknya juga merekam *password* yang diketik pengguna agar investigasi insiden lebih lengkap.",
+   "o": [
+    "Benar",
+    "Salah"
+   ],
+   "a": 1,
+   "e": "Slide A.8.15 meminta organisasi menghindari pencatatan informasi sensitif seperti *password* di dalam log. Isi *event log* yang disebut slide antara lain *user ID*, waktu *login* dan *logout*, dan percobaan akses.",
+   "src": [
+    {
+     "k": "annex68",
+     "at": "hlm. 48 sampai 49"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-033",
+   "desk": 3,
+   "bagian": "A.8.9 sampai A.8.19 · Konfigurasi, data, log, dan pemantauan",
+   "type": "pg",
+   "q": "Menurut slide A.8.13, uji *restore* dilakukan untuk ...",
+   "o": [
+    "Memastikan salinan cukup disimpan di lokasi *onsite* tanpa salinan di luar lokasi",
+    "Mengurangi jumlah salinan *backup* yang perlu disimpan",
+    "Menggantikan kebijakan *backup* yang belum ditulis",
+    "Memastikan *backup* dapat dipulihkan dalam jangka waktu yang ditetapkan"
+   ],
+   "a": 3,
+   "e": "Slide A.8.13 menyebut pengujian *restore* untuk memastikan *backup* dapat di-*restore* dengan baik dalam jangka waktu yang ditetapkan. Slide yang sama meminta penyimpanan salinan *onsite* maupun *offsite* dan kebijakan *backup* yang tertulis.",
+   "src": [
+    {
+     "k": "annex68",
+     "at": "hlm. 45"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-034",
+   "desk": 3,
+   "bagian": "A.8.9 sampai A.8.19 · Konfigurasi, data, log, dan pemantauan",
+   "type": "pg",
+   "q": "Menurut slide A.8.10, apa yang perlu dilakukan organisasi bila memakai jasa pemasok untuk menghapus informasi?",
+   "o": [
+    "Memperoleh bukti penghapusan informasi dari pemasok tersebut",
+    "Menyerahkan tanggung jawab penghapusan sepenuhnya kepada pemasok",
+    "Menyimpan salinan informasi sebelum diserahkan untuk dihapus",
+    "Memilih pemasok yang hanya memakai penghancuran fisik"
+   ],
+   "a": 0,
+   "e": "Slide A.8.10 meminta organisasi memperoleh bukti penghapusan informasi dari pemasok jasa penghapusan, sejalan dengan kewajiban mencatat hasil penghapusan sebagai bukti. Menyimpan salinan sebelum dihapus justru bertentangan dengan tujuan kontrol ini.",
+   "src": [
+    {
+     "k": "annex68",
+     "at": "hlm. 42"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-035",
+   "desk": 3,
+   "bagian": "A.8.20 sampai A.8.24 · Jaringan dan kriptografi",
+   "type": "situasi",
+   "q": "Kampus tidak memiliki diagram jaringan yang terbaru, tidak ada penanggung jawab pengelolaan *switch* dan *router*, dan protokol *telnet* yang rentan masih aktif pada perangkat jaringan. Kontrol yang paling tepat adalah ...",
+   "o": [
+    "A.8.21 Keamanan layanan jaringan",
+    "A.8.20 Keamanan jaringan",
+    "A.8.22 Pemisahan jaringan (network segregation)",
+    "A.7.12 Keamanan pengabelan"
+   ],
+   "a": 1,
+   "e": "A.8.20 meminta jaringan dan perangkat jaringan diamankan, dikelola, dan dikendalikan, dan slide A.8.20 menyebut diagram jaringan terbaru, tanggung jawab pengelolaan, serta penonaktifan protokol yang rentan. A.8.21 mengatur mekanisme keamanan dan tingkat layanan dari layanan jaringan yang dipakai.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 7"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 56 sampai 57"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-036",
+   "desk": 3,
+   "bagian": "A.8.20 sampai A.8.24 · Jaringan dan kriptografi",
+   "type": "situasi",
+   "q": "UPT TI tidak pernah menetapkan mekanisme keamanan dan tingkat layanan yang dibutuhkan dari layanan internet dan VPN yang dipakai kampus, sehingga gangguan dan celah keamanan pada layanan itu tidak pernah terpantau. Kontrol yang paling tepat adalah ...",
+   "o": [
+    "A.8.20 Keamanan jaringan",
+    "A.5.22 Pemantauan, peninjauan, dan pengelolaan perubahan layanan pemasok",
+    "A.8.21 Keamanan layanan jaringan",
+    "A.8.16 Pemantauan aktivitas (monitoring activities)"
+   ],
+   "a": 2,
+   "e": "Teks A.8.21 meminta mekanisme keamanan, tingkat layanan, dan persyaratan layanan jaringan diidentifikasi, diterapkan, dan dipantau. A.5.22 memantau layanan pemasok secara umum, sedangkan untuk layanan jaringan tersedia kontrol yang lebih khusus, yaitu A.8.21.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 7"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 58"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-037",
+   "desk": 3,
+   "bagian": "A.8.20 sampai A.8.24 · Jaringan dan kriptografi",
+   "type": "situasi",
+   "q": "Komputer laboratorium mahasiswa, Wi-Fi tamu, dan server keuangan berada dalam satu jaringan tanpa pembatas, sehingga perangkat tamu dapat menjangkau server keuangan. Kontrol yang paling tepat adalah ...",
+   "o": [
+    "A.8.22 Pemisahan jaringan (network segregation)",
+    "A.8.31 Pemisahan lingkungan pengembangan, pengujian, dan produksi",
+    "A.5.3 Pemisahan tugas (segregation of duties)",
+    "A.8.20 Keamanan jaringan"
+   ],
+   "a": 0,
+   "e": "A.8.22 meminta kelompok layanan, pengguna, dan sistem informasi dipisahkan di dalam jaringan organisasi, sedangkan A.8.20 mengatur pengamanan dan pengelolaan jaringan beserta perangkatnya secara umum. A.8.31 memisahkan lingkungan pengembangan, pengujian, dan produksi, dan A.5.3 memisahkan tugas yang saling bertentangan, sehingga keduanya tidak menjawab masalah jaringan yang tidak bersekat ini.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 7"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 59"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-038",
+   "desk": 3,
+   "bagian": "A.8.20 sampai A.8.24 · Jaringan dan kriptografi",
+   "type": "situasi",
+   "q": "Komputer perpustakaan kampus dapat membuka domain yang sudah dikenal menyebarkan *phishing*, dan kampus belum menentukan jenis situs yang boleh dan tidak boleh diakses dari jaringan kantor. Kontrol yang paling tepat adalah ...",
+   "o": [
+    "A.8.7 Perlindungan terhadap malware",
+    "A.6.3 Kesadaran, pendidikan, dan pelatihan keamanan informasi",
+    "A.8.20 Keamanan jaringan",
+    "A.8.23 Penyaringan web (web filtering)"
+   ],
+   "a": 3,
+   "e": "A.8.23 meminta akses ke situs eksternal dikelola untuk mengurangi paparan konten berbahaya, dan slide A.8.23 menyebut pemblokiran domain *phishing* serta penetapan jenis situs yang boleh diakses. A.8.7 melindungi dari *malware* secara umum, sedangkan pengaturan akses situs web memiliki kontrol tersendiri.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 7"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 60"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-039",
+   "desk": 3,
+   "bagian": "A.8.20 sampai A.8.24 · Jaringan dan kriptografi",
+   "type": "situasi",
+   "q": "Kampus mulai mengenkripsi basis data nilai, tetapi belum ada aturan tentang algoritma yang dipakai, siapa yang menyimpan kunci enkripsi, dan apa yang dilakukan bila kunci hilang. Kontrol yang paling tepat adalah ...",
+   "o": [
+    "A.5.17 Informasi autentikasi",
+    "A.8.24 Penggunaan kriptografi",
+    "A.8.11 Penyamaran data (data masking)",
+    "A.8.13 Pencadangan informasi (information backup)"
+   ],
+   "a": 1,
+   "e": "A.8.24 meminta aturan penggunaan kriptografi yang efektif, termasuk pengelolaan kunci, ditetapkan dan diterapkan, dan slide A.8.24 menanyakan siapa yang mengelola dan bagaimana *backup*-nya. A.5.17 mengatur informasi autentikasi pengguna seperti *password*, sedangkan kunci enkripsi basis data termasuk urusan kriptografi.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 7"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 61 sampai 62"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-040",
+   "desk": 3,
+   "bagian": "A.8.20 sampai A.8.24 · Jaringan dan kriptografi",
+   "type": "pg",
+   "q": "Materi dosen untuk A.8.24 mengelompokkan contoh teknologi kriptografi. Manakah yang termasuk enkripsi jaringan?",
+   "o": [
+    "*File encryption*, *disk encryption*, dan *database encryption*",
+    "*Digital signature* dan *hash code* untuk informasi yang dikirim",
+    "IPSec, *Layer 2 encryption*, SSL/TLS, VPN, dan SSH",
+    "Penggunaan CA maupun *certificate server*"
+   ],
+   "a": 2,
+   "e": "Slide A.8.24 menulis IPSec, *Layer 2 encryption*, SSL/TLS, VPN, dan SSH di bawah enkripsi jaringan. Enkripsi berkas, *disk*, dan basis data termasuk enkripsi informasi, sedangkan CA dan *certificate server* termasuk *digital certificate signatures*.",
+   "src": [
+    {
+     "k": "annex68",
+     "at": "hlm. 62"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-041",
+   "desk": 3,
+   "bagian": "A.8.20 sampai A.8.24 · Jaringan dan kriptografi",
+   "type": "bs",
+   "q": "Menurut slide A.8.24, *digital signature* dan *hash code* dipakai terutama untuk menjaga kerahasiaan informasi yang disimpan atau dikirim.",
+   "o": [
+    "Benar",
+    "Salah"
+   ],
+   "a": 1,
+   "e": "Slide A.8.24 menempatkan *digital signature* dan *hash code* di bawah integritas dan keaslian informasi. Kerahasiaan dijaga dengan enkripsi informasi yang disimpan atau dikirim.",
+   "src": [
+    {
+     "k": "annex68",
+     "at": "hlm. 61"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-042",
+   "desk": 3,
+   "bagian": "A.8.20 sampai A.8.24 · Jaringan dan kriptografi",
+   "type": "pg",
+   "q": "Menurut daftar pertimbangan pada slide A.8.20, langkah apa yang dapat diambil ketika jaringan sedang diserang?",
+   "o": [
+    "Menonaktifkan *logging* di semua perangkat agar perangkat jaringan tidak terbebani",
+    "Mengisolasi sementara subjaringan kritis, misalnya dengan *drawbridge*",
+    "Menyambungkan subjaringan kritis ke jaringan publik",
+    "Mengganti penyedia layanan internet utama kampus"
+   ],
+   "a": 1,
+   "e": "Butir m pada slide A.8.20 menyebut isolasi sementara subjaringan kritis, misalnya dengan *drawbridge*, ketika jaringan diserang. Menonaktifkan *logging* bertentangan dengan butir f yang meminta pencatatan dan pemantauan.",
+   "src": [
+    {
+     "k": "annex68",
+     "at": "hlm. 57"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-043",
+   "desk": 3,
+   "bagian": "A.8.25 sampai A.8.34 · Pengembangan dan pengujian",
+   "type": "situasi",
+   "q": "Unit pengembang aplikasi kampus belum memiliki aturan tertulis tentang keamanan sepanjang proses pengembangan, mulai dari metodologi dan keamanan lingkungan pengembangan sampai repositori dan kontrol versi. Kontrol yang paling tepat adalah ...",
+   "o": [
+    "A.8.27 Prinsip arsitektur dan rekayasa sistem yang aman",
+    "A.8.25 Siklus hidup pengembangan yang aman (secure development life cycle)",
+    "A.8.28 Pengodean yang aman (secure coding)",
+    "A.8.30 Pengembangan yang dialihdayakan (outsourced development)"
+   ],
+   "a": 1,
+   "e": "A.8.25 meminta aturan pengembangan perangkat lunak dan sistem yang aman ditetapkan dan diterapkan, dan slide A.8.25 menyebut lingkungan pengembangan, repositori, dan kontrol versi sebagai isi kebijakannya. A.8.28 hanya mengatur prinsip penulisan kode, sedangkan yang belum ada di sini adalah aturan untuk seluruh siklus.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 7"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 63"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-044",
+   "desk": 3,
+   "bagian": "A.8.25 sampai A.8.34 · Pengembangan dan pengujian",
+   "type": "situasi",
+   "q": "Kampus membeli aplikasi pembayaran UKT dari vendor. Dokumen pengadaannya hanya memuat fitur dan harga, tanpa syarat keamanan seperti enkripsi transaksi atau autentikasi pengguna. Kontrol yang paling tepat adalah ...",
+   "o": [
+    "A.8.30 Pengembangan yang dialihdayakan (outsourced development)",
+    "A.8.29 Pengujian keamanan dalam pengembangan dan penerimaan",
+    "A.8.26 Persyaratan keamanan aplikasi",
+    "A.8.27 Prinsip arsitektur dan rekayasa sistem yang aman"
+   ],
+   "a": 2,
+   "e": "A.8.26 meminta persyaratan keamanan informasi diidentifikasi, dirinci, dan disetujui ketika mengembangkan atau membeli aplikasi. A.8.30 mengatur pengembangan sistem yang dialihdayakan, sedangkan di sini kampus membeli aplikasi jadi dan yang tidak ada adalah persyaratan keamanannya.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 7"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 64 sampai 65"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-045",
+   "desk": 3,
+   "bagian": "A.8.25 sampai A.8.34 · Pengembangan dan pengujian",
+   "type": "situasi",
+   "q": "Saat merancang sistem informasi alumni, tim belum menetapkan prinsip desain keamanan untuk bagian bisnis, data, aplikasi, dan teknologi, dan rancangannya tidak ditinjau terhadap pola serangan yang sudah dikenal. Kontrol yang paling tepat adalah ...",
+   "o": [
+    "A.8.27 Prinsip arsitektur dan rekayasa sistem yang aman",
+    "A.8.26 Persyaratan keamanan aplikasi",
+    "A.8.25 Siklus hidup pengembangan yang aman (secure development life cycle)",
+    "A.8.28 Pengodean yang aman (secure coding)"
+   ],
+   "a": 0,
+   "e": "A.8.27 meminta prinsip rekayasa sistem yang aman ditetapkan dan diterapkan pada pengembangan, dan slide A.8.27 menyebut keamanan pada seluruh arsitektur serta peninjauan desain terhadap pola serangan. A.8.26 menyangkut persyaratan keamanan sebuah aplikasi, sedangkan masalah ini terletak pada prinsip desain arsitekturnya.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 7"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 66"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-046",
+   "desk": 3,
+   "bagian": "A.8.25 sampai A.8.34 · Pengembangan dan pengujian",
+   "type": "situasi",
+   "q": "Pemeriksaan kode aplikasi KRS menemukan masukan formulir langsung dirangkai ke perintah SQL tanpa validasi, sehingga aplikasi rentan *SQL injection*. Kontrol yang paling tepat adalah ...",
+   "o": [
+    "A.8.28 Pengodean yang aman (secure coding)",
+    "A.8.8 Manajemen kerentanan teknis",
+    "A.8.4 Akses ke kode sumber",
+    "A.8.29 Pengujian keamanan dalam pengembangan dan penerimaan"
+   ],
+   "a": 0,
+   "e": "A.8.28 meminta prinsip pengodean yang aman diterapkan, dan slide A.8.28 meminta pengembang menghapus cacat pemrograman yang membuka peluang *exploit*. A.8.8 menangani kerentanan pada sistem yang sudah dipakai, sedangkan cacat ini lahir dari cara kode ditulis.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 7"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 67"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-047",
+   "desk": 3,
+   "bagian": "A.8.25 sampai A.8.34 · Pengembangan dan pengujian",
+   "type": "situasi",
+   "q": "Fitur baru SIA langsung dirilis setelah pengembangnya mencoba sendiri. Tidak ada skenario uji keamanan, dan tidak ada pihak di luar tim pengembang yang memutuskan penerimaan sistem. Kontrol yang paling tepat adalah ...",
+   "o": [
+    "A.8.33 Informasi untuk pengujian",
+    "A.8.29 Pengujian keamanan dalam pengembangan dan penerimaan",
+    "A.8.34 Perlindungan sistem informasi selama pengujian audit",
+    "A.8.28 Pengodean yang aman (secure coding)"
+   ],
+   "a": 1,
+   "e": "A.8.29 meminta proses pengujian keamanan ditetapkan dan dijalankan dalam siklus pengembangan, dan slide A.8.29 menyebut skenario uji serta keputusan penerimaan oleh tim independen. A.8.33 mengatur pemilihan dan perlindungan data uji, sedangkan kekurangan di sini adalah proses pengujian keamanan dan keputusan penerimaannya.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 7"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 68 sampai 69"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-048",
+   "desk": 3,
+   "bagian": "A.8.25 sampai A.8.34 · Pengembangan dan pengujian",
+   "type": "situasi",
+   "q": "Aplikasi kartu mahasiswa digital dibuat oleh perusahaan luar. Kampus tidak pernah memeriksa praktik pengodean vendor, tidak meminta hasil UAT, dan tidak memiliki *escrow agreement* untuk kode sumbernya. Kontrol yang paling tepat adalah ...",
+   "o": [
+    "A.5.19 Keamanan informasi dalam hubungan dengan pemasok",
+    "A.8.26 Persyaratan keamanan aplikasi",
+    "A.8.30 Pengembangan yang dialihdayakan (outsourced development)",
+    "A.8.4 Akses ke kode sumber"
+   ],
+   "a": 2,
+   "e": "A.8.30 meminta organisasi mengarahkan, memantau, dan meninjau pengembangan sistem yang dialihdayakan, dan slide A.8.30 menyebut pengujian SIT dan UAT serta *escrow agreement*. A.5.19 mengatur risiko hubungan dengan pemasok secara umum, sedangkan kontrol yang khusus untuk pengembangan oleh pihak luar adalah A.8.30.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 7"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 70"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-049",
+   "desk": 3,
+   "bagian": "A.8.25 sampai A.8.34 · Pengembangan dan pengujian",
+   "type": "situasi",
+   "q": "Kampus hanya memiliki satu server untuk SIA. Pengembang memasang versi uji coba dan menjalankan skrip pengujian di server yang sama dengan layanan untuk mahasiswa, sehingga data nilai pernah berubah akibat pengujian. Kontrol yang paling tepat adalah ...",
+   "o": [
+    "A.8.31 Pemisahan lingkungan pengembangan, pengujian, dan produksi",
+    "A.8.32 Manajemen perubahan",
+    "A.8.22 Pemisahan jaringan (network segregation)",
+    "A.8.33 Informasi untuk pengujian"
+   ],
+   "a": 0,
+   "e": "A.8.31 meminta lingkungan pengembangan, pengujian, dan produksi dipisahkan dan diamankan untuk melindungi data produksi dari kegiatan pengujian. A.8.33 mengatur data yang dipakai untuk pengujian, sedangkan masalah di sini adalah tidak adanya lingkungan uji yang terpisah.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 7"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 71 sampai 72"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-050",
+   "desk": 3,
+   "bagian": "A.8.25 sampai A.8.34 · Pengembangan dan pengujian",
+   "type": "situasi",
+   "q": "Administrator memasang pembaruan sistem operasi pada server Moodle di tengah jam kuliah tanpa permintaan perubahan, tanpa penilaian dampak, dan tanpa rencana *rollback*. Kontrol yang paling tepat adalah ...",
+   "o": [
+    "A.8.32 Manajemen perubahan",
+    "A.8.8 Manajemen kerentanan teknis",
+    "A.8.13 Pencadangan informasi (information backup)",
+    "A.8.31 Pemisahan lingkungan pengembangan, pengujian, dan produksi"
+   ],
+   "a": 0,
+   "e": "A.8.32 meminta perubahan pada fasilitas pemrosesan dan sistem informasi mengikuti prosedur manajemen perubahan, dan slide A.8.32 menyebut permintaan, penilaian dampak, persetujuan, prosedur *rollback*, serta evaluasi aplikasi ketika sistem operasi berubah. Slide A.8.8 memang meminta dampak pemasangan *patch* ditimbang, tetapi kontrol itu menangani kerentanan yang sudah diketahui, sedangkan permintaan perubahan dan rencana *rollback* adalah bagian prosedur perubahan. A.8.13 mengatur salinan cadangan, dan situasi ini tidak menyebut salinan itu tidak ada.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 7"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 73 sampai 75"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-051",
+   "desk": 3,
+   "bagian": "A.8.25 sampai A.8.34 · Pengembangan dan pengujian",
+   "type": "situasi",
+   "q": "Server pengujian sudah terpisah dari produksi, tetapi tim memakai salinan utuh data mahasiswa asli, termasuk alamat dan nomor telepon, sebagai data uji dan tidak menghapusnya setelah pengujian selesai. Kontrol yang paling tepat adalah ...",
+   "o": [
+    "A.8.31 Pemisahan lingkungan pengembangan, pengujian, dan produksi",
+    "A.8.11 Penyamaran data (data masking)",
+    "A.8.33 Informasi untuk pengujian",
+    "A.8.10 Penghapusan informasi"
+   ],
+   "a": 2,
+   "e": "A.8.33 meminta informasi untuk pengujian dipilih, dilindungi, dan dikelola dengan tepat, dan slide A.8.33 melarang data pribadi sebagai data uji serta meminta data uji dihapus. A.8.31 sudah terpenuhi karena lingkungannya terpisah, sehingga yang bermasalah adalah datanya.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 7"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 76"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-052",
+   "desk": 3,
+   "bagian": "A.8.25 sampai A.8.34 · Pengembangan dan pengujian",
+   "type": "situasi",
+   "q": "Auditor eksternal menjalankan pemindaian kerentanan ke server produksi SIA pada jam pendaftaran tanpa kesepakatan ruang lingkup dengan manajemen, dan layanan menjadi lambat. Kontrol yang paling tepat adalah ...",
+   "o": [
+    "A.5.35 Peninjauan independen terhadap keamanan informasi",
+    "A.8.29 Pengujian keamanan dalam pengembangan dan penerimaan",
+    "A.8.8 Manajemen kerentanan teknis",
+    "A.8.34 Perlindungan sistem informasi selama pengujian audit"
+   ],
+   "a": 3,
+   "e": "A.8.34 meminta pengujian audit atas sistem operasional direncanakan dan disepakati antara penguji dan manajemen, dan slide A.8.34 menyebut persetujuan ruang lingkup serta audit sistem kritis setelah jam operasional. A.5.35 mengatur peninjauan independen terhadap keamanan informasi, sedangkan masalah ini terletak pada pelaksanaan pengujian yang mengganggu sistem.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 8"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 77"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-053",
+   "desk": 3,
+   "bagian": "A.8.25 sampai A.8.34 · Pengembangan dan pengujian",
+   "type": "cnc",
+   "q": "Situasi audit: Aplikasi keuangan kampus memakai tiga server terpisah untuk pengembangan, pengujian, dan produksi. Pengembang tidak memiliki akun di server produksi, dan setiap lingkungan memiliki pengaturan akses sendiri. Penilaian auditor yang tepat adalah ...",
+   "o": [
+    "Tidak sesuai, A.8.31 Pemisahan lingkungan pengembangan, pengujian, dan produksi",
+    "Sesuai, A.8.31 Pemisahan lingkungan pengembangan, pengujian, dan produksi",
+    "Tidak sesuai, A.8.32 Manajemen perubahan",
+    "Sesuai, A.8.32 Manajemen perubahan"
+   ],
+   "a": 1,
+   "e": "A.8.31 meminta lingkungan pengembangan, pengujian, dan produksi dipisahkan dan diamankan, dan slide A.8.31 menyebut pemisahan perangkat serta hak akses. Bukti tersebut memenuhi kontrol itu, sedangkan A.8.32 dinilai dari prosedur perubahan yang tidak dibahas dalam bukti ini.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 7"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 71 sampai 72"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-054",
+   "desk": 3,
+   "bagian": "A.8.25 sampai A.8.34 · Pengembangan dan pengujian",
+   "type": "pg",
+   "q": "Menurut slide A.8.29, *User Acceptance Test* (UAT) ...",
+   "o": [
+    "Dilakukan tim pengembang sebagai proses *quality control*",
+    "Hanya menguji algoritma pemrograman dan integritas basis data",
+    "Dilakukan auditor eksternal setelah sistem berjalan",
+    "Melibatkan pengguna sebagai proses *quality assurance*"
+   ],
+   "a": 3,
+   "e": "Slide A.8.29 menyebut UAT dilakukan dengan melibatkan *user* sebagai proses *quality assurance*, mencakup *user interface*, *entry* dan *output* data, serta *reporting*. Pengujian oleh tim pengembang sebagai *quality control* adalah SIT.",
+   "src": [
+    {
+     "k": "annex68",
+     "at": "hlm. 69"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-055",
+   "desk": 3,
+   "bagian": "A.8.25 sampai A.8.34 · Pengembangan dan pengujian",
+   "type": "bs",
+   "q": "Menurut slide A.8.29, keputusan persetujuan penerimaan sistem yang dikembangkan internal diambil oleh tim independen di luar tim pengembangan.",
+   "o": [
+    "Benar",
+    "Salah"
+   ],
+   "a": 0,
+   "e": "Slide A.8.29 menyebut pengujian awal dilakukan tim pengembangan, sedangkan keputusan persetujuan penerimaan sistem dilakukan tim independen di luar tim pengembangan.",
+   "src": [
+    {
+     "k": "annex68",
+     "at": "hlm. 68"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w4-056",
+   "desk": 3,
+   "bagian": "A.8.25 sampai A.8.34 · Pengembangan dan pengujian",
+   "type": "pg",
+   "q": "Menurut slide A.8.34, kapan audit terhadap sistem kritis sebaiknya dilaksanakan?",
+   "o": [
+    "Pada jam sibuk agar kondisi nyata sistem terlihat",
+    "Tanpa pemberitahuan agar hasilnya lebih objektif",
+    "Setelah jam operasional bisnis selesai",
+    "Kapan saja selama auditor punya akses penuh"
+   ],
+   "a": 2,
+   "e": "Slide A.8.34 menyebut audit pada sistem kritis dilaksanakan setelah jam operasional bisnis, dengan akses yang disetujui dan bersifat *read only*. Audit tanpa kesepakatan atau pada jam sibuk bertentangan dengan tujuan kontrol, yaitu meminimalkan gangguan pada proses bisnis.",
+   "src": [
+    {
+     "k": "annex68",
+     "at": "hlm. 77"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  }
+ ]
+}

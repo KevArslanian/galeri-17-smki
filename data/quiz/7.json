@@ -1,0 +1,474 @@
+[
+ {
+  "id": "w6-066",
+  "desk": 7,
+  "bagian": "Kasus UCD dan aturan simulasi",
+  "type": "bs",
+  "q": "Dalam simulasi UCD, auditor boleh mengarahkan auditee untuk membuat bukti baru selama audit agar temuan dapat ditutup.",
+  "o": [
+   "Benar",
+   "Salah"
+  ],
+  "a": 1,
+  "e": "Salah. Aturan simulasi melarang auditor mengarahkan auditee membuat bukti baru selama audit, dan auditee juga tidak boleh mengarang bukti atau mengubah isi dokumen.",
+  "src": [
+   {
+    "k": "studiaudit",
+    "at": "bagian 1"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w6-067",
+  "desk": 7,
+  "bagian": "Kasus UCD dan aturan simulasi",
+  "type": "pg",
+  "q": "Menurut aturan simulasi UCD, tanggung jawab auditor terhadap solusi teknis bagi auditee adalah ...",
+  "o": [
+   "Tidak bertanggung jawab merancang atau menentukan solusi teknis",
+   "Menyertakan solusi teknis pada setiap temuan ketidaksesuaian",
+   "Merancang solusi bersama auditee pada saat closing meeting",
+   "Menentukan solusi teknis hanya untuk temuan yang berkategori mayor"
+  ],
+  "a": 0,
+  "e": "Aturan simulasi menyatakan auditor tidak bertanggung jawab merancang atau menentukan solusi teknis bagi auditee. Hal ini sejalan dengan slide follow-up yang menempatkan perbaikan ketidaksesuaian sebagai tanggung jawab organisasi.",
+  "src": [
+   {
+    "k": "studiaudit",
+    "at": "bagian 1"
+   },
+   {
+    "k": "audit9",
+    "at": "slide 37"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w6-068",
+  "desk": 7,
+  "bagian": "Kasus UCD dan aturan simulasi",
+  "type": "bs",
+  "q": "Target simulasi UCD, yaitu sekurang-kurangnya dua calon nonconformity, merupakan ketentuan ISO/IEC 27001 sehingga tim wajib menemukannya.",
+  "o": [
+   "Benar",
+   "Salah"
+  ],
+  "a": 1,
+  "e": "Salah. Studi kasus menyebut target itu hanya target latihan yang tidak berasal dari ISO, dan tim diminta tidak memaksakan jumlah temuan bila bukti tidak mendukung.",
+  "src": [
+   {
+    "k": "studiaudit",
+    "at": "bagian 1"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w6-069",
+  "desk": 7,
+  "bagian": "Delapan kelompok dan kriteria awalnya",
+  "type": "situasi",
+  "q": "Paket Kelompok 2 UCD: exit checklist AM-04 menunjukkan EMP-052 dan EMP-061 belum menandatangani pengembalian laptop dan verifikasi TI atas perangkat itu juga belum ditandatangani, meskipun kartu akses mereka sudah dikembalikan. Kontrol Annex A yang paling langsung diuji kondisi ini adalah ...",
+  "o": [
+   "A.5.9 Inventarisasi informasi dan aset terkait lainnya",
+   "A.5.18 Hak akses",
+   "A.5.11 Pengembalian aset",
+   "A.6.5 Tanggung jawab keamanan setelah berakhirnya atau berubahnya hubungan kerja"
+  ],
+  "a": 2,
+  "e": "A.5.11 meminta personel mengembalikan seluruh aset organisasi yang dipegangnya saat hubungan kerja berubah atau berakhir, dan laptop yang belum diverifikasi kembali menguji kontrol ini. A.5.18 mengatur pencabutan hak akses ke sistem, sedangkan A.6.5 mengatur kewajiban keamanan yang tetap berlaku setelah pegawai berhenti.",
+  "src": [
+   {
+    "k": "annexa",
+    "at": "hlm. 1 sampai 2, 4"
+   },
+   {
+    "k": "buktiaudit",
+    "at": "bagian 1"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "tugas Simulasi Audit paket 2"
+ },
+ {
+  "id": "w6-070",
+  "desk": 7,
+  "bagian": "Delapan kelompok dan kriteria awalnya",
+  "type": "situasi",
+  "q": "Paket Kelompok 4 UCD: prosedur PS-01 mewajibkan pengunjung atau vendor ruang server dicatat dan didampingi personel berwenang. Kontrol Annex A yang paling langsung diuji oleh ketentuan pendampingan ini adalah ...",
+  "o": [
+   "A.7.1 Batas keamanan fisik",
+   "A.7.2 Pengendalian akses masuk fisik",
+   "A.7.4 Pemantauan keamanan fisik",
+   "A.7.3 Pengamanan kantor, ruangan, dan fasilitas"
+  ],
+  "a": 1,
+  "e": "A.7.2 meminta area aman dilindungi dengan pengendalian akses masuk agar hanya personel berwenang yang mendapat akses, dan pencatatan serta pendampingan vendor menjaga agar orang luar tidak masuk ke ruang server tanpa kendali personel berwenang. A.7.4 menyangkut pemantauan terus-menerus, misalnya CCTV dan alarm.",
+  "src": [
+   {
+    "k": "annexa",
+    "at": "hlm. 4"
+   },
+   {
+    "k": "annex68",
+    "at": "hlm. 15, 17"
+   },
+   {
+    "k": "buktiaudit",
+    "at": "bagian 1"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "tugas Simulasi Audit paket 4"
+ },
+ {
+  "id": "w6-071",
+  "desk": 7,
+  "bagian": "Delapan kelompok dan kriteria awalnya",
+  "type": "situasi",
+  "q": "Paket Kelompok 5 UCD: ringkasan pemindaian EP-04 mencatat kerentanan berisiko tinggi VUL-023 pada SRV-03 tanpa tiket tindak lanjut. Kontrol Annex A yang paling langsung berkaitan adalah ...",
+  "o": [
+   "A.8.8 Manajemen kerentanan teknis",
+   "A.8.7 Perlindungan terhadap malware",
+   "A.8.1 Perangkat endpoint pengguna",
+   "A.8.32 Manajemen perubahan"
+  ],
+  "a": 0,
+  "e": "A.8.8 meminta informasi kerentanan teknis diperoleh, paparan organisasi dievaluasi, dan langkah yang sesuai diambil; slide dosen menambahkan bahwa sistem berisiko tinggi menjadi prioritas. A.8.7 menyangkut perlindungan terhadap malware, sedangkan kondisi server ini menyangkut kelemahan teknis.",
+  "src": [
+   {
+    "k": "annexa",
+    "at": "hlm. 6"
+   },
+   {
+    "k": "annex68",
+    "at": "hlm. 40"
+   },
+   {
+    "k": "buktiaudit",
+    "at": "bagian 1"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "tugas Simulasi Audit paket 5"
+ },
+ {
+  "id": "w6-072",
+  "desk": 7,
+  "bagian": "Delapan kelompok dan kriteria awalnya",
+  "type": "situasi",
+  "q": "Paket Kelompok 3 UCD: rekap HR-02 menunjukkan 28 dari 100 pegawai sampel belum memiliki catatan hadir pelatihan keamanan tahunan, padahal prosedur HR-01 mewajibkan pelatihan minimal sekali setahun. Kontrol Annex A yang menjadi rujukan adalah ...",
+  "o": [
+   "A.6.2 Syarat dan ketentuan kerja",
+   "A.6.5 Tanggung jawab keamanan setelah berakhirnya atau berubahnya hubungan kerja",
+   "A.8.7 Perlindungan terhadap malware",
+   "A.6.3 Kesadaran, pendidikan, dan pelatihan keamanan informasi"
+  ],
+  "a": 3,
+  "e": "A.6.3 meminta personel menerima kesadaran, pendidikan, dan pelatihan keamanan informasi yang sesuai beserta pembaruan berkala. A.6.2 menyangkut tanggung jawab keamanan yang dicantumkan dalam perjanjian kerja, dan A.6.5 menyangkut kewajiban setelah hubungan kerja berakhir.",
+  "src": [
+   {
+    "k": "annexa",
+    "at": "hlm. 4"
+   },
+   {
+    "k": "buktiaudit",
+    "at": "bagian 1"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "tugas Simulasi Audit paket 3"
+ },
+ {
+  "id": "w6-073",
+  "desk": 7,
+  "bagian": "Delapan kelompok dan kriteria awalnya",
+  "type": "cnc",
+  "q": "Paket Kelompok 3 UCD: dokumen HR-04 menyatakan klausul pada lima kontrak sampel mewajibkan pegawai menjaga kerahasiaan informasi selama bekerja dan setelah hubungan kerja berakhir sesuai perjanjian. Penilaian auditor atas kontrak sampel ini adalah ...",
+  "o": [
+   "Sesuai, A.6.2 Syarat dan ketentuan kerja",
+   "Tidak sesuai, A.6.2 Syarat dan ketentuan kerja",
+   "Sesuai, A.6.3 Kesadaran, pendidikan, dan pelatihan keamanan informasi",
+   "Tidak sesuai, A.6.3 Kesadaran, pendidikan, dan pelatihan keamanan informasi"
+  ],
+  "a": 0,
+  "e": "A.6.2 meminta perjanjian kerja menyatakan tanggung jawab keamanan informasi, dan kelima kontrak sampel memuat kewajiban kerahasiaan pegawai selama dan setelah hubungan kerja; paket tidak menunjukkan kekurangan pada kontrak itu. Penilaian ini hanya berlaku untuk lima kontrak sampel, sedangkan A.6.3 menyangkut pelatihan dan tidak diuji oleh isi kontrak.",
+  "src": [
+   {
+    "k": "annexa",
+    "at": "hlm. 4"
+   },
+   {
+    "k": "buktiaudit",
+    "at": "bagian 1"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "tugas Simulasi Audit paket 3"
+ },
+ {
+  "id": "w6-074",
+  "desk": 7,
+  "bagian": "Dokumen dan wawancara sebagai bahan bukti",
+  "type": "temuan",
+  "q": "Paket Kelompok 4 UCD: visitor log PS-03 mencatat tiga kunjungan vendor ke ruang server dengan kolom pendamping kosong. IT Manager menyatakan unit penerima kunjungan bertanggung jawab mendampingi vendor. Langkah auditor yang tepat sebelum menetapkan temuan adalah ...",
+  "o": [
+   "Menetapkan ketidaksesuaian karena kolom kosong membuktikan vendor masuk sendirian",
+   "Mencocokkan log dengan bukti pendampingan, daftar otorisasi, dan rekaman pintu atau CCTV",
+   "Menyatakan kesesuaian karena IT Manager menjamin vendor selalu didampingi",
+   "Meminta petugas keamanan melengkapi kolom pendamping yang kosong selama audit berlangsung"
+  ],
+  "a": 1,
+  "e": "Catatan paket menyebut kolom kosong belum otomatis membuktikan tidak ada pendamping, sehingga auditor mencocokkan sumber lain. Pernyataan IT Manager tidak boleh menjadi bukti tunggal, dan auditee tidak boleh mengubah dokumen atau membuat bukti baru selama audit.",
+  "src": [
+   {
+    "k": "buktiaudit",
+    "at": "bagian 1"
+   },
+   {
+    "k": "studiaudit",
+    "at": "bagian 1"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "tugas Simulasi Audit paket 4"
+ },
+ {
+  "id": "w6-075",
+  "desk": 7,
+  "bagian": "Dokumen dan wawancara sebagai bahan bukti",
+  "type": "temuan",
+  "q": "Paket Kelompok 7 UCD: kebijakan BC-01 mewajibkan restore test minimal setiap enam bulan. Register BC-03 per 1 Oktober 2026 mencatat uji terakhir pada 11 November 2025 dengan hasil berhasil tanpa laporan detail, sedangkan IT Staff menyatakan restore test dilakukan sesuai jadwal. Kesimpulan awal yang tepat adalah ...",
+  "o": [
+   "Calon ketidaksesuaian; minta laporan restore test yang lebih baru",
+   "Kesesuaian, karena uji terakhir di register tercatat berhasil",
+   "Ketidaksesuaian mayor, karena UCD tidak pernah menguji pemulihan data",
+   "Peluang peningkatan, karena uji pemulihan hanya praktik yang dianjurkan"
+  ],
+  "a": 0,
+  "e": "Jarak dari 11 November 2025 sampai 1 Oktober 2026 lebih dari enam bulan, dan pernyataan IT Staff belum didukung catatan uji yang lebih baru, sehingga kondisinya calon ketidaksesuaian terhadap BC-01 dan A.8.13 sampai bukti lain diperiksa. Kategori mayor tidak tepat karena register menunjukkan uji pemulihan pernah dilakukan.",
+  "src": [
+   {
+    "k": "buktiaudit",
+    "at": "bagian 1"
+   },
+   {
+    "k": "annexa",
+    "at": "hlm. 6"
+   },
+   {
+    "k": "audit11",
+    "at": "slide 30"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "tugas Simulasi Audit paket 7"
+ },
+ {
+  "id": "w6-076",
+  "desk": 7,
+  "bagian": "Dokumen dan wawancara sebagai bahan bukti",
+  "type": "pg",
+  "q": "Paket wawancara simulasi UCD memberi pengingat kepada auditor tentang pernyataan narasumber, yaitu ...",
+  "o": [
+   "Hanya jawaban yang mendukung adanya temuan yang perlu dicatat",
+   "Jawaban IT Manager lebih kuat daripada isi dokumen yang diberikan",
+   "Pertanyaan lanjutan sebaiknya dihindari agar auditee tidak tersinggung",
+   "Tidak dijadikan bukti tunggal bila perlu konfirmasi tambahan"
+  ],
+  "a": 3,
+  "e": "Setiap ringkasan wawancara dalam paket meminta auditor mencatat siapa yang diwawancarai, waktu, konteks jawaban, dan bukti yang perlu diverifikasi, serta tidak memperlakukan pernyataan wawancara sebagai bukti tunggal bila perlu konfirmasi tambahan. Ringkasan wawancara juga diharapkan memicu pertanyaan lanjutan.",
+  "src": [
+   {
+    "k": "buktiaudit",
+    "at": "bagian 1"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w6-077",
+  "desk": 7,
+  "bagian": "Dokumen dan wawancara sebagai bahan bukti",
+  "type": "temuan",
+  "q": "Paket Kelompok 8 UCD: ND-04 hanya berupa ringkasan yang menyatakan konfigurasi TLS portal SIAKAD sesuai baseline keamanan internal, tanpa rincian teknis dan hasil pengujian. Penilaian yang tepat atas dokumen ini adalah ...",
+  "o": [
+   "Kesesuaian terhadap A.8.24, karena ringkasan menyatakan sesuai baseline",
+   "Ketidaksesuaian terhadap A.8.24, karena rincian teknis tidak dilampirkan",
+   "Bukti belum cukup; minta hasil pemeriksaan konfigurasi TLS yang sesuai",
+   "Peluang peningkatan, karena ringkasan sudah memadai untuk audit internal"
+  ],
+  "a": 2,
+  "e": "Ringkasan itu baru klaim auditee yang belum dapat diverifikasi, sehingga catatan paket meminta dukungan hasil pemeriksaan yang sesuai. Ketidaksesuaian juga belum dapat ditetapkan karena belum ada bukti objektif bahwa kriteria tidak dipenuhi.",
+  "src": [
+   {
+    "k": "buktiaudit",
+    "at": "bagian 1"
+   },
+   {
+    "k": "audit11",
+    "at": "slide 22"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "tugas Simulasi Audit paket 8"
+ },
+ {
+  "id": "w6-078",
+  "desk": 7,
+  "bagian": "Kertas kerja E1 sampai E7",
+  "type": "pg",
+  "q": "Pada kertas kerja simulasi UCD, formulir yang memuat ID bukti, sumber atau narasumber, metode, uraian bukti objektif, dan verifikasi adalah ...",
+  "o": [
+   "E2 Audit Checklist",
+   "E3 Audit Evidence Log",
+   "E4 Audit Finding Report",
+   "E5 Audit Summary Report"
+  ],
+  "a": 1,
+  "e": "E3 Audit Evidence Log mencatat setiap bukti dengan ID, sumber, metode, uraian, dan verifikasinya. E2 berisi pertanyaan audit dan bukti yang diharapkan, sedangkan E4 memuat kategori, kriteria, bukti objektif, dan pernyataan temuan.",
+  "src": [
+   {
+    "k": "kertaskerja",
+    "at": "bagian 1"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w6-079",
+  "desk": 7,
+  "bagian": "Kertas kerja E1 sampai E7",
+  "type": "pg",
+  "q": "Menurut panduan pada kertas kerja simulasi UCD, pernyataan nonconformity pada E4 harus menyebut ...",
+  "o": [
+   "Kriteria yang berlaku, kondisi yang ditemukan, dan bukti objektif",
+   "Nama pegawai yang lalai beserta sanksi yang diusulkan",
+   "Solusi teknis dan perkiraan biaya perbaikan yang harus disiapkan auditee",
+   "Jumlah temuan dan nilai akhir kelompok auditor"
+  ],
+  "a": 0,
+  "e": "Panduan menulis NC pada kertas kerja meminta kriteria yang berlaku, kondisi yang ditemukan, dan bukti objektif. Menyebut individu yang lalai bertentangan dengan slide dosen yang meminta auditor mengevaluasi proses dan pengendalian, dan solusi teknis berada di luar tanggung jawab auditor.",
+  "src": [
+   {
+    "k": "kertaskerja",
+    "at": "bagian 1"
+   },
+   {
+    "k": "studiaudit",
+    "at": "bagian 1"
+   },
+   {
+    "k": "audit11",
+    "at": "slide 42"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w6-080",
+  "desk": 7,
+  "bagian": "Kertas kerja E1 sampai E7",
+  "type": "temuan",
+  "q": "Paket Kelompok 5 UCD: laporan EP-03 menunjukkan patch kritis PATCH-C-104 untuk SRV-04 disetujui 25 September 2026 dan belum terpasang dengan catatan 'Menunggu jadwal'. Standar EP-01 tidak menyebut tenggat pemasangan patch. Sebelum menulis E4, apa yang harus dipastikan auditor?",
+  "o": [
+   "Pendapat auditor tentang lama waktu yang wajar untuk memasang patch",
+   "Nama administrator yang bertanggung jawab atas keterlambatan patch",
+   "Jumlah server lain yang juga belum dipasangi patch kritis",
+   "Tenggat patch yang berlaku dan bukti penundaan yang disetujui"
+  ],
+  "a": 3,
+  "e": "Ketidaksesuaian memerlukan kriteria yang tidak dipenuhi, sehingga auditor harus mengetahui tenggat patch dalam prosedur patch management serta bukti pengecualian atau penundaan, sesuai catatan paket. Ukuran waktu menurut opini auditor tidak dapat menjadi kriteria.",
+  "src": [
+   {
+    "k": "buktiaudit",
+    "at": "bagian 1"
+   },
+   {
+    "k": "studiaudit",
+    "at": "bagian 1"
+   },
+   {
+    "k": "audit11",
+    "at": "slide 42"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "tugas Simulasi Audit paket 5"
+ },
+ {
+  "id": "w6-081",
+  "desk": 7,
+  "bagian": "Urutan kertas kerja dan latihan di model kampus",
+  "type": "pg",
+  "q": "Dalam alur on-site audit pada slide Pertemuan 11, langkah yang dilakukan tepat setelah evidence collection adalah ...",
+  "o": [
+   "Document review",
+   "Audit findings",
+   "Evidence verification",
+   "Audit conclusions"
+  ],
+  "a": 2,
+  "e": "Delapan langkah pada slide dosen berurutan dari opening meeting, audit communication, document review, evidence collection, evidence verification, audit findings, audit conclusions, sampai closing meeting. Bukti diverifikasi kecukupannya lebih dahulu sebelum temuan diidentifikasi.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 2 sampai 3"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w6-082",
+  "desk": 7,
+  "bagian": "Urutan kertas kerja dan latihan di model kampus",
+  "type": "pg",
+  "q": "Langkah pertama dan langkah terakhir alur on-site audit menurut slide dosen adalah ...",
+  "o": [
+   "Document review dan audit conclusions",
+   "Opening meeting dan closing meeting",
+   "Audit communication dan audit findings",
+   "Evidence collection dan evidence verification"
+  ],
+  "a": 1,
+  "e": "Alur on-site audit dibuka dengan opening meeting bersama manajemen dan auditee dan ditutup dengan closing meeting untuk menyampaikan hasil audit. Audit communication berlangsung sepanjang proses, tidak hanya pada satu titik.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 2 sampai 3, 6"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w6-083",
+  "desk": 7,
+  "bagian": "Urutan kertas kerja dan latihan di model kampus",
+  "type": "bs",
+  "q": "Dalam alur on-site audit, evidence verification dilakukan sebelum audit findings ditetapkan.",
+  "o": [
+   "Benar",
+   "Salah"
+  ],
+  "a": 0,
+  "e": "Benar. Evidence verification adalah langkah kelima dan audit findings langkah keenam, sehingga kecukupan bukti dinilai lebih dahulu sebelum kesesuaian atau ketidaksesuaian ditetapkan.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 3, 22"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ }
+]

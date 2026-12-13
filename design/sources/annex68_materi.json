@@ -1,0 +1,1112 @@
+{
+ "deck": "Materi - Annex 6-8.pdf",
+ "notes": {
+  "attr_text": "The text layer lists only the letters that are printed in the PDF top-left box. The box is a grid of six coloured cells (top row of three, bottom row of three); every cell is coloured on every slide, no cell is highlighted differently, and a letter is printed only in some cells. So presence of a letter is the only signal; the text layer cannot show colour highlighting and none is visible on the rendered pages either. Top row/bottom row positions in attr_text were read from the rendered page images. Letters are given as printed; the deck does not spell them out.",
+  "wording": "The slides quote the controls with 'should' (and 'Control:' / 'Purpose:' labels); annex.json uses 'shall'. This difference holds for all 56 controls and is not repeated in each discrepancy field; only differences beyond shall/should are listed there.",
+  "unlabelled_control": "On slides 7.4, 8.9, 8.10, 8.11, 8.12, 8.16 and 8.23 the control sentence is printed without a 'Control' label, directly under the title; it is stored as control_en.",
+  "transcription": "Text is copied as printed, including typos such as 'Fondation', 'sstandard', 'Comander', 'sattlement', 'direncakan', 'ditransimisikan'. Words broken by box wrapping are kept as the text layer gives them (for example 'Verifik asi', 'peral atan'). Slide-number artefacts (73, 86, 99, 104, 105, 115, 116, 127, 131, 135, 138, 141) are omitted. 'other' keeps reading order by box; table rows are joined with ' | '.",
+  "not_transcribed": "Text inside pictures with no text layer is not transcribed, except where noted: A.7.1 ring diagram, A.7.3 photos and site map, A.7.12 cable photos and chart, A.7.13 maintenance schedule and record images, A.8.14 data-centre power diagrams, A.8.19 table image beyond the lines listed, A.8.30 logo. The deck's section pages (pages 1, 2, 12, 13, 30, 31) only list codes and titles and belong to no single control.",
+  "labels_and_titles": "On slide 8.33 the label before the control sentence is printed 'Course:' where the other slides print 'Control:'; control_en is the text after the label. Items that are slide titles such as 'A.8.1 USER ENDPOINT DEVICES (2)' mark the start of a continuation slide of the same control. In 8.19 the items from 'No.' to '19. MessenPass 1.2' are the text of a picture laid over the table; it was read from the rendered page and 'L0phtcrack [?]' is uncertain. In 8.32 the first six items (Permintaan perubahan to Change Management) are labels inside the process picture and are not in the text layer. In 7.7 the second item is the title of the photo slide on page 21.",
+  "layout_of_attribute_box": "A.7.13 (page 28) prints the box as one row: P in the first three-cell group, a gap, then C I A. All other slides print two rows."
+ },
+ "controls": {
+  "6.1": {
+   "pages": [
+    3
+   ],
+   "attr_text": "P C I A [top row: P | bottom row: C I A]",
+   "control_en": "Background verification checks on all candidates to become personnel should be carried out prior to joining the organization and on an ongoing basis taking into consideration applicable laws, regulations and ethics and be proportional to the business requirements, the classification of the information to be accessed and the perceived risks.",
+   "purpose_en": "To ensure all personnel are eligible and suitable for the roles for which they are considered and remain eligible and suitable during their employment.",
+   "other": []
+  },
+  "6.2": {
+   "pages": [
+    4
+   ],
+   "attr_text": "P C I A [top row: P | bottom row: C I A]",
+   "control_en": "The employment contractual agreements should state the personnel’s and the organization’s responsibilities for information security.",
+   "purpose_en": "To ensure personnel understand their information security responsibilities for the roles for which they are considered.",
+   "other": []
+  },
+  "6.3": {
+   "pages": [
+    5,
+    6
+   ],
+   "attr_text": "P C I A [top row: P | bottom row: C I A]",
+   "control_en": "Personnel of the organization and relevant interested parties should receive appropriate information security awareness, education and training and regular updates of the organization's information security policy, topic-specific policies and procedures, as relevant for their job function.",
+   "purpose_en": "To ensure personnel and relevant interested parties are aware of and fulfil their information security responsibilities.",
+   "other": [
+    "Information security awareness, program pendidikan dan pelatihan harus ditetapkan sejalan dengan kebijakan keamanan informasi organisasi, kebijakan topik yang khusus dan prosedur yang relevan pada keamanan informasi, dengan mempertimbangkan informasi organisasi yang akan dilindungi dan kontrol keamanan informasi yang telah diterapkan untuk melindungi informasi.",
+    "Kesadaran (awareness), pendidikan dan pelatihan keamanan informasi",
+    "Seluruh karyawan, dan apabila relevan kontraktor, harus mendapatkan pendidikan dan pelatihan terkait keamanan informasi secara berkala sesuai dengan tugas dan tanggung jawabnya.",
+    "Personil | Pelatihan | Frekuensi | Metode",
+    "Seluruh karyawan | Pelatihan keamanan informasi | 1 x setahun | In-class / online",
+    "Seluruh karyawan | Awareness keamanan informasi | 1 x sebulan | Email blast, poster",
+    "Tim network security | Network security training & certification | 1 x setahun | Penyedia pelatihan eksternal",
+    "Tim system security | System security training & certification | 1 x setahun | Penyedia pelatihan eksternal",
+    "Tim security risk & compliance | Pelatihan & sertifikasi risiko dan kepatuhan keamanan informasi | 1 x setahun | Penyedia pelatihan eksternal"
+   ]
+  },
+  "6.4": {
+   "pages": [
+    7
+   ],
+   "attr_text": "P C C I A [top row: P, C | bottom row: C I A]",
+   "control_en": "A disciplinary process should be formalized and communicated to take actions against personnel and other relevant interested parties who have committed an information security policy violation.",
+   "purpose_en": "To ensure personnel and other relevant interested parties understand the consequences of information security policy violation, to deter and appropriately deal with personnel and other relevant interested parties who committed the violation.",
+   "other": [
+    "Proses kedisiplinan",
+    "Sebuah proses kedisiplinan formal harus dibuat dan dikomunikasikan untuk menangani pelanggaran keamanan informasi yang dilakukan oleh karyawan.",
+    "Kejadian keamanan informasi",
+    "Verifik asi",
+    "Y",
+    "T",
+    "End",
+    "Insiden keamanan informasi",
+    "Investi gasi",
+    "Y",
+    "T",
+    "Penanganani nsiden keamanan informasi",
+    "Pelanggaran keamanan informasi",
+    "Investigasi terhadap pelanggaran, mempertimbangkan:",
+    "Penyebab;",
+    "Tingkat dampak;",
+    "Pelanggaran pertama atau perulangan;",
+    "Tingkat kompetensi dari pelanggar;",
+    "Prasyarat bisnis, hukum, perundangan",
+    "Pemberian sanksi sesuai aturan yang berlaku"
+   ]
+  },
+  "6.5": {
+   "pages": [
+    8
+   ],
+   "attr_text": "P C I A [top row: P | bottom row: C I A]",
+   "control_en": "Information security responsibilities and duties that remain valid after termination or change of employment should be defined, enforced and communicated to relevant personnel and other interested parties.",
+   "purpose_en": "To protect the organization’s interests as part of the process of changing or terminating employment or contracts.",
+   "other": [
+    "Pemberhentian atau perubahan tanggung jawab pegawai",
+    "Tugas dan tanggung jawab keamanan informasi yang tetap berlaku setelah pemberhentian atau perubahan status / posisi kepegawaian harus didefinisikan, dikomunikasikan kepada karyawan atau kontraktor dan ditegakkan.",
+    "Diinformasikan",
+    "Perjanjian kerja",
+    "Kewajiban keamanan informasi",
+    "Contoh :",
+    "Menjaga kerahasiaan informasi organisasi selama 2 tahun kedepan",
+    "Karyawan / kontraktor",
+    "Berhenti",
+    "Berubah tugas & tanggung jawab (mutasi, promosi, demosi)",
+    "Perubahan hak & tanggung jawab terkait keamanan informasi",
+    "Mencakup, a.l.,:",
+    "Hak akses ke sistem & informasi;",
+    "Otoritas pada proses maupun sistem;",
+    "Alat / ruang kerja"
+   ]
+  },
+  "6.6": {
+   "pages": [
+    9
+   ],
+   "attr_text": "P C [top row: P | bottom row: C]",
+   "control_en": "Confidentiality or non-disclosure agreements reflecting the organization’s needs for the protection of information should be identified, documented, regularly reviewed and signed by personnel and other relevant interested parties.",
+   "purpose_en": "To maintain confidentiality of information accessible by personnel or external parties.",
+   "other": [
+    "Perjanjian menjaga kerahasiaan (NDA);",
+    "Persyaratan untuk perjanjian menjaga kerahasiaan yang menjelaskan kebutuhan organisasi untuk perlindungan informasi harus diidentifikasi, dievaluasi secara berkala dan didokumentasikan.",
+    "NDA",
+    "Jenis informasi yang harus dilindungi",
+    "Audit penggunaan informasi rahasia",
+    "Durasi perjanjian",
+    "Proses pelaporan jika terjadi kebocoran",
+    "Persyaratan keamanan jika perjanjian berakhir",
+    "Aturan pengembalian dan pemusnahan informasi",
+    "Persetujuan penggunaan informasi rahasia"
+   ]
+  },
+  "6.7": {
+   "pages": [
+    10
+   ],
+   "attr_text": "P C I A [top row: P | bottom row: C I A]",
+   "control_en": "Security measures should be implemented when personnel are working remotely to protect information accessed, processed or stored outside the organization’s premises.",
+   "purpose_en": "To ensure the security of information when personnel are working remotely",
+   "other": [
+    "Teleworking",
+    "Kebijakan dan tindakan untuk mendukung keamanan harus diimplementasikan untuk melindungi informasi yang diakses, diproses atau disimpan di lokasi teleworking",
+    "Kontrol:",
+    "Kebijakan:",
+    "Apa yang boleh & tidak boleh;",
+    "Panduan penggunaan aman (lokasi & perangkat);",
+    "Perangkat pribadi;",
+    "Klasifikasi dan penanganan informasi.",
+    "Kontrol teknis:",
+    "Pengendalian akses (remote access);",
+    "Pengamanan fisik;",
+    "Anti malware;",
+    "Remote disabling, erasure;",
+    "Backup informasi;",
+    "Pencabutan hak akses & pengembalian perangkat / informasi"
+   ]
+  },
+  "6.8": {
+   "pages": [
+    11
+   ],
+   "attr_text": "P C I A [top row: P | bottom row: C I A]",
+   "control_en": "The organization should provide a mechanism for personnel to report observed or suspected information security events through appropriate channels in a timely manner.",
+   "purpose_en": "To support timely, consistent and effective reporting of information security events that can be identified by personnel.",
+   "other": [
+    "Setiap pihak yang terlibat dalam keamanan informasi perlu dibuat peka terhadap kewajiban dalan melakukan pelaporan secepat mungkin untuk meminimalisasi dampak insiden keamanan sistem informasi seperti misalnya kebocoran informasi, control yang tidak efektif, kesalahan manusia, pelanggaran akses, celah software."
+   ]
+  },
+  "7.1": {
+   "pages": [
+    14
+   ],
+   "attr_text": "P C I A [top row: P | bottom row: C I A]",
+   "control_en": "Security perimeters should be defined and used to protect areas that contain information and other associated assets.",
+   "purpose_en": "To prevent unauthorized physical access, damage and interference to the organization’s information and other associated assets.",
+   "other": [
+    "Perimeter keamanan harus didefinisikan dan digunakan untuk melindungi area yang terdapat informasi maupun fasilitas pengolahan informasi yang sensitif dan kritikal."
+   ]
+  },
+  "7.2": {
+   "pages": [
+    15
+   ],
+   "attr_text": "P C I A [top row: P | bottom row: C I A]",
+   "control_en": "Secure areas should be protected by appropriate entry controls and access points.",
+   "purpose_en": "To ensure only authorized physical access to the organization’s information and other associated assets occurs.",
+   "other": [
+    "*Area aman harus dilindungi dengan pengendalian akses masuk untuk memastikan akses hanya diberikan kepada personil yang ber wenang."
+   ]
+  },
+  "7.3": {
+   "pages": [
+    16
+   ],
+   "attr_text": "P C I A [top row: P | bottom row: C I A]",
+   "control_en": "Physical security for offices, rooms and facilities should be designed and implemented.",
+   "purpose_en": "To prevent unauthorized physical access, damage and interference to the organization’s information and other associated assets in offices, rooms and facilities.",
+   "other": [
+    "Ruang Server 407",
+    "Keamanan fisik untuk kantor ruang kerja dan fasilitas fisik organisasi harus didesain dan diimplementasikan."
+   ]
+  },
+  "7.4": {
+   "pages": [
+    17
+   ],
+   "attr_text": "P D A [top row: P, D | bottom row: A]",
+   "control_en": "Premises should be continuously monitored for unauthorized physical access",
+   "purpose_en": "To detect and deter unauthorized physical access",
+   "other": [
+    "Organization need to:",
+    "1. Prepare surveillance systems, such us : guards, intruder alarms, video monitoring systems such as closed-circuit television and physical security information management software either managed internally or by a monitoring service provider",
+    "2. Ensure the design of monitoring systems kept confidential because disclosure can facilitate undetected break-ins",
+    "3. Monitoring systems should be protected from unauthorized access",
+    "4. The alarm system control panel should be placed in an alarmed zone",
+    "5. The Monitoring system should regularly be tested to ensure that it is working",
+    "6. Taking into consideration local laws and regulations including data protection and PII protection legislation, especially regarding the monitoring of personnel and recorded video retention periods."
+   ]
+  },
+  "7.5": {
+   "pages": [
+    18
+   ],
+   "attr_text": "P C I A [top row: P | bottom row: C I A]",
+   "control_en": "Protection against physical and environmental threats, such as natural disasters and other intentional or unintentional physical threats to infrastructure should be designed and implemented.",
+   "purpose_en": "To prevent or reduce the consequences of events originating from physical and environmental threats.",
+   "other": []
+  },
+  "7.6": {
+   "pages": [
+    19
+   ],
+   "attr_text": "P C I A [top row: P | bottom row: C I A]",
+   "control_en": "Security measures for working in secure areas should be designed and implemented.",
+   "purpose_en": "To protect information and other associated assets in secure areas from damage and unauthorized interference by personnel working in these areas.",
+   "other": [
+    "Prosedur untuk bekerja di area aman harus didesain dan diimplementasikan."
+   ]
+  },
+  "7.7": {
+   "pages": [
+    20,
+    21
+   ],
+   "attr_text": "P C [top row: P | bottom row: C]",
+   "control_en": "Clear desk rules for papers and removable storage media and clear screen rules for information processing facilities should be defined and appropriately enforced.",
+   "purpose_en": "To reduce the risks of unauthorized access, loss of and damage to information on desks, screens and in other accessible locations during and outside normal working hours.",
+   "other": [
+    "Kebijakan clear desk untuk kertas dan removable storage media serta kebijakan clear screen untuk fasilitas pengolahan informasi harus diimplementasikan.",
+    "20 INFORMATION SECURITY RISKS"
+   ]
+  },
+  "7.8": {
+   "pages": [
+    22
+   ],
+   "attr_text": "P C I A [top row: P | bottom row: C I A]",
+   "control_en": "Equipment should be sited securely and protected.",
+   "purpose_en": "To reduce the risks from physical and environmental threats, and from unauthorized access and damage.",
+   "other": [
+    "Peralatan",
+    "Aman dari ancaman lingkungan",
+    "Meletakkan peralatan jauh dari sumber panas, api, cairan, bahan yang bersifat korosif, sumber magnet kuat, getaran, interferensi;",
+    "Meletakan peralatan pada ruangan dengan kondisi lingkungan yang terkendali (temperatur, kelembaban dan debu);",
+    "Menghindari aktivitas makan, minum, merokok pada lokasi yang dekat dengan peralatan;",
+    "Menggunakan perangkat untuk mencegah lonjakan arus listrik.",
+    "Aman dari ancaman akses tanpa izin",
+    "Meletakkan peralatan yang menyimpan atau mengolah informasi sensitif pada lokasi yang tidak mudah diakses oleh pihak umum atau pihak yang tidak berkepentingan;",
+    "Menggunakan ruangan, lemari, rak khusus yang dapat dikendalikan aksesnya untuk menyimpan peralatan yang menyimpan atau mengolah informasi sensitif.",
+    "Untuk peralatan yang digunakan secara bersama (printer, fotocopy), perlu diimplementasikan kontrol untuk menghindari akses tanpa izin",
+    "Peralatan harus ditempatkan dan dilindungi untuk mengurangi risiko dari ancaman lingkungan serta akses tanpa izin."
+   ]
+  },
+  "7.9": {
+   "pages": [
+    23
+   ],
+   "attr_text": "P C I A [top row: P | bottom row: C I A]",
+   "control_en": "Off-site assets should be protected.",
+   "purpose_en": "To prevent loss, damage, theft or compromise of off-site devices and interruption to the organization’s operations.",
+   "other": [
+    "Perlindungan aset off premises",
+    "Jangan ditinggal tanpa pengawasan",
+    "Perlindungan perlu mempertimbangkan risiko dari lokasi off premises dan petunjuk dari pembuat",
+    "Dokumentasi dari peralatan, lokasi off premises dan penanggung jawab",
+    "Pengamanan mencakup informasi yang tersimpan maupun yang ditransmisikan",
+    "Pengamanan terhadap peral atan dan aset yang terletak diluar area organisasi harus diimplementasikan sesuai den gan risiko dari lokasi peralat an dan aset tersebut"
+   ]
+  },
+  "7.10": {
+   "pages": [
+    24,
+    25
+   ],
+   "attr_text": "P C I A [top row: P | bottom row: C I A]",
+   "control_en": "disposal in accordance with the organization’s classification scheme.and handling requirements",
+   "purpose_en": "To ensure only authorized disclosure, modification, removal or destruction of information on storage media",
+   "other": [
+    "Storage media diantaranya adalah usb drive, hardisk mobile, micro usb, storage smartphone",
+    "Media informasi akan dimusnahkan",
+    "Analisa",
+    "Tidak ada informasi sensitif",
+    "Ada informasi sensitif",
+    "Tidak perlu perlakuan khusus",
+    "Perlu secure disposal",
+    "Lakukan secure disposal",
+    "Dokumentasikan proses secure disposal",
+    "Metode:",
+    "Penghancuran media secara fisik;",
+    "Dibakar;",
+    "Pulped (dijadikan bubur kertas);",
+    "Secure format;",
+    "Degaussing.",
+    "Media harus didispose secara aman apabila tidak digunakan kembali, dengan menggunakan prosedur formal.",
+    "A.7.10 STORAGE MEDIA (2)",
+    "Pemindahan (removal of) aset",
+    "Peralatan, informasi atau perangkat lunak tidak boleh dipindahkan ke luar lokasi organisasi (off-site) tanpa otorisasi terlebih dahulu.",
+    "Pemindahan aset",
+    "Otorisasi pemberian izin pemindahan",
+    "Pembatasan personil yang dapat memindahkan aset",
+    "Pemantauan dan dokumentasi pemindahan aset & pengembaliannya",
+    "Verifikasi & pemeriksaan spot check terhadap keberadaan aset"
+   ],
+   "discrepancy": "Slide control text is truncated: it begins at 'disposal in accordance with' and omits 'Storage media shall be managed through their life cycle of acquisition, use, transportation and' that annex.json has before it; the slide also prints 'scheme.and' with no space."
+  },
+  "7.11": {
+   "pages": [
+    26
+   ],
+   "attr_text": "P D I A [top row: P, D | bottom row: I, A]",
+   "control_en": "Information processing facilities should be protected from power failures and other disruptions caused by failures in supporting utilities.",
+   "purpose_en": "To prevent loss, damage or compromise of information and other associated assets, or interruption to the organization’s operations due to failure and disruption of supporting utilities.",
+   "other": [
+    "Penggunaannya sesuai dengan spesifikasi dari perangkat yang didukung",
+    "Perangkat pendukung selalu diperiksa dan dipelihara",
+    "Apabila diperlukan, pasokan lebih dari satu.",
+    "Kapasitasnya selalu dievaluasi dalam mendukung perangkat",
+    "Dimonitor dan apabila diperlukan terdapat peringatan apabila terjadi kerusakan",
+    "Peralatan harus dilindungi dari hilangnya daya listrik atau gangguan lain yang disebabkan oleh kegagalan dari sara na pendukung."
+   ]
+  },
+  "7.12": {
+   "pages": [
+    27
+   ],
+   "attr_text": "P C A [top row: P | bottom row: C, A]",
+   "control_en": "Cables carrying power, data or supporting information services should be protected from interception, interference or damage.",
+   "purpose_en": "To prevent loss, damage, theft or compromise of information and other associated assets and interruption to the organization’s operations related to power and communications cabling.",
+   "other": [
+    "Kabel listrik dan komunikasi yang dilalui data atau layanan pendukung informasi harus dilindungi dari intersepsi, interferensi dan kerusakan."
+   ]
+  },
+  "7.13": {
+   "pages": [
+    28
+   ],
+   "attr_text": "P C I A [single row: P, then a gap, then C I A]",
+   "control_en": "Equipment should be maintained correctly to ensure availability, integrity and confidentiality of information.",
+   "purpose_en": "To prevent loss, damage, theft or compromise of information and other associated assets and interruption to the organization’s operations caused by lack of maintenance.",
+   "other": [
+    "Dilakukan oleh personil yang kompeten",
+    "Terdokumentasi",
+    "Terawasi dan terverifikasi",
+    "Peralatan harus dipelihara secara baik untuk memastikan ketersediaan dan integritasnya secara berkesinambungan."
+   ]
+  },
+  "7.14": {
+   "pages": [
+    29
+   ],
+   "attr_text": "P C [top row: P | bottom row: C]",
+   "control_en": "Items of equipment containing storage media should be verified to ensure that any sensitive data and licensed software has been removed or securely overwritten prior to disposal or re-use.",
+   "purpose_en": "To prevent leakage of information from equipment to be disposed or re-used.",
+   "other": [
+    "Penghancuran media penyimpanan data",
+    "Secure format",
+    "Backup",
+    "Peralatan",
+    "Disposal",
+    "Digunakan kembali",
+    "Seluruh peralatan yang berisi informasi / media penyimpanan informasi harus dipastikan bahwa informasi sensitif dan lisensi perangkat lunak sudah dihapus sebelum proses disposal atau penggunaan kembali"
+   ]
+  },
+  "8.1": {
+   "pages": [
+    32,
+    33
+   ],
+   "attr_text": "P C I A [top row: P | bottom row: C I A]",
+   "control_en": "Information stored on, processed by or accessible via user endpoint devices should be protected.",
+   "purpose_en": "To protect information against the risks introduced by using user endpoint devices.",
+   "other": [
+    "Kontrol:",
+    "Kebijakan:",
+    "Apa yang boleh & tidak boleh;",
+    "Panduan penggunaan aman;",
+    "Perangkat pribadi;",
+    "Klasifikasi dan penanganan informasi.",
+    "Kontrol teknis:",
+    "Pengendalian akses;",
+    "Teknologi kriptografi;",
+    "Anti malware;",
+    "Remote disabling, erasure;",
+    "Backup informasi.",
+    "data in motion",
+    "data at rest",
+    "data in use",
+    "data at rest",
+    "data in use",
+    "data at rest",
+    "data in use",
+    "A.8.1 USER ENDPOINT DEVICES (2)",
+    "Yang dimaksud user endpoint devices adalah di antaranya: smartphone, mobile hard disk, USB drive",
+    "Kebijakan dan tindakan untuk mendukung keamanan harus dibuat untuk mengelola risiko yang muncul dari penggunaan perangkat mobile.",
+    "Peralatan pengguna yang tidak diawasi (unattended)",
+    "Pengguna harus memastikan bahwa peralatan pengguna yang tidak diawasi telah diamankan."
+   ],
+   "discrepancy": "Slide title and control print 'user endpoint devices'; annex.json prints 'user end point devices' (spelling only)."
+  },
+  "8.2": {
+   "pages": [
+    34
+   ],
+   "attr_text": "P C I A [top row: P | bottom row: C I A]",
+   "control_en": "The allocation and use of privileged access rights should be restricted and managed.",
+   "purpose_en": "To ensure only authorized users, software components and services are provided with privileged access rights.",
+   "other": [
+    "Hak akses khusus (privileged access rights): Hak akses dengan kendali penuh pada sistem atau aplikasi misal: administrator, admin, super-admin, root,",
+    "Identifikasi sistem & layanan informasi beserta hak akses khusus dan pemegang hak akses khusus tersebut;",
+    "Proses pengalokasian dan otorisasinya perlu dijelaskan dan didokumentasikan;",
+    "Penggunaan userID yang berbeda untuk kebutuhan operasional & bisnis normal;",
+    "Kontrol khusus untuk shared hak akses khusus, misal dual control, penyimpanan userID dan password khusus pada lokasi aman, privileged access management tools;",
+    "Peninjauan penggunaan hak akses khusus secara berkala;",
+    "Alokasi dan penggunaan hak akses khusus harus dibatasi dan dikendalikan."
+   ]
+  },
+  "8.3": {
+   "pages": [
+    35
+   ],
+   "attr_text": "P C I A [top row: P | bottom row: C I A]",
+   "control_en": "Access to information and other associated assets should be restricted in accordance with the established topic-specific policy on access control.",
+   "purpose_en": "To ensure only authorized access and to prevent unauthorized access to information and other associated assets.",
+   "other": [
+    "Prinsip need to know & need to have",
+    "Pembatasan akses informasi",
+    "Prasyarat bisnis & keamanan informasi yang dituangkan dalam kebijakan pengendalian akses, termasuk UAM & SAM.",
+    "Kontrol untuk membatasi akses secara fisik maupun logical",
+    "Kontrol untuk membatasi operasi pada informasi dan/atau sistem informasi, misalnya : read, write, execute, copy, create, delete, …",
+    "Kontrol untuk membatasi tampilan informasi pada sistem atau hasil cetakan.",
+    "Akses ke informasi dan fungsi sistem aplikasi harus dibatasi sesuai dengan kebijakan pengendalian akses."
+   ]
+  },
+  "8.4": {
+   "pages": [
+    36
+   ],
+   "attr_text": "P C I A [top row: P | bottom row: C I A]",
+   "control_en": "Read and write access to source code, development tools and software libraries should be appropriately managed.",
+   "purpose_en": "To prevent the introduction of unauthorized functionality, avoid unintentional or malicious changes and to maintain the confidentiality of valuable intellectual property.",
+   "other": [
+    "Pengamanan source code dan item terkait (requirements, specifications, design, testing)",
+    "Pembatasan akses ke source code.",
+    "Prosedur resmi untuk pengelolaan source code (otorisasi untuk pemberian akses, otorisasi untuk perubahan, versioning).",
+    "Penyimpanan source code (pada lokasi yang aman, tidak pada sistem production).",
+    "Backup, escrow, audit trail, checksum.",
+    "Akses ke source code program harus dibatasi."
+   ]
+  },
+  "8.5": {
+   "pages": [
+    37
+   ],
+   "attr_text": "P C I A [top row: P | bottom row: C I A]",
+   "control_en": "Secure authentication technologies and procedures should be implemented based on information access restrictions and the topic-specific policy on access control.",
+   "purpose_en": "To ensure a user or an entity is securely authenticated, when access to systems, applications and services is granted.",
+   "other": [
+    "Secure logon",
+    "Menampilkan pesan peringatan bahwa sistem hanya dapat diakses oleh pengguna yang sah",
+    "Membatasi jumlah kesalahan login (mencegah brute force attack)",
+    "Tidak menampilkan pesan bantuan dalam proses login",
+    "Tidak mengirimkan password dalam bentuk cleartext (ftp, telnet)",
+    "Mencatat log untuk percobaan akses (berhasil maupun gagal)",
+    "Tidak menampilkan password yang dimasukkan",
+    "Apabila disyaratkan oleh kebijakan pengendalian akses, akses ke sistem dan aplikasi harus dikendalikan dengan prosedur logon yang aman."
+   ]
+  },
+  "8.6": {
+   "pages": [
+    38
+   ],
+   "attr_text": "P D I A [top row: P, D | bottom row: I, A]",
+   "control_en": "The use of resources should be monitored and adjusted in line with current and expected capacity requirements.",
+   "purpose_en": "To ensure the required capacity of information processing facilities, human resources, offices and other facilities.",
+   "other": [
+    "Manajemen kapasitas",
+    "Kapasitas sumber daya mencakup a.l., SDM, infrastruktur sistem, jaringan, lisensi, ruangan, sarana pendukung.",
+    "Identifikasi prasyarat (keperluan) kapasitas sumber daya",
+    "Pemantauan dan penyesuaian (tuning) penggunaan kapasitas sumber daya",
+    "Penyusunan proyeksi penggunaan kapasitas sumber daya",
+    "Pelaksanaan dan dokumentasi capacity planning",
+    "Penggunaan sumber daya harus dimonitor, di-tuning, dan dibuat proyeksi keperluan di masa depan untuk memastikan pemenuhan kinerja sistem yang diperlukan."
+   ]
+  },
+  "8.7": {
+   "pages": [
+    39
+   ],
+   "attr_text": "P D C C I A [top row: P, D, C | bottom row: C I A]",
+   "control_en": "Protection against malware should be implemented and supported by appropriate user awareness.",
+   "purpose_en": "To ensure information and other associated assets are protected against malware.",
+   "other": [
+    "Pengendalian malware",
+    "Peningkatan awareness pengguna terhadap risiko malware.",
+    "Segmentasi dan pengisolasian sistem dengan kritikalitas tinggi",
+    "Penggunaan perangkat lunak untuk mendeteksi dan mencegah malware termasuk proses updating dan scanning",
+    "Aturan terkait pembatasan instalasi perangkat lunak dan penggunaan removable media termasuk kontrol pencegahan dan pendeteksiannya.",
+    "Aturan terkait pengaturan akses ke internet termasuk kontrol untuk mencegah akses ke situs yang kurang aman",
+    "Mengurangi kelemahan teknis dari sistem (technical vulnerability)",
+    "Prosedur terkait pelaporan, penanganan dan pemulihan",
+    "Backup sistem dan informasi",
+    "Kontrol untuk mendeteksi, mencegah dan memulihkan terhadap malware harus diimplementasikan bersama dengan peningkatan pemahaman pengguna."
+   ]
+  },
+  "8.8": {
+   "pages": [
+    40
+   ],
+   "attr_text": "P C I A [top row: P | bottom row: C I A]",
+   "control_en": "Information about technical vulnerabilities of information systems in use should be obtained, the organization’s exposure to such vulnerabilities should be evaluated and appropriate measures should be taken.",
+   "purpose_en": "To prevent exploitation of technical vulnerabilities.",
+   "other": [
+    "Proses pengelolaan kelemahan teknis",
+    "Identifikasi target waktu perbaikan",
+    "Menganalisa risiko terkait dan melakukan rencana mitigasi",
+    "Pengelolaan patch melalui identifikasi impact jika dilakukan instalasi dibandingkan kondisi kelemahan yang ada",
+    "Sistem dengan risiko tinggi menjadi prioritas",
+    "Sejalan dengan proses insiden manajemen",
+    "Melakukan monitoring dan evaluasi secara berkala",
+    "Informasi tentang kelemahan teknis sistem informasi yang digunakan harus diperoleh dalam tepat waktu, gambaran organisasi untuk kelemahan tersebut dievaluasi dan langkah yang tepat diambil untuk mengatasi risiko yang terkait."
+   ]
+  },
+  "8.9": {
+   "pages": [
+    41
+   ],
+   "attr_text": "P C I A [top row: P | bottom row: C I A]",
+   "control_en": "Configurations of hardware, software, services and networks should be established, documented, implemented, monitored and reviewed.",
+   "purpose_en": "To ensure hardware, software, services and networks function correctly with required security settings, and configuration is not altered by unauthorized or incorrect changes",
+   "other": [
+    "Organization need to:",
+    "1. Define Standard configuration templates",
+    "2. Ensure the level of sstandard configuration protection in order to determine a sufficient level of security",
+    "3. To reviewed the standard configuration periodically and updated when new threats or vulnerabilities need to be addressed, or when new software or hardware versions are introduced",
+    "4. Configuration recorded and a log should be maintained of all configuration changes, such us: up-to-date owner, last change, version, etc"
+   ],
+   "discrepancy": "annex.json reads 'Configurations, including security configurations, of hardware, ...'; the slide control omits ', including security configurations,'."
+  },
+  "8.10": {
+   "pages": [
+    42
+   ],
+   "attr_text": "P C [top row: P | bottom row: C]",
+   "control_en": "Information stored in information systems, devices or in any other storage media should be deleted when no longer required.",
+   "purpose_en": "To prevent unnecessary exposure of sensitive information and to comply with legal, statutory, regulatory and contractual requirements for information deletion.",
+   "other": [
+    "Organization need to:",
+    "1. Selecting a deletion method (e.g. electronic overwriting or cryptographic erasure)",
+    "2. Recording the results of deletion as evidence;",
+    "3. When using service suppliers of information deletion, obtaining evidence of information deletion from them."
+   ]
+  },
+  "8.11": {
+   "pages": [
+    43
+   ],
+   "attr_text": "P C [top row: P | bottom row: C]",
+   "control_en": "Data masking should be used in accordance with the organization’s topic-specific policy",
+   "purpose_en": "To limit the exposure of sensitive data including PII, and to comply with legal, statutory, regulatory and contractual requirements",
+   "other": [
+    "Organization need to:",
+    "1. Ensure the protection of sensitive data (e.g. PII), by hiding such data, using techniques such as data masking, pseudonymization or anonymization",
+    "2. Ensure disconnect the link between PII and the identity of the PII principal or the link between other sensitive information",
+    "3. Considered data masking techniques, such us : encryption, replacing values with their hash, substitution (changing one value for another to hide sensitive data), etc"
+   ],
+   "discrepancy": "Slide control ends after 'topic-specific policy'; annex.json continues 'on access control and other related topic-specific policies, and business requirements, taking applicable legislation into consideration'."
+  },
+  "8.12": {
+   "pages": [
+    44
+   ],
+   "attr_text": "P D C [top row: P, D | bottom row: C]",
+   "control_en": "Data leakage prevention measures should be applied to systems, networks and any other devices that process, store or transmit sensitive information",
+   "purpose_en": "To detect and prevent the unauthorized disclosure and extraction of information by individuals or systems",
+   "other": [
+    "Organization need to:",
+    "1. Identifying and classifying information to protect against leakage (e.g. personal information, pricing models and product designs)",
+    "2. Monitoring channels of data leakage (e.g. email, file transfers, mobile devices and portable storage devices)",
+    "3. Acting to prevent information from leaking (e.g. quarantine emails containing sensitive information)",
+    "4. Use data leakage prevention tools"
+   ]
+  },
+  "8.13": {
+   "pages": [
+    45
+   ],
+   "attr_text": "P I A [top row: P | bottom row: I, A]",
+   "control_en": "Backup copies of information, software and systems should be maintained and regularly tested in accordance with the agreed topic-specific policy on backup.",
+   "purpose_en": "To enable recovery from loss of data or systems.",
+   "other": [
+    "Backup",
+    "Kebijakan backup untuk mendefinisikan keperluan bisnis terkait backup informasi, perangkat lunak dan sistem, e.g., informasi yang perlu di-backup, periode, retensi, keamanan",
+    "Prosedur pelaksanaan backup, restore dan pengujian hasil backup. Termasuk tugas dan tanggung jawab pelaksanaannya",
+    "Penyimpanan salinan backup secara aman baik onsite maupun offsite. Mencakup pengendalian akses, kondisi lingkungan, enkripsi",
+    "Pengujian restore untuk memastikan backup dapat di-restore dengan baik dalam jangka waktu yang ditetapkan",
+    "Salinan backup dari informasi, perangkat lunak dan sistem harus dibuat dan diuji secara berkala sesuai dengan kebijakan backup yang disepakati."
+   ]
+  },
+  "8.14": {
+   "pages": [
+    46,
+    47
+   ],
+   "attr_text": "P A [top row: P | bottom row: A]",
+   "control_en": "Information processing facilities should be implemented with redundancy sufficient to meet availability requirements.",
+   "purpose_en": "To ensure the continuous operation of information processing facilities.",
+   "other": [
+    "Fasilitas pemrosesan informasi harus diimplementasikan dengan redudansi yang mencukupi untuk memenuhi kebutuhan ketersediaan.",
+    "A.8.14 REDUNDANCY OF INFORMATION PROCESSING FACILITIES (2)",
+    "Consideration:",
+    "a. contracting with two or more suppliers of network and critical information processing facilities such as internet service providers;",
+    "b. using redundant networks;",
+    "c. using two geographically separate data centres with mirrored systems;",
+    "d. using physically redundant power supplies or sources;",
+    "e. using multiple parallel instances of software components, with automatic load balancing between them (between instances in the same data centre or in different data centres);",
+    "f. having duplicated components in systems (e.g. CPU, hard disks, memories) or in networks (e.g. firewalls, routers, switches).",
+    "g. Where applicable, preferably in production"
+   ]
+  },
+  "8.15": {
+   "pages": [
+    48,
+    49,
+    50
+   ],
+   "attr_text": "D C I A [top row: D | bottom row: C I A]",
+   "control_en": "Logs that record activities, exceptions, faults and other relevant events should be produced, stored, protected and analyzed.",
+   "purpose_en": "To record events, generate evidence, ensure the integrity of log information, prevent against unauthorized access, identify information security events that can lead to an information security incident and to support investigations.",
+   "other": [
+    "Pengamanan informasi log",
+    "Pembatasan akses ke log files",
+    "Menghindari mencatat log dari informasi sensitif (password).",
+    "Perlindungan terhadap informasi log, e.g., melakukan enkripsi terhadap log files, membuat dan melindungi message digest dari log, pengamanan fisik",
+    "Mengamankan sistem yang menghasilkan log untuk memastikan log tetap dihasilkan oleh sistem.",
+    "Mengamankan komunikasi log dari sistem yang menghasilkan log ke sistem repositori log.",
+    "Melakukan backup secara berkala",
+    "Fasilitas logging dan informasi log harus dilindungi dari tampering dan akses tanpa izin.",
+    "A.8.15 LOGGING (2)",
+    "Logging kejadian (event logging);",
+    "Log kejadian yang merekam aktivitas pengguna, pengecualian, kesalahan, dan kejadian keamanan informasi harus dihasilkan, disimpan dan ditinjau secara berkala.",
+    "Event log",
+    "User ID pengguna maupun administrator sistem;",
+    "Waktu login dan logout;",
+    "Aktivitas / transaksi pengguna;",
+    "Percobaan akses (berhasil atau tidak);",
+    "Perubahan konfigurasi atau sistem;",
+    "IP address, tcp port, hostname;",
+    "Kesalahan (fault, error);",
+    "Dll.",
+    "Harus dihasilkan sistem, disimpan dalam periode yang disepakati, dan ditinjau secara berkala dengan memperhatikan kejadian, insiden yang terjadi serta periode penyimpanan log",
+    "Harus diamankan untuk mencegah penonaktifan, penghapusan, perubahan serta pengungkapan tanpa izin.",
+    "A.8.15 LOGGING (3)",
+    "Log administrator dan operator;",
+    "Aktivitas administrator dan operator sistem harus di-log dan log tersebut harus dilindungi dan secara berkala ditinjau.",
+    "Pemegang hak akses khusus mungkin dapat memanipulasi log pada fasilitas pengolahan informasi di bawah kendali langsung mereka, oleh karena itu perlu untuk melindungi dan meninjau log untuk menjaga akuntabilitas untuk hak akses khusus tersebut.",
+    "Contoh Perekaman Log administrator dan operator",
+    "a) dates, times and details of key events, e.g. log-on and log-off;",
+    "b) changes to system configuration;",
+    "c) use of privileges;",
+    "d) use of system utilities and applications;",
+    "e) net work addresses and protocols;",
+    "f) alarms raised by the access control system;",
+    "g) activation and de-activation of protection systems, such as anti-virus systems and intrusion"
+   ],
+   "discrepancy": "Slide control prints 'analyzed'; annex.json prints 'analysed' (spelling only)."
+  },
+  "8.16": {
+   "pages": [
+    51
+   ],
+   "attr_text": "D C C I A [top row: D, C | bottom row: C I A]",
+   "control_en": "Networks, systems and applications should be monitored for anomalous behaviour and appropriate actions taken to evaluate potential information security incidents",
+   "purpose_en": "To detect anomalous behaviour and potential information security incidents.",
+   "other": [
+    "Organization need to:",
+    "1. Maintained monitoring records to defined retention periods",
+    "2. Monitored outbound and inbound network, system and application traffic",
+    "3. Monitored access to systems, servers, networking equipment, monitoring system, critical applications",
+    "4. Monitored critical or admin level system and network configuration files",
+    "5. Monitored logs from security tools [e.g. antivirus, IDS, intrusion prevention system (IPS), web filters, firewalls, data leakage prevention]",
+    "6. Monitored event logs relating to system and network activity",
+    "7. Checking that the code being executed is authorized",
+    "8. Monitored use of the resources (e.g. CPU, hard disks, memory, bandwidth) and their performance"
+   ]
+  },
+  "8.17": {
+   "pages": [
+    52
+   ],
+   "attr_text": "D I [top row: D | bottom row: I]",
+   "control_en": "The clocks of information processing systems used by the organization should be synchronized to approved time sources.",
+   "purpose_en": "To enable the correlation and analysis of security-related events and other recorded data, and to support investigations into information security incidents.",
+   "other": [
+    "Referensi waktu tunggal",
+    "NTP / sinkronisasi manual",
+    "Sistem A",
+    "CCTV A",
+    "Perangkat jaringan A",
+    "Perangkat jaringan B",
+    "Perangkat Keamanan A",
+    "Aplikasi A",
+    "Waktu (clock) dari seluruh sistem informasi yang relevan dalam sebuah organisasi atau domain keamanan informasi harus disinkronisasikan dengan sebuah sumber referensi waktu."
+   ]
+  },
+  "8.18": {
+   "pages": [
+    53
+   ],
+   "attr_text": "P C I A [top row: P | bottom row: C I A]",
+   "control_en": "The use of utility programs that can be capable of overriding system and application controls should be restricted and tightly controlled.",
+   "purpose_en": "To ensure the use of utility programs does not harm system and application controls for information security.",
+   "other": [
+    "Anti virus",
+    "File managers, e.g., Total Comander",
+    "File & registry cleaner, e.g., Cleaner",
+    "System monitor, e.g., CPU-Z",
+    "Network utilities, e.g., network scanner, ipconfig",
+    "Program utility dengan hak khusus (privileged utility program)",
+    "Penggunaannya harus dikelola:",
+    "identifikasi apa yang boleh dan tidak boleh;",
+    "Instalasi, uninstall dan disabling;",
+    "permintaan dan persetujuannya;",
+    "inventarisasi.",
+    "Pembatasan penggunaannya hanya kepada personil yang memiliki kepentingan (need to have).",
+    "Penggunaan program utility yang dapat meng-overide kontrol sistem dan aplikasi harus sangat dibatasi dan dikendalikan secara ketat"
+   ]
+  },
+  "8.19": {
+   "pages": [
+    54,
+    55
+   ],
+   "attr_text": "P C I A [top row: P | bottom row: C I A]",
+   "control_en": "Procedures and measures should be implemented to securely manage software installation on operational systems.",
+   "purpose_en": "To ensure the integrity of operational systems and prevent exploitation of technical vulnerabilities.",
+   "other": [
+    "Kebijakan Instalasi Software",
+    "Standar software yang diijinkan untuk diinstall di perangkat",
+    "Software yang dilarang untuk diinstall di perangkat (contoh : software khusus penggunaan pribadi, tidak berlisensi, yang teridentifikasi adanya malicious code,dll",
+    "Daftar Software yang diijinkan",
+    "Jenis | Nama Program",
+    "Operating System (OS) | Windows 8 beserta update, patches dan komponennya. Windows 7 beserta update, patches dan komponennya.",
+    "Office Application | Microsoft Office 2003, 2007, 2010 beserta update, patches dan komponennya. Microsoft Visio Professional beserta update, patches dan komponennya. Adobe Reader",
+    "Antivirus | McAfee beserta update, patches dan komponennya. SMADAV beserta update, patches dan komponennya.",
+    "Email client | Zimbra desktop. MS. Outlook",
+    "Runtime & Framework | Java Runtime Environment Microsoft .NET Framework ASP.net",
+    "Remote access | Radmin beserta update, patches dan komponennya.",
+    "Developer Tools | J2SE Development Kit Microsoft Visual Studio Microsoft Visual Studio .Net",
+    "Browser | Mozilla Firefox Internet Explorer",
+    "No.",
+    "Unwanted Programs",
+    "Software Password Crackers",
+    "1. Active Password Changer; 2. Aircrack; 3. Airsnort; 4. Brutus; 5. BrutusA2; 6. BTCrack 1.1; 7. Cain and Abel; 8. CrackDownloader 2.2; 9. cRARz 3.2a; 10. Database Password Sleuth; 11. Date Cracker 2000 2.0; 12. E-Cracker 10.0; 13. Email Password Hacking Software 3.0.1.5; 14. Excel Password Remover 2007; 15. HDRC Magic Crack It 6.7; 16. Hotmail & MSN Password Recovery; 17. John the Ripper; 18. L0phtcrack [?]; 19. MessenPass 1.2",
+    "Aturan yang mengatur instalasi perangkat lunak oleh pengguna harus ditetapkan dan diimplementasikan.",
+    "Instalasi aplikasi pada sistem operasional;",
+    "Prosedur pengendalian instalasi perangkat lunak pada sistem operasional harus diimplementasikan.",
+    "Instalasi aplikasi pada sistem operasional",
+    "Harus diamankan untuk mencegah penonaktifan, penghapusan, perubahan serta pengungkapan tanpa izin.",
+    "Harus dihasilkan sistem, disimpan dalam periode yang disepakati, dan ditinjau secara berkala dengan memperhatikan kejadian, insiden yang terjadi serta periode penyimpanan log"
+   ]
+  },
+  "8.20": {
+   "pages": [
+    56,
+    57
+   ],
+   "attr_text": "P D C I A [top row: P, D | bottom row: C I A]",
+   "control_en": "Networks and network devices should be secured, managed and controlled to protect information in systems and applications.",
+   "purpose_en": "To protect information in networks and its supporting information processing facilities from compromise via the network.",
+   "other": [
+    "Consideration:",
+    "a) the type and classification level of information that the network can support;",
+    "b) establishing responsibilities and procedures for the management of networking equipment and devices;",
+    "c) maintaining up to date documentation including network diagrams and configuration files of devices (e.g. routers, switches);",
+    "d) separating operational responsibility for networks from ICT system operations where appropriate (see 5.3);",
+    "e) establishing controls to safeguard the confidentiality and integrity of data passing over public networks, third-party networks or over wireless networks and to protect the connected systems and applications (see 5.22, 8.24, 5.14 and 6.6). Additional controls can also be required to maintain the availability of the network services and computers connected to the network;",
+    "f) appropriately logging and monitoring to enable recording and detection of actions that can affect, or are relevant to, information security (see 8.16 and 8.15);",
+    "g) closely coordinating network management activities both to optimize the service to the organization and to ensure that controls are consistently applied across the information processing infrastructure;",
+    "h) authenticating systems on the network;",
+    "i) restricting and filtering systems connection to the network (e.g. using firewalls);",
+    "j) detecting, restricting and authenticating the connection of equipment and devices to the network;",
+    "k) hardening of network devices;",
+    "l) segregating network administration channels from other network traffic;",
+    "m) temporarily isolating critical subnetworks (e.g. with drawbridges) if the network is under attack;",
+    "n) disabling vulnerable network protocols."
+   ]
+  },
+  "8.21": {
+   "pages": [
+    58
+   ],
+   "attr_text": "P C I A [top row: P | bottom row: C I A]",
+   "control_en": "Security mechanisms, service levels and service requirements of network services should be identified, implemented and monitored.",
+   "purpose_en": "To ensure security in the use of network services.",
+   "other": []
+  },
+  "8.22": {
+   "pages": [
+    59
+   ],
+   "attr_text": "P C I A [top row: P | bottom row: C I A]",
+   "control_en": "Groups of information services, users and information systems should be segregated in the organization’s networks.",
+   "purpose_en": "To split the network in security boundaries and to control traffic between them based on business needs.",
+   "other": []
+  },
+  "8.23": {
+   "pages": [
+    60
+   ],
+   "attr_text": "P C I A [top row: P | bottom row: C I A]",
+   "control_en": "Access to external websites should be managed to reduce exposure to malicious content",
+   "purpose_en": "To protect systems from being compromised by malware and to prevent access to unauthorized web resources",
+   "other": [
+    "Organization need to:",
+    "1. Blocking the IP address or domain of the website(s) that contain illegal information or are known to contain viruses or phishing material, or websites that have an information upload function unless permitted for valid business reasons, command and control servers",
+    "2. Identify the types of websites to which personnel should or should not have access"
+   ]
+  },
+  "8.24": {
+   "pages": [
+    61,
+    62
+   ],
+   "attr_text": "P C I A [top row: P | bottom row: C I A]",
+   "control_en": "Rules for the effective use of cryptography, including cryptographic key management, should be defined and implemented.",
+   "purpose_en": "To ensure proper and effective use of cryptography to protect the confidentiality, authenticity or integrity of information according to business and information security requirements, and taking into consideration legal, statutory, regulatory and contractual requirements related to cryptography.",
+   "other": [
+    "Kontrol kriptografi",
+    "Kebijakan penggunaan kontrol kriptografi",
+    "Kapan digunakan?",
+    "Terhadap informasi / sistem apa?",
+    "Siapa yang mengelola?",
+    "Siapa yang dapat menggunakan?",
+    "Teknologi / tools yang digunakan ?",
+    "Backup",
+    "Kerahasiaan.",
+    "Enkripsi informasi yang disimpan / ditransimisikan",
+    "Integritas / keaslian.",
+    "Penggunaan digital signatures, hash code untuk informasi yang disimpan / ditransimisikan",
+    "Kebijakan untuk penggunaan kontrol kriptografi dalam perlindungan informasi harus dikembangkan dan diimplementasikan.",
+    "A.8.24 USE OF CRYPTOGRAPHY (2)",
+    "Kebijakan penggunaan kontrol kriptografi",
+    "Kebijakan untuk penggunaan kontrol kriptografi dalam perlindungan informasi harus dikembangkan dan diimplementasikan.",
+    "Kontrol kriptografi",
+    "Enkripsi informasi:",
+    "File encryption, disk encryption, database encryption",
+    "Enkripsi jaringan:",
+    "IPSec, Layer 2 encryption, SSL/TLS, VPN, SSH",
+    "Digital certificate signatures:",
+    "Penggunaan CA maupun certificate server"
+   ]
+  },
+  "8.25": {
+   "pages": [
+    63
+   ],
+   "attr_text": "P C I A [top row: P | bottom row: C I A]",
+   "control_en": "Rules for the secure development of software and systems should be established and applied.",
+   "purpose_en": "To ensure information security is designed and implemented within the secure development life cycle of software and systems.",
+   "other": [
+    "Kebijakan",
+    "a) Keamanan lingkungan pengembangan;",
+    "b) Pedoman keamanan dalam siklus pengembangan perangkat lunak:",
+    "1) metodologi pengembangan perangkat lunak;",
+    "2) pengkodean bahasa program yang digunakan;",
+    "c) persyaratan keamanan dalam tahap desain melalui pemeriksaan (QC dan QA);",
+    "d) repositori yang aman;",
+    "e) aturan kontrol versi;",
+    "f) kemampuan pengembang untuk menghindari, menemukan dan memperbaiki kerentanan.",
+    "Aturan untuk pengembangan perangkat lunak dan sistem harus ditetapkan dan diterapkan pada siklus pengembangan sistem informasi"
+   ]
+  },
+  "8.26": {
+   "pages": [
+    64,
+    65
+   ],
+   "attr_text": "P C I A [top row: P | bottom row: C I A]",
+   "control_en": "Information security requirements should be identified, specified and approved when developing or acquiring applications.",
+   "purpose_en": "To ensure all information security requirements are identified and addressed when developing or acquiring applications.",
+   "other": [
+    "PERSYARATAN",
+    "Otentikasi user yang mengakses ke sistem aplikasi",
+    "Proses otorisasi terhadap konten dari sistem untuk menjamin integritas data",
+    "Menjamin perlindungan kerahasiaan informasi",
+    "Mekanisme transaksi melalui jaringan publik :",
+    "-Kerahasiaan dan integritas jenis transaksi, informasi pembayaran, alamat pengiriman.",
+    "-Metode verifikasi pembayaran",
+    "-Proses sattlement",
+    "-Menjaga kerahasiaan informasi pemesanan",
+    "-Menghindari duplikasi informasi transaksi.",
+    "Informasi yang terdapat pada layanan aplikasi yang melalui jaringan publik harus dilindungi dari aktivitas penipuan, perselisihan kontrak dan pengungkapan yang tidak sah dan modifikasi.",
+    "A.8.26 APPLICATION SECURITY REQUIREMENTS(2)",
+    "Perlindungan transaksi layanan aplikasi;",
+    "Informasi yang terdapat pada transaksi layanan aplikasi harus dilindungi untuk mencegah transmisi yang tidak lengkap, kesalahan routing, perubahan pesan yang tidak sah, pengungkapan yang tidak sah, duplikasi pesan yang tidak sah.",
+    "Transaksi aplikasi yang aman",
+    "Penggunaan electronic signature",
+    "Keamanan transaksi: - Otentikasi user - kerahasiaan",
+    "Enkripsi pada transaksi data",
+    "Keamanan protokol jaringan",
+    "Pemeliharaan Digital signature"
+   ]
+  },
+  "8.27": {
+   "pages": [
+    66
+   ],
+   "attr_text": "P C I A [top row: P | bottom row: C I A]",
+   "control_en": "Principles for engineering secure systems should be established, documented, maintained and applied to any information system development activities.",
+   "purpose_en": "To ensure information systems are securely designed, implemented and operated within the development life cycle.",
+   "other": [
+    "Keamanan harus dirancang ke dalam semua arsitektur lapisan (bisnis, data, aplikasi dan teknologi) menyeimbangkan kebutuhan keamanan informasi dengan kebutuhan aksesibilitas.",
+    "Penggunaan teknologi baru harus dianalisis untuk risiko keamanan dan desain harus ditinjau terhadap pola serangan yang dikenal",
+    "Prinsip Rekayasa",
+    "Security Fondation",
+    "Risk Based",
+    "Ease of use",
+    "Reduce Vulnerabilities",
+    "Prinsip untuk rekayasa keamanan sistem harus ditetapkan, didokumentasikan, dipelihara, dan diterapkan pada setiap upaya penerapan sistem informasi"
+   ]
+  },
+  "8.28": {
+   "pages": [
+    67
+   ],
+   "attr_text": "P C I A [top row: P | bottom row: C I A]",
+   "control_en": "Secure coding principles should be applied to software development.",
+   "purpose_en": "To ensure software is written securely thereby reducing the number of potential information security vulnerabilities in the software.",
+   "other": [
+    "Dalam secure coding beberapa proses yang harus diperhatikan:",
+    "Perencanaan dan sebelum pengkodean, Prinsip secure coding harus digunakan baik untuk pengembangan baru maupun dalam skenario reuse.",
+    "Prinsip-prinsip ini harus diterapkan pada aktivitas pengembangan baik di dalam organisasi maupun untuk produk dan layanan yang dipasok oleh organisasi kepada orang lain.",
+    "Selama coding gunakan secure coding spesifik untuk bahasa program; dokumentasikan kode dan menghapus cacat pemrograman, yang memungkinkan terjadinya exploit;",
+    "Pengelolaan update, vulnerability, kesalahan pencatatan, source code protection dan manajemen library untuk HAKI dan maintenance"
+   ]
+  },
+  "8.29": {
+   "pages": [
+    68,
+    69
+   ],
+   "attr_text": "P C I A [top row: P | bottom row: C I A]",
+   "control_en": "Security testing processes should be defined and implemented in the development life cycle.",
+   "purpose_en": "To validate if information security requirements are met when applications or code are deployed to the production environment.",
+   "other": [
+    "Jadwal aktivitas pengujian",
+    "Pengujian",
+    "Input pengujian meliputi data yang dibutuhkan dan skenario pengujian",
+    "Output pengujian berdasarkan kondisi spesifikasi kebutuhan",
+    "Proses pengujian untuk sistem yang dikembangkan oleh internal organisasi harus mempertimbangkan :",
+    "- Initial proses pengujian oleh tim pengembangan.",
+    "- Keputusan persetujuan penerimaan sistem dilakukan oleh tim independen (diluar tim pengembangan)",
+    "Pengujian terhadap fungsi keamanan harus dilakukan selama pengembangan.",
+    "Pengujian penerimaan sistem;",
+    "Pengujian program penerimaan dan kriteria yang terkait harus ditetapkan untuk sistem informasi baru, upgrade dan versi baru.",
+    "Pengujian sistem",
+    "Sistem Integrated Test (SIT), meliputi:",
+    "- Fitur keamanan pada sistem (password, enkripsi)",
+    "- Algoritma pemrogaman",
+    "- Integritas database",
+    "- Dilakukan oleh tim pengembangan sebagai proses Quality Control",
+    "User Acceptance Test (UAT), meliputi:",
+    "- User interface",
+    "- Entry dan output data",
+    "- Reporting",
+    "- Dilakukan dengan melibatkan User sebagai proses Quality Assurance"
+   ]
+  },
+  "8.30": {
+   "pages": [
+    70
+   ],
+   "attr_text": "P D C I A [top row: P, D | bottom row: C I A]",
+   "control_en": "The organization should direct, monitor and review the activities related to outsourced system development.",
+   "purpose_en": "To ensure information security measures required by the organization are implemented in outsourced system development.",
+   "other": [
+    "Memperhatikan:",
+    "Perjanjian lisensi.",
+    "Kontrak pengembangan, terkait dengan keamanan desain, coding, dan proses pengujian",
+    "Proses kualitas (acceptance criteria)",
+    "Proses pengujian (SIT dan UAT)",
+    "Escrow agreement",
+    "Dokumentasi pengembangan",
+    "Organisasi harus mengawasi dan memonitor aktivitas pengembangan sistem yang di-outsource"
+   ]
+  },
+  "8.31": {
+   "pages": [
+    71,
+    72
+   ],
+   "attr_text": "P C I A [top row: P | bottom row: C I A]",
+   "control_en": "Development, testing and production environments should be separated and secured.",
+   "purpose_en": "To protect the production environment and data from compromise by development and test activities.",
+   "other": [
+    "Pemisahan lingkungan sistem informasi",
+    "Menimbang risiko, sensitivitas dan kritikalitas dari informasi dan sistem informasi yang ada.",
+    "Tingkat pemisahan perlu di identifikasi dan diimplementasi. (Secara fisik, logical, dari sisi infrastruktur, jaringan serta hak akses)",
+    "Pembagian otoritas pengelolaan & kepemilikan sistem",
+    "Aturan terkait pemindahan dan penyimpanan data dan perangkat lunak antar sistem",
+    "Aturan terkait proses pengembangan , pengujian dan operasional",
+    "Aturan terkait instalasi perangkat lunak dan system utilities",
+    "Lingkungan pengembangan, pengujian dan operasional harus dipisahkan untuk mengurangi risiko akses dan perubahan tanpa izin pada sistem operasional.",
+    "A.8.31 SEPARATION OF DEVELOPMENT, TEST AND PRODUCTION ENVIRONMENTS (3)",
+    "Lingkungan pengembangan yang aman;",
+    "Organisasi harus menetapkan dan melindungi lingkungan pengembangan yang aman untuk mengembangkan sistem secara memadai dan upaya integrasi yang mencakup seluruh siklus hidup pengembangan sistem.",
+    "Lingkungan pengembangan",
+    "Perangkat terpisah dari operasiona;",
+    "Akses ke sistem dan database dibatasi",
+    "Segmentasi jaringan terpisah dari segmen produksi",
+    "Struktur database untuk pengembangan",
+    "Struktur infrastruktur sama dengan operasional",
+    "Mekanisme Backup"
+   ]
+  },
+  "8.32": {
+   "pages": [
+    73,
+    74,
+    75
+   ],
+   "attr_text": "P C I A [top row: P | bottom row: C I A]",
+   "control_en": "Changes to information processing facilities and information systems should be subject to change management procedures.",
+   "purpose_en": "To preserve information security when executing changes.",
+   "other": [
+    "Permintaan perubahan",
+    "Penilaian Perubahan",
+    "Persetujuan perubahan",
+    "Review Perubahan",
+    "Pelaksanaan Perubahan",
+    "Change Management",
+    "a. Inisiasi Perubahan dilakukan oleh pengguna yang berwenang;",
+    "b. Identifikasi semua perangkat lunak, informasi, database dan hardware yang terpengaruh oleh perubahan;",
+    "c. mengidentifikasi kemungkinan kelemahan keamanan yang akan terjadi;",
+    "d. memperoleh persetujuan dari manajemen;",
+    "e. memastikan bahwa dokumentasi sistem set diperbarui pada penyelesaian setiap perubahan;",
+    "f. mempertahankan kontrol versi untuk semua pembaruan perangkat lunak;",
+    "g. mempertahankan jejak audit dari semua permintaan perubahan;",
+    "h. memastikan bahwa pelaksanaan perubahan terjadi pada waktu yang tepat dan tidak mengganggu proses bisnis yang terlibat.",
+    "Perubahan pada sistem dalam siklus pengembangan harus dikendalikan melalui penggunaan prosedur kendali perubahan.",
+    "A.8.32 CHANGE MANAGEMENT (2)",
+    "Manajemen perubahan",
+    "Perubahan terhadap organisasi, proses bisnis, sistem dan fasilitas pengolahan informasi yang mempengaruhi keamanan informasi harus dikendalikan.",
+    "Identifikasi dan dokumentasi perubahan “signifikan”",
+    "Manajemen perubahan",
+    "Logs & audit trail",
+    "Perencanaan dan pengujian perubahan",
+    "Assessment dampak dan risiko dari perubahan, termasuk terhadap keamanan informasi",
+    "Proses persetujuan perubahan",
+    "Verifikasi prasyarat keamanan informasi",
+    "Komunikasi terhadap stakeholder",
+    "Prosedur verifikasi keberhasilan dan rollback",
+    "Prosedur emergency change",
+    "A.8.32 CHANGE MANAGEMENT (3)",
+    "Evaluasi teknis pada aplikasi setelah perubahan sistem operasi;",
+    "Saat sistem operasi berubah, aplikasi bisnis yang kritikal harus dikaji dan diuji untuk memastikan bahwa tidak ada dampak buruk pada operasional organisasi atau keamanan.",
+    "Pertimbangan evaluasi sistem",
+    "Fungsional dari fitur-fitur aplikasi",
+    "Kompatibel versi pada aplikasi-aplikasi pendukung dari sistem aplikasi",
+    "Proses update patches",
+    "Integritas data akibat migrasi sistem"
+   ]
+  },
+  "8.33": {
+   "pages": [
+    76
+   ],
+   "attr_text": "P C I [top row: P | bottom row: C, I]",
+   "control_en": "Test information should be appropriately selected, protected and managed.",
+   "purpose_en": "To ensure relevance of testing and protection of operational information used for testing.",
+   "other": [
+    "Keamanan data pengujian",
+    "Persiapan dan identifikasi data",
+    "Tidak menggunakan data pribadi atau data rahasia",
+    "Hasil report data pengujian langsung dimusnahkan",
+    "Data pengujian pada sistem langsung dihapus",
+    "Data yang diuji harus dipilih secara hati-hati, dilindungi dan dikendalikan."
+   ]
+  },
+  "8.34": {
+   "pages": [
+    77
+   ],
+   "attr_text": "P C I A [top row: P | bottom row: C I A]",
+   "control_en": "Audit tests and other assurance activities involving assessment of operational systems should be planned and agreed between the tester and appropriate management.",
+   "purpose_en": "To minimize the impact of audit and other assurance activities on operational systems and business processes.",
+   "other": [
+    "Pengelolaan kontrol audit",
+    "Persetujuan atas persyaratan akses ke sistem dan data",
+    "Persetujuan dan pengendalian terhadap ruang lingkup audit teknis",
+    "Akses ke sistem dan data bersifat “Read only” atau melakukan perlindungan data yang digunakan",
+    "Pemusnahan data yang digunakan saat audit setelah proses audit selesai",
+    "Melaksanakan audit pada sistem kritikal setelah jam operasional bisnis",
+    "Akses ke sistem harus di log dan dimonitor untuk audit trail",
+    "Persyaratan dan aktivitas audit yang meliputi verifikasi sistem operasional harus direncakan secara hati-hati dan disetujui untuk meminimalkan gangguan pada proses bisnis"
+   ]
+  }
+ }
+}

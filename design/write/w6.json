@@ -1,0 +1,2145 @@
+{
+ "desk": 4,
+ "insert": [
+  {
+   "after": "Program audit, prosedur audit, dan rencana audit",
+   "desk": 4,
+   "bagian": [
+    {
+     "h": "Persiapan sebelum audit dan kajian dokumen",
+     "kind": "dosen",
+     "part": null,
+     "p": [
+      "Slide dosen mendefinisikan *audit planning* sebagai proses merencanakan pelaksanaan suatu kegiatan audit agar berjalan sistematis, efektif, efisien, dan mencapai tujuan yang telah ditetapkan. Dalam kerangka ISO 19011, persiapan audit mencakup *document review* dan penyusunan rencana audit. Kegiatan pertamanya adalah *pre-audit management*, yang bertujuan memastikan alasan dan kebutuhan audit, menentukan tujuan umum audit, mengenali pihak yang bertanggung jawab dan pihak yang akan diaudit, memastikan sumber daya audit tersedia, memastikan auditor memiliki kompetensi dan independensi yang sesuai, mengenali hambatan yang mungkin muncul, dan memperoleh persetujuan awal dari pihak yang berwenang.",
+      "Auditor perlu memahami alasan audit dilakukan, karena alasan itu memengaruhi prioritas pemeriksaan. Slide dosen memberi lima contoh alasan: audit berkala setiap tahun, perubahan sistem seperti penerapan sistem akademik baru, insiden keamanan seperti kebocoran data mahasiswa, persyaratan kepatuhan seperti evaluasi pemenuhan ISO/IEC 27001, dan evaluasi pengendalian ketika manajemen ingin mengetahui efektivitas kontrol. Audit yang dipicu kebocoran data, misalnya, memberi perhatian lebih pada pengelolaan akses, pencatatan aktivitas sistem, pengelolaan insiden, dan perlindungan data. Sesudah itu tujuan awal dirumuskan secara spesifik. Rumusan 'memeriksa keamanan SIA' diganti dengan 'mengevaluasi penerapan pengendalian akses pada SIA', sedangkan 'memastikan data aman' diganti dengan 'mengevaluasi penerapan kontrol untuk melindungi kerahasiaan dan integritas data akademik'.",
+      "Pihak yang terlibat dalam audit meliputi pihak yang meminta atau menugaskan audit (*audit client*), ketua tim audit (*audit team leader*), auditor, *auditee* sebagai unit yang diaudit, serta pendamping atau narasumber teknis bila diperlukan. Pada contoh audit SIA, Wakil Rektor bidang terkait meminta atau menyetujui audit, ketua tim mengelola keseluruhan kegiatan, Auditor 1 memeriksa pengelolaan akun, Auditor 2 memeriksa *backup* dan pemulihan, Kepala UPT TIK menjadi koordinator pihak yang diaudit, dan Administrator SIA memberikan informasi teknis yang diperlukan.",
+      "Slide Pertemuan 8 juga membedakan audit menurut pihak pelaksananya. *First party audit* atau audit internal dilaksanakan oleh fungsi audit internal atau personel yang ditunjuk organisasi itu sendiri. *Second party audit* dilaksanakan oleh pihak di luar organisasi, seperti pemasok, pelanggan, atau kontraktor. *Third party audit* dilakukan oleh lembaga sertifikasi dalam proses penilaian kesesuaian terhadap standar yang dipersyaratkan. Audit SIA UDN adalah audit internal yang diminta manajemen UDN, sehingga termasuk *first party audit*. Independensi pada audit internal tidak mengharuskan auditor berasal dari luar organisasi, selama objektivitas dan konflik kepentingan dikelola dengan tepat.",
+      "Sebelum audit dimulai, auditor memeriksa kelayakannya: dokumen dan informasi yang diperlukan dapat diakses, pihak yang akan diwawancarai tersedia, auditor memiliki kompetensi yang dibutuhkan, waktu yang disediakan mencukupi, pembatasan akses terhadap sistem atau data sudah diketahui, dan audit tidak mengganggu operasional sistem. Dalam contoh dosen, auditor ingin memeriksa konfigurasi server produksi, padahal akses langsung ke server tidak diperbolehkan karena alasan keamanan. Pemeriksaan itu lalu direncanakan melalui administrator server, dokumentasi konfigurasi, log aktivitas, atau bukti lain yang dapat diverifikasi.",
+      "Pada akhir *pre-audit management*, auditor setidaknya memegang persetujuan atau penugasan audit, informasi awal tentang tujuan dan ruang lingkup, identifikasi pihak yang diaudit, informasi awal tentang sumber daya dan ketersediaan auditor, hasil koordinasi awal dengan *auditee*, serta daftar hambatan dan risiko awal. Untuk kasus UDN, alasan auditnya adalah evaluasi keamanan SIA dan tindak lanjut temuan audit sebelumnya, tujuannya menilai penerapan pengelolaan akun dan kontrol akses, pemohonnya manajemen UDN, dan *auditee*-nya UPT TIK. Tim dipimpin seorang auditor senior dengan tiga auditor sebagai anggota, durasinya satu hari, dan hambatan yang diperkirakan adalah keterbatasan akses ke server produksi serta keterbatasan waktu.",
+      "*Document review* adalah kegiatan menelaah dokumen dan informasi terdokumentasi yang relevan sebelum pemeriksaan audit, dengan tujuan memahami cara organisasi mengelola keamanan informasi dan cara kontrol seharusnya dilaksanakan. Dengan membandingkan beberapa dokumen, auditor mengenali kebijakan dan prosedur yang berlaku, pembagian tanggung jawab, kontrol yang direncanakan, bukti dokumentasi yang tersedia, potensi kelemahan, dan perubahan kondisi sejak audit sebelumnya. Auditor tidak harus memeriksa seluruh dokumen organisasi, cukup dokumen yang relevan dengan tujuan dan ruang lingkup audit. Contoh dosen mencakup kebijakan keamanan informasi, struktur organisasi dan uraian tugas, SOP pembuatan dan penonaktifan akun, SOP *backup* dan *recovery*, SOP penanganan insiden, inventaris aset informasi untuk mengetahui aset yang harus dilindungi, dan laporan audit terdahulu untuk mengenali masalah yang berulang. Slide Pertemuan 9 menambahkan dokumen SMKI seperti ruang lingkup SMKI, *risk assessment*, *risk treatment plan*, *Statement of Applicability* (SoA), notulen tinjauan manajemen, dan catatan tindakan korektif.",
+      "Kajian dokumen dijalankan dalam empat langkah. Pada langkah pertama, auditor mengirimkan daftar dokumen yang dibutuhkan kepada *auditee*, misalnya daftar akun aktif dan nonaktif, catatan pelaksanaan *backup*, dan laporan insiden keamanan. Pada langkah kedua, auditor memeriksa apakah dokumen tersedia, lengkap, masih berlaku, dan telah disahkan, dengan melihat nomor dan versi, tanggal pengesahan, pihak yang bertanggung jawab, serta konsistensi isinya dengan dokumen lain. Pada langkah ketiga, auditor membaca isi dokumen untuk mengenali kontrol yang seharusnya diterapkan. Bila SOP menyebut setiap akun harus memiliki pemilik yang jelas, pemberian akses memerlukan persetujuan atasan, akun pegawai yang mengundurkan diri dinonaktifkan, dan hak akses ditinjau berkala, ketentuan itu menjadi bahan pertanyaan pemeriksaan saat *on-site audit*. Langkah keempat adalah mengenali potensi masalah.",
+      "Contoh dosen untuk langkah keempat: SOP mewajibkan peninjauan hak akses setiap enam bulan, tetapi dokumen yang diterima tidak memuat catatan peninjauan selama satu tahun terakhir. Auditor belum boleh menyimpulkan bahwa kontrol tidak dilaksanakan. Ia menyiapkan pemeriksaan lanjutan untuk mengetahui apakah peninjauan memang tidak dilakukan atau hanya dokumentasinya yang belum diserahkan. Slide Pertemuan 9 memberi contoh serupa: SoA universitas menyatakan kontrol A.8.13 *Information backup* berlaku, tetapi informasi tentang pengujian pemulihan *backup* belum cukup, sehingga hal itu dicatat sebagai area pemeriksaan di lapangan. Hasil *document review* merupakan indikasi awal dan dasar penyusunan pemeriksaan, belum keputusan tentang kesesuaian atau ketidaksesuaian.",
+      "Pada kasus UDN, penelaahan awal menemukan SOP pengelolaan akun, 1.500 akun aktif di SIA, daftar 12 orang yang telah berhenti bekerja, formulir permintaan akses yang hanya tersedia untuk sebagian akun, dan catatan review akses terakhir yang dibuat satu tahun lalu. Dari tabel itu auditor menetapkan tiga area prioritas, yaitu akun milik pegawai yang sudah keluar, persetujuan pemberian hak akses, dan peninjauan hak akses secara berkala. Ringkasan hasil kajian dokumen UDN beserta pemeriksaan lanjutannya tercantum berikut ini."
+     ],
+     "poin": [
+      "SOP pengelolaan akun: tersedia, sehingga prosedur dan persetujuannya diperiksa lebih lanjut.",
+      "Daftar akun: sekitar 1.500 akun, dan dari daftar ini akun pegawai nonaktif diidentifikasi.",
+      "Daftar administrator: tanggal pembaruannya belum diketahui, sehingga pemilik dan hak aksesnya diverifikasi.",
+      "Catatan *backup*: tersedia, sedangkan pelaksanaan dan pengujian pemulihannya masih diperiksa.",
+      "Laporan audit sebelumnya: memuat temuan terkait akun, sehingga tindak lanjutnya ditelusuri."
+     ],
+     "sumber": [
+      {
+       "k": "audit10",
+       "at": "slide 2, 5 sampai 25"
+      },
+      {
+       "k": "audit8",
+       "at": "slide 10, 12"
+      },
+      {
+       "k": "audit9",
+       "at": "slide 20, 22"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "after": "Metode, sampel, dan jadwal pemeriksaan",
+   "desk": 4,
+   "bagian": [
+    {
+     "h": "Daftar periksa audit dan pembagian tugas auditor",
+     "kind": "dosen",
+     "part": null,
+     "p": [
+      "Setelah memahami kondisi organisasi melalui *pre-audit management* dan *document review*, auditor menyusun rencana audit yang lebih terperinci. Slide dosen menyebut tahap ini *detailed planning for the on-site audit*, yaitu kegiatan untuk memastikan setiap proses pemeriksaan direncanakan secara sistematis. Rencana itu harus menjawab delapan hal: apa yang akan diperiksa, siapa yang diperiksa atau diwawancarai, kapan dan di mana pemeriksaan dilakukan, bagaimana cara pemeriksaannya, dokumen atau bukti apa yang diperlukan, berapa banyak sampel yang diperiksa, dan siapa anggota tim yang bertanggung jawab. Tujuan, ruang lingkup, kriteria, metode, *sampling*, dan jadwal sudah dibahas pada bagian sebelumnya, sehingga dua langkah yang tersisa adalah pembagian tugas tim dan penyusunan *checklist*.",
+      "Setiap auditor harus memiliki tanggung jawab yang jelas. Dalam contoh UDN, Auditor A memeriksa pembuatan, perubahan, dan penonaktifan akun dengan narasumber Administrator SIA. Auditor B memeriksa pengelolaan hak akses administrator dengan narasumber administrator server. Auditor C memeriksa dokumentasi dan persetujuan akses dengan narasumber staf pengelola akun. Ketua tim menangani koordinasi dan pengawasan audit dengan Kepala UPT TIK sebagai narasumbernya, serta memastikan tidak ada area yang terlewat atau diperiksa berulang tanpa alasan. Jadwal contoh dosen menempatkan pemeriksaan persetujuan akses pada Auditor A, sehingga jadwal dan tabel pembagian tugas pada slide tidak sepenuhnya sama.",
+      "*Checklist* audit adalah daftar pertanyaan atau poin pemeriksaan yang dipakai auditor agar aktivitas audit tetap terarah. *Checklist* yang baik menghubungkan area yang diperiksa, kriteria audit, pertanyaan pemeriksaan, bukti yang diharapkan, dan metode pemeriksaan. Contoh dosen untuk audit pengelolaan akun SIA memuat enam baris berikut, masing-masing dengan metode dan bukti yang diharapkan."
+     ],
+     "poin": [
+      "Proses permintaan pembuatan akun baru, diperiksa dengan *interview* dan *review* atas SOP serta formulir permintaan.",
+      "Persetujuan pihak berwenang untuk pembuatan akun, diperiksa melalui *review* formulir persetujuan.",
+      "Cara organisasi menonaktifkan akun pegawai yang sudah keluar, diperiksa dengan *interview* dan *review* atas SOP serta catatan penonaktifan.",
+      "Peninjauan berkala atas hak akses pengguna, dibuktikan dengan catatan review akses.",
+      "Pemegang hak akses administrator, dilihat dari daftar akun administrator.",
+      "Pemantauan aktivitas administrator, ditelusuri lewat *interview* dan *review* atas log aktivitas dan prosedur pemantauan."
+     ],
+     "sumber": [
+      {
+       "k": "audit10",
+       "at": "slide 26 sampai 27, 39 sampai 42"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "w6-001",
+   "desk": 4,
+   "bagian": "Apa itu audit keamanan informasi",
+   "type": "pg",
+   "q": "Menurut slide Pertemuan 8, audit keamanan sistem informasi adalah proses pemeriksaan yang ...",
+   "o": [
+    "dilakukan terus-menerus atas aktivitas sistem untuk mendeteksi kejadian dan anomali keamanan",
+    "menguji apakah kelemahan teknis dapat dieksploitasi dalam batas yang disepakati",
+    "sistematis, independen, dan terdokumentasi untuk menilai bukti secara objektif terhadap kriteria",
+    "mengidentifikasi dan menganalisis risiko untuk menentukan prioritas penanganannya"
+   ],
+   "a": 2,
+   "e": "Definisi pada slide Pertemuan 8 menekankan pemeriksaan yang sistematis, independen, dan terdokumentasi atas bukti yang dibandingkan dengan kriteria. Tiga pilihan lain adalah fokus pemantauan keamanan, pengujian penetrasi, dan asesmen risiko, yang oleh slide yang sama dibedakan dari audit.",
+   "src": [
+    {
+     "k": "audit8",
+     "at": "slide 2, 8"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-002",
+   "desk": 4,
+   "bagian": "Apa itu audit keamanan informasi",
+   "type": "bs",
+   "q": "Inti audit keamanan informasi menurut slide dosen adalah mencari kesalahan dan membuktikan bahwa sistem memiliki kelemahan.",
+   "o": [
+    "Benar",
+    "Salah"
+   ],
+   "a": 1,
+   "e": "Salah. Slide dosen menyatakan auditor membandingkan kondisi aktual dengan kriteria memakai bukti yang dapat diverifikasi, lalu menyimpulkan apakah persyaratan telah dipenuhi. Audit juga menilai apakah pengendalian dirancang dan dilaksanakan secara memadai.",
+   "src": [
+    {
+     "k": "audit8",
+     "at": "slide 3"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-003",
+   "desk": 4,
+   "bagian": "Apa itu audit keamanan informasi",
+   "type": "pg",
+   "q": "Laporan pengujian penetrasi menunjukkan bahwa satu layanan portal kampus dapat diakses tanpa autentikasi yang memadai. Bagaimana auditor memperlakukan laporan itu?",
+   "o": [
+    "Memakainya sebagai salah satu bukti, lalu menilainya terhadap kriteria audit",
+    "Langsung menuliskannya sebagai temuan ketidaksesuaian mayor di laporan audit akhir",
+    "Mengabaikannya karena pengujian penetrasi berada di luar kegiatan audit",
+    "Menyerahkannya kepada manajemen sebagai pengganti laporan audit tahunan"
+   ],
+   "a": 0,
+   "e": "Slide Pertemuan 8 menyebut auditor dapat memakai laporan pengujian penetrasi sebagai salah satu bukti, lalu menilai apakah kondisinya melanggar kriteria audit. Hasil pengujian teknis tidak otomatis menjadi temuan sebelum dibandingkan dengan kriteria dan diverifikasi dalam ruang lingkup audit.",
+   "src": [
+    {
+     "k": "audit8",
+     "at": "slide 8 sampai 9"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-004",
+   "desk": 4,
+   "bagian": "Program audit, prosedur audit, dan rencana audit",
+   "type": "pg",
+   "q": "Sebuah dokumen hanya mengatur pemeriksaan akses sistem akademik pada 15 Januari: siapa auditornya, unit yang diaudit, dan ruang lingkupnya. Dokumen ini termasuk jenis dokumen audit yang mana?",
+   "o": [
+    "Audit programme",
+    "Audit procedure",
+    "Audit criteria",
+    "Audit plan"
+   ],
+   "a": 3,
+   "e": "Slide Pertemuan 9 memakai contoh rencana audit akses sistem akademik pada 15 Januari untuk audit plan, yaitu rencana satu kegiatan audit tertentu yang menjawab siapa mengaudit apa, kapan, dan di mana. Audit programme mengatur keseluruhan audit dalam satu periode, misalnya program audit ISMS satu tahun.",
+   "src": [
+    {
+     "k": "audit9",
+     "at": "slide 8"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-005",
+   "desk": 4,
+   "bagian": "Program audit, prosedur audit, dan rencana audit",
+   "type": "pg",
+   "q": "Saat merencanakan audit programme, hal yang harus diperhatikan menurut slide dosen adalah ...",
+   "o": [
+    "Peran auditor, kebutuhan kompetensi, metode audit, dan format penyimpanan semua record",
+    "Jadwal rinci, nama auditor, auditee, dan lokasi satu kegiatan audit",
+    "Status dan pentingnya proses, perubahan mayor, serta ketidaksesuaian sebelumnya",
+    "Kriteria, kondisi, bukti, dan kesenjangan dari setiap temuan audit"
+   ],
+   "a": 2,
+   "e": "Slide Pertemuan 9 menyebut tiga pertimbangan audit programme: status dan pentingnya proses, perubahan mayor, dan ketidaksesuaian sebelumnya. Peran, kompetensi, metode, dan format record adalah isi audit procedure, sedangkan jadwal rinci satu kegiatan termasuk audit plan.",
+   "src": [
+    {
+     "k": "audit9",
+     "at": "slide 2, 6, 8"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-006",
+   "desk": 4,
+   "bagian": "Program audit, prosedur audit, dan rencana audit",
+   "type": "bs",
+   "q": "Audit procedure menjawab pertanyaan 'bagaimana audit dilakukan', sedangkan audit plan menjawab 'siapa mengaudit apa, kapan, dan di mana'.",
+   "o": [
+    "Benar",
+    "Salah"
+   ],
+   "a": 0,
+   "e": "Benar. Tabel perbandingan pada slide Pertemuan 9 memasangkan audit procedure dengan cara melaksanakan audit dan audit plan dengan rencana satu audit tertentu. Pertanyaan apa yang diaudit dan kapan milik audit programme.",
+   "src": [
+    {
+     "k": "audit9",
+     "at": "slide 8"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-007",
+   "desk": 4,
+   "bagian": "Persiapan sebelum audit dan kajian dokumen",
+   "type": "rencana",
+   "q": "Pada latihan audit plan kasus UDN, apa alasan utama manajemen meminta audit internal SIA?",
+   "o": [
+    "Dugaan akun aktif milik pegawai yang sudah keluar dan temuan akun pada audit lalu",
+    "Kebocoran data mahasiswa yang baru saja dilaporkan oleh unit kemahasiswaan kampus",
+    "Penerapan SIA versi baru yang menggantikan sistem akademik sebelumnya",
+    "Permintaan lembaga sertifikasi menjelang pelaksanaan audit pihak ketiga"
+   ],
+   "a": 0,
+   "e": "Kasus UDN menyebut pegawai yang sudah mengundurkan diri diduga masih memiliki akun aktif dan audit sebelumnya pernah mencatat masalah penonaktifan akun; tabel output pre-audit merangkumnya sebagai evaluasi keamanan SIA dan tindak lanjut temuan audit sebelumnya. Kebocoran data dan sistem baru hanya contoh alasan audit lain pada slide dosen dan tidak tercantum dalam kasus UDN.",
+   "src": [
+    {
+     "k": "audit10",
+     "at": "slide 5, 7, 15"
+    },
+    {
+     "k": "latihanplan",
+     "at": "hlm. 1"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Audit Plan no. 6"
+  },
+  {
+   "id": "w6-008",
+   "desk": 4,
+   "bagian": "Persiapan sebelum audit dan kajian dokumen",
+   "type": "rencana",
+   "q": "Dalam tugas pre-audit management kasus UDN, siapa pihak yang meminta audit dan siapa auditee-nya?",
+   "o": [
+    "UPT TIK meminta audit, dan manajemen UDN menjadi auditee",
+    "Ketua tim audit meminta audit, dan Administrator SIA menjadi auditee",
+    "Lembaga sertifikasi meminta audit, dan seluruh fakultas menjadi auditee",
+    "Manajemen UDN meminta audit, dan UPT TIK menjadi auditee"
+   ],
+   "a": 3,
+   "e": "Tabel output pre-audit kasus UDN mencatat manajemen UDN sebagai pihak yang meminta audit dan UPT TIK sebagai auditee, yaitu unit yang diperiksa. Ketua tim termasuk tim auditor, sedangkan Administrator SIA berperan sebagai narasumber teknis.",
+   "src": [
+    {
+     "k": "audit10",
+     "at": "slide 11 sampai 12, 15"
+    },
+    {
+     "k": "latihanplan",
+     "at": "hlm. 1"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Audit Plan no. 7"
+  },
+  {
+   "id": "w6-009",
+   "desk": 4,
+   "bagian": "Persiapan sebelum audit dan kajian dokumen",
+   "type": "rencana",
+   "q": "Pada audit UDN, akses langsung ke server produksi tidak diizinkan dan auditor hanya memiliki waktu satu hari. Dalam output pre-audit management, kedua kondisi ini dicatat sebagai ...",
+   "o": [
+    "Kriteria audit yang menjadi pembanding bukti",
+    "Tujuan awal yang harus dicapai oleh audit",
+    "Hambatan potensial dalam pelaksanaan audit",
+    "Temuan ketidaksesuaian dari kajian dokumen"
+   ],
+   "a": 2,
+   "e": "Tabel output pre-audit kasus UDN menulis keterbatasan akses ke server produksi dan keterbatasan waktu pada baris hambatan potensial. Kondisi itu membatasi cara pemeriksaan dan tidak menyatakan bahwa auditee melanggar suatu kriteria.",
+   "src": [
+    {
+     "k": "audit10",
+     "at": "slide 13, 15"
+    },
+    {
+     "k": "latihanplan",
+     "at": "hlm. 1"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Audit Plan no. 10"
+  },
+  {
+   "id": "w6-010",
+   "desk": 4,
+   "bagian": "Persiapan sebelum audit dan kajian dokumen",
+   "type": "pg",
+   "q": "Auditor ingin memeriksa konfigurasi server produksi, tetapi akses langsung ke server tidak diperbolehkan karena alasan keamanan. Menurut slide dosen, langkah yang tepat adalah ...",
+   "o": [
+    "Membatalkan pemeriksaan area itu karena audit dinilai tidak layak",
+    "Merencanakan pemeriksaan melalui administrator, dokumentasi, dan log",
+    "Meminta akun administrator sementara agar auditor dapat masuk ke server sendiri",
+    "Mencatat ketidaksesuaian karena auditee membatasi akses auditor"
+   ],
+   "a": 1,
+   "e": "Contoh kelayakan audit pada slide dosen menyarankan pemeriksaan melalui administrator server, dokumentasi konfigurasi, log aktivitas, atau bukti lain yang dapat diverifikasi. Pembatasan akses termasuk hal yang diperiksa saat menilai kelayakan audit, dan output pre-audit kasus UDN mencatat keterbatasan akses ke server produksi sebagai hambatan potensial.",
+   "src": [
+    {
+     "k": "audit10",
+     "at": "slide 13, 15"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-012",
+   "desk": 4,
+   "bagian": "Persiapan sebelum audit dan kajian dokumen",
+   "type": "bs",
+   "q": "Bila SOP mewajibkan peninjauan hak akses setiap enam bulan tetapi dokumen yang diterima tidak memuat catatan peninjauan selama satu tahun, auditor sudah dapat menyimpulkan bahwa kontrol itu tidak dilaksanakan.",
+   "o": [
+    "Benar",
+    "Salah"
+   ],
+   "a": 1,
+   "e": "Salah. Slide dosen menyebut auditor belum boleh menyimpulkan hal itu dan perlu menyiapkan pemeriksaan lanjutan untuk mengetahui apakah peninjauan memang tidak dilakukan atau dokumentasinya belum diserahkan. Hasil document review hanya indikasi awal.",
+   "src": [
+    {
+     "k": "audit10",
+     "at": "slide 22, 24"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-013",
+   "desk": 4,
+   "bagian": "Persiapan sebelum audit dan kajian dokumen",
+   "type": "rencana",
+   "q": "Pengelola SIA UDN menyatakan seluruh prosedur sudah dilaksanakan dengan baik, tetapi belum dapat menunjukkan seluruh catatan pelaksanaannya. Apa yang paling tepat dimasukkan ke rencana audit?",
+   "o": [
+    "Menerima pernyataan itu karena pengelola SIA paling memahami prosedurnya",
+    "Menetapkan ketidaksesuaian sejak tahap persiapan karena catatan tidak lengkap",
+    "Menyiapkan pemeriksaan lanjutan atas catatan dan praktik saat audit lapangan",
+    "Mengeluarkan area pengelolaan akun dari ruang lingkup karena buktinya kurang"
+   ],
+   "a": 2,
+   "e": "Pernyataan narasumber masih informasi yang harus diverifikasi, dan kekurangan dokumen pada tahap persiapan menjadi dasar pemeriksaan lanjutan sesuai langkah keempat document review. Ketidaksesuaian baru dapat ditetapkan setelah bukti dievaluasi terhadap kriteria saat audit.",
+   "src": [
+    {
+     "k": "audit10",
+     "at": "slide 22, 24"
+    },
+    {
+     "k": "audit11",
+     "at": "slide 15"
+    },
+    {
+     "k": "latihanplan",
+     "at": "hlm. 1"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Audit Plan no. 5"
+  },
+  {
+   "id": "w6-014",
+   "desk": 4,
+   "bagian": "Persiapan sebelum audit dan kajian dokumen",
+   "type": "pg",
+   "q": "Saat document review, auditor ingin memeriksa kontrol Annex A yang dipilih organisasi beserta justifikasinya. Dokumen yang ditelaah adalah ...",
+   "o": [
+    "Risk Treatment Plan",
+    "Statement of Applicability (SoA)",
+    "ISMS Scope",
+    "Notulen tinjauan manajemen (management review)"
+   ],
+   "a": 1,
+   "e": "Daftar dokumen pada slide Pertemuan 9 menyebut SoA diperiksa untuk melihat kontrol Annex A yang dipilih dan justifikasinya. Risk Treatment Plan dipakai menilai rencana penanganan risiko, dan ISMS Scope memastikan batasan penerapan ISMS.",
+   "src": [
+    {
+     "k": "audit9",
+     "at": "slide 20"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-015",
+   "desk": 4,
+   "bagian": "Menentukan tujuan audit",
+   "type": "rencana",
+   "q": "Manakah rumusan tujuan audit yang paling tepat untuk kasus SIA UDN?",
+   "o": [
+    "Mengevaluasi kesesuaian pengelolaan akun dan hak akses SIA dengan kebijakan internal",
+    "Melakukan audit keamanan SIA di kantor UPT TIK selama satu hari kerja",
+    "Memastikan seluruh data akademik yang tersimpan di SIA aman dari serangan siber pihak luar",
+    "Memeriksa akun SIA milik mahasiswa, dosen, staf, dan administrator sistem"
+   ],
+   "a": 0,
+   "e": "Tujuan pada slide dosen menyebut proses yang dinilai dan acuannya, yaitu pengelolaan akun serta hak akses SIA berdasarkan kebijakan internal. 'Melakukan audit keamanan SIA' dinilai terlalu umum, 'memastikan data aman' termasuk rumusan kurang tepat, dan daftar jenis akun lebih tepat masuk ruang lingkup.",
+   "src": [
+    {
+     "k": "audit10",
+     "at": "slide 10, 28, 30"
+    },
+    {
+     "k": "latihanplan",
+     "at": "hlm. 1"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Audit Plan no. 8"
+  },
+  {
+   "id": "w6-016",
+   "desk": 4,
+   "bagian": "Menentukan tujuan audit",
+   "type": "pg",
+   "q": "Slide dosen menilai 'Memeriksa backup' sebagai tujuan audit yang kurang tepat. Rumusan pengganti yang lebih tepat adalah ...",
+   "o": [
+    "Memastikan proses backup data akademik selalu berjalan lancar setiap hari",
+    "Memeriksa seluruh log backup di pusat data UDN selama periode audit yang telah ditetapkan",
+    "Menguji pemulihan seluruh database SIA langsung pada server produksi kampus",
+    "Menilai kesesuaian pelaksanaan pencadangan data akademik dengan prosedur yang ditetapkan"
+   ],
+   "a": 3,
+   "e": "Rumusan pengganti pada slide dosen menyebut proses yang dinilai, yaitu pencadangan data akademik, dan acuannya, yaitu prosedur yang ditetapkan, sehingga hasilnya dapat diperiksa. Menguji pemulihan langsung di server produksi juga bertentangan dengan batasan agar pemeriksaan tidak mengganggu layanan.",
+   "src": [
+    {
+     "k": "audit10",
+     "at": "slide 9 sampai 10, 31"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-017",
+   "desk": 4,
+   "bagian": "Menentukan tujuan audit",
+   "type": "bs",
+   "q": "Menurut slide dosen, 'Memeriksa keamanan SIA' sudah cukup spesifik untuk dipakai sebagai tujuan audit.",
+   "o": [
+    "Benar",
+    "Salah"
+   ],
+   "a": 1,
+   "e": "Salah. Slide dosen menempatkan rumusan itu pada kolom kurang tepat dan menggantinya dengan 'Mengevaluasi penerapan pengendalian akses pada SIA'. Tujuan audit harus spesifik dan dapat diperiksa.",
+   "src": [
+    {
+     "k": "audit10",
+     "at": "slide 9 sampai 10"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-018",
+   "desk": 4,
+   "bagian": "Menentukan ruang lingkup audit",
+   "type": "rencana",
+   "q": "Dalam rencana audit SIA UDN tertulis: 'Periode Januari sampai Oktober 2026, lokasi pusat data dan kantor UPT TIK.' Pernyataan ini termasuk bagian ...",
+   "o": [
+    "Tujuan audit",
+    "Ruang lingkup audit",
+    "Kriteria audit",
+    "Metode pengumpulan bukti"
+   ],
+   "a": 1,
+   "e": "Periode dan lokasi adalah elemen ruang lingkup, yaitu batasan pemeriksaan. Tujuan menyatakan hasil yang ingin dicapai, sedangkan kriteria adalah acuan pembanding bukti seperti SOP atau ISO/IEC 27001.",
+   "src": [
+    {
+     "k": "audit10",
+     "at": "slide 29 sampai 30, 32"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-019",
+   "desk": 4,
+   "bagian": "Menentukan ruang lingkup audit",
+   "type": "bs",
+   "q": "Kalimat 'Tidak melakukan pengujian penetrasi terhadap server produksi' pada rencana audit SIA UDN merupakan batasan dalam ruang lingkup audit.",
+   "o": [
+    "Benar",
+    "Salah"
+   ],
+   "a": 0,
+   "e": "Benar. Tabel ruang lingkup audit SIA memuat baris Batasan dengan isi tersebut. Slide dosen menjelaskan auditor tidak boleh melakukan pengujian yang berpotensi mengganggu layanan produksi tanpa izin dan pengendalian yang memadai.",
+   "src": [
+    {
+     "k": "audit10",
+     "at": "slide 30 sampai 31"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-020",
+   "desk": 4,
+   "bagian": "Menentukan ruang lingkup audit",
+   "type": "pg",
+   "q": "Elemen yang biasanya dicakup ruang lingkup audit menurut slide dosen adalah ...",
+   "o": [
+    "Standar, kebijakan, SOP, dan regulasi yang dijadikan pembanding bukti",
+    "Pertanyaan audit, bukti yang diharapkan, dan metode setiap pemeriksaan",
+    "Hasil yang ingin dicapai dan keputusan manajemen setelah audit selesai",
+    "Unit, sistem, proses, lokasi, periode, dan jenis data yang diperiksa"
+   ],
+   "a": 3,
+   "e": "Slide dosen menyebut ruang lingkup mencakup unit organisasi, sistem informasi, proses, lokasi, periode, dan jenis data atau aset informasi. Daftar standar dan kebijakan adalah sumber kriteria audit, sedangkan pertanyaan dan bukti yang diharapkan adalah isi checklist.",
+   "src": [
+    {
+     "k": "audit10",
+     "at": "slide 29, 32, 41"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-021",
+   "desk": 4,
+   "bagian": "Menentukan kriteria audit",
+   "type": "rencana",
+   "q": "Untuk area penonaktifan akun pada audit UDN, pernyataan 'Akun dinonaktifkan ketika tidak lagi diperlukan', dengan sumber SOP pengelolaan akun, berfungsi sebagai ...",
+   "o": [
+    "Ruang lingkup audit",
+    "Bukti audit",
+    "Kriteria audit",
+    "Temuan audit"
+   ],
+   "a": 2,
+   "e": "Tabel contoh dosen untuk audit pengelolaan akses menulis pernyataan itu pada kolom kriteria audit, yaitu acuan pembanding bukti. Bukti audit adalah catatan yang dibandingkan dengan acuan itu, misalnya log penonaktifan akun, dan temuan adalah hasil perbandingannya.",
+   "src": [
+    {
+     "k": "audit10",
+     "at": "slide 33"
+    },
+    {
+     "k": "audit11",
+     "at": "slide 15"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-022",
+   "desk": 4,
+   "bagian": "Menentukan kriteria audit",
+   "type": "pg",
+   "q": "Manakah yang tidak dapat dipakai sebagai sumber kriteria audit?",
+   "o": [
+    "ISO/IEC 27001:2022",
+    "Opini pribadi auditor tentang praktik terbaik",
+    "SOP dan prosedur internal organisasi",
+    "Persyaratan hukum dan regulasi yang relevan bagi organisasi"
+   ],
+   "a": 1,
+   "e": "Slide dosen menyebut sumber kriteria berupa ISO/IEC 27001:2022, kebijakan keamanan informasi, SOP dan prosedur internal, persyaratan hukum dan regulasi, serta kontrak atau persyaratan yang disepakati. Slide on-site audit juga melarang auditor memakai opini pribadi sebagai dasar temuan.",
+   "src": [
+    {
+     "k": "audit10",
+     "at": "slide 32"
+    },
+    {
+     "k": "audit11",
+     "at": "slide 42"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-023",
+   "desk": 4,
+   "bagian": "Menentukan kriteria audit",
+   "type": "rencana",
+   "q": "Informasi tambahan latihan UDN menyebut dua akun administrator dipakai bersama oleh beberapa staf. Kriteria dari contoh dosen yang paling langsung menguji kondisi ini adalah ...",
+   "o": [
+    "Akun memiliki pemilik dan identitas yang jelas",
+    "Akses diberikan berdasarkan kebutuhan pekerjaan dan persetujuan",
+    "Akun dinonaktifkan ketika tidak lagi diperlukan",
+    "Hak akses ditinjau secara berkala"
+   ],
+   "a": 0,
+   "e": "Akun yang dipakai bersama tidak memiliki satu pemilik dan identitas yang jelas, sehingga aktivitas tiap staf tidak dapat dibedakan; kriteria ini bersumber dari SOP pengelolaan akun dan sejalan dengan A.5.16 Manajemen identitas, yang menurut slide dosen meminimalkan *shared user ID*. Kriteria penonaktifan dan peninjauan berkala menguji kondisi lain.",
+   "src": [
+    {
+     "k": "audit10",
+     "at": "slide 33"
+    },
+    {
+     "k": "annexa",
+     "at": "hlm. 2"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 27"
+    },
+    {
+     "k": "latihanplan",
+     "at": "hlm. 1"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Audit Plan no. 3"
+  },
+  {
+   "id": "w6-024",
+   "desk": 4,
+   "bagian": "Metode, sampel, dan jadwal pemeriksaan",
+   "type": "rencana",
+   "q": "Latihan UDN menyebut 12 pegawai keluar dalam enam bulan terakhir. Auditor memutuskan memeriksa seluruh akun milik kedua belas pegawai itu karena kelompok ini paling mungkin bermasalah. Teknik sampling yang dipakai adalah ...",
+   "o": [
+    "Random sampling",
+    "Stratified sampling",
+    "Judgmental sampling",
+    "Risk-based sampling"
+   ],
+   "a": 3,
+   "e": "Slide dosen memakai pemeriksaan akun pegawai yang sudah tidak bekerja sebagai contoh risk-based sampling, yaitu pemilihan sampel berdasarkan risiko. Judgmental sampling dicontohkan dengan pemeriksaan akun administrator atas pertimbangan auditor.",
+   "src": [
+    {
+     "k": "audit10",
+     "at": "slide 37 sampai 38"
+    },
+    {
+     "k": "latihanplan",
+     "at": "hlm. 1"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Audit Plan no. 20"
+  },
+  {
+   "id": "w6-025",
+   "desk": 4,
+   "bagian": "Metode, sampel, dan jadwal pemeriksaan",
+   "type": "pg",
+   "q": "Dari 1.500 akun SIA, auditor memilih 10 akun mahasiswa, 10 akun dosen, 5 akun staf, dan 5 akun administrator. Teknik ini disebut ...",
+   "o": [
+    "Random sampling",
+    "Risk-based sampling",
+    "Stratified sampling",
+    "Judgmental sampling"
+   ],
+   "a": 2,
+   "e": "Populasi dibagi lebih dahulu menjadi kelompok mahasiswa, dosen, staf, dan administrator, lalu sampel diambil dari tiap kelompok; slide dosen menyebutnya stratified sampling. Random sampling memilih sampel secara acak tanpa pembagian kelompok.",
+   "src": [
+    {
+     "k": "audit10",
+     "at": "slide 37 sampai 38"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-026",
+   "desk": 4,
+   "bagian": "Metode, sampel, dan jadwal pemeriksaan",
+   "type": "pg",
+   "q": "Auditor sudah bertanya kepada administrator apakah akun pegawai yang keluar selalu dinonaktifkan. Menurut slide dosen, langkah berikutnya adalah ...",
+   "o": [
+    "Menerima jawaban itu karena administrator paling memahami SIA",
+    "Memeriksa catatan penonaktifan dan, bila diizinkan, mengamati prosesnya",
+    "Menguji penetrasi server SIA untuk menemukan akun yang masih aktif",
+    "Meminta administrator membuat pernyataan tertulis yang ditandatangani atasannya"
+   ],
+   "a": 1,
+   "e": "Slide dosen menyatakan auditor tidak cukup hanya bertanya; ia perlu memeriksa catatan penonaktifan dan, bila relevan serta diizinkan, mengamati proses yang berjalan. Pengujian penetrasi server produksi berada di luar batasan ruang lingkup audit UDN.",
+   "src": [
+    {
+     "k": "audit10",
+     "at": "slide 30, 35"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-027",
+   "desk": 4,
+   "bagian": "Daftar periksa audit dan pembagian tugas auditor",
+   "type": "pg",
+   "q": "Menurut slide dosen, checklist audit yang baik menghubungkan ...",
+   "o": [
+    "Area, kriteria, pertanyaan pemeriksaan, bukti yang diharapkan, dan metode",
+    "Tujuan, ruang lingkup, periode, lokasi, dan batasan pemeriksaan",
+    "Kriteria, kondisi, bukti, kesenjangan, dan risiko dari setiap temuan",
+    "Nama auditor, narasumber, jam mulai, jam selesai, dan ruang tempat pemeriksaan dilakukan"
+   ],
+   "a": 0,
+   "e": "Slide dosen menyebut lima hal yang dihubungkan checklist: area yang diperiksa, kriteria audit, pertanyaan pemeriksaan, bukti yang diharapkan, dan metode pemeriksaan. Kriteria, kondisi, bukti, dan kesenjangan adalah unsur penyusunan temuan setelah bukti dievaluasi.",
+   "src": [
+    {
+     "k": "audit10",
+     "at": "slide 41"
+    },
+    {
+     "k": "audit11",
+     "at": "slide 27 sampai 28"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-028",
+   "desk": 4,
+   "bagian": "Daftar periksa audit dan pembagian tugas auditor",
+   "type": "rencana",
+   "q": "Tim menambahkan pertanyaan checklist 'Apakah pemulihan data dari backup pernah diuji?' karena latihan UDN menyebut belum ada bukti uji pemulihan selama satu tahun. Bukti yang paling tepat diharapkan adalah ...",
+   "o": [
+    "Log job backup harian yang berstatus berhasil",
+    "Jadwal backup yang disusun administrator database",
+    "Pernyataan lisan administrator bahwa data aman",
+    "Laporan atau catatan hasil uji pemulihan data"
+   ],
+   "a": 3,
+   "e": "Pertanyaan itu menguji pemulihan, sehingga buktinya adalah hasil uji pemulihan, seperti pada contoh program audit backup di slide dosen. Log backup hanya membuktikan aktivitas pencadangan dan belum membuktikan data dapat dipulihkan.",
+   "src": [
+    {
+     "k": "audit9",
+     "at": "slide 4"
+    },
+    {
+     "k": "audit11",
+     "at": "slide 16"
+    },
+    {
+     "k": "latihanplan",
+     "at": "hlm. 1"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Audit Plan no. 22"
+  },
+  {
+   "id": "w6-029",
+   "desk": 4,
+   "bagian": "Daftar periksa audit dan pembagian tugas auditor",
+   "type": "pg",
+   "q": "Pada contoh pembagian tugas audit UDN, siapa yang bertugas memastikan tidak ada area yang terlewat atau diperiksa berulang tanpa alasan?",
+   "o": [
+    "Auditor A",
+    "Kepala UPT TIK",
+    "Ketua tim audit",
+    "Administrator SIA"
+   ],
+   "a": 2,
+   "e": "Slide dosen menempatkan koordinasi dan pengawasan audit pada ketua tim, termasuk memastikan tidak ada area yang terlewat atau diperiksa berulang. Kepala UPT TIK adalah narasumber dari pihak auditee dan tidak mengatur pembagian tugas auditor.",
+   "src": [
+    {
+     "k": "audit10",
+     "at": "slide 40"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-030",
+   "desk": 4,
+   "bagian": "Daftar periksa audit dan pembagian tugas auditor",
+   "type": "bs",
+   "q": "Detailed planning for the on-site audit disusun setelah auditor memahami kondisi organisasi melalui pre-audit management dan document review.",
+   "o": [
+    "Benar",
+    "Salah"
+   ],
+   "a": 0,
+   "e": "Benar. Slide dosen menyebut auditor menyusun rencana yang lebih terperinci setelah pre-audit management dan document review, lalu menjawab delapan pertanyaan perencanaan mulai dari apa yang diperiksa sampai siapa yang bertanggung jawab.",
+   "src": [
+    {
+     "k": "audit10",
+     "at": "slide 26 sampai 27"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-031",
+   "desk": 4,
+   "bagian": "Daftar periksa audit dan pembagian tugas auditor",
+   "type": "rencana",
+   "q": "Tim auditor UDN ingin memeriksa dua akun administrator yang dipakai bersama oleh beberapa staf. Mengikuti pembagian tugas contoh dosen, area ini paling tepat ditangani oleh ...",
+   "o": [
+    "Auditor B, dengan narasumber administrator server",
+    "Auditor A, dengan narasumber Administrator SIA",
+    "Auditor C, dengan narasumber staf pengelola akun",
+    "Ketua tim, dengan narasumber Kepala UPT TIK"
+   ],
+   "a": 0,
+   "e": "Akun administrator bersama termasuk pengelolaan hak akses administrator, yang pada tabel dosen diperiksa Auditor B dengan narasumber administrator server. Auditor A menangani pembuatan, perubahan, dan penonaktifan akun pengguna, sedangkan ketua tim mengoordinasikan audit.",
+   "src": [
+    {
+     "k": "audit10",
+     "at": "slide 40"
+    },
+    {
+     "k": "latihanplan",
+     "at": "hlm. 1"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Audit Plan no. 19"
+  },
+  {
+   "id": "w6-032",
+   "desk": 5,
+   "bagian": "Dari informasi menjadi bukti audit",
+   "type": "pg",
+   "q": "Auditee menyatakan bahwa database selalu dicadangkan setiap hari. Menurut slide dosen, pernyataan itu berstatus ...",
+   "o": [
+    "Bukti audit yang cukup untuk menyimpulkan kesesuaian",
+    "Temuan audit berkategori conformity",
+    "Kriteria audit untuk area pencadangan",
+    "Informasi awal yang masih perlu diverifikasi"
+   ],
+   "a": 3,
+   "e": "Slide dosen menyebut pernyataan auditee itu sebagai informasi awal; informasi baru menjadi bukti audit bila relevan dengan kriteria dan dapat diverifikasi, misalnya melalui backup log. Temuan adalah hasil evaluasi bukti terhadap kriteria, sehingga belum ada temuan pada tahap ini.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 15 sampai 16"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-033",
+   "desk": 5,
+   "bagian": "Dari informasi menjadi bukti audit",
+   "type": "temuan",
+   "q": "Paket Kelompok 7 UCD memuat ringkasan job backup 30 hari terakhir: 30 job, 29 berhasil, dan 1 gagal dengan nomor tiket tanpa status retry. Apa yang dapat dibuktikan oleh ringkasan ini?",
+   "o": [
+    "Data SIAKAD dapat dipulihkan karena hampir semua job berhasil",
+    "Kegagalan satu job sudah ditindaklanjuti dan diulang sesuai kebijakan backup",
+    "Aktivitas backup berjalan, tetapi kemampuan pemulihan belum terbukti",
+    "Ketentuan restore test setiap enam bulan sudah terpenuhi"
+   ],
+   "a": 2,
+   "e": "Seperti contoh backup log pada slide dosen, ringkasan job membuktikan aktivitas pencadangan dan belum membuktikan data dapat dipulihkan. Tindak lanjut job yang gagal juga belum terbukti karena status retry tidak ditampilkan, sehingga auditor perlu meminta detailnya.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 16"
+    },
+    {
+     "k": "buktiaudit",
+     "at": "bagian 1"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Simulasi Audit paket 7"
+  },
+  {
+   "id": "w6-034",
+   "desk": 5,
+   "bagian": "Dari informasi menjadi bukti audit",
+   "type": "bs",
+   "q": "Menurut slide dosen, temuan audit adalah segala keterangan atau data yang diperoleh auditor selama pemeriksaan.",
+   "o": [
+    "Benar",
+    "Salah"
+   ],
+   "a": 1,
+   "e": "Salah. Segala keterangan atau data yang diperoleh auditor disebut informasi. Temuan audit adalah hasil evaluasi bukti audit terhadap kriteria audit.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 15"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-035",
+   "desk": 5,
+   "bagian": "Ciri bukti audit yang kuat",
+   "type": "pg",
+   "q": "Karakteristik bukti audit yang berarti bukti dapat ditelusuri ke sumber, waktu, dan proses asalnya disebut ...",
+   "o": [
+    "Traceability",
+    "Relevance",
+    "Objectivity",
+    "Sufficiency"
+   ],
+   "a": 0,
+   "e": "Slide dosen mendefinisikan traceability sebagai bukti yang dapat ditelusuri ke sumber, waktu, dan proses asalnya. Relevance berarti bukti berkaitan langsung dengan kriteria yang diperiksa.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 22"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-036",
+   "desk": 5,
+   "bagian": "Ciri bukti audit yang kuat",
+   "type": "pg",
+   "q": "Auditor memeriksa kriteria 'akun pegawai yang keluar dinonaktifkan paling lambat 1×24 jam', tetapi bukti yang ia kumpulkan hanya daftar inventaris laptop kantor. Karakteristik bukti yang paling jelas tidak terpenuhi adalah ...",
+   "o": [
+    "Ketertelusuran",
+    "Objektivitas",
+    "Keandalan",
+    "Relevansi"
+   ],
+   "a": 3,
+   "e": "Relevansi menuntut bukti berkaitan langsung dengan kriteria yang diperiksa, sedangkan daftar inventaris laptop tidak menunjukkan status akun. Daftar itu bisa saja tertelusur dan berasal dari sumber resmi, tetapi tetap tidak menjawab kriteria penonaktifan akun.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 22"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-037",
+   "desk": 5,
+   "bagian": "Ciri bukti audit yang kuat",
+   "type": "temuan",
+   "q": "Paket Kelompok 3 UCD memuat rekap kehadiran pelatihan HR-02 untuk sampel 100 pegawai: 72 memiliki catatan hadir dan 28 belum. Seorang anggota tim langsung menulis kesimpulan tentang seluruh 300 dosen dan tenaga kependidikan UCD. Karakteristik bukti yang paling perlu dipertimbangkan adalah ...",
+   "o": [
+    "Relevansi, karena catatan hadir tidak berkaitan dengan kriteria pelatihan",
+    "Keandalan, karena rekap disusun oleh staf pengembangan SDM sendiri",
+    "Kecukupan, karena rekap hanya mencakup sampel 100 dari 300 pegawai",
+    "Objektivitas, karena jumlah pegawai tanpa catatan hadir terlalu besar"
+   ],
+   "a": 2,
+   "e": "Kecukupan menanyakan apakah jumlah dan kualitas bukti memadai untuk mendukung kesimpulan, dan rekap 100 pegawai hanya mendukung kesimpulan tentang sampel itu. Catatan hadir tetap relevan dengan kriteria pelatihan A.6.3, sehingga relevansi tidak bermasalah.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 22"
+    },
+    {
+     "k": "buktiaudit",
+     "at": "bagian 1"
+    },
+    {
+     "k": "studiaudit",
+     "at": "bagian 1"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Simulasi Audit paket 3"
+  },
+  {
+   "id": "w6-038",
+   "desk": 5,
+   "bagian": "Ciri bukti audit yang kuat",
+   "type": "bs",
+   "q": "Bukti yang hanya bersandar pada opini atau asumsi auditor tidak memenuhi karakteristik objektivitas.",
+   "o": [
+    "Benar",
+    "Salah"
+   ],
+   "a": 0,
+   "e": "Benar. Slide dosen mendefinisikan objektivitas sebagai bukti yang tidak hanya berdasarkan opini atau asumsi auditor.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 22"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-039",
+   "desk": 5,
+   "bagian": "Empat metode mengumpulkan bukti",
+   "type": "pg",
+   "q": "Dengan izin yang sesuai, auditor memeriksa konfigurasi MFA dan status akun langsung pada sistem. Metode pengumpulan bukti ini disebut ...",
+   "o": [
+    "Technical testing",
+    "Observation",
+    "Document inspection",
+    "Interview"
+   ],
+   "a": 0,
+   "e": "Slide dosen memberi contoh technical testing berupa pemeriksaan konfigurasi MFA, status akun, dan pengaturan firewall dengan izin yang sesuai. Document inspection memeriksa dokumen dan catatan seperti access log atau backup log.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 18"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-040",
+   "desk": 5,
+   "bagian": "Empat metode mengumpulkan bukti",
+   "type": "bs",
+   "q": "Dalam technical testing, auditor boleh mengubah konfigurasi server bila perubahan itu diperlukan untuk membuktikan adanya kelemahan.",
+   "o": [
+    "Benar",
+    "Salah"
+   ],
+   "a": 1,
+   "e": "Salah. Technical testing dilakukan sesuai ruang lingkup dan kewenangan audit, dan auditor tidak boleh melakukan tindakan yang berpotensi merusak sistem atau mengganggu layanan. Slide dosen secara khusus melarang auditor mengubah konfigurasi server.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 18, 41"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-041",
+   "desk": 5,
+   "bagian": "Empat metode mengumpulkan bukti",
+   "type": "pg",
+   "q": "Auditor berdiri di depan ruang server kampus dan mencatat apakah pintunya terkunci serta siapa saja yang masuk selama satu jam. Metode yang dipakai adalah ...",
+   "o": [
+    "Interview",
+    "Document inspection",
+    "Observation",
+    "Technical testing"
+   ],
+   "a": 2,
+   "e": "Observation adalah mengamati langsung bagaimana aktivitas keamanan dilakukan, dan slide dosen mencontohkannya dengan mengamati apakah ruang server dikunci dan akses masuk dibatasi. Technical testing memeriksa konfigurasi atau status pada sistem.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 17"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-042",
+   "desk": 5,
+   "bagian": "Memeriksa dokumen: ada, memadai, diterapkan",
+   "type": "pg",
+   "q": "Auditor sudah memastikan Access Control Policy tersedia dan isinya mengatur pencabutan akses. Ia lalu mencocokkan catatan pencabutan akses dengan daftar pegawai yang keluar. Langkah terakhir ini menguji aspek ...",
+   "o": [
+    "Existence (tersedia)",
+    "Implementation (diterapkan)",
+    "Adequacy (memadai)",
+    "Traceability (ketertelusuran)"
+   ],
+   "a": 1,
+   "e": "Implementation menanyakan apakah dokumen dijalankan dalam praktik, dan catatan pencabutan akses menunjukkan praktik itu. Existence dan adequacy sudah diperiksa ketika auditor memastikan kebijakan tersedia dan isinya memadai.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 11 sampai 12"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-043",
+   "desk": 5,
+   "bagian": "Memeriksa dokumen: ada, memadai, diterapkan",
+   "type": "temuan",
+   "q": "Paket Kelompok 1 UCD: kebijakan AC-01 mewajibkan hak akses ditinjau setiap enam bulan. Ringkasan AC-04 per 1 Oktober 2026 mencatat peninjauan terakhir 1 Februari 2026, peninjauan berikutnya direncanakan Agustus 2026, dan ringkasan hasil tidak dilampirkan. Kesimpulan awal yang tepat adalah ...",
+   "o": [
+    "Calon ketidaksesuaian; minta catatan peninjauan Agustus dari koordinator",
+    "Kesesuaian, karena kebijakan peninjauan enam bulanan sudah tersedia",
+    "Ketidaksesuaian mayor, karena UCD tidak pernah meninjau hak akses penggunanya",
+    "Peluang peningkatan, karena peninjauan berikutnya sudah dijadwalkan"
+   ],
+   "a": 0,
+   "e": "Adanya kebijakan hanya membuktikan existence, sedangkan implementasinya belum terlihat karena peninjauan Agustus tidak tercatat dan wawancara menyebut catatan review disimpan koordinator. Kategori mayor tidak tepat karena peninjauan Februari menunjukkan prosesnya pernah berjalan.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 11, 30"
+    },
+    {
+     "k": "buktiaudit",
+     "at": "bagian 1"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Simulasi Audit paket 1"
+  },
+  {
+   "id": "w6-044",
+   "desk": 5,
+   "bagian": "Memeriksa dokumen: ada, memadai, diterapkan",
+   "type": "bs",
+   "q": "Saat memeriksa dokumen, auditor tidak berhenti pada ketersediaan dokumen; ia juga menilai kecukupan isinya dan penerapannya dalam praktik.",
+   "o": [
+    "Benar",
+    "Salah"
+   ],
+   "a": 0,
+   "e": "Benar. Slide dosen menyebut tiga pemeriksaan dokumen: existence, adequacy, dan implementation. Auditor juga diminta menghindari anggapan bahwa prosedur telah berjalan hanya karena dokumennya tersedia.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 11, 42"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-045",
+   "desk": 5,
+   "bagian": "Triangulasi tiga sumber bukti",
+   "type": "pg",
+   "q": "Untuk memastikan akun pegawai yang keluar sudah dinonaktifkan, contoh triangulasi pada slide dosen membandingkan ...",
+   "o": [
+    "Wawancara administrator, wawancara atasan, dan wawancara pegawai",
+    "Kebijakan akses, SOP akun, dan laporan audit tahun sebelumnya",
+    "Data pegawai keluar dari HR, formulir pencabutan akses, dan log sistem",
+    "Daftar hadir pelatihan, kontrak kerja, dan exit checklist milik pegawai yang keluar"
+   ],
+   "a": 2,
+   "e": "Slide dosen memakai tiga sumber yang berbeda jenis, yaitu data HR, formulir pencabutan akses, dan log sistem, lalu memverifikasi silang konsistensinya. Tiga wawancara tetap satu jenis sumber, sehingga tidak memberi keyakinan yang setara.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 20 sampai 21"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-046",
+   "desk": 5,
+   "bagian": "Triangulasi tiga sumber bukti",
+   "type": "temuan",
+   "q": "Paket Kelompok 1 UCD: AC-03 mencatat EMP-031 dari Biro Keuangan berhenti efektif 26 Agustus 2026. Daftar akun AC-02 per 1 Oktober 2026 masih menampilkan Staf-031 Biro Keuangan berstatus Active. Kebijakan AC-01 mewajibkan penonaktifan maksimal 1×24 jam. Langkah auditor yang paling tepat adalah ...",
+   "o": [
+    "Menetapkan ketidaksesuaian mayor atas seluruh proses akses UCD",
+    "Mencocokkan EMP-031 dengan Staf-031, lalu meminta log atau tiket pencabutan",
+    "Menyatakan kesesuaian karena status EMP-031 di data SDM sudah tercatat Selesai",
+    "Menonaktifkan akun Staf-031 sendiri agar risiko akses segera hilang"
+   ],
+   "a": 1,
+   "e": "Kode SDM dan User ID berbeda, sehingga kecocokan identitas harus dipastikan, lalu data SDM, log atau tiket pencabutan, dan status akun dibandingkan seperti triangulasi pada slide dosen. Bila terbukti, kondisi ini menjadi calon ketidaksesuaian terhadap AC-01 dan A.5.18, dan auditor tetap tidak boleh mengubah sistem sendiri.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 21, 41"
+    },
+    {
+     "k": "buktiaudit",
+     "at": "bagian 1"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Simulasi Audit paket 1"
+  },
+  {
+   "id": "w6-047",
+   "desk": 5,
+   "bagian": "Triangulasi tiga sumber bukti",
+   "type": "bs",
+   "q": "Bila data HR, formulir pencabutan akses, dan log sistem menunjukkan hasil yang konsisten, auditor memperoleh bukti yang lebih meyakinkan dibandingkan hanya mengandalkan wawancara.",
+   "o": [
+    "Benar",
+    "Salah"
+   ],
+   "a": 0,
+   "e": "Benar. Ini kesimpulan contoh triangulasi pada slide dosen: tiga sumber yang konsisten memberi keyakinan lebih baik daripada satu sumber.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 21"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-049",
+   "desk": 6,
+   "bagian": "Apa itu temuan audit dan klasifikasinya",
+   "type": "pg",
+   "q": "Dari 20 formulir persetujuan akses yang diperiksa, 2 formulir tidak memuat tanda tangan atasan, sedangkan proses persetujuan berjalan untuk formulir lainnya. Klasifikasi temuan yang paling sesuai dengan slide dosen adalah ...",
+   "o": [
+    "Major nonconformity",
+    "Opportunity for improvement",
+    "Minor nonconformity",
+    "Conformity"
+   ],
+   "a": 2,
+   "e": "Slide dosen mencontohkan minor nonconformity dengan beberapa formulir persetujuan akses yang tidak lengkap, yaitu ketidaksesuaian terbatas yang tidak menunjukkan kegagalan sistemik. Kategori mayor dipakai bila ketidaksesuaiannya signifikan atau sistemik, misalnya proses persetujuan tidak ada sama sekali.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 30"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-050",
+   "desk": 6,
+   "bagian": "Apa itu temuan audit dan klasifikasinya",
+   "type": "bs",
+   "q": "Opportunity for improvement menyatakan adanya ketidaksesuaian ringan yang wajib ditindaklanjuti dengan tindakan korektif.",
+   "o": [
+    "Benar",
+    "Salah"
+   ],
+   "a": 1,
+   "e": "Salah. Menurut slide dosen, OFI bersifat opsional dan berisi saran peningkatan efektivitas pengendalian tanpa menyatakan adanya ketidaksesuaian, misalnya mengembangkan dashboard monitoring akses.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 30"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-051",
+   "desk": 6,
+   "bagian": "Apa itu temuan audit dan klasifikasinya",
+   "type": "cnc",
+   "q": "Auditor memeriksa 10 akun pegawai yang telah keluar. Pencocokan data HR, daftar akun sistem, dan pemeriksaan status akun menunjukkan 3 akun masih aktif, padahal prosedur mewajibkan penonaktifan paling lambat 1 × 24 jam setelah pegawai keluar. Penilaian auditor adalah ...",
+   "o": [
+    "Sesuai, A.5.18 Hak akses",
+    "Tidak sesuai, A.5.18 Hak akses",
+    "Sesuai, A.5.11 Pengembalian aset",
+    "Tidak sesuai, A.5.11 Pengembalian aset"
+   ],
+   "a": 1,
+   "e": "Slide dosen memakai akun pegawai keluar yang masih aktif sebagai contoh nonconformity, dan di sini kondisinya sudah dicocokkan dari beberapa sumber bukti. A.5.18 meminta hak akses dicabut sesuai aturan kendali akses organisasi, sedangkan A.5.11 menyangkut pengembalian aset seperti laptop atau kartu.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 26, 28"
+    },
+    {
+     "k": "annexa",
+     "at": "hlm. 1 sampai 2"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-052",
+   "desk": 6,
+   "bagian": "Empat unsur agar temuan dapat dipertanggungjawabkan",
+   "type": "pg",
+   "q": "Bila contoh MFA pada slide dosen disusun dengan empat unsur temuan, pernyataan 'dari 10 akun administrator yang diperiksa, 7 akun telah menggunakan MFA dan 3 akun belum' termasuk unsur ...",
+   "o": [
+    "Criteria",
+    "Evidence",
+    "Gap",
+    "Condition"
+   ],
+   "a": 3,
+   "e": "Condition adalah fakta yang ditemukan auditor berdasarkan pemeriksaan, yaitu hasil 7 dan 3 akun tersebut. Pola ini sama dengan contoh slide 28, yang menulis '3 dari 10 akun' sebagai condition. Criteria adalah kewajiban setiap akun administrator memakai MFA, sedangkan evidence adalah hasil pemeriksaan kesepuluh akun administrator yang mendukung kondisi itu.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 23, 27 sampai 28"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-053",
+   "desk": 6,
+   "bagian": "Empat unsur agar temuan dapat dipertanggungjawabkan",
+   "type": "temuan",
+   "q": "Paket Kelompok 8 UCD: standar ND-01 mewajibkan setiap aturan firewall memiliki pemilik, alasan bisnis, dan persetujuan. Pada ekspor ND-02, kolom pemilik untuk FW-003 (Lab ke Internet) dan FW-005 (Vendor VPN ke Server) kosong. Rumusan kesenjangan (gap) yang tepat adalah ...",
+   "o": [
+    "Setiap aturan firewall wajib memiliki pemilik, alasan bisnis, dan persetujuan",
+    "Ekspor aturan firewall dari administrator jaringan UCD per Oktober 2026",
+    "Dua aturan firewall belum tercatat memiliki pemilik sesuai ketentuan ND-01",
+    "Jaringan UCD sudah disusupi melalui akses VPN milik vendor pemeliharaan"
+   ],
+   "a": 2,
+   "e": "Gap adalah perbedaan antara kriteria dan kondisi aktual: ND-01 mewajibkan pemilik, sedangkan dua aturan belum tercatat memilikinya pada ekspor resmi. Pilihan tentang kewajiban setiap aturan adalah kriteria, ekspor aturan adalah bukti, dan dugaan penyusupan tidak didukung bukti.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 27"
+    },
+    {
+     "k": "buktiaudit",
+     "at": "bagian 1"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Simulasi Audit paket 8"
+  },
+  {
+   "id": "w6-054",
+   "desk": 6,
+   "bagian": "Empat unsur agar temuan dapat dipertanggungjawabkan",
+   "type": "temuan",
+   "q": "Paket Kelompok 6 UCD: prosedur LM-01 menyatakan log ditinjau setiap minggu, sedangkan register LM-02 hanya memuat checklist empat minggu Januari dan menulis Februari serta Maret 'Tidak tercantum'. Saat menyusun temuan, ketentuan 'log ditinjau setiap minggu' berperan sebagai ...",
+   "o": [
+    "Kondisi",
+    "Kriteria",
+    "Bukti",
+    "Kesenjangan"
+   ],
+   "a": 1,
+   "e": "Ketentuan prosedur internal adalah persyaratan yang seharusnya dipenuhi, sehingga berperan sebagai kriteria. Register LM-02 adalah bukti, dan ketiadaan checklist Februari serta Maret adalah kondisi yang masih perlu dikonfirmasi sebelum kesenjangannya ditulis.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 27"
+    },
+    {
+     "k": "buktiaudit",
+     "at": "bagian 1"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Simulasi Audit paket 6"
+  },
+  {
+   "id": "w6-055",
+   "desk": 6,
+   "bagian": "Empat unsur agar temuan dapat dipertanggungjawabkan",
+   "type": "bs",
+   "q": "Dalam penyusunan temuan, unsur kriteria berisi fakta yang ditemukan auditor saat pemeriksaan.",
+   "o": [
+    "Benar",
+    "Salah"
+   ],
+   "a": 1,
+   "e": "Salah. Fakta yang ditemukan auditor adalah unsur kondisi. Kriteria adalah persyaratan atau standar yang seharusnya dipenuhi organisasi.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 27"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-056",
+   "desk": 6,
+   "bagian": "Sampel tidak mewakili seluruh populasi begitu saja",
+   "type": "pg",
+   "q": "Auditor menemukan 3 dari 10 akun administrator yang diperiksa belum memakai MFA, padahal kebijakan mewajibkannya. Menurut slide dosen, sikap auditor yang tepat adalah ...",
+   "o": [
+    "Menyimpulkan seluruh pengendalian MFA organisasi gagal diterapkan",
+    "Mengabaikan hasil itu karena 7 dari 10 akun sudah memakai MFA",
+    "Menambah sampel sampai seluruh akun administrator terbukti sudah memakai MFA",
+    "Memeriksa pengecualian yang disahkan dan membatasi kesimpulan pada sampel"
+   ],
+   "a": 3,
+   "e": "Slide dosen meminta auditor memeriksa apakah ada pengecualian yang disahkan dan tidak langsung menyimpulkan seluruh pengendalian MFA gagal tanpa mempertimbangkan ruang lingkup, kriteria, dan hasil sampling. Tiga akun tanpa MFA tetap bukti objektif bahwa implementasi belum sepenuhnya sesuai, sehingga hasil itu tidak boleh diabaikan.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 23 sampai 24"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-057",
+   "desk": 6,
+   "bagian": "Sampel tidak mewakili seluruh populasi begitu saja",
+   "type": "temuan",
+   "q": "Paket Kelompok 5 UCD: dari sampel dashboard 50 laptop, 46 melaporkan status proteksi dalam 30 hari dan 4 tidak melapor lebih dari 30 hari. Standar EP-01 meminta perangkat yang tidak melaporkan status ditindaklanjuti. Kesimpulan yang dapat dipertanggungjawabkan adalah ...",
+   "o": [
+    "Seluruh laptop UCD terbukti tidak terlindungi dari malware",
+    "Empat laptop itu sudah pasti terinfeksi malware karena tidak melapor sebulan",
+    "Status empat perangkat itu dan bukti tindak lanjutnya perlu diverifikasi",
+    "Sampel 50 laptop membuktikan seluruh endpoint UCD sudah aman"
+   ],
+   "a": 2,
+   "e": "Hasil dashboard hanya berlaku untuk sampel 50 perangkat, dan empat perangkat diberi catatan perlu verifikasi. Auditor meminta status aktual dan bukti tindak lanjut sesuai EP-01 sebelum menilai A.8.1 dan A.8.7, karena kesimpulan tentang seluruh laptop atau infeksi malware tidak didukung bukti.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 24"
+    },
+    {
+     "k": "buktiaudit",
+     "at": "bagian 1"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Simulasi Audit paket 5"
+  },
+  {
+   "id": "w6-058",
+   "desk": 6,
+   "bagian": "Sampel tidak mewakili seluruh populasi begitu saja",
+   "type": "pg",
+   "q": "Auditor memilih memeriksa akun administrator berdasarkan pertimbangannya sendiri, tanpa pengacakan. Dalam contoh slide dosen, teknik ini disebut ...",
+   "o": [
+    "Random sampling",
+    "Judgmental sampling",
+    "Stratified sampling",
+    "Risk-based sampling"
+   ],
+   "a": 1,
+   "e": "Tabel teknik sampling pada slide dosen memberi contoh judgmental sampling berupa pemeriksaan akun administrator atas pertimbangan auditor. Risk-based sampling dicontohkan dengan pemeriksaan akun pegawai yang sudah tidak bekerja.",
+   "src": [
+    {
+     "k": "audit10",
+     "at": "slide 37"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-059",
+   "desk": 6,
+   "bagian": "Menyimpulkan audit dan menindaklanjuti temuan",
+   "type": "pg",
+   "q": "Setelah audit, tim TI segera menjalankan pengujian pemulihan backup yang belum pernah dilaksanakan. Dalam follow-up, langkah ini disebut ...",
+   "o": [
+    "Correction",
+    "Root cause analysis",
+    "Corrective action",
+    "Verification of corrective action"
+   ],
+   "a": 0,
+   "e": "Slide dosen memakai contoh ini untuk correction, yaitu memperbaiki kondisi ketidaksesuaian yang ditemukan. Corrective action menghilangkan penyebabnya agar tidak terulang, misalnya menetapkan penanggung jawab pengujian backup.",
+   "src": [
+    {
+     "k": "audit9",
+     "at": "slide 38 sampai 39"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-060",
+   "desk": 6,
+   "bagian": "Menyimpulkan audit dan menindaklanjuti temuan",
+   "type": "pg",
+   "q": "Analisis menunjukkan pengujian backup tidak pernah dilakukan karena belum ada penanggung jawab. Organisasi lalu menetapkan personel penanggung jawab dan menyusun pengingat jadwal pengujian. Tindakan ini termasuk ...",
+   "o": [
+    "Correction",
+    "Opportunity for improvement",
+    "Verification of corrective action",
+    "Corrective action"
+   ],
+   "a": 3,
+   "e": "Menetapkan penanggung jawab dan pengingat jadwal menghilangkan penyebab ketidaksesuaian agar tidak terulang, sehingga termasuk corrective action. Verifikasi dilakukan auditor kemudian dengan memeriksa bukti pengujian berikutnya.",
+   "src": [
+    {
+     "k": "audit9",
+     "at": "slide 38 sampai 39"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-061",
+   "desk": 6,
+   "bagian": "Menyimpulkan audit dan menindaklanjuti temuan",
+   "type": "bs",
+   "q": "Auditor bertanggung jawab memperbaiki ketidaksesuaian yang ia temukan agar audit dapat ditutup.",
+   "o": [
+    "Benar",
+    "Salah"
+   ],
+   "a": 1,
+   "e": "Salah. Slide dosen menegaskan auditor tidak bertanggung jawab memperbaiki ketidaksesuaian, karena tanggung jawab itu berada pada organisasi atau auditee. Auditor memverifikasi apakah tindakan korektif dilaksanakan dan efektif.",
+   "src": [
+    {
+     "k": "audit9",
+     "at": "slide 37, 39"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-062",
+   "desk": 6,
+   "bagian": "Menyimpulkan audit dan menindaklanjuti temuan",
+   "type": "pg",
+   "q": "Menurut slide dosen, kesimpulan audit harus ...",
+   "o": [
+    "Menyebut jumlah temuan sebagai ukuran utama keberhasilan audit",
+    "Menjawab apakah tujuan audit tercapai dan sejauh mana kriteria dipenuhi",
+    "Memuat solusi teknis yang wajib dijalankan auditee setelah audit",
+    "Menunggu persetujuan auditee atas setiap temuan sebelum kesimpulan ditulis"
+   ],
+   "a": 1,
+   "e": "Slide dosen menyatakan kesimpulan audit harus menjawab apakah tujuan audit tercapai dan sejauh mana kriteria audit dipenuhi, dan tidak boleh sekadar menghitung jumlah temuan. Auditor juga tidak merancang solusi teknis bagi auditee.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 31, 33"
+    },
+    {
+     "k": "studiaudit",
+     "at": "bagian 1"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-063",
+   "desk": 6,
+   "bagian": "Closing meeting: menyampaikan temuan kepada auditee",
+   "type": "pg",
+   "q": "Menurut slide dosen, pertemuan penutupan (closing meeting) untuk menyampaikan hasil audit dipimpin oleh ...",
+   "o": [
+    "Ketua tim auditor",
+    "Kepala unit yang diaudit",
+    "Pimpinan yang meminta audit",
+    "Pemilik sistem yang diperiksa"
+   ],
+   "a": 0,
+   "e": "Slide dosen menyebut closing meeting dipimpin oleh ketua tim auditor, sama seperti opening meeting. Kepala unit dan pemilik sistem hadir sebagai pihak auditee yang menerima hasil dan memberi klarifikasi.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 4, 34"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-064",
+   "desk": 6,
+   "bagian": "Closing meeting: menyampaikan temuan kepada auditee",
+   "type": "pg",
+   "q": "Saat closing meeting, Kepala Unit TI UCD menolak temuan tentang akun pegawai keluar yang masih aktif dan meminta temuan itu dihapus. Tindakan auditor yang tepat adalah ...",
+   "o": [
+    "Menghapus temuan itu agar hubungan kerja dengan auditee tetap terjaga",
+    "Menjanjikan temuan dihapus setelah auditee menyerahkan rencana perbaikan tertulis",
+    "Menolak semua klarifikasi auditee karena temuan sudah final sejak bukti dikumpulkan",
+    "Memeriksa ulang bukti dan kriteria, lalu memperbaiki temuan bila ada kesalahan fakta"
+   ],
+   "a": 3,
+   "e": "Slide dosen melarang auditor mengubah temuan hanya karena auditee tidak setuju; auditor memeriksa kembali bukti dan kriteria dan memperbaiki temuan bila ada kesalahan faktual. Auditor juga tidak seharusnya menjanjikan penghapusan temuan setelah auditee memberi rencana perbaikan.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 35, 37"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-065",
+   "desk": 6,
+   "bagian": "Closing meeting: menyampaikan temuan kepada auditee",
+   "type": "bs",
+   "q": "Temuan yang belum dapat diselesaikan saat closing meeting tetap perlu didokumentasikan.",
+   "o": [
+    "Benar",
+    "Salah"
+   ],
+   "a": 0,
+   "e": "Benar. Slide dosen meminta temuan yang belum terselesaikan didokumentasikan, dan output closing meeting memuat catatan perbedaan pendapat bila ada.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 37 sampai 38"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-066",
+   "desk": 7,
+   "bagian": "Kasus UCD dan aturan simulasi",
+   "type": "bs",
+   "q": "Dalam simulasi UCD, auditor boleh mengarahkan auditee untuk membuat bukti baru selama audit agar temuan dapat ditutup.",
+   "o": [
+    "Benar",
+    "Salah"
+   ],
+   "a": 1,
+   "e": "Salah. Aturan simulasi melarang auditor mengarahkan auditee membuat bukti baru selama audit, dan auditee juga tidak boleh mengarang bukti atau mengubah isi dokumen.",
+   "src": [
+    {
+     "k": "studiaudit",
+     "at": "bagian 1"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-067",
+   "desk": 7,
+   "bagian": "Kasus UCD dan aturan simulasi",
+   "type": "pg",
+   "q": "Menurut aturan simulasi UCD, tanggung jawab auditor terhadap solusi teknis bagi auditee adalah ...",
+   "o": [
+    "Tidak bertanggung jawab merancang atau menentukan solusi teknis",
+    "Menyertakan solusi teknis pada setiap temuan ketidaksesuaian",
+    "Merancang solusi bersama auditee pada saat closing meeting",
+    "Menentukan solusi teknis hanya untuk temuan yang berkategori mayor"
+   ],
+   "a": 0,
+   "e": "Aturan simulasi menyatakan auditor tidak bertanggung jawab merancang atau menentukan solusi teknis bagi auditee. Hal ini sejalan dengan slide follow-up yang menempatkan perbaikan ketidaksesuaian sebagai tanggung jawab organisasi.",
+   "src": [
+    {
+     "k": "studiaudit",
+     "at": "bagian 1"
+    },
+    {
+     "k": "audit9",
+     "at": "slide 37"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-068",
+   "desk": 7,
+   "bagian": "Kasus UCD dan aturan simulasi",
+   "type": "bs",
+   "q": "Target simulasi UCD, yaitu sekurang-kurangnya dua calon nonconformity, merupakan ketentuan ISO/IEC 27001 sehingga tim wajib menemukannya.",
+   "o": [
+    "Benar",
+    "Salah"
+   ],
+   "a": 1,
+   "e": "Salah. Studi kasus menyebut target itu hanya target latihan yang tidak berasal dari ISO, dan tim diminta tidak memaksakan jumlah temuan bila bukti tidak mendukung.",
+   "src": [
+    {
+     "k": "studiaudit",
+     "at": "bagian 1"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-069",
+   "desk": 7,
+   "bagian": "Delapan kelompok dan kriteria awalnya",
+   "type": "situasi",
+   "q": "Paket Kelompok 2 UCD: exit checklist AM-04 menunjukkan EMP-052 dan EMP-061 belum menandatangani pengembalian laptop dan verifikasi TI atas perangkat itu juga belum ditandatangani, meskipun kartu akses mereka sudah dikembalikan. Kontrol Annex A yang paling langsung diuji kondisi ini adalah ...",
+   "o": [
+    "A.5.9 Inventarisasi informasi dan aset terkait lainnya",
+    "A.5.18 Hak akses",
+    "A.5.11 Pengembalian aset",
+    "A.6.5 Tanggung jawab keamanan setelah berakhirnya atau berubahnya hubungan kerja"
+   ],
+   "a": 2,
+   "e": "A.5.11 meminta personel mengembalikan seluruh aset organisasi yang dipegangnya saat hubungan kerja berubah atau berakhir, dan laptop yang belum diverifikasi kembali menguji kontrol ini. A.5.18 mengatur pencabutan hak akses ke sistem, sedangkan A.6.5 mengatur kewajiban keamanan yang tetap berlaku setelah pegawai berhenti.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 1 sampai 2, 4"
+    },
+    {
+     "k": "buktiaudit",
+     "at": "bagian 1"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Simulasi Audit paket 2"
+  },
+  {
+   "id": "w6-070",
+   "desk": 7,
+   "bagian": "Delapan kelompok dan kriteria awalnya",
+   "type": "situasi",
+   "q": "Paket Kelompok 4 UCD: prosedur PS-01 mewajibkan pengunjung atau vendor ruang server dicatat dan didampingi personel berwenang. Kontrol Annex A yang paling langsung diuji oleh ketentuan pendampingan ini adalah ...",
+   "o": [
+    "A.7.1 Batas keamanan fisik",
+    "A.7.2 Pengendalian akses masuk fisik",
+    "A.7.4 Pemantauan keamanan fisik",
+    "A.7.3 Pengamanan kantor, ruangan, dan fasilitas"
+   ],
+   "a": 1,
+   "e": "A.7.2 meminta area aman dilindungi dengan pengendalian akses masuk agar hanya personel berwenang yang mendapat akses, dan pencatatan serta pendampingan vendor menjaga agar orang luar tidak masuk ke ruang server tanpa kendali personel berwenang. A.7.4 menyangkut pemantauan terus-menerus, misalnya CCTV dan alarm.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 4"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 15, 17"
+    },
+    {
+     "k": "buktiaudit",
+     "at": "bagian 1"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Simulasi Audit paket 4"
+  },
+  {
+   "id": "w6-071",
+   "desk": 7,
+   "bagian": "Delapan kelompok dan kriteria awalnya",
+   "type": "situasi",
+   "q": "Paket Kelompok 5 UCD: ringkasan pemindaian EP-04 mencatat kerentanan berisiko tinggi VUL-023 pada SRV-03 tanpa tiket tindak lanjut. Kontrol Annex A yang paling langsung berkaitan adalah ...",
+   "o": [
+    "A.8.8 Manajemen kerentanan teknis",
+    "A.8.7 Perlindungan terhadap malware",
+    "A.8.1 Perangkat endpoint pengguna",
+    "A.8.32 Manajemen perubahan"
+   ],
+   "a": 0,
+   "e": "A.8.8 meminta informasi kerentanan teknis diperoleh, paparan organisasi dievaluasi, dan langkah yang sesuai diambil; slide dosen menambahkan bahwa sistem berisiko tinggi menjadi prioritas. A.8.7 menyangkut perlindungan terhadap malware, sedangkan kondisi server ini menyangkut kelemahan teknis.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 6"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 40"
+    },
+    {
+     "k": "buktiaudit",
+     "at": "bagian 1"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Simulasi Audit paket 5"
+  },
+  {
+   "id": "w6-072",
+   "desk": 7,
+   "bagian": "Delapan kelompok dan kriteria awalnya",
+   "type": "situasi",
+   "q": "Paket Kelompok 3 UCD: rekap HR-02 menunjukkan 28 dari 100 pegawai sampel belum memiliki catatan hadir pelatihan keamanan tahunan, padahal prosedur HR-01 mewajibkan pelatihan minimal sekali setahun. Kontrol Annex A yang menjadi rujukan adalah ...",
+   "o": [
+    "A.6.2 Syarat dan ketentuan kerja",
+    "A.6.5 Tanggung jawab keamanan setelah berakhirnya atau berubahnya hubungan kerja",
+    "A.8.7 Perlindungan terhadap malware",
+    "A.6.3 Kesadaran, pendidikan, dan pelatihan keamanan informasi"
+   ],
+   "a": 3,
+   "e": "A.6.3 meminta personel menerima kesadaran, pendidikan, dan pelatihan keamanan informasi yang sesuai beserta pembaruan berkala. A.6.2 menyangkut tanggung jawab keamanan yang dicantumkan dalam perjanjian kerja, dan A.6.5 menyangkut kewajiban setelah hubungan kerja berakhir.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 4"
+    },
+    {
+     "k": "buktiaudit",
+     "at": "bagian 1"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Simulasi Audit paket 3"
+  },
+  {
+   "id": "w6-073",
+   "desk": 7,
+   "bagian": "Delapan kelompok dan kriteria awalnya",
+   "type": "cnc",
+   "q": "Paket Kelompok 3 UCD: dokumen HR-04 menyatakan klausul pada lima kontrak sampel mewajibkan pegawai menjaga kerahasiaan informasi selama bekerja dan setelah hubungan kerja berakhir sesuai perjanjian. Penilaian auditor atas kontrak sampel ini adalah ...",
+   "o": [
+    "Sesuai, A.6.2 Syarat dan ketentuan kerja",
+    "Tidak sesuai, A.6.2 Syarat dan ketentuan kerja",
+    "Sesuai, A.6.3 Kesadaran, pendidikan, dan pelatihan keamanan informasi",
+    "Tidak sesuai, A.6.3 Kesadaran, pendidikan, dan pelatihan keamanan informasi"
+   ],
+   "a": 0,
+   "e": "A.6.2 meminta perjanjian kerja menyatakan tanggung jawab keamanan informasi, dan kelima kontrak sampel memuat kewajiban kerahasiaan pegawai selama dan setelah hubungan kerja; paket tidak menunjukkan kekurangan pada kontrak itu. Penilaian ini hanya berlaku untuk lima kontrak sampel, sedangkan A.6.3 menyangkut pelatihan dan tidak diuji oleh isi kontrak.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 4"
+    },
+    {
+     "k": "buktiaudit",
+     "at": "bagian 1"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Simulasi Audit paket 3"
+  },
+  {
+   "id": "w6-074",
+   "desk": 7,
+   "bagian": "Dokumen dan wawancara sebagai bahan bukti",
+   "type": "temuan",
+   "q": "Paket Kelompok 4 UCD: visitor log PS-03 mencatat tiga kunjungan vendor ke ruang server dengan kolom pendamping kosong. IT Manager menyatakan unit penerima kunjungan bertanggung jawab mendampingi vendor. Langkah auditor yang tepat sebelum menetapkan temuan adalah ...",
+   "o": [
+    "Menetapkan ketidaksesuaian karena kolom kosong membuktikan vendor masuk sendirian",
+    "Mencocokkan log dengan bukti pendampingan, daftar otorisasi, dan rekaman pintu atau CCTV",
+    "Menyatakan kesesuaian karena IT Manager menjamin vendor selalu didampingi",
+    "Meminta petugas keamanan melengkapi kolom pendamping yang kosong selama audit berlangsung"
+   ],
+   "a": 1,
+   "e": "Catatan paket menyebut kolom kosong belum otomatis membuktikan tidak ada pendamping, sehingga auditor mencocokkan sumber lain. Pernyataan IT Manager tidak boleh menjadi bukti tunggal, dan auditee tidak boleh mengubah dokumen atau membuat bukti baru selama audit.",
+   "src": [
+    {
+     "k": "buktiaudit",
+     "at": "bagian 1"
+    },
+    {
+     "k": "studiaudit",
+     "at": "bagian 1"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Simulasi Audit paket 4"
+  },
+  {
+   "id": "w6-075",
+   "desk": 7,
+   "bagian": "Dokumen dan wawancara sebagai bahan bukti",
+   "type": "temuan",
+   "q": "Paket Kelompok 7 UCD: kebijakan BC-01 mewajibkan restore test minimal setiap enam bulan. Register BC-03 per 1 Oktober 2026 mencatat uji terakhir pada 11 November 2025 dengan hasil berhasil tanpa laporan detail, sedangkan IT Staff menyatakan restore test dilakukan sesuai jadwal. Kesimpulan awal yang tepat adalah ...",
+   "o": [
+    "Calon ketidaksesuaian; minta laporan restore test yang lebih baru",
+    "Kesesuaian, karena uji terakhir di register tercatat berhasil",
+    "Ketidaksesuaian mayor, karena UCD tidak pernah menguji pemulihan data",
+    "Peluang peningkatan, karena uji pemulihan hanya praktik yang dianjurkan"
+   ],
+   "a": 0,
+   "e": "Jarak dari 11 November 2025 sampai 1 Oktober 2026 lebih dari enam bulan, dan pernyataan IT Staff belum didukung catatan uji yang lebih baru, sehingga kondisinya calon ketidaksesuaian terhadap BC-01 dan A.8.13 sampai bukti lain diperiksa. Kategori mayor tidak tepat karena register menunjukkan uji pemulihan pernah dilakukan.",
+   "src": [
+    {
+     "k": "buktiaudit",
+     "at": "bagian 1"
+    },
+    {
+     "k": "annexa",
+     "at": "hlm. 6"
+    },
+    {
+     "k": "audit11",
+     "at": "slide 30"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Simulasi Audit paket 7"
+  },
+  {
+   "id": "w6-076",
+   "desk": 7,
+   "bagian": "Dokumen dan wawancara sebagai bahan bukti",
+   "type": "pg",
+   "q": "Paket wawancara simulasi UCD memberi pengingat kepada auditor tentang pernyataan narasumber, yaitu ...",
+   "o": [
+    "Hanya jawaban yang mendukung adanya temuan yang perlu dicatat",
+    "Jawaban IT Manager lebih kuat daripada isi dokumen yang diberikan",
+    "Pertanyaan lanjutan sebaiknya dihindari agar auditee tidak tersinggung",
+    "Tidak dijadikan bukti tunggal bila perlu konfirmasi tambahan"
+   ],
+   "a": 3,
+   "e": "Setiap ringkasan wawancara dalam paket meminta auditor mencatat siapa yang diwawancarai, waktu, konteks jawaban, dan bukti yang perlu diverifikasi, serta tidak memperlakukan pernyataan wawancara sebagai bukti tunggal bila perlu konfirmasi tambahan. Ringkasan wawancara juga diharapkan memicu pertanyaan lanjutan.",
+   "src": [
+    {
+     "k": "buktiaudit",
+     "at": "bagian 1"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-077",
+   "desk": 7,
+   "bagian": "Dokumen dan wawancara sebagai bahan bukti",
+   "type": "temuan",
+   "q": "Paket Kelompok 8 UCD: ND-04 hanya berupa ringkasan yang menyatakan konfigurasi TLS portal SIAKAD sesuai baseline keamanan internal, tanpa rincian teknis dan hasil pengujian. Penilaian yang tepat atas dokumen ini adalah ...",
+   "o": [
+    "Kesesuaian terhadap A.8.24, karena ringkasan menyatakan sesuai baseline",
+    "Ketidaksesuaian terhadap A.8.24, karena rincian teknis tidak dilampirkan",
+    "Bukti belum cukup; minta hasil pemeriksaan konfigurasi TLS yang sesuai",
+    "Peluang peningkatan, karena ringkasan sudah memadai untuk audit internal"
+   ],
+   "a": 2,
+   "e": "Ringkasan itu baru klaim auditee yang belum dapat diverifikasi, sehingga catatan paket meminta dukungan hasil pemeriksaan yang sesuai. Ketidaksesuaian juga belum dapat ditetapkan karena belum ada bukti objektif bahwa kriteria tidak dipenuhi.",
+   "src": [
+    {
+     "k": "buktiaudit",
+     "at": "bagian 1"
+    },
+    {
+     "k": "audit11",
+     "at": "slide 22"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Simulasi Audit paket 8"
+  },
+  {
+   "id": "w6-078",
+   "desk": 7,
+   "bagian": "Kertas kerja E1 sampai E7",
+   "type": "pg",
+   "q": "Pada kertas kerja simulasi UCD, formulir yang memuat ID bukti, sumber atau narasumber, metode, uraian bukti objektif, dan verifikasi adalah ...",
+   "o": [
+    "E2 Audit Checklist",
+    "E3 Audit Evidence Log",
+    "E4 Audit Finding Report",
+    "E5 Audit Summary Report"
+   ],
+   "a": 1,
+   "e": "E3 Audit Evidence Log mencatat setiap bukti dengan ID, sumber, metode, uraian, dan verifikasinya. E2 berisi pertanyaan audit dan bukti yang diharapkan, sedangkan E4 memuat kategori, kriteria, bukti objektif, dan pernyataan temuan.",
+   "src": [
+    {
+     "k": "kertaskerja",
+     "at": "bagian 1"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-079",
+   "desk": 7,
+   "bagian": "Kertas kerja E1 sampai E7",
+   "type": "pg",
+   "q": "Menurut panduan pada kertas kerja simulasi UCD, pernyataan nonconformity pada E4 harus menyebut ...",
+   "o": [
+    "Kriteria yang berlaku, kondisi yang ditemukan, dan bukti objektif",
+    "Nama pegawai yang lalai beserta sanksi yang diusulkan",
+    "Solusi teknis dan perkiraan biaya perbaikan yang harus disiapkan auditee",
+    "Jumlah temuan dan nilai akhir kelompok auditor"
+   ],
+   "a": 0,
+   "e": "Panduan menulis NC pada kertas kerja meminta kriteria yang berlaku, kondisi yang ditemukan, dan bukti objektif. Menyebut individu yang lalai bertentangan dengan slide dosen yang meminta auditor mengevaluasi proses dan pengendalian, dan solusi teknis berada di luar tanggung jawab auditor.",
+   "src": [
+    {
+     "k": "kertaskerja",
+     "at": "bagian 1"
+    },
+    {
+     "k": "studiaudit",
+     "at": "bagian 1"
+    },
+    {
+     "k": "audit11",
+     "at": "slide 42"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-080",
+   "desk": 7,
+   "bagian": "Kertas kerja E1 sampai E7",
+   "type": "temuan",
+   "q": "Paket Kelompok 5 UCD: laporan EP-03 menunjukkan patch kritis PATCH-C-104 untuk SRV-04 disetujui 25 September 2026 dan belum terpasang dengan catatan 'Menunggu jadwal'. Standar EP-01 tidak menyebut tenggat pemasangan patch. Sebelum menulis E4, apa yang harus dipastikan auditor?",
+   "o": [
+    "Pendapat auditor tentang lama waktu yang wajar untuk memasang patch",
+    "Nama administrator yang bertanggung jawab atas keterlambatan patch",
+    "Jumlah server lain yang juga belum dipasangi patch kritis",
+    "Tenggat patch yang berlaku dan bukti penundaan yang disetujui"
+   ],
+   "a": 3,
+   "e": "Ketidaksesuaian memerlukan kriteria yang tidak dipenuhi, sehingga auditor harus mengetahui tenggat patch dalam prosedur patch management serta bukti pengecualian atau penundaan, sesuai catatan paket. Ukuran waktu menurut opini auditor tidak dapat menjadi kriteria.",
+   "src": [
+    {
+     "k": "buktiaudit",
+     "at": "bagian 1"
+    },
+    {
+     "k": "studiaudit",
+     "at": "bagian 1"
+    },
+    {
+     "k": "audit11",
+     "at": "slide 42"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Simulasi Audit paket 5"
+  },
+  {
+   "id": "w6-081",
+   "desk": 7,
+   "bagian": "Urutan kertas kerja dan latihan di model kampus",
+   "type": "pg",
+   "q": "Dalam alur on-site audit pada slide Pertemuan 11, langkah yang dilakukan tepat setelah evidence collection adalah ...",
+   "o": [
+    "Document review",
+    "Audit findings",
+    "Evidence verification",
+    "Audit conclusions"
+   ],
+   "a": 2,
+   "e": "Delapan langkah pada slide dosen berurutan dari opening meeting, audit communication, document review, evidence collection, evidence verification, audit findings, audit conclusions, sampai closing meeting. Bukti diverifikasi kecukupannya lebih dahulu sebelum temuan diidentifikasi.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 2 sampai 3"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-082",
+   "desk": 7,
+   "bagian": "Urutan kertas kerja dan latihan di model kampus",
+   "type": "pg",
+   "q": "Langkah pertama dan langkah terakhir alur on-site audit menurut slide dosen adalah ...",
+   "o": [
+    "Document review dan audit conclusions",
+    "Opening meeting dan closing meeting",
+    "Audit communication dan audit findings",
+    "Evidence collection dan evidence verification"
+   ],
+   "a": 1,
+   "e": "Alur on-site audit dibuka dengan opening meeting bersama manajemen dan auditee dan ditutup dengan closing meeting untuk menyampaikan hasil audit. Audit communication berlangsung sepanjang proses, tidak hanya pada satu titik.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 2 sampai 3, 6"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-083",
+   "desk": 7,
+   "bagian": "Urutan kertas kerja dan latihan di model kampus",
+   "type": "bs",
+   "q": "Dalam alur on-site audit, evidence verification dilakukan sebelum audit findings ditetapkan.",
+   "o": [
+    "Benar",
+    "Salah"
+   ],
+   "a": 0,
+   "e": "Benar. Evidence verification adalah langkah kelima dan audit findings langkah keenam, sehingga kecukupan bukti dinilai lebih dahulu sebelum kesesuaian atau ketidaksesuaian ditetapkan.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 3, 22"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-084",
+   "desk": 8,
+   "bagian": "Menuliskan kasus sebagai temuan audit",
+   "type": "temuan",
+   "q": "Kasus P–17: pegawai berhenti 3 Mei pukul 08.00, dan log sistem mencatat akun nonaktif 4 Mei pukul 12.00, padahal kebijakan simulasi membatasi 24 jam. Bila disusun dengan empat unsur temuan, kalimat 'log mencatat penonaktifan setelah 28 jam' adalah unsur ...",
+   "o": [
+    "Kriteria",
+    "Bukti",
+    "Kesenjangan",
+    "Kondisi"
+   ],
+   "a": 3,
+   "e": "Kondisi adalah fakta yang ditemukan auditor dari pemeriksaan, yaitu penonaktifan setelah 28 jam. Kriteria adalah batas 24 jam, buktinya data SDM dan log akun, dan kesenjangannya keterlambatan 4 jam.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 27 sampai 28"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-085",
+   "desk": 8,
+   "bagian": "Alasan persetujuan dan kartu belum cukup",
+   "type": "temuan",
+   "q": "Untuk temuan kasus P–17, bukti mana yang paling tepat dicantumkan agar waktu penonaktifan akun dapat dipertanggungjawabkan?",
+   "o": [
+    "Persetujuan atasan pukul 10.00 dan bukti pengembalian kartu fisik",
+    "Pernyataan administrator bahwa akun sudah nonaktif tepat waktu",
+    "Data SDM tentang waktu berhenti dan log perubahan status akun",
+    "Kebijakan simulasi yang membatasi penonaktifan dalam 24 jam"
+   ],
+   "a": 2,
+   "e": "Waktu berhenti dicatat data SDM dan waktu perubahan status akun dicatat log sistem, seperti bukti pada contoh temuan slide dosen. Persetujuan atasan dan kartu fisik tidak menunjukkan kapan akun nonaktif, sedangkan batas 24 jam adalah kriteria.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 21, 28"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w6-086",
+   "desk": 8,
+   "bagian": "Hitungan waktu pada kasus P–17",
+   "type": "temuan",
+   "q": "Data kasus P–17: pegawai berhenti 3 Mei pukul 08.00, persetujuan atasan pukul 10.00, akun nonaktif 4 Mei pukul 12.00, dan batas kebijakan 24 jam sejak pegawai berhenti. Kesenjangan yang tepat ditulis adalah ...",
+   "o": [
+    "Akun terlambat 28 jam dari batas kebijakan",
+    "Akun terlambat 4 jam dari batas 24 jam",
+    "Akun terlambat 2 jam karena batas dihitung dari persetujuan atasan",
+    "Tidak ada kesenjangan karena akun nonaktif pada hari berikutnya"
+   ],
+   "a": 1,
+   "e": "Batas 24 jam dihitung dari saat pegawai berhenti, sehingga jatuh pada 4 Mei pukul 08.00, dan akun yang nonaktif pukul 12.00 terlambat 4 jam. Angka 28 jam adalah lama total sampai penonaktifan dan termasuk kondisi.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 27 sampai 28"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  }
+ ]
+}

@@ -1,0 +1,978 @@
+{
+  "desk": 3,
+  "insert": [
+    {
+      "after": "Tema Fisik dan tema Teknologi",
+      "desk": 3,
+      "bagian": [
+        {
+          "h": "A.5.1 sampai A.5.8 · Kebijakan, peran, dan pihak luar",
+          "kind": "dosen",
+          "part": 0,
+          "p": [
+            "Delapan kontrol pertama tema Organisasi mengatur arah keamanan informasi dari pimpinan, pembagian peran di dalam organisasi, hubungan dengan pihak luar, dan keamanan dalam proyek. Slide dosen umumnya menampilkan kalimat *Control* dan *Purpose* dalam bahasa Inggris, lalu menambahkan bagan, contoh, atau penjelasan berbahasa Indonesia.",
+            "**A.5.1 Kebijakan keamanan informasi** (*Policies for information security*). Kontrol ini meminta organisasi menetapkan kebijakan keamanan informasi beserta kebijakan per topik (*topic-specific policies*). Kebijakan itu disetujui manajemen, diterbitkan, dikomunikasikan kepada personel dan pihak berkepentingan yang relevan, diakui oleh mereka, serta ditinjau pada interval terencana dan ketika terjadi perubahan signifikan. Menurut slide dosen, isi kebijakan berangkat dari strategi bisnis, peraturan, undang-undang, kontrak, serta proyeksi risiko dan ancaman. Slide berikutnya membagi kebijakan menjadi tiga tingkat: kebijakan umum tingkat atas, kebijakan per topik yang memberi panduan khusus, dan kebijakan rinci yang menjabarkan persyaratan kebijakan lain untuk kelompok pembaca tertentu. Contoh yang tercantum antara lain *Corporate Policy*, *ISMS Policy*, *Asset Policy*, dan *Supplier Policy*.",
+            "**A.5.2 Peran dan tanggung jawab keamanan informasi** (*Information security roles and responsibilities*). Organisasi menetapkan dan mengalokasikan peran serta tanggung jawab keamanan informasi sesuai kebutuhannya, sehingga terbentuk struktur yang jelas, disetujui, dan dipahami untuk menjalankan keamanan informasi. Slide dosen menggambarkan struktur itu dalam bagan yang dimulai dari *Top Management* SMKI dan Koordinator SMKI, lalu Koordinator Audit SMKI, koordinator unit kerja, dan koordinator per bidang, misalnya pengelolaan aset, manajemen risiko, akses *logical*, insiden keamanan informasi, dan *business continuity plan*. Bagan itu berakhir pada personel organisasi. Sebuah kampus yang belum menunjuk siapa pun untuk mengurus keamanan informasi belum memenuhi kontrol ini.",
+            "**A.5.3 Pemisahan tugas** (*Segregation of duties*). Tugas dan area tanggung jawab yang saling bertentangan dipisahkan, untuk mengurangi risiko kecurangan, kesalahan, dan upaya melewati kontrol keamanan. Slide dosen memberi matriks empat peran. Programmer memegang akses ke *source code*, administrator server produksi memegang akses administrator ke sistem operasi server aplikasi, dan DBA produksi memegang akses administrator ke basis data produksi. Ketiga peran itu boleh mengajukan perubahan sistem, tetapi hanya Manager IT yang mengotorisasi perubahan. Dengan pembagian seperti ini, tidak ada satu orang yang dapat menulis kode, memasangnya di server produksi, dan menyetujuinya sendiri.",
+            "**A.5.4 Tanggung jawab manajemen** (*Management responsibilities*). Manajemen mewajibkan seluruh personel menerapkan keamanan informasi sesuai kebijakan keamanan informasi, kebijakan per topik, dan prosedur organisasi. Tujuannya agar manajemen memahami perannya dan memastikan setiap personel sadar akan tanggung jawab keamanan informasinya lalu memenuhinya. Slide dosen menyebut empat metode: mengomunikasikan tugas dan tanggung jawab keamanan informasi, mengomunikasikan aturan dan panduan pengamanan informasi, memastikan tingkat kesadaran (*awareness*), kompetensi, dan keterampilan, serta memastikan pemantauan, pengukuran, dan evaluasi kinerja keamanan informasi. A.5.2 menentukan siapa memegang peran apa, sedangkan A.5.4 menuntut pimpinan memastikan aturan yang sudah ada dijalankan oleh semua orang.",
+            "**A.5.5 Hubungan atau komunikasi dengan otoritas terkait** (*Contact with authorities*). Organisasi menjalin dan memelihara kontak dengan otoritas yang relevan, agar arus informasi yang berkaitan dengan keamanan informasi berjalan dengan tepat. Slide dosen menggambarkan organisasi yang terhubung dengan empat pihak: penyedia jaringan telekomunikasi, pemadam kebakaran, kepolisian, serta regulator atau pemerintah. Proses kontaknya perlu menjawab kapan kontak dilakukan, siapa yang menghubungi, dan bagaimana caranya. Di sebuah kampus, contohnya berupa daftar kontak resmi yang dipegang UPT TI untuk melapor kepada kepolisian atau penyedia internet ketika SIA diserang.",
+            "**A.5.6 Hubungan dengan kelompok atau komunitas khusus yang relevan** (*Contact with special interest groups*). Kontrol ini meminta organisasi membangun dan menjaga kontak dengan kelompok minat khusus, forum keamanan, dan asosiasi profesional. Penjelasan berbahasa Indonesia pada slide dosen menyebut tujuannya, yaitu memperoleh informasi terkini tentang *best practice*, teknologi, ancaman, dan kelemahan di bidang keamanan informasi dan sistem informasi. Kalimat *Control* pada slide ini ternyata mengulang kalimat kontrol A.5.5 tentang otoritas, sehingga bacaan ini mengikuti teks resmi Annex A. Otoritas pada A.5.5 memiliki kewenangan, seperti kepolisian dan regulator, sedangkan komunitas pada A.5.6 menjadi tempat praktisi berbagi pengetahuan, misalnya forum keamanan antarperguruan tinggi.",
+            "**A.5.7 Intelijen ancaman** (*Threat intelligence*). Informasi tentang ancaman keamanan informasi dikumpulkan dan dianalisis untuk menghasilkan intelijen ancaman, sehingga organisasi memahami lingkungan ancamannya dan dapat mengambil tindakan mitigasi yang sesuai. Slide dosen membaginya menjadi tiga lapis: strategis (jenis penyerang atau jenis serangan), taktis (metode, alat, dan teknologi penyerang), dan operasional (rincian serangan tertentu beserta indikator teknisnya). Kegiatannya mencakup penetapan tujuan, pemilihan sumber internal dan eksternal, pengumpulan, pemrosesan, analisis makna informasi bagi organisasi, dan penyampaian hasilnya kepada pihak yang relevan dalam format yang dapat dipahami. Rumusan kontrol pada slide sedikit berbeda dari teks resmi, dan bacaan ini memakai teks resmi.",
+            "**A.5.8 Keamanan informasi dalam manajemen proyek** (*Information security in project management*). Keamanan informasi diintegrasikan ke dalam manajemen proyek, agar risiko keamanan yang berkaitan dengan proyek dan hasil proyek ditangani sepanjang siklus hidup proyek. Slide dosen menyatakan bahwa persyaratan keamanan informasi dimasukkan ke dalam kebutuhan sistem informasi baru maupun pengembangan sistem yang sudah ada. Diagram pada slide itu memuat contoh persyaratan teknis, antara lain sertifikat SSL, enkripsi sistem berkas, *strong password*, *event logging*, pembatasan akses, *backup*, dan pengaturan *firewall*. Dalam proyek aplikasi KRS daring, misalnya, persyaratan seperti ini dibahas sejak tahap perencanaan, sebelum tim mulai membangun aplikasinya."
+          ],
+          "sumber": [
+            {
+              "k": "annexa",
+              "at": "hlm. 1"
+            },
+            {
+              "k": "annex5",
+              "at": "slide 6 sampai 15"
+            }
+          ]
+        },
+        {
+          "h": "A.5.9 sampai A.5.14 · Aset dan pertukaran informasi",
+          "kind": "dosen",
+          "part": 0,
+          "p": [
+            "**A.5.9 Inventarisasi informasi dan aset terkait lainnya** (*Inventory of information and other associated assets*). Organisasi menyusun dan memelihara daftar inventaris informasi beserta aset pendukungnya, lengkap dengan pemilik setiap aset. Tabel contoh pada slide dosen memuat kolom jenis aset, nama aset, merek dan model, kode aset, lokasi, pemilik, dan klasifikasi, dengan baris contoh seperti server, *notebook*, *core switch*, UPS, dan dokumen topologi jaringan. Slide berikutnya menjelaskan pemilik aset sebagai individu atau unit bisnis yang bertanggung jawab atas aset sepanjang siklus hidupnya. Pemilik memastikan inventarisasi, klasifikasi, dan perlindungan, menetapkan serta meninjau hak akses, dan mengawasi penanganan saat aset dihapus atau dihancurkan. Tugas rutin boleh didelegasikan, sedangkan tanggung jawab akhir tetap pada pemilik aset.",
+            "**A.5.10 Penggunaan informasi dan aset terkait yang dapat diterima** (*Acceptable use of information and other associated assets*). Aturan penggunaan yang dapat diterima dan prosedur penanganan informasi serta aset terkait diidentifikasi, didokumentasikan, dan diterapkan. Slide dosen memakai ikon laptop, *flash drive*, kartu identitas, peramban web, media sosial, dan email sebagai contoh aset yang penggunaannya diatur. Penanganan aset berlaku saat informasi disimpan, diolah, dan dikirim, melalui pengaturan hak akses, teknik kriptografi, dan *backup*, dengan prosedur yang mengikuti skema klasifikasi organisasi. Daftar pertimbangannya mencakup catatan pengguna yang berwenang, perlindungan salinan yang setara dengan informasi aslinya, dan otorisasi pemusnahan. Larangan memakai akun email kampus untuk mendaftar layanan pribadi termasuk aturan jenis ini.",
+            "**A.5.11 Pengembalian aset** (*Return of assets*). Personel dan pihak berkepentingan lain mengembalikan semua aset organisasi yang mereka pegang ketika hubungan kerja, kontrak, atau perjanjiannya berubah atau berakhir. Slide dosen menggambarkan alur dari karyawan atau kontraktor yang berhenti menuju proses pengembalian aset. Yang dikembalikan mencakup informasi dalam berbagai format; komputer, *notebook*, media penyimpanan, dan kartu akses; serta hak akses ke sistem dan aplikasi organisasi. Proses ini perlu didokumentasikan, misalnya dengan berita acara serah terima. Teks resmi juga menyebut perubahan hubungan kerja, sehingga pegawai yang pindah unit tetap menyerahkan aset milik unit lamanya.",
+            "**A.5.12 Klasifikasi informasi** (*Classification of information*). Informasi diklasifikasikan sesuai kebutuhan keamanan organisasi berdasarkan kerahasiaan, integritas, ketersediaan, dan persyaratan pihak berkepentingan yang relevan, agar kebutuhan perlindungannya dipahami sesuai tingkat kepentingannya. Teks Indonesia di slide dosen mendasarkan klasifikasi pada persyaratan hukum, nilai, tingkat kekritisan, dan sensitivitas, untuk mencegah pengungkapan atau perubahan tanpa izin. Hasil klasifikasi menentukan kontrol penanganannya: pelabelan, penyimpanan, pengiriman, akses, dan pemusnahan. Sebagai gambaran, kampus dapat menggolongkan transkrip nilai sebagai rahasia dan kalender akademik sebagai informasi publik.",
+            "**A.5.13 Pelabelan informasi** (*Labelling of information*). Organisasi mengembangkan dan menerapkan prosedur pelabelan informasi yang sesuai dengan skema klasifikasi yang dipakainya. Label memudahkan orang mengetahui klasifikasi sebuah informasi dan mendukung pemrosesan informasi secara otomatis. Tabel pada slide dosen memuat tiga tingkat. Dokumen Rahasia dan Internal diberi label tulisan pada salinan cetak maupun tampilan di layar, dan klasifikasinya dicantumkan pada metadata berkas, sedangkan dokumen Publik tidak perlu dilabel. A.5.12 menentukan tingkat sebuah informasi, dan A.5.13 membuat tingkat itu terlihat pada dokumennya. Kampus yang sudah memiliki skema klasifikasi tetapi mengirim berkas nilai tanpa tanda apa pun belum menjalankan pelabelan.",
+            "**A.5.14 Transfer informasi** (*Information transfer*). Aturan, prosedur, atau perjanjian transfer informasi tersedia untuk semua jenis fasilitas transfer, baik di dalam organisasi maupun antara organisasi dan pihak lain. Slide pertama kontrol ini memuat aturan pengiriman email, antara lain memastikan alamat tujuan sudah benar, tidak menaruh informasi rahasia di badan email, memakai akun email institusi, memberi *password* atau enkripsi dengan *password* yang disampaikan terpisah, dan hanya mengizinkan pemilik informasi meneruskannya. Slide kedua membahas perjanjian pertukaran informasi dengan pihak eksternal, yang mengatur verifikasi penerima, tanggung jawab bila informasi hilang atau bocor, kesepakatan pelabelan, dan pemakaian kontrol seperti *password* atau kriptografi."
+          ],
+          "sumber": [
+            {
+              "k": "annexa",
+              "at": "hlm. 1 sampai 2"
+            },
+            {
+              "k": "annex5",
+              "at": "slide 16 sampai 25"
+            }
+          ]
+        },
+        {
+          "h": "A.5.15 sampai A.5.18 · Akses dan identitas",
+          "kind": "dosen",
+          "part": 0,
+          "p": [
+            "Empat kontrol pada bagian ini berurutan dalam praktik. Aturan akses ditetapkan lebih dahulu, kemudian identitas pengguna dibuat, informasi autentikasinya diserahkan, dan hak aksesnya dialokasikan serta ditinjau. Keempatnya mudah tertukar karena sama-sama membicarakan akun pengguna; identitas menyangkut keberadaan akun, sedangkan hak akses menyangkut wewenang yang melekat pada akun itu.",
+            "**A.5.15 Pengendalian akses** (*Access control*). Aturan untuk mengendalikan akses fisik dan logis terhadap informasi dan aset terkait ditetapkan dan diterapkan berdasarkan persyaratan bisnis dan keamanan informasi. Tujuannya memastikan akses yang sah dan mencegah akses yang tidak sah. Slide dosen memberi contoh pada akses jaringan: pengguna hanya diberi akses ke jaringan dan layanan jaringan yang diizinkan bagi mereka. Kontrol ini bekerja pada tingkat aturan. Pembatasan teknis di dalam sistem sesuai aturan itu diatur A.8.3, sedangkan pengelolaan hak akses istimewa seperti akun administrator diatur A.8.2. Kebijakan kampus yang menetapkan siapa saja yang boleh memasuki ruang server dan membuka data kepegawaian adalah contoh penerapan A.5.15.",
+            "**A.5.16 Manajemen identitas** (*Identity management*). Seluruh siklus hidup identitas dikelola, agar setiap individu dan sistem yang mengakses aset organisasi dapat dikenali secara unik dan diberi hak akses yang tepat. Slide dosen menguraikan registrasi dan de-registrasi pengguna dalam enam langkah: pengajuan, verifikasi, persetujuan, pembuatan, pencabutan *user ID*, dan peninjauan. Hal yang diperhatikan adalah *user ID* yang unik sehingga setiap pengguna dapat dihubungkan dengan akunnya, *shared user ID* yang diminimalkan dan, bila tetap ada, disetujui serta didokumentasikan, penonaktifan segera bagi pengguna yang meninggalkan organisasi, dan peninjauan berkala untuk menemukan *user ID* yang berlebih (*redundant*).",
+            "**A.5.17 Informasi autentikasi** (*Authentication information*). Pemberian dan pengelolaan informasi autentikasi, misalnya *password*, dikendalikan melalui proses manajemen, termasuk arahan kepada personel tentang cara menanganinya dengan aman. Menurut slide dosen, proses itu memperhatikan pernyataan pengguna bahwa ia bertanggung jawab atas informasi autentikasinya, *password* sementara yang unik untuk login pertama, verifikasi identitas sebelum informasi autentikasi diberikan atau diganti, cara penyerahan yang aman, dan penggantian informasi autentikasi bawaan (*default*) pada perangkat atau sistem sebelum dipakai. Kontrol ini mengurus rahasia yang dipakai untuk masuk ke sistem, sedangkan teknologi dan prosedur login yang aman, seperti autentikasi multifaktor, termasuk A.8.5.",
+            "**A.5.18 Hak akses** (*Access rights*). Hak akses atas informasi beserta aset pendukungnya diberikan, ditinjau, diubah, dan dicabut sesuai kebijakan per topik dan aturan pengendalian akses organisasi. Slide dosen membaginya menjadi dua kegiatan. Pengalokasian hak akses mengikuti langkah yang serupa dengan registrasi pengguna, ditambah persetujuan dari pemilik sistem atau manajemen yang berwenang, verifikasi terhadap panduan seperti UAM dan SAM, pendokumentasian, dan masa berlaku yang terbatas. Peninjauan hak akses dilakukan pemilik aset secara berkala, misalnya sebulan sekali dengan frekuensi yang mengikuti tingkat kekritisan sistem, dan juga ketika status kepegawaian berubah, seperti pemberhentian, mutasi, promosi, atau demosi."
+          ],
+          "sumber": [
+            {
+              "k": "annexa",
+              "at": "hlm. 2, 5 sampai 6"
+            },
+            {
+              "k": "annex5",
+              "at": "slide 26 sampai 30"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "w1-001",
+      "desk": 3,
+      "bagian": "A.5.1 sampai A.5.8 · Kebijakan, peran, dan pihak luar",
+      "type": "situasi",
+      "q": "Staf UPT TI sebuah universitas menyusun kebijakan keamanan informasi, lalu langsung mengunggahnya ke portal kampus tanpa pernah meminta persetujuan pimpinan universitas. Kontrol yang belum dipenuhi adalah ...",
+      "o": [
+        "A.5.4 Tanggung jawab manajemen",
+        "A.5.1 Kebijakan keamanan informasi",
+        "A.5.37 Prosedur operasional terdokumentasi",
+        "A.5.2 Peran dan tanggung jawab keamanan informasi"
+      ],
+      "a": 1,
+      "e": "A.5.1 mensyaratkan kebijakan keamanan informasi disetujui manajemen sebelum diterbitkan dan dikomunikasikan. A.5.4 mengatur pimpinan yang mewajibkan personel menjalankan kebijakan yang sudah berlaku, sehingga masalah persetujuan kebijakan termasuk A.5.1.",
+      "src": [
+        {
+          "k": "annexa",
+          "at": "hlm. 1, 3"
+        },
+        {
+          "k": "annex5",
+          "at": "slide 6"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "baru"
+    },
+    {
+      "id": "w1-002",
+      "desk": 3,
+      "bagian": "A.5.1 sampai A.5.8 · Kebijakan, peran, dan pihak luar",
+      "type": "situasi",
+      "q": "Rektor sebuah universitas menerbitkan surat keputusan yang menunjuk Koordinator SMKI, Koordinator Audit SMKI, serta koordinator pengelolaan aset dan manajemen risiko, lengkap dengan uraian tugas masing-masing. Kontrol yang diterapkan melalui surat keputusan itu adalah ...",
+      "o": [
+        "A.5.2 Peran dan tanggung jawab keamanan informasi",
+        "A.5.3 Pemisahan tugas (segregation of duties)",
+        "A.5.4 Tanggung jawab manajemen",
+        "A.5.1 Kebijakan keamanan informasi"
+      ],
+      "a": 0,
+      "e": "Menetapkan dan mengalokasikan peran keamanan informasi adalah isi A.5.2, dan bagan peran pada slide dosen memuat koordinator-koordinator tersebut. A.5.3 mengatur pemisahan tugas yang saling bertentangan, sedangkan surat keputusan ini hanya membagi peran.",
+      "src": [
+        {
+          "k": "annexa",
+          "at": "hlm. 1"
+        },
+        {
+          "k": "annex5",
+          "at": "slide 8"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "baru"
+    },
+    {
+      "id": "w1-003",
+      "desk": 3,
+      "bagian": "A.5.1 sampai A.5.8 · Kebijakan, peran, dan pihak luar",
+      "type": "situasi",
+      "q": "Di sebuah perusahaan, programmer yang menulis perubahan aplikasi juga memegang akun administrator basis data produksi dan dapat menyetujui sendiri perubahan yang ia buat. Kontrol yang paling tepat untuk kondisi ini adalah ...",
+      "o": [
+        "A.8.4 Akses ke kode sumber",
+        "A.5.2 Peran dan tanggung jawab keamanan informasi",
+        "A.5.3 Pemisahan tugas (segregation of duties)",
+        "A.5.4 Tanggung jawab manajemen"
+      ],
+      "a": 2,
+      "e": "Satu orang memegang tugas yang saling bertentangan, padahal matriks pada slide A.5.3 memisahkan programmer, DBA produksi, dan Manager IT yang mengotorisasi perubahan. A.5.2 hanya menetapkan dan mengalokasikan peran, sedangkan masalahnya adalah tugas yang bertentangan dipegang satu orang. A.8.4 tidak dilanggar karena matriks itu memang memberi programmer akses ke source code.",
+      "src": [
+        {
+          "k": "annexa",
+          "at": "hlm. 1, 5"
+        },
+        {
+          "k": "annex5",
+          "at": "slide 9"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "baru"
+    },
+    {
+      "id": "w1-004",
+      "desk": 3,
+      "bagian": "A.5.1 sampai A.5.8 · Kebijakan, peran, dan pihak luar",
+      "type": "situasi",
+      "q": "Direktur sebuah perusahaan sudah mengesahkan kebijakan keamanan informasi, mengumumkannya kepada seluruh karyawan, dan menunjuk koordinator SMKI. Namun, ia tidak pernah mewajibkan karyawan menjalankan kebijakan itu, dan tidak ada yang memastikan kesadaran serta kompetensi karyawan tentang keamanan informasi. Kontrol yang belum dipenuhi adalah ...",
+      "o": [
+        "A.5.1 Kebijakan keamanan informasi",
+        "A.5.2 Peran dan tanggung jawab keamanan informasi",
+        "A.5.10 Penggunaan informasi dan aset terkait yang dapat diterima",
+        "A.5.4 Tanggung jawab manajemen"
+      ],
+      "a": 3,
+      "e": "Kebijakan sudah disahkan dan diumumkan, dan peran sudah ditunjuk, sehingga A.5.1 dan A.5.2 terpenuhi. Yang belum ada adalah tindakan manajemen untuk mewajibkan penerapan kebijakan dan memastikan kesadaran serta kompetensi personel, yaitu isi A.5.4 dan metode pada slide dosen.",
+      "src": [
+        {
+          "k": "annexa",
+          "at": "hlm. 1"
+        },
+        {
+          "k": "annex5",
+          "at": "slide 10"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "baru"
+    },
+    {
+      "id": "w1-005",
+      "desk": 3,
+      "bagian": "A.5.1 sampai A.5.8 · Kebijakan, peran, dan pihak luar",
+      "type": "situasi",
+      "q": "Sebuah bank daerah tidak memiliki daftar kontak maupun prosedur yang menjelaskan kapan, oleh siapa, dan bagaimana regulator, kepolisian, dan pemadam kebakaran dihubungi bila terjadi masalah keamanan. Kontrol yang belum dipenuhi adalah ...",
+      "o": [
+        "A.5.6 Hubungan dengan kelompok atau komunitas khusus yang relevan",
+        "A.5.5 Hubungan atau komunikasi dengan otoritas terkait",
+        "A.5.2 Peran dan tanggung jawab keamanan informasi",
+        "A.5.7 Intelijen ancaman (threat intelligence)"
+      ],
+      "a": 1,
+      "e": "A.5.5 mengatur kontak dengan otoritas, dan slide dosen menyebut regulator, kepolisian, pemadam kebakaran, serta penyedia telekomunikasi, dengan proses kapan, siapa, dan bagaimana. A.5.6 menyangkut forum dan asosiasi profesional, yang tidak memiliki kewenangan seperti otoritas.",
+      "src": [
+        {
+          "k": "annexa",
+          "at": "hlm. 1"
+        },
+        {
+          "k": "annex5",
+          "at": "slide 11"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "baru"
+    },
+    {
+      "id": "w1-006",
+      "desk": 3,
+      "bagian": "A.5.1 sampai A.5.8 · Kebijakan, peran, dan pihak luar",
+      "type": "situasi",
+      "q": "Tim keamanan informasi sebuah kampus bergabung dengan forum keamanan siber antarperguruan tinggi dan sebuah asosiasi profesional, agar mendapat kabar terbaru tentang praktik terbaik dan perkembangan teknologi keamanan. Kontrol yang diterapkan adalah ...",
+      "o": [
+        "A.5.5 Hubungan atau komunikasi dengan otoritas terkait",
+        "A.8.8 Manajemen kerentanan teknis",
+        "A.5.7 Intelijen ancaman (threat intelligence)",
+        "A.5.6 Hubungan dengan kelompok atau komunitas khusus yang relevan"
+      ],
+      "a": 3,
+      "e": "Kontak dengan forum keamanan dan asosiasi profesional adalah isi A.5.6, dengan tujuan memperoleh informasi terkini tentang best practice dan kelemahan. A.5.5 mengatur kontak dengan otoritas seperti kepolisian dan regulator, sedangkan A.5.7 adalah proses mengolah informasi ancaman menjadi intelijen.",
+      "src": [
+        {
+          "k": "annexa",
+          "at": "hlm. 1, 6"
+        },
+        {
+          "k": "annex5",
+          "at": "slide 12"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "baru"
+    },
+    {
+      "id": "w1-007",
+      "desk": 3,
+      "bagian": "A.5.1 sampai A.5.8 · Kebijakan, peran, dan pihak luar",
+      "type": "situasi",
+      "q": "Tim keamanan sebuah perusahaan pembiayaan menetapkan tujuan, memilih sumber internal dan eksternal, lalu memproses dan menganalisis laporan tentang kelompok penyerang yang sedang menyasar sektor keuangan. Hasilnya dibagikan kepada manajemen dalam bentuk ringkasan yang mudah dipahami. Kegiatan ini menerapkan kontrol ...",
+      "o": [
+        "A.5.7 Intelijen ancaman (threat intelligence)",
+        "A.5.6 Hubungan dengan kelompok atau komunitas khusus yang relevan",
+        "A.8.16 Pemantauan aktivitas (monitoring activities)",
+        "A.8.8 Manajemen kerentanan teknis"
+      ],
+      "a": 0,
+      "e": "Menetapkan tujuan, memilih sumber, mengumpulkan, memproses, menganalisis, dan membagikan hasil adalah daftar kegiatan intelijen ancaman pada slide A.5.7. A.8.16 memantau perilaku tidak wajar di jaringan dan sistem milik sendiri, sedangkan kegiatan ini mengolah informasi tentang penyerang dari berbagai sumber.",
+      "src": [
+        {
+          "k": "annexa",
+          "at": "hlm. 1, 6"
+        },
+        {
+          "k": "annex5",
+          "at": "slide 14"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "baru"
+    },
+    {
+      "id": "w1-008",
+      "desk": 3,
+      "bagian": "A.5.1 sampai A.5.8 · Kebijakan, peran, dan pihak luar",
+      "type": "situasi",
+      "q": "Manajer proyek digitalisasi arsip kepegawaian sebuah universitas memasukkan peninjauan risiko keamanan informasi ke setiap tahap proyek, mulai dari perencanaan, pemindaian berkas, sampai serah terima hasil. Kontrol yang diterapkan oleh manajer proyek itu adalah ...",
+      "o": [
+        "A.8.32 Manajemen perubahan",
+        "A.5.8 Keamanan informasi dalam manajemen proyek",
+        "A.5.2 Peran dan tanggung jawab keamanan informasi",
+        "A.5.9 Inventarisasi informasi dan aset terkait lainnya"
+      ],
+      "a": 1,
+      "e": "A.5.8 meminta keamanan informasi diintegrasikan ke dalam manajemen proyek, sehingga risikonya ditangani sepanjang siklus hidup proyek. A.8.32 mengatur prosedur untuk setiap perubahan pada fasilitas dan sistem informasi, sedangkan yang dilakukan di sini adalah memasukkan keamanan ke setiap tahap pengelolaan proyek.",
+      "src": [
+        {
+          "k": "annexa",
+          "at": "hlm. 1, 7"
+        },
+        {
+          "k": "annex5",
+          "at": "slide 15"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "baru"
+    },
+    {
+      "id": "w1-009",
+      "desk": 3,
+      "bagian": "A.5.1 sampai A.5.8 · Kebijakan, peran, dan pihak luar",
+      "type": "situasi",
+      "q": "Sebuah perusahaan sama sekali belum memiliki kebijakan keamanan informasi, baik kebijakan umum maupun kebijakan per topik. Kontrol Annex A yang tidak dipenuhi adalah ...",
+      "o": [
+        "A.5.2 Peran dan tanggung jawab keamanan informasi",
+        "A.5.37 Prosedur operasional terdokumentasi",
+        "A.5.1 Kebijakan keamanan informasi",
+        "A.5.4 Tanggung jawab manajemen"
+      ],
+      "a": 2,
+      "e": "A.5.1 mewajibkan kebijakan keamanan informasi dan kebijakan per topik ditetapkan, disetujui manajemen, dan dikomunikasikan. A.5.37 menyangkut prosedur operasional fasilitas pengolahan informasi, yaitu dokumen yang lebih rinci daripada kebijakan.",
+      "src": [
+        {
+          "k": "annexa",
+          "at": "hlm. 1, 3"
+        },
+        {
+          "k": "annex5",
+          "at": "slide 6"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "tugas Annex 5 no. 1"
+    },
+    {
+      "id": "w1-010",
+      "desk": 3,
+      "bagian": "A.5.1 sampai A.5.8 · Kebijakan, peran, dan pihak luar",
+      "type": "situasi",
+      "q": "Kebijakan keamanan informasi sebuah perusahaan tidak pernah ditinjau selama 5 tahun. Kontrol Annex A yang tidak dipenuhi adalah ...",
+      "o": [
+        "A.5.1 Kebijakan keamanan informasi",
+        "A.5.35 Peninjauan independen terhadap keamanan informasi",
+        "A.5.36 Kepatuhan terhadap kebijakan, aturan, dan standar keamanan informasi",
+        "A.5.4 Tanggung jawab manajemen"
+      ],
+      "a": 0,
+      "e": "A.5.1 meminta kebijakan ditinjau pada interval terencana dan ketika terjadi perubahan signifikan. A.5.35 menyangkut peninjauan independen atas cara organisasi mengelola keamanan informasi, dan A.5.36 meninjau kepatuhan personel terhadap kebijakan, sedangkan yang terlewat di sini adalah peninjauan isi kebijakan itu sendiri.",
+      "src": [
+        {
+          "k": "annexa",
+          "at": "hlm. 1, 3"
+        },
+        {
+          "k": "annex5",
+          "at": "slide 6"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "tugas Annex 5 no. 2"
+    },
+    {
+      "id": "w1-011",
+      "desk": 3,
+      "bagian": "A.5.1 sampai A.5.8 · Kebijakan, peran, dan pihak luar",
+      "type": "situasi",
+      "q": "Di sebuah perusahaan tidak ada satu orang atau unit pun yang ditunjuk untuk bertanggung jawab atas keamanan informasi. Kontrol Annex A yang tidak dipenuhi adalah ...",
+      "o": [
+        "A.5.4 Tanggung jawab manajemen",
+        "A.5.3 Pemisahan tugas (segregation of duties)",
+        "A.5.1 Kebijakan keamanan informasi",
+        "A.5.2 Peran dan tanggung jawab keamanan informasi"
+      ],
+      "a": 3,
+      "e": "A.5.2 mewajibkan peran dan tanggung jawab keamanan informasi ditetapkan dan dialokasikan sesuai kebutuhan organisasi. A.5.4 mengatur manajemen yang menuntut personel menjalankan kebijakan, dan hal itu mengandaikan perannya sudah dibagi lebih dahulu.",
+      "src": [
+        {
+          "k": "annexa",
+          "at": "hlm. 1"
+        },
+        {
+          "k": "annex5",
+          "at": "slide 8"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "tugas Annex 5 no. 4"
+    },
+    {
+      "id": "w1-012",
+      "desk": 3,
+      "bagian": "A.5.1 sampai A.5.8 · Kebijakan, peran, dan pihak luar",
+      "type": "situasi",
+      "q": "Sebuah proyek pembangunan aplikasi baru berjalan tanpa pertimbangan keamanan informasi sejak rencana proyeknya disusun. Dalam tema Organisasi, kontrol yang tidak dipenuhi adalah ...",
+      "o": [
+        "A.5.1 Kebijakan keamanan informasi",
+        "A.5.2 Peran dan tanggung jawab keamanan informasi",
+        "A.5.8 Keamanan informasi dalam manajemen proyek",
+        "A.5.4 Tanggung jawab manajemen"
+      ],
+      "a": 2,
+      "e": "A.5.8 meminta keamanan informasi diintegrasikan ke dalam manajemen proyek, dan slide dosen menyebut persyaratan keamanan harus masuk ke kebutuhan sistem informasi baru. A.5.1 menyangkut kebijakan organisasi secara umum, sedangkan kekurangan di sini terjadi pada pengelolaan satu proyek.",
+      "src": [
+        {
+          "k": "annexa",
+          "at": "hlm. 1"
+        },
+        {
+          "k": "annex5",
+          "at": "slide 15"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "tugas Annex 5 no. 18"
+    },
+    {
+      "id": "w1-013",
+      "desk": 3,
+      "bagian": "A.5.1 sampai A.5.8 · Kebijakan, peran, dan pihak luar",
+      "type": "pg",
+      "q": "Menurut matriks pemisahan tugas pada slide dosen A.5.3, peran manakah yang mengotorisasi perubahan sistem?",
+      "o": [
+        "Programmer",
+        "Manager IT",
+        "Administrator server produksi",
+        "DBA produksi"
+      ],
+      "a": 1,
+      "e": "Pada matriks itu programmer, administrator server produksi, dan DBA produksi boleh mengajukan perubahan sistem, tetapi hanya Manager IT yang mengotorisasinya. Pemisahan ini mencegah orang yang mengajukan perubahan menyetujuinya sendiri.",
+      "src": [
+        {
+          "k": "annex5",
+          "at": "slide 9"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "baru"
+    },
+    {
+      "id": "w1-014",
+      "desk": 3,
+      "bagian": "A.5.1 sampai A.5.8 · Kebijakan, peran, dan pihak luar",
+      "type": "bs",
+      "q": "Menurut slide dosen A.5.7, lapisan taktis dalam intelijen ancaman berisi rincian serangan tertentu beserta indikator teknisnya.",
+      "o": [
+        "Benar",
+        "Salah"
+      ],
+      "a": 1,
+      "e": "Rincian serangan tertentu dan indikator teknisnya termasuk lapisan operasional. Lapisan taktis berisi metode, alat, dan teknologi yang dipakai penyerang, sedangkan lapisan strategis berisi jenis penyerang atau jenis serangan.",
+      "src": [
+        {
+          "k": "annex5",
+          "at": "slide 13"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "baru"
+    },
+    {
+      "id": "w1-015",
+      "desk": 3,
+      "bagian": "A.5.1 sampai A.5.8 · Kebijakan, peran, dan pihak luar",
+      "type": "pg",
+      "q": "Slide dosen A.5.1 membagi kebijakan menjadi tiga tingkat. Kebijakan yang menjabarkan persyaratan dari kebijakan lain dan biasanya ditujukan bagi kelompok pembaca tertentu disebut ...",
+      "o": [
+        "High Level General Policies",
+        "High Level Topic/Specific Policies",
+        "Corporate Policy",
+        "Detailed Policies"
+      ],
+      "a": 3,
+      "e": "Detailed Policies berisi persyaratan khusus dari kebijakan lain dan biasanya ditujukan bagi audiens tertentu. High Level General Policies memberi pedoman umum untuk bidang seperti TI dan SDM, sedangkan kebijakan per topik memberi panduan khusus tentang satu topik.",
+      "src": [
+        {
+          "k": "annex5",
+          "at": "slide 7"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "baru"
+    },
+    {
+      "id": "w1-016",
+      "desk": 3,
+      "bagian": "A.5.9 sampai A.5.14 · Aset dan pertukaran informasi",
+      "type": "situasi",
+      "q": "Auditor meminta daftar server, laptop, dan perangkat jaringan milik sebuah fakultas. Fakultas tidak memiliki daftar itu dan tidak dapat menyebut siapa pemilik masing-masing perangkat. Kontrol yang belum dipenuhi adalah ...",
+      "o": [
+        "A.5.12 Klasifikasi informasi",
+        "A.8.1 Perangkat endpoint pengguna",
+        "A.5.11 Pengembalian aset",
+        "A.5.9 Inventarisasi informasi dan aset terkait lainnya"
+      ],
+      "a": 3,
+      "e": "A.5.9 mewajibkan inventaris informasi dan aset terkait lengkap dengan pemiliknya, seperti tabel inventaris pada slide dosen. A.8.1 melindungi informasi pada perangkat pengguna, sedangkan masalah di sini adalah daftar asetnya belum ada.",
+      "src": [
+        {
+          "k": "annexa",
+          "at": "hlm. 1, 2, 5"
+        },
+        {
+          "k": "annex5",
+          "at": "slide 16"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "baru"
+    },
+    {
+      "id": "w1-017",
+      "desk": 3,
+      "bagian": "A.5.9 sampai A.5.14 · Aset dan pertukaran informasi",
+      "type": "situasi",
+      "q": "Data nilai di SIA hanya dapat dibuka dosen pengampu, tetapi dosen bebas mengekspor data itu ke Excel lalu menyimpannya di flash drive pribadi tanpa perlindungan apa pun, karena belum ada ketentuan tentang salinan data di luar SIA. Kontrol yang paling tepat adalah ...",
+      "o": [
+        "A.5.10 Penggunaan informasi dan aset terkait yang dapat diterima",
+        "A.8.3 Pembatasan akses terhadap informasi",
+        "A.5.13 Pelabelan informasi",
+        "A.8.10 Penghapusan informasi"
+      ],
+      "a": 0,
+      "e": "Prosedur penanganan informasi dan aset termasuk A.5.10, dan daftar pertimbangan pada slide dosen meminta salinan informasi dilindungi setara dengan aslinya. A.8.3 sudah berjalan karena data nilai di SIA hanya dapat dibuka dosen pengampu, sedangkan yang belum ada adalah ketentuan untuk salinannya.",
+      "src": [
+        {
+          "k": "annexa",
+          "at": "hlm. 1, 2, 5, 6"
+        },
+        {
+          "k": "annex5",
+          "at": "slide 20"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "baru"
+    },
+    {
+      "id": "w1-018",
+      "desk": 3,
+      "bagian": "A.5.9 sampai A.5.14 · Aset dan pertukaran informasi",
+      "type": "situasi",
+      "q": "Kontrak seorang dosen tamu berakhir, dan ia pulang dengan membawa laptop inventaris serta kartu akses laboratorium. Tidak ada formulir serah terima yang mencatat barang tersebut. Kontrol yang belum dipenuhi adalah ...",
+      "o": [
+        "A.5.18 Hak akses",
+        "A.5.11 Pengembalian aset",
+        "A.5.9 Inventarisasi informasi dan aset terkait lainnya",
+        "A.8.1 Perangkat endpoint pengguna"
+      ],
+      "a": 1,
+      "e": "A.5.11 mewajibkan personel dan pihak lain mengembalikan aset organisasi saat kontrak berakhir, dan slide dosen menyebut notebook, kartu akses, serta perlunya dokumentasi. A.5.18 mengatur pemberian dan pencabutan hak akses di sistem, sedangkan masalah ini menyangkut barang yang tidak dikembalikan.",
+      "src": [
+        {
+          "k": "annexa",
+          "at": "hlm. 1, 2, 5"
+        },
+        {
+          "k": "annex5",
+          "at": "slide 21"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "baru"
+    },
+    {
+      "id": "w1-019",
+      "desk": 3,
+      "bagian": "A.5.9 sampai A.5.14 · Aset dan pertukaran informasi",
+      "type": "situasi",
+      "q": "Sebelum menentukan perlakuan untuk setiap dokumen, sebuah kampus memutuskan bahwa transkrip nilai tergolong Rahasia, notulen rapat jurusan tergolong Internal, dan kalender akademik tergolong Publik, dengan menimbang dampaknya bila informasi itu bocor, diubah, atau tidak tersedia. Kontrol yang diterapkan melalui keputusan ini adalah ...",
+      "o": [
+        "A.5.13 Pelabelan informasi",
+        "A.8.3 Pembatasan akses terhadap informasi",
+        "A.5.12 Klasifikasi informasi",
+        "A.5.9 Inventarisasi informasi dan aset terkait lainnya"
+      ],
+      "a": 2,
+      "e": "Menentukan tingkat setiap informasi berdasarkan kerahasiaan, integritas, dan ketersediaan adalah isi A.5.12. A.5.13 baru berperan ketika tingkat itu ditandai pada dokumen, misalnya dengan label tulisan, sedangkan kampus ini baru menetapkan tingkatnya.",
+      "src": [
+        {
+          "k": "annexa",
+          "at": "hlm. 1, 2, 5"
+        },
+        {
+          "k": "annex5",
+          "at": "slide 22"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "baru"
+    },
+    {
+      "id": "w1-020",
+      "desk": 3,
+      "bagian": "A.5.9 sampai A.5.14 · Aset dan pertukaran informasi",
+      "type": "situasi",
+      "q": "Kampus sudah menetapkan tiga tingkat klasifikasi, yaitu Rahasia, Internal, dan Publik. Namun, daftar gaji dosen yang dicetak dan dikirim ke bagian keuangan tidak diberi tanda apa pun, sehingga penerimanya tidak tahu tingkat klasifikasi dokumen itu. Kontrol yang belum dipenuhi adalah ...",
+      "o": [
+        "A.5.12 Klasifikasi informasi",
+        "A.5.13 Pelabelan informasi",
+        "A.5.10 Penggunaan informasi dan aset terkait yang dapat diterima",
+        "A.5.14 Transfer informasi"
+      ],
+      "a": 1,
+      "e": "Skema klasifikasi sudah ada, jadi A.5.12 terpenuhi. Dokumen Rahasia seharusnya diberi label tulisan pada salinan cetak menurut tabel slide A.5.13, sehingga yang belum berjalan adalah pelabelan.",
+      "src": [
+        {
+          "k": "annexa",
+          "at": "hlm. 1, 2"
+        },
+        {
+          "k": "annex5",
+          "at": "slide 23"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "baru"
+    },
+    {
+      "id": "w1-021",
+      "desk": 3,
+      "bagian": "A.5.9 sampai A.5.14 · Aset dan pertukaran informasi",
+      "type": "situasi",
+      "q": "Dua universitas yang menjalankan program pertukaran mahasiswa menandatangani perjanjian tentang cara memverifikasi penerima data, tanggung jawab bila data hilang atau bocor, label yang disepakati, dan kewajiban mengenkripsi file sebelum dikirim. Kontrol yang diterapkan melalui perjanjian ini adalah ...",
+      "o": [
+        "A.5.20 Penanganan keamanan informasi dalam perjanjian dengan pemasok",
+        "A.8.24 Penggunaan kriptografi",
+        "A.5.13 Pelabelan informasi",
+        "A.5.14 Transfer informasi"
+      ],
+      "a": 3,
+      "e": "Perjanjian pertukaran informasi dengan pihak eksternal, yang mencakup verifikasi penerima, tanggung jawab atas kebocoran, pelabelan, dan kriptografi, adalah isi slide kedua A.5.14. A.5.20 mengatur persyaratan keamanan dalam perjanjian dengan pemasok, padahal universitas mitra di sini bertukar data sebagai mitra program dan tidak memasok barang atau jasa.",
+      "src": [
+        {
+          "k": "annexa",
+          "at": "hlm. 2, 7"
+        },
+        {
+          "k": "annex5",
+          "at": "slide 25"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "baru"
+    },
+    {
+      "id": "w1-022",
+      "desk": 3,
+      "bagian": "A.5.9 sampai A.5.14 · Aset dan pertukaran informasi",
+      "type": "situasi",
+      "q": "Sebuah perusahaan tidak pernah menggolongkan informasinya menjadi informasi publik atau rahasia. Kontrol Annex A yang tidak dipenuhi adalah ...",
+      "o": [
+        "A.5.12 Klasifikasi informasi",
+        "A.5.13 Pelabelan informasi",
+        "A.5.10 Penggunaan informasi dan aset terkait yang dapat diterima",
+        "A.5.9 Inventarisasi informasi dan aset terkait lainnya"
+      ],
+      "a": 0,
+      "e": "A.5.12 meminta informasi diklasifikasikan berdasarkan kerahasiaan, integritas, ketersediaan, dan persyaratan pihak berkepentingan. Pilihan A.5.13 keliru karena pelabelan hanya menandai tingkat yang sudah ditentukan oleh klasifikasi.",
+      "src": [
+        {
+          "k": "annexa",
+          "at": "hlm. 1, 2"
+        },
+        {
+          "k": "annex5",
+          "at": "slide 22"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "tugas Annex 5 no. 6"
+    },
+    {
+      "id": "w1-023",
+      "desk": 3,
+      "bagian": "A.5.9 sampai A.5.14 · Aset dan pertukaran informasi",
+      "type": "situasi",
+      "q": "Pegawai sebuah perusahaan mengirim dokumen rahasia melalui email tanpa prosedur apa pun. Kontrol Annex A yang tidak dipenuhi adalah ...",
+      "o": [
+        "A.5.13 Pelabelan informasi",
+        "A.5.14 Transfer informasi",
+        "A.8.12 Pencegahan kebocoran data (data leakage prevention)",
+        "A.5.12 Klasifikasi informasi"
+      ],
+      "a": 1,
+      "e": "A.5.14 mewajibkan aturan atau prosedur untuk setiap fasilitas transfer informasi, termasuk email, seperti daftar aturan email pada slide dosen. A.5.13 hanya mengatur label klasifikasi pada dokumen, dan A.5.12 sudah berjalan karena dokumennya sudah tergolong rahasia. A.8.12 adalah langkah teknis pencegahan kebocoran, sedangkan yang tidak ada di sini adalah prosedur pengirimannya.",
+      "src": [
+        {
+          "k": "annexa",
+          "at": "hlm. 2, 6"
+        },
+        {
+          "k": "annex5",
+          "at": "slide 24"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "tugas Annex 5 no. 7"
+    },
+    {
+      "id": "w1-024",
+      "desk": 3,
+      "bagian": "A.5.9 sampai A.5.14 · Aset dan pertukaran informasi",
+      "type": "situasi",
+      "q": "Seorang karyawan memakai informasi perusahaan untuk kepentingan pribadinya, sementara perusahaan belum pernah membuat aturan tentang hal yang boleh dan tidak boleh dilakukan dengan informasi itu. Kontrol Annex A yang tidak dipenuhi adalah ...",
+      "o": [
+        "A.5.9 Inventarisasi informasi dan aset terkait lainnya",
+        "A.5.12 Klasifikasi informasi",
+        "A.5.10 Penggunaan informasi dan aset terkait yang dapat diterima",
+        "A.5.4 Tanggung jawab manajemen"
+      ],
+      "a": 2,
+      "e": "Aturan penggunaan informasi dan aset yang dapat diterima adalah isi A.5.10. A.5.9 hanya mendaftar aset beserta pemiliknya dan tidak mengatur boleh atau tidaknya suatu penggunaan.",
+      "src": [
+        {
+          "k": "annexa",
+          "at": "hlm. 1, 2"
+        },
+        {
+          "k": "annex5",
+          "at": "slide 18"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "tugas Annex 5 no. 29"
+    },
+    {
+      "id": "w1-025",
+      "desk": 3,
+      "bagian": "A.5.9 sampai A.5.14 · Aset dan pertukaran informasi",
+      "type": "bs",
+      "q": "Menurut slide dosen A.5.9, pemilik aset boleh mendelegasikan tugas rutin, dan tanggung jawab akhir atas aset ikut berpindah kepada penerima delegasi.",
+      "o": [
+        "Benar",
+        "Salah"
+      ],
+      "a": 1,
+      "e": "Slide dosen menyatakan bahwa tugas rutin dapat didelegasikan, tetapi tanggung jawab akhir tetap berada pada pemilik aset. Pemilik aset adalah individu atau unit bisnis yang bertanggung jawab atas aset itu sepanjang siklus hidupnya.",
+      "src": [
+        {
+          "k": "annex5",
+          "at": "slide 17"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "baru"
+    },
+    {
+      "id": "w1-026",
+      "desk": 3,
+      "bagian": "A.5.9 sampai A.5.14 · Aset dan pertukaran informasi",
+      "type": "pg",
+      "q": "Menurut slide dosen A.5.12, hasil klasifikasi informasi menentukan kontrol penanganannya. Cakupan kontrol penanganan itu adalah ...",
+      "o": [
+        "Pengajuan, verifikasi, persetujuan, pembuatan, dan peninjauan",
+        "Penetapan tujuan, pengumpulan, pemrosesan, dan analisis",
+        "Pelabelan, penyimpanan, pengiriman, akses, dan pemusnahan",
+        "Kerahasiaan, integritas, ketersediaan, dan nilai aset"
+      ],
+      "a": 2,
+      "e": "Slide A.5.12 menyebut lima hal yang ditentukan oleh klasifikasi: pelabelan, penyimpanan, pengiriman, akses, dan pemusnahan. Urutan pengajuan sampai peninjauan berasal dari slide registrasi pengguna dan hak akses, sedangkan penetapan tujuan sampai analisis berasal dari slide intelijen ancaman.",
+      "src": [
+        {
+          "k": "annexa",
+          "at": "hlm. 2"
+        },
+        {
+          "k": "annex5",
+          "at": "slide 22"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "baru"
+    },
+    {
+      "id": "w1-027",
+      "desk": 3,
+      "bagian": "A.5.9 sampai A.5.14 · Aset dan pertukaran informasi",
+      "type": "bs",
+      "q": "Menurut aturan email pada slide dosen A.5.14, password untuk membuka file rahasia yang dienkripsi disampaikan kepada penerima secara terpisah dari file tersebut.",
+      "o": [
+        "Benar",
+        "Salah"
+      ],
+      "a": 0,
+      "e": "Slide A.5.14 meminta file diberi password atau enkripsi, dan password-nya diinformasikan secara terpisah. Bila file dan password dikirim dalam satu email, siapa pun yang memperoleh email itu dapat langsung membuka isinya.",
+      "src": [
+        {
+          "k": "annexa",
+          "at": "hlm. 2"
+        },
+        {
+          "k": "annex5",
+          "at": "slide 24"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "baru"
+    },
+    {
+      "id": "w1-028",
+      "desk": 3,
+      "bagian": "A.5.15 sampai A.5.18 · Akses dan identitas",
+      "type": "situasi",
+      "q": "Setiap unit di sebuah kampus menentukan sendiri siapa yang boleh masuk ke ruang arsip dan siapa yang boleh membuka folder bersama di server, karena universitas belum pernah menetapkan aturan umum tentang siapa boleh mengakses apa. Kontrol yang belum dipenuhi adalah ...",
+      "o": [
+        "A.5.15 Pengendalian akses",
+        "A.8.3 Pembatasan akses terhadap informasi",
+        "A.5.18 Hak akses",
+        "A.8.2 Hak akses istimewa (privileged access rights)"
+      ],
+      "a": 0,
+      "e": "Aturan akses fisik dan logis yang ditetapkan berdasarkan kebutuhan bisnis dan keamanan adalah isi A.5.15. A.8.3 membatasi akses di dalam sistem sesuai kebijakan akses yang sudah ada, sehingga A.8.3 belum dapat dijalankan sebelum aturan A.5.15 ditetapkan.",
+      "src": [
+        {
+          "k": "annexa",
+          "at": "hlm. 2, 5"
+        },
+        {
+          "k": "annex5",
+          "at": "slide 26"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "baru"
+    },
+    {
+      "id": "w1-029",
+      "desk": 3,
+      "bagian": "A.5.15 sampai A.5.18 · Akses dan identitas",
+      "type": "situasi",
+      "q": "Sistem kepegawaian sebuah kampus membuat user ID hanya dari nama depan pegawai. Akibatnya dua dosen bernama Budi memakai user ID yang sama, dan catatan aktivitas tidak dapat membedakan keduanya. Kontrol yang paling tepat adalah ...",
+      "o": [
+        "A.5.17 Informasi autentikasi",
+        "A.8.15 Pencatatan log (logging)",
+        "A.5.16 Manajemen identitas",
+        "A.5.18 Hak akses"
+      ],
+      "a": 2,
+      "e": "A.5.16 mengelola siklus hidup identitas agar setiap orang dikenali secara unik, dan slide dosen menekankan user ID yang unik. A.8.15 mengatur pembuatan dan perlindungan log; lognya sudah ada, tetapi identitas di dalamnya tidak unik.",
+      "src": [
+        {
+          "k": "annexa",
+          "at": "hlm. 2, 6"
+        },
+        {
+          "k": "annex5",
+          "at": "slide 27"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "baru"
+    },
+    {
+      "id": "w1-030",
+      "desk": 3,
+      "bagian": "A.5.15 sampai A.5.18 · Akses dan identitas",
+      "type": "situasi",
+      "q": "Petugas helpdesk mereset password dosen hanya berdasarkan pesan WhatsApp tanpa memeriksa identitas pengirimnya, lalu mengirim password baru itu melalui grup WhatsApp jurusan. Kontrol yang paling tepat adalah ...",
+      "o": [
+        "A.8.5 Autentikasi yang aman",
+        "A.5.17 Informasi autentikasi",
+        "A.5.16 Manajemen identitas",
+        "A.5.14 Transfer informasi"
+      ],
+      "a": 1,
+      "e": "Slide A.5.17 meminta identitas pengguna diverifikasi sebelum informasi autentikasi diberikan atau diganti, dan penyerahannya dilakukan secara aman. A.8.5 mengatur teknologi dan prosedur login yang aman, misalnya autentikasi multifaktor, sedangkan masalah di sini ada pada proses pemberian password.",
+      "src": [
+        {
+          "k": "annexa",
+          "at": "hlm. 2, 6"
+        },
+        {
+          "k": "annex5",
+          "at": "slide 28"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "baru"
+    },
+    {
+      "id": "w1-031",
+      "desk": 3,
+      "bagian": "A.5.15 sampai A.5.18 · Akses dan identitas",
+      "type": "situasi",
+      "q": "Seorang staf keuangan dimutasi ke bagian humas. Tiga bulan kemudian ia masih dapat membuka modul penggajian, dan sejak awal tahun pemilik sistem keuangan belum pernah meninjau hak akses penggunanya. Kontrol yang belum dipenuhi adalah ...",
+      "o": [
+        "A.5.16 Manajemen identitas",
+        "A.8.2 Hak akses istimewa (privileged access rights)",
+        "A.8.3 Pembatasan akses terhadap informasi",
+        "A.5.18 Hak akses"
+      ],
+      "a": 3,
+      "e": "Slide A.5.18 meminta hak akses ditinjau secara berkala dan disesuaikan ketika terjadi mutasi, promosi, atau demosi. A.5.16 menyangkut identitas pegawai, yang memang masih sah karena ia tetap bekerja; yang salah adalah wewenang yang melekat pada akunnya.",
+      "src": [
+        {
+          "k": "annexa",
+          "at": "hlm. 2, 5"
+        },
+        {
+          "k": "annex5",
+          "at": "slide 30"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "baru"
+    },
+    {
+      "id": "w1-032",
+      "desk": 3,
+      "bagian": "A.5.15 sampai A.5.18 · Akses dan identitas",
+      "type": "pg",
+      "q": "Menurut slide dosen A.5.18, kapan peninjauan hak akses pengguna dilakukan?",
+      "o": [
+        "Secara berkala, misalnya sebulan sekali, dan saat status kepegawaian berubah",
+        "Hanya ketika pegawai berhenti bekerja atau kontraknya berakhir",
+        "Hanya menjelang audit eksternal oleh lembaga sertifikasi",
+        "Setahun sekali untuk semua sistem tanpa melihat tingkat kekritisan"
+      ],
+      "a": 0,
+      "e": "Slide A.5.18 menyebut peninjauan berkala, misalnya 1 bulan sekali, dengan frekuensi yang mempertimbangkan kekritisan sistem, serta peninjauan saat terjadi pemberhentian, mutasi, promosi, atau demosi. Pilihan yang hanya menyebut pegawai berhenti mengabaikan perubahan posisi dan peninjauan berkala.",
+      "src": [
+        {
+          "k": "annexa",
+          "at": "hlm. 2"
+        },
+        {
+          "k": "annex5",
+          "at": "slide 30"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "baru"
+    },
+    {
+      "id": "w1-033",
+      "desk": 3,
+      "bagian": "A.5.15 sampai A.5.18 · Akses dan identitas",
+      "type": "bs",
+      "q": "Menurut slide dosen A.5.17, informasi autentikasi bawaan (default) pada perangkat atau sistem perlu diganti sebelum perangkat atau sistem itu dipakai.",
+      "o": [
+        "Benar",
+        "Salah"
+      ],
+      "a": 0,
+      "e": "Slide A.5.17 mencantumkan pergantian informasi autentikasi default dari perangkat dan sistem sebelum penggunaannya. Password bawaan pabrik umumnya tercantum di buku panduan, sehingga siapa pun dapat mencobanya bila tidak diganti.",
+      "src": [
+        {
+          "k": "annexa",
+          "at": "hlm. 2"
+        },
+        {
+          "k": "annex5",
+          "at": "slide 28"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "baru"
+    },
+    {
+      "id": "w1-034",
+      "desk": 3,
+      "bagian": "A.5.15 sampai A.5.18 · Akses dan identitas",
+      "type": "pg",
+      "q": "Bagaimana slide dosen A.5.16 mengatur penggunaan shared user ID?",
+      "o": [
+        "Dilarang sepenuhnya tanpa pengecualian untuk sistem apa pun",
+        "Diizinkan untuk akun administrator agar pekerjaan lebih cepat",
+        "Diminimalkan, dan bila tetap ada perlu persetujuan serta dokumentasi",
+        "Diizinkan asalkan password-nya diganti setiap bulan"
+      ],
+      "a": 2,
+      "e": "Slide A.5.16 menyebut shared user ID diminimalkan, dan bila ada perlu persetujuan serta dokumentasi, karena user ID yang unik memungkinkan setiap aktivitas dihubungkan dengan penggunanya. Pilihan larangan mutlak lebih keras daripada isi slide.",
+      "src": [
+        {
+          "k": "annexa",
+          "at": "hlm. 2"
+        },
+        {
+          "k": "annex5",
+          "at": "slide 27"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "baru"
+    }
+  ]
+}

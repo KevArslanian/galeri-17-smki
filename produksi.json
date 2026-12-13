@@ -1,0 +1,182 @@
+{
+  "B11": {
+    "file": "B1.glb",
+    "node": "B1_B11_Tray_009",
+    "seconds": 0.56,
+    "track": "ExtendTray"
+  },
+  "B12": {
+    "file": "B1.glb",
+    "node": "B1_B12_Filter_045",
+    "seconds": 0.48,
+    "track": "RotateFilter"
+  },
+  "B13": {
+    "file": "B1.glb",
+    "node": "B1_B13_Rev_028",
+    "seconds": 0.58,
+    "track": "AlignRecords"
+  },
+  "B14": {
+    "file": "B1.glb",
+    "node": "B1_B14_Feed_059",
+    "seconds": 0.51,
+    "track": "StallReader"
+  },
+  "B15": {
+    "file": "B1.glb",
+    "node": "B1_B15_Restore_061",
+    "seconds": 0.68,
+    "track": "RestoreFeed"
+  },
+  "B25": {
+    "file": "B2.glb",
+    "node": "B2_B25_Arm0_013",
+    "seconds": 0.45,
+    "track": "UnfoldScale"
+  },
+  "B31": {
+    "file": "B3.glb",
+    "node": "B3_B31_Rail0_002",
+    "seconds": 0.5,
+    "track": "OpenRail"
+  },
+  "B33": {
+    "file": "B3.glb",
+    "node": "B3_B33_Clip_082",
+    "seconds": 0.68,
+    "track": "LiftFolio"
+  },
+  "B34": {
+    "file": "B3.glb",
+    "node": "B3_B34_Decision_094",
+    "seconds": 0.38,
+    "track": "SlideDecision"
+  },
+  "B41": {
+    "file": "B4.glb",
+    "node": "B4_B41_Roll_058",
+    "seconds": 0.9,
+    "track": "UnrollPlan"
+  },
+  "B45": {
+    "file": "B4.glb",
+    "node": "B4_B45_Folder0_013",
+    "seconds": 0.54,
+    "track": "OpenFolder"
+  },
+  "B51": {
+    "file": "B5.glb",
+    "node": "B5_B51_HR_001",
+    "seconds": 0.65,
+    "track": "DrawHR"
+  },
+  "B52": {
+    "file": "B5.glb",
+    "node": "B5_B52_Request_018",
+    "seconds": 0.46,
+    "track": "RevealRequest"
+  },
+  "B53": {
+    "file": "B5.glb",
+    "node": "B5_B53_Terminal_069",
+    "seconds": 0.54,
+    "track": "WakeTerminal"
+  },
+  "B62": {
+    "file": "B6.glb",
+    "node": "B6_B62_Lever0_006",
+    "seconds": 0.21,
+    "track": "PressLever"
+  },
+  "B64": {
+    "file": "B6.glb",
+    "node": "B6_B64_Page_025",
+    "seconds": 0.46,
+    "track": "FoldMargin"
+  },
+  "B71": {
+    "file": "B7.glb",
+    "node": "B7_B71_Map0_001",
+    "seconds": 0.95,
+    "track": "UnfoldCampus"
+  },
+  "B74": {
+    "file": "B7.glb",
+    "node": "B7_B74_Paper_145",
+    "seconds": 0.45,
+    "track": "TurnWorkpaper"
+  },
+  "F01": {
+    "file": "F.glb",
+    "node": "F01_Card",
+    "seconds": 0.85,
+    "track": "ReturnCard"
+  },
+  "H01": {
+    "file": "H.glb",
+    "node": "H01_Card",
+    "seconds": 1.2,
+    "track": "ReleaseCard"
+  },
+  "H02": {
+    "file": "H.glb",
+    "node": "H02_Peel1",
+    "seconds": 0.62,
+    "track": "PeelCorner"
+  },
+  "H03": {
+    "file": "H.glb",
+    "node": "H03_Contact",
+    "seconds": 0.72,
+    "track": "ExplodeContact"
+  },
+  "Z01": {
+    "file": "B7.glb",
+    "node": "B7_Z01_Roof_016",
+    "seconds": 0.45,
+    "track": "InspectAccess"
+  },
+  "Z02": {
+    "file": "B7.glb",
+    "node": "B7_Z02_Roof_052",
+    "seconds": 0.42,
+    "track": "InspectAsset"
+  },
+  "Z03": {
+    "file": "B7.glb",
+    "node": "B7_Z03_Roof_088",
+    "seconds": 0.47,
+    "track": "InspectHR"
+  },
+  "Z04": {
+    "file": "B7.glb",
+    "node": "B7_Z04_Roof_124",
+    "seconds": 0.53,
+    "track": "InspectRoom"
+  },
+  "Z05": {
+    "file": "B7.glb",
+    "node": "B7_Z05_Roof_030",
+    "seconds": 0.46,
+    "track": "InspectEndpoint"
+  },
+  "Z06": {
+    "file": "B7.glb",
+    "node": "B7_Z06_Roof_066",
+    "seconds": 0.62,
+    "track": "InspectLog"
+  },
+  "Z07": {
+    "file": "B7.glb",
+    "node": "B7_Z07_Roof_102",
+    "seconds": 0.54,
+    "track": "InspectBackup"
+  },
+  "Z08": {
+    "file": "B7.glb",
+    "node": "B7_Z08_Roof_138",
+    "seconds": 0.58,
+    "track": "InspectNetwork"
+  }
+}

@@ -1,0 +1,535 @@
+{
+ "room": "B2",
+ "unitsPerMm": 0.002,
+ "glb": "models/B2.glb",
+ "blend": "studio/B2.blend",
+ "clips": {
+  "UnfoldScale": 450
+ },
+ "ids": {
+  "B21": {
+   "engine": "RT",
+   "track": "shapeRisk",
+   "nodes": {
+    "B21_Cell_r0c0": {
+     "pivot": [
+      -0.394,
+      0.016,
+      0.044
+     ],
+     "score": 1,
+     "heightMm": 6.0
+    },
+    "B21_Cell_r0c1": {
+     "pivot": [
+      -0.302,
+      0.016,
+      0.044
+     ],
+     "score": 10,
+     "heightMm": 24.0
+    },
+    "B21_Cell_r0c2": {
+     "pivot": [
+      -0.21,
+      0.016,
+      0.044
+     ],
+     "score": 50,
+     "heightMm": 36.0
+    },
+    "B21_Cell_r0c3": {
+     "pivot": [
+      -0.118,
+      0.016,
+      0.044
+     ],
+     "score": 100,
+     "heightMm": 42.0
+    },
+    "B21_Cell_r0c4": {
+     "pivot": [
+      -0.026,
+      0.016,
+      0.044
+     ],
+     "score": 200,
+     "heightMm": 48.0
+    },
+    "B21_Cell_r1c0": {
+     "pivot": [
+      -0.394,
+      0.016,
+      -0.048
+     ],
+     "score": 2,
+     "heightMm": 12.0
+    },
+    "B21_Cell_r1c1": {
+     "pivot": [
+      -0.302,
+      0.016,
+      -0.048
+     ],
+     "score": 20,
+     "heightMm": 30.0
+    },
+    "B21_Cell_r1c2": {
+     "pivot": [
+      -0.21,
+      0.016,
+      -0.048
+     ],
+     "score": 100,
+     "heightMm": 42.0
+    },
+    "B21_Cell_r1c3": {
+     "pivot": [
+      -0.118,
+      0.016,
+      -0.048
+     ],
+     "score": 200,
+     "heightMm": 48.0
+    },
+    "B21_Cell_r1c4": {
+     "pivot": [
+      -0.026,
+      0.016,
+      -0.048
+     ],
+     "score": 400,
+     "heightMm": 52.0
+    },
+    "B21_Cell_r2c0": {
+     "pivot": [
+      -0.394,
+      0.016,
+      -0.14
+     ],
+     "score": 4,
+     "heightMm": 16.0
+    },
+    "B21_Cell_r2c1": {
+     "pivot": [
+      -0.302,
+      0.016,
+      -0.14
+     ],
+     "score": 40,
+     "heightMm": 34.0
+    },
+    "B21_Cell_r2c2": {
+     "pivot": [
+      -0.21,
+      0.016,
+      -0.14
+     ],
+     "score": 200,
+     "heightMm": 48.0
+    },
+    "B21_Cell_r2c3": {
+     "pivot": [
+      -0.118,
+      0.016,
+      -0.14
+     ],
+     "score": 400,
+     "heightMm": 52.0
+    },
+    "B21_Cell_r2c4": {
+     "pivot": [
+      -0.026,
+      0.016,
+      -0.14
+     ],
+     "score": 800,
+     "heightMm": 58.0
+    },
+    "B21_Cell_r3c0": {
+     "pivot": [
+      -0.394,
+      0.016,
+      -0.232
+     ],
+     "score": 8,
+     "heightMm": 22.0
+    },
+    "B21_Cell_r3c1": {
+     "pivot": [
+      -0.302,
+      0.016,
+      -0.232
+     ],
+     "score": 80,
+     "heightMm": 40.0
+    },
+    "B21_Cell_r3c2": {
+     "pivot": [
+      -0.21,
+      0.016,
+      -0.232
+     ],
+     "score": 400,
+     "heightMm": 52.0
+    },
+    "B21_Cell_r3c3": {
+     "pivot": [
+      -0.118,
+      0.016,
+      -0.232
+     ],
+     "score": 800,
+     "heightMm": 58.0
+    },
+    "B21_Cell_r3c4": {
+     "pivot": [
+      -0.026,
+      0.016,
+      -0.232
+     ],
+     "score": 1600,
+     "heightMm": 64.0
+    },
+    "B21_Cell_r4c0": {
+     "pivot": [
+      -0.394,
+      0.016,
+      -0.324
+     ],
+     "score": 10,
+     "heightMm": 24.0
+    },
+    "B21_Cell_r4c1": {
+     "pivot": [
+      -0.302,
+      0.016,
+      -0.324
+     ],
+     "score": 100,
+     "heightMm": 42.0
+    },
+    "B21_Cell_r4c2": {
+     "pivot": [
+      -0.21,
+      0.016,
+      -0.324
+     ],
+     "score": 500,
+     "heightMm": 54.0
+    },
+    "B21_Cell_r4c3": {
+     "pivot": [
+      -0.118,
+      0.016,
+      -0.324
+     ],
+     "score": 1000,
+     "heightMm": 60.0
+    },
+    "B21_Cell_r4c4": {
+     "pivot": [
+      -0.026,
+      0.016,
+      -0.324
+     ],
+     "score": 2000,
+     "heightMm": 66.0
+    },
+    "B21_Sheet": {
+     "pivot": [
+      0.37,
+      0.0,
+      0.33
+     ],
+     "static": true
+    }
+   },
+   "note": "Pick a cell to set a = r, b = c. See notes.B21."
+  },
+  "B22": {
+   "engine": "RT",
+   "track": "likelihoodRail",
+   "nodes": {
+    "B22_Slider": {
+     "pivot": [
+      -0.488,
+      0.028,
+      0.044
+     ],
+     "axis": [
+      0,
+      0,
+      -1
+     ]
+    }
+   },
+   "note": "See notes.B22."
+  },
+  "B23": {
+   "engine": "RT",
+   "track": "impactRail",
+   "nodes": {
+    "B23_Slider": {
+     "pivot": [
+      -0.394,
+      0.028,
+      0.138
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ]
+    }
+   },
+   "note": "See notes.B23."
+  },
+  "B24": {
+   "engine": "RT",
+   "track": "pointRisk",
+   "nodes": {
+    "B24_Needle": {
+     "pivot": [
+      0.3,
+      0.0344,
+      -0.15
+     ],
+     "axis": [
+      0,
+      1,
+      0
+     ]
+    }
+   },
+   "note": "See notes.B24."
+  },
+  "B25": {
+   "engine": "GLB",
+   "clip": "UnfoldScale",
+   "durationMs": 450,
+   "targetNode": "B25_ArmB",
+   "nodes": {
+    "B25_ArmA": {
+     "static": true,
+     "pivot": [
+      -0.3,
+      0.0,
+      0.47
+     ]
+    },
+    "B25_ArmB": {
+     "pivot": [
+      -0.4249,
+      0.0,
+      0.37
+     ],
+     "motion": "moves on the link circle, stays parallel: +62.45 mm X, 30 mm toward -Z (glTF), 0-450 ms"
+    },
+    "B25_Link1": {
+     "pivot": [
+      -0.576,
+      0.0,
+      0.47
+     ],
+     "axis": [
+      0,
+      1,
+      0
+     ],
+     "motion": "rotation about +Y from 141.3 to 90 deg, smootherstep 0-450 ms"
+    },
+    "B25_Link2": {
+     "pivot": [
+      -0.024,
+      0.0,
+      0.47
+     ],
+     "axis": [
+      0,
+      1,
+      0
+     ],
+     "motion": "rotation about +Y from 141.3 to 90 deg, smootherstep 0-450 ms"
+    }
+   },
+   "note": "Rest = closed (rules touching). End = open, 30 mm gap; the two printed scales face each other. No marker moves: the clip shows no reduction."
+  },
+  "B26": {
+   "engine": "RT",
+   "track": "separateClauses",
+   "nodes": {
+    "B26_Layer4": {
+     "pivot": [
+      0.52,
+      0.012,
+      -0.344
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ]
+    },
+    "B26_Layer5": {
+     "pivot": [
+      0.52,
+      0.04,
+      -0.376
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ]
+    },
+    "B26_Layer6": {
+     "pivot": [
+      0.52,
+      0.068,
+      -0.408
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ]
+    },
+    "B26_Layer7": {
+     "pivot": [
+      0.52,
+      0.096,
+      -0.44
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ]
+    },
+    "B26_Layer8": {
+     "pivot": [
+      0.52,
+      0.124,
+      -0.472
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ]
+    },
+    "B26_Layer9": {
+     "pivot": [
+      0.52,
+      0.152,
+      -0.504
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ]
+    },
+    "B26_Layer10": {
+     "pivot": [
+      0.52,
+      0.18,
+      -0.536
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ]
+    }
+   },
+   "note": "See notes.B26."
+  }
+ },
+ "notes": {
+  "orientation": "glTF +Y up, front +Z (viewer looks toward -Z). Desk at y = 0, origin = desk centre. Matrix board left of centre, gauge right, clause stand back right, parallel ruler front left, reference sheet front right.",
+  "scale": "Real millimetres times 0.002 (units per mm), same as B4.",
+  "params": {
+   "a": "likelihood index 0..4 (Very rare 1, Rare 2, Moderate 4, Often 8, Very often 10), fractional while easing",
+   "b": "impact index 0..4 (Insignificant 1, Minor 10, Medium 50, Large 100, Very large 200)",
+   "clause": "0 = all clause cards seated, 4..10 = that card pulled",
+   "defaults": "Model rest = a 0, b 0 (score 1, LOW), clause 0. Do not keep the runtime default a 2, b 2: 4 x 50 is a quiz case of this desk."
+  },
+  "B21": "Cells have static heights (6 + 18 log10 score, whole 2 mm layers). Lift the selected cell along its local +Y by 0.012 units (6 mm) times max(0, 1 - hypot(r - a, c - b)), 380 ms.",
+  "B22": "B22_Slider.position.z = rest - a * 0.092 (46 mm per notch, toward -Z), 170 ms per notch.",
+  "B23": "B23_Slider.position.x = rest + b * 0.092 (46 mm per notch, toward +X), 170 ms per notch. 8 mm clearance to the rubber stops at b = 0 and b = 4.",
+  "B24": "B24_Needle rotation about local +Y (radians, positive = counter-clockwise seen from above): LOW +60 deg (1.0472), MEDIUM +20 deg (0.3491), HIGH -20 deg (-0.3491), VERY HIGH -60 deg (-1.0472). Category from score of round(a), round(b); ease 520 ms along the short way. Rest = LOW.",
+  "B26": "For card n (4..10), w = max(0, 1 - |clause - n|). Translate by w * (0, 0.2125, -0.05694) in the parent (B26) space, i.e. 110 mm up the card plane. Front neighbour n-1 rotates +6 deg * w(n) about its local X (leans toward the viewer), back neighbour n+1 rotates -6 deg * w(n): rotation_local = rest * Rx(6 deg * (w(n+1) - w(n-1))). 620 ms: neighbours 0-200 ms, card 120-620 ms; close all before focus moves.",
+  "cameras": {
+   "CAM_B2_s01": {
+    "dist_mm": 1100.4,
+    "az": -14.0,
+    "el": 36.0,
+    "parent": "B2"
+   },
+   "CAM_B21_s01": {
+    "dist_mm": 523.6,
+    "az": -18.0,
+    "el": 52.0,
+    "parent": "B2"
+   },
+   "CAM_B21_s02": {
+    "dist_mm": 273.3,
+    "az": -3.0000000000000004,
+    "el": 70.0,
+    "parent": "B2"
+   },
+   "CAM_B21_s03": {
+    "dist_mm": 273.3,
+    "az": -3.0000000000000004,
+    "el": 70.0,
+    "parent": "B2"
+   },
+   "CAM_B22_s01": {
+    "dist_mm": 284.1,
+    "az": -32.0,
+    "el": 50.0,
+    "parent": "B2"
+   },
+   "CAM_B23_s01": {
+    "dist_mm": 286.8,
+    "az": 0.0,
+    "el": 48.0,
+    "parent": "B2"
+   },
+   "CAM_B24_s01": {
+    "dist_mm": 144.8,
+    "az": 0.0,
+    "el": 60.0,
+    "parent": "B2"
+   },
+   "CAM_B25_s01": {
+    "dist_mm": 332.1,
+    "az": 0.0,
+    "el": 62.0,
+    "parent": "B2"
+   },
+   "CAM_B26_s01": {
+    "dist_mm": 368.8,
+    "az": -24.0,
+    "el": 24.0,
+    "parent": "B2"
+   },
+   "CAM_B26_s02": {
+    "dist_mm": 125.6,
+    "az": 0,
+    "el": 0,
+    "parent": "B26_Layer6"
+   },
+   "CAM_B26_s03": {
+    "dist_mm": 125.6,
+    "az": 0,
+    "el": 0,
+    "parent": "B26_Layer6"
+   }
+  },
+  "camera_note": "CAM_B26_s02 and _s03 are children of B26_Layer6 and frame the card only when clause = 6.",
+  "B25_order": "Slide hlm. 10 prints Very rare as the top row; the room (and the reference sheet) put likelihood 1 nearest the viewer as the task and MOTION.md require."
+ }
+}

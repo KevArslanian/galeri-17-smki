@@ -1,0 +1,393 @@
+{
+ "room": "B5",
+ "unitsPerMm": 0.002,
+ "glb": "models/B5.glb",
+ "blend": "studio/B5.blend",
+ "clips": {
+  "DrawHR": 650,
+  "RevealRequest": 460,
+  "WakeTerminal": 540
+ },
+ "ids": {
+  "B51": {
+   "engine": "GLB",
+   "clip": "DrawHR",
+   "durationMs": 650,
+   "targetNode": "B51_Sheet0",
+   "nodes": {
+    "B51_Cover": {
+     "pivot": [
+      -0.84,
+      0.0051,
+      -0.16
+     ],
+     "axis": [
+      0,
+      0,
+      -1
+     ],
+     "motion": "opens 155 deg about the left edge, 120-420 ms"
+    },
+    "B51_Sheet0": {
+     "pivot": [
+      -0.6,
+      0.0041,
+      -0.115
+     ],
+     "motion": "slides 95 mm toward +Z with a 4 mm arc, 300-650 ms"
+    },
+    "B51_StrapB_Rig": {
+     "pivot": [
+      -0.374,
+      0.0036,
+      -0.4815
+     ],
+     "bones": [
+      "B51_StrapB_00",
+      "B51_StrapB_01",
+      "B51_StrapB_02"
+     ],
+     "motion": "slides 22 mm +X 0-120 ms, lies flat beside the folder 120-180 ms"
+    },
+    "B51_Back": {
+     "pivot": [
+      -0.6,
+      0.0,
+      -0.16
+     ],
+     "motion": "static"
+    }
+   },
+   "note": "End: cover open to the left, strap on the desk at the right, AC-03 sheet pulled toward the reader."
+  },
+  "B52": {
+   "engine": "GLB",
+   "clip": "RevealRequest",
+   "durationMs": 460,
+   "targetNode": "B52_Divider",
+   "nodes": {
+    "B52_Divider": {
+     "pivot": [
+      0.08,
+      0.0,
+      -0.16
+     ],
+     "motion": "slides 150 mm toward -Z (back), 0-460 ms"
+    },
+    "B52_Form": {
+     "pivot": [
+      0.08,
+      0.0047,
+      -0.127
+     ],
+     "motion": "static; exported at scale 0.001 (absent in paket 1)"
+    },
+    "B52_Card": {
+     "pivot": [
+      0.08,
+      0.0,
+      -0.16
+     ],
+     "motion": "static, MENUNGGU KONFIRMASI"
+    }
+   },
+   "note": "End: front 150 mm of the compartment open; AC-01 stays readable on the divider."
+  },
+  "B53": {
+   "engine": "GLB",
+   "clip": "WakeTerminal",
+   "durationMs": 540,
+   "targetNode": "B53_Lid",
+   "nodes": {
+    "B53_Lid": {
+     "pivot": [
+      0.86,
+      0.042,
+      -0.194
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "motion": "lid 80 -> 104 deg to the base (opens 24 deg), 0-540 ms"
+    },
+    "B53_Glare": {
+     "pivot": [
+      0.86,
+      0.35629,
+      -0.13361
+     ],
+     "motion": "reflection band slides 135 mm down the glass and shrinks to 2 %, 60-540 ms"
+    }
+   },
+   "note": "Screen always lit; AC-02 status list, no event log."
+  },
+  "B54": {
+   "engine": "RT",
+   "track": "alignEvidence",
+   "nodes": {
+    "B54_Strip0": {
+     "pivot": [
+      -0.792,
+      0.0137,
+      0.528
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "param": "align",
+     "rest_x_mm": -246.0,
+     "aligned_x_mm": -280.0
+    },
+    "B54_Strip1": {
+     "pivot": [
+      -0.904,
+      0.0137,
+      0.62
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "param": "align",
+     "rest_x_mm": -302.0,
+     "aligned_x_mm": -280.0
+    },
+    "B54_Strip2": {
+     "pivot": [
+      -0.836,
+      0.0137,
+      0.712
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "param": "align",
+     "rest_x_mm": -268.0,
+     "aligned_x_mm": -280.0
+    },
+    "B54_Board": {
+     "pivot": [
+      -0.3,
+      0.0,
+      0.62
+     ]
+    }
+   },
+   "note": "See notes.B54_align. Origin of each strip = its left end, mid width, bottom face."
+  },
+  "B55": {
+   "engine": "RT",
+   "track": "inspectEvidence",
+   "nodes": {
+    "B55_Lens": {
+     "pivot": [
+      0.23,
+      0.072,
+      0.62
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "param": "lens"
+    },
+    "B55_Boundary": {
+     "pivot": [
+      -0.3,
+      0.0,
+      0.62
+     ]
+    }
+   },
+   "note": "See notes.B55_lens. Origin of B55_Lens = lens centre, 36 mm above the desk."
+  }
+ },
+ "notes": {
+  "orientation": "glTF +Y up, front +Z. Desk plane y = 0. Back row from -X: HR folder B51, tray B52, terminal B53; front row: board B54 with lens B55.",
+  "scale": "Real millimetres times 0.002.",
+  "cameras": [
+   {
+    "cam": "CAM_B5_s01",
+    "parent": "B5",
+    "frame_mm": [
+     1261.1,
+     709.4
+    ],
+    "distance_mm": 681.3,
+    "note": "whole desk, rest pose"
+   },
+   {
+    "cam": "CAM_B54_s01",
+    "parent": "B54",
+    "frame_mm": [
+     753.1,
+     423.6
+    ],
+    "distance_mm": 406.9,
+    "note": "three strips at rest and the sample boundary"
+   },
+   {
+    "cam": "CAM_B5_s02",
+    "parent": "B5",
+    "frame_mm": [
+     1418.9,
+     798.1
+    ],
+    "distance_mm": 766.6,
+    "note": "three sources, all clips at their end"
+   },
+   {
+    "cam": "CAM_B51_s01",
+    "parent": "B51_HR",
+    "frame_mm": [
+     676.7,
+     380.6
+    ],
+    "distance_mm": 365.6,
+    "note": "HR folder open, strap released"
+   },
+   {
+    "cam": "CAM_B51_s02",
+    "parent": "B51_Sheet0",
+    "frame_mm": [
+     225,
+     126.6
+    ],
+    "distance_mm": 121.6,
+    "note": "AC-03 title, identity and table"
+   },
+   {
+    "cam": "CAM_B51_s03",
+    "parent": "B51_Sheet0",
+    "frame_mm": [
+     150,
+     84.4
+    ],
+    "distance_mm": 81.1,
+    "note": "EMP-014 row, ID to 21 September 2026"
+   },
+   {
+    "cam": "CAM_B52_s01",
+    "parent": "B52_Request",
+    "frame_mm": [
+     844.4,
+     475.0
+    ],
+    "distance_mm": 456.2,
+    "note": "tray open, AC-01 on the divider, empty compartment"
+   },
+   {
+    "cam": "CAM_B52_s02",
+    "parent": "B52_Divider",
+    "frame_mm": [
+     200,
+     112.5
+    ],
+    "distance_mm": 108.1,
+    "note": "AC-01 item 3, 1x24 jam"
+   },
+   {
+    "cam": "CAM_B52_s03",
+    "parent": "B52_Request",
+    "frame_mm": [
+     240,
+     135
+    ],
+    "distance_mm": 129.7,
+    "note": "MENUNGGU KONFIRMASI card in the open tray"
+   },
+   {
+    "cam": "CAM_B53_s01",
+    "parent": "B53_Lid",
+    "frame_mm": [
+     300,
+     190
+    ],
+    "distance_mm": 182.5,
+    "note": "screen square on, AC-02 list"
+   },
+   {
+    "cam": "CAM_B53_s02",
+    "parent": "B53_Lid",
+    "frame_mm": [
+     190,
+     107
+    ],
+    "distance_mm": 102.8,
+    "note": "Dosen-014 to Staf-031, Status daftar"
+   },
+   {
+    "cam": "CAM_B53_s03",
+    "parent": "B53_Terminal",
+    "frame_mm": [
+     778.6,
+     438.0
+    ],
+    "distance_mm": 420.7,
+    "note": "whole terminal, three quarter"
+   },
+   {
+    "cam": "CAM_B55_s01",
+    "parent": "B55_Lens",
+    "frame_mm": [
+     340,
+     191
+    ],
+    "distance_mm": 183.7,
+    "note": "record column under the lens, align 1, lens 1 (EMP-014)"
+   }
+  ],
+  "camera_rule": "CAM_<id>_sNN is the camera position, CAM_<id>_sNN_t the look target. Distance fills the listed frame on 16:9 at 55 deg vertical FOV. Shots parented to a moving part are correct at the end of that clip (or at align 1, lens 1 for B55).",
+  "B52_form": "B52_Form is exported at scale 0.001 because paket 1 has no revocation form; set its scale to 1 only when a packet provides one. Parameter proposal: form 0 or 1.",
+  "B54_align": {
+   "param": "align 0..1",
+   "nodes": {
+    "B54_Strip0": {
+     "rest_x_mm": -246.0,
+     "aligned_x_mm": -280.0,
+     "travel_mm": -34.0,
+     "travel_units": -0.068
+    },
+    "B54_Strip1": {
+     "rest_x_mm": -302.0,
+     "aligned_x_mm": -280.0,
+     "travel_mm": 22.0,
+     "travel_units": 0.044
+    },
+    "B54_Strip2": {
+     "rest_x_mm": -268.0,
+     "aligned_x_mm": -280.0,
+     "travel_mm": -12.0,
+     "travel_units": -0.024
+    }
+   },
+   "axis": "node local X (parent B54, board centre)",
+   "stagger": "progress_k = smoothstep(clamp((align - 0.2 k) / 0.6, 0, 1)); 520 ms for align 0 -> 1"
+  },
+  "B55_lens": {
+   "param": "lens 0 (parked) or 1, 2, 3 (record EMP-014, EMP-022, EMP-031); fractional values interpolate x linearly between neighbours",
+   "x_mm": {
+    "0": 265.0,
+    "1": -148.0,
+    "2": -32.0,
+    "3": 84.0
+   },
+   "x_units": {
+    "0": 0.53,
+    "1": -0.296,
+    "2": -0.064,
+    "3": 0.168
+   },
+   "axis": "node local X (parent B55 = board centre); y and z stay fixed",
+   "record_pitch_mm": 116.0
+  }
+ }
+}

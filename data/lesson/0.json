@@ -1,0 +1,76 @@
+{
+ "id": 0,
+ "title": "Kasus Pembuka P–17",
+ "inti": "Seorang pegawai berkode P–17 sudah berhenti, dan kebijakan simulasi memberi waktu 24 jam untuk menonaktifkan akunnya. Kasus fiktif ini membuka pertanyaan tentang catatan mana yang menunjukkan kapan akses itu berakhir di sistem.",
+ "bagian": [
+  {
+   "h": "Pegawai P–17 dan batas 24 jam",
+   "kind": "penalaran",
+   "part": 0,
+   "p": [
+    "Kartu P–17 milik seorang staf arsip di Biro Administrasi. Pegawai ini berhenti pada pukul 08.00 tanggal 3 Mei, dan kebijakan simulasi mewajibkan akunnya nonaktif dalam 24 jam, sehingga batasnya jatuh pada pukul 08.00 tanggal 4 Mei. Angka 24 jam berasal dari kebijakan simulasi dan tidak tercantum di ISO/IEC 27001. Annex A.5.18 meminta hak akses dicabut sesuai aturan kendali akses milik organisasi sendiri."
+   ],
+   "sumber": [
+    {
+     "k": "annexa",
+     "at": "hlm. 2"
+    }
+   ]
+  },
+  {
+   "h": "Tiga catatan dan hal yang perlu diketahui",
+   "kind": "penalaran",
+   "part": 1,
+   "p": [
+    "Kasus ini memuat tiga catatan: surat keluar dari SDM, persetujuan atasan pada pukul 10.00, dan log perubahan akun. Untuk menilai batas 24 jam, pemeriksa perlu mengetahui kapan hubungan kerja berakhir, siapa yang mengizinkan pencabutan akses, dan kapan status akun berubah di sistem. Waktu perubahan di sistem belum diketahui pada awal kasus. Slide dosen menyebut dua pemeriksaan yang relevan: apakah catatan pencabutan akses tersedia dan apakah praktik aktual sesuai prosedur. Pilihan catatan dibuat di kartu P–17 setelah urutan kejadiannya dibaca."
+   ],
+   "sumber": [
+    {
+     "k": "audit11",
+     "at": "slide 12"
+    }
+   ]
+  },
+  {
+   "h": "Pertanyaan yang dibawa ke tujuh meja berikutnya",
+   "kind": "penalaran",
+   "part": 2,
+   "p": [
+    "Tujuh meja berikutnya membahas kerahasiaan, integritas, dan ketersediaan; penilaian risiko; kontrol Annex A; perencanaan audit; verifikasi bukti; laporan temuan; serta simulasi kampus UCD. Di setiap meja, ajukan tiga pertanyaan yang sama dengan kasus ini: aturan apa yang berlaku, catatan apa yang menunjukkan aturan itu dijalankan, dan kapan catatan tersebut dibuat."
+   ],
+   "sumber": [
+    {
+     "k": "audit11",
+     "at": "slide 13"
+    }
+   ]
+  }
+ ],
+ "istilah": [
+  {
+   "t": "Hak akses (access rights)",
+   "d": "Izin untuk memakai informasi dan aset terkait. Annex A.5.18 meminta izin ini diberikan, ditinjau, diubah, dan dicabut sesuai kebijakan.",
+   "k": "annexa",
+   "at": "hlm. 2"
+  },
+  {
+   "t": "Penonaktifan akun",
+   "d": "Tindakan di sistem yang menghentikan akses sebuah akun, misalnya akun pegawai yang sudah keluar.",
+   "k": "audit11",
+   "at": "slide 13"
+  },
+  {
+   "t": "Formulir pencabutan akses",
+   "d": "Dokumen administrasi yang memuat permintaan dan persetujuan pencabutan akses.",
+   "k": "audit11",
+   "at": "slide 21"
+  },
+  {
+   "t": "Tanggung jawab setelah berhenti kerja (responsibilities after termination)",
+   "d": "Kontrol Annex A.6.5: tugas keamanan informasi yang masih berlaku setelah pegawai berhenti atau berubah jabatan harus ditetapkan, ditegakkan, dan dikomunikasikan.",
+   "k": "annexa",
+   "at": "hlm. 4"
+  }
+ ],
+ "lanjut": "Meja pertama membahas siapa yang dapat melihat, mengubah, dan memakai data pada rekam akademik."
+}

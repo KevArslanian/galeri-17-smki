@@ -1,0 +1,244 @@
+{
+ "id": 2,
+ "title": "Penilaian Risiko dan Matriks Skor 5 × 5",
+ "inti": "Penilaian risiko menilai kemungkinan dan dampak setiap risiko, mengalikannya menjadi skor, lalu menempatkan skor itu pada salah satu dari empat kategori yang menentukan batas waktu tindakan. Risiko kemudian ditangani menurut klausul 6.1.3. Bagian akhir membahas klausul 6.1.1, 6.3, dan klausul 7 sampai 10 beserta informasi terdokumentasi yang wajib disimpan.",
+ "bagian": [
+  {
+   "h": "Penilaian risiko menurut klausul 6.1.2",
+   "kind": "dosen",
+   "part": null,
+   "p": [
+    "Klausul 6.1.2 meminta organisasi menetapkan proses penilaian risiko. Prosesnya dimulai dengan kriteria risiko, yang memuat kriteria penerimaan risiko dan kriteria waktu atau kondisi penilaian, dan harus memberi hasil yang konsisten, valid, dan dapat dibandingkan. Tahap identifikasi mencari risiko kehilangan kerahasiaan, integritas, dan ketersediaan informasi dalam ruang lingkup SMKI serta menentukan pemilik risiko. Tahap analisis menilai dampak dan kemungkinan, lalu menentukan nilai risiko. Tahap evaluasi membandingkan hasil analisis dengan kriteria dan menyusun prioritas penanganan.",
+    "Slide analisis risiko merinci bahan penilaian: aset, ancaman, kontrol yang sudah ada, kelemahan, konsekuensi, dan kemungkinan terjadinya insiden. Risiko timbul bila ancaman memanfaatkan kelemahan sehingga informasi terganggu. Contoh slide: tidak adanya *logout* saat meninggalkan komputer adalah kelemahan yang membuka penyalahgunaan hak akses, dan jaringan listrik yang tidak stabil membuka kehilangan pasokan daya."
+   ],
+   "sumber": [
+    {
+     "k": "week2",
+     "at": "hlm. 7 sampai 9, 15 sampai 16"
+    },
+    {
+     "k": "iso27001",
+     "at": "hlm. 4"
+    }
+   ]
+  },
+  {
+   "h": "Matriks 5 × 5 dan perhitungan skor",
+   "kind": "dosen",
+   "part": 0,
+   "p": [
+    "Contoh dosen memakai matriks dengan lima tingkat kemungkinan: *Very rare* (1), *Rare* (2), *Moderate* (4), *Often* (8), dan *Very often* (10). Dampak juga lima tingkat: *Insignificant* (1), *Minor* (10), *Medium* (50), *Large* (100), dan *Very large* (200). Setiap sel berisi hasil kali nilai kemungkinan dan nilai dampak, sehingga skor terkecil 1 dan terbesar 2000. Nilai ini berlaku untuk contoh slide; organisasi menetapkan kriteria sendiri melalui kriteria risiko. Pada panel, atur kenop kemungkinan dan dampak atau sentuh sel matriks, lalu bandingkan skornya dengan tabel slide."
+   ],
+   "contoh": "Kemungkinan *Often* (8) dengan dampak *Minor* (10) menghasilkan skor 80, dan skor itu termasuk kategori Medium.",
+   "sumber": [
+    {
+     "k": "week2",
+     "at": "hlm. 10"
+    }
+   ]
+  },
+  {
+   "h": "Empat kategori skor dan batas waktu tindakan",
+   "kind": "dosen",
+   "part": 3,
+   "p": [
+    "Skor dikelompokkan dalam empat kategori: *Low* untuk skor 1 sampai 50, Medium untuk di atas 50 sampai 200, *High* untuk di atas 200 sampai 500, dan *Very High* untuk di atas 500 sampai 2000. Batas atas tiap rentang termasuk dalam kategorinya, sehingga skor 50 masih Low. Slide status risiko menyebut kategori Medium dengan nama Moderate.",
+    "Setiap kategori memiliki status dan batas waktu. Very High berarti risiko tidak diinginkan dan perlu tindakan korektif yang paling mendesak, dalam 2 hari. High memerlukan tindakan korektif segera dalam 3 sampai 14 hari, tetapi pimpinan dapat mengambil keputusan lain. Moderate memerlukan tindakan korektif jangka menengah, yaitu lebih dari 14 hari. Low dapat diterima dengan tetap menjalankan atau memperbaiki kontrol yang ada. Slide ditutup dengan catatan pengecualian untuk risiko di atas Low yang tidak dapat ditangani dalam batas waktunya. Isi catatan itu tidak diuraikan di sini karena menjadi bahan latihan pada meja ini; bacalah langsung pada slide."
+   ],
+   "sumber": [
+    {
+     "k": "week2",
+     "at": "hlm. 10 sampai 11"
+    }
+   ]
+  },
+  {
+   "h": "Penanganan risiko menurut klausul 6.1.3",
+   "kind": "dosen",
+   "part": null,
+   "p": [
+    "Hasil penilaian menjadi dasar klausul 6.1.3. Organisasi memilih cara penanganan, menentukan kontrol yang diperlukan, membandingkannya dengan Annex A agar tidak ada yang terlewat, lalu menyusun *Statement of Applicability* (SoA). Organisasi juga merumuskan rencana penanganan risiko, dan pemilik risiko menyetujui rencana itu serta menerima risiko sisa (*residual risk*). Catatan standar menyebut kontrol dapat dirancang sendiri atau diambil dari sumber mana pun, dan daftar Annex A tidak lengkap sehingga kontrol lain boleh ditambahkan.",
+    "Contoh dosen membagi cara penanganan menjadi empat. Menghindari risiko berarti menghentikan kegiatan yang menimbulkan risiko, misalnya tidak memakai *flash drive* atau menutup jaringan dari akses publik. Mengurangi risiko berarti memasang kontrol seperti antivirus, *firewall*, berkas berkata sandi, dan pemantauan log akses jaringan. Memindahkan risiko berarti mengasuransikan kerugian kepada pihak lain. Menerima risiko berarti membiarkan risiko terjadi karena kerugiannya tidak signifikan."
+   ],
+   "sumber": [
+    {
+     "k": "week2",
+     "at": "hlm. 12 sampai 14"
+    },
+    {
+     "k": "iso27001",
+     "at": "hlm. 4 sampai 5"
+    }
+   ]
+  },
+  {
+   "h": "Sasaran keamanan informasi dan prinsip SMART",
+   "kind": "dosen",
+   "part": null,
+   "p": [
+    "Klausul 6.2 meminta organisasi menetapkan sasaran keamanan informasi pada fungsi dan tingkat yang relevan. Sasaran itu harus konsisten dengan kebijakan, terukur bila memungkinkan, memperhitungkan hasil penilaian dan penanganan risiko, dipantau, dikomunikasikan, diperbarui, dan tersedia sebagai informasi terdokumentasi. Slide merumuskan sasaran dengan prinsip SMART: *Specific* (spesifik dan tidak bermakna ganda), *Measurable* (terukur sehingga diketahui apakah tercapai), *Assignable* (dapat ditugaskan kepada individu atau kelompok), *Realistic* (layak menurut sumber daya yang ada), dan *Time* (memiliki rentang waktu)."
+   ],
+   "sumber": [
+    {
+     "k": "week2",
+     "at": "hlm. 21, 23"
+    }
+   ]
+  },
+  {
+   "h": "Klausul 6.1.1 dan 6.3 · Tindakan umum dan perencanaan perubahan",
+   "kind": "dosen",
+   "part": null,
+   "p": [
+    "Klausul 6.1.1 adalah titik awal perencanaan SMKI. Saat merencanakan, organisasi mempertimbangkan isu yang ditentukan pada klausul 4.1 dan persyaratan pihak berkepentingan pada klausul 4.2, lalu menentukan risiko dan peluang yang perlu ditangani. Penanganan itu dimaksudkan agar SMKI mencapai hasil yang diharapkan, efek yang tidak diinginkan dapat dicegah atau dikurangi, dan peningkatan berkelanjutan tercapai. Organisasi kemudian merencanakan tindakan atas risiko dan peluang tersebut, cara memadukan serta menjalankan tindakan itu di dalam proses SMKI, dan cara mengevaluasi efektivitasnya.",
+    "Slide Pertemuan 2 membagi klausul 6 menjadi tiga bagian: 6.1 tentang tindakan terhadap risiko dan peluang (berisi 6.1.1, 6.1.2, dan 6.1.3), 6.2 tentang sasaran keamanan informasi dan rencana pencapaiannya, serta 6.3 tentang perencanaan perubahan. Langkah penerapan yang disebut slide adalah menetapkan kebijakan dan proses manajemen risiko, menyusun daftar risiko (*risk register*), menetapkan sasaran SMKI, dan menyusun *Statement of Applicability*, disertai pemantauan dan peninjauan agar SMKI tetap efektif dan terus membaik.",
+    "Klausul 6.1.1 dan 6.3 sendiri tidak meminta informasi terdokumentasi. Dokumen klausul 6 datang dari subklausul lain. Pada 6.1.2 organisasi menyimpan informasi terdokumentasi tentang proses penilaian risiko. Pada 6.1.3 organisasi menyimpan informasi terdokumentasi tentang proses penanganan risiko, menghasilkan *Statement of Applicability* (butir d), dan merumuskan rencana penanganan risiko (butir e). Pada 6.2 sasaran keamanan informasi tersedia sebagai informasi terdokumentasi.",
+    "Klausul 6.2 juga meminta organisasi merencanakan cara mencapai sasaran tersebut. Rencana itu menetapkan apa yang akan dikerjakan, sumber daya yang dibutuhkan, siapa penanggung jawabnya, kapan pekerjaan selesai, dan bagaimana hasilnya dievaluasi. Sebagai contoh, sasaran agar semua akun dosen di Moodle memakai autentikasi dua faktor perlu dilengkapi nama penanggung jawab di UPT TI, anggaran lisensi, tenggat, dan ukuran keberhasilannya.",
+    "Klausul 6.3 hanya memuat satu ketentuan: bila organisasi menyimpulkan SMKI perlu diubah, perubahan itu dilaksanakan secara terencana. Ketentuan ini menyangkut sistem manajemennya, misalnya perluasan ruang lingkup SMKI ke kampus cabang atau penggabungan dua unit pengelola data. Klausul 8.1 mengatur hal yang berdekatan pada tingkat operasi, yaitu mengendalikan perubahan yang direncanakan dan meninjau akibat perubahan yang tidak disengaja."
+   ],
+   "sumber": [
+    {
+     "k": "iso27001",
+     "at": "hlm. 3 sampai 5, 7"
+    },
+    {
+     "k": "week2",
+     "at": "hlm. 3 sampai 4, 6, 22"
+    }
+   ]
+  },
+  {
+   "h": "Klausul 7 · Dukungan",
+   "kind": "dosen",
+   "part": null,
+   "p": [
+    "Klausul 7.1 meminta organisasi menentukan dan menyediakan sumber daya untuk membangun, menerapkan, memelihara, dan terus meningkatkan SMKI. Slide Pertemuan 2 menyebut kompetensi dan konsep 4P sebagai pertimbangan saat mengalokasikan sumber daya. Slide berjudul 7.1 *Resources* memberi contoh susunan organisasi SMKI: *Top Management* SMKI membawahi Koordinator SMKI dan Koordinator Audit SMKI, lalu Koordinator SMKI membawahi koordinator unit kerja, pengelolaan aset, manajemen risiko, keamanan fisik dan lingkungan, akses *logical*, standar dan kepatuhan, keamanan operasional sistem informasi, insiden keamanan informasi, serta *business continuity plan*. Lapisan paling bawah diagram itu adalah personel organisasi.",
+    "Klausul 7.2 tentang kompetensi memuat empat kewajiban. Organisasi menentukan kompetensi yang dibutuhkan dari orang yang bekerja di bawah kendalinya dan memengaruhi kinerja keamanan informasi. Organisasi memastikan orang tersebut kompeten atas dasar pendidikan, pelatihan, atau pengalaman yang sesuai. Bila perlu, organisasi mengambil tindakan untuk memperoleh kompetensi itu lalu mengevaluasi efektivitas tindakannya. Organisasi juga menyimpan informasi terdokumentasi yang sesuai sebagai bukti kompetensi. Catatan standar memberi contoh tindakan berupa pelatihan, pembimbingan (*mentoring*), pemindahan tugas pegawai, atau perekrutan dan pengontrakan orang yang kompeten. Sertifikat pelatihan administrator jaringan UPT TI, misalnya, dapat menjadi bukti untuk kewajiban terakhir.",
+    "Klausul 7.3 tentang kesadaran (*awareness*) meminta setiap orang yang bekerja di bawah kendali organisasi memahami kebijakan keamanan informasi, kontribusinya terhadap efektivitas SMKI termasuk manfaat kinerja keamanan yang lebih baik, dan akibat bila tidak memenuhi persyaratan SMKI. Kompetensi menyangkut kemampuan melakukan pekerjaan, sedangkan kesadaran menyangkut pemahaman atas kebijakan dan konsekuensinya. Klausul 7.4 meminta organisasi menentukan kebutuhan komunikasi internal dan eksternal yang relevan dengan SMKI: apa yang dikomunikasikan, kapan, dengan siapa, dan bagaimana caranya. Teks 7.1, 7.3, dan 7.4 tidak mewajibkan informasi terdokumentasi.",
+    "Menurut 7.5.1, SMKI memuat dua jenis informasi terdokumentasi, yaitu yang diwajibkan standar dan yang ditetapkan organisasi karena diperlukan agar SMKI efektif. Catatan standar menjelaskan bahwa banyaknya dokumen dapat berbeda antarorganisasi karena ukuran dan jenis kegiatan, kerumitan proses dan interaksinya, serta kompetensi orang-orangnya. Klausul 7.5.2 mengatur pembuatan dan pembaruan dokumen. Setiap dokumen perlu memiliki identitas dan deskripsi seperti judul, tanggal, penulis, atau nomor rujukan; format seperti bahasa, versi perangkat lunak, dan grafik; media kertas atau elektronik; serta tinjauan dan persetujuan atas kesesuaian dan kecukupannya.",
+    "Klausul 7.5.3 menyebut dua tujuan pengendalian dokumen. Dokumen harus tersedia dan layak dipakai di tempat dan pada saat diperlukan, dan dokumen harus terlindungi secara memadai, misalnya dari hilangnya kerahasiaan, penggunaan yang tidak semestinya, atau hilangnya integritas. Untuk itu organisasi menangani distribusi, akses, pengambilan, dan penggunaan; penyimpanan dan pemeliharaan, termasuk menjaga dokumen tetap terbaca; pengendalian perubahan seperti kontrol versi; serta retensi dan disposisi. Dokumen yang berasal dari luar organisasi dan diperlukan untuk SMKI, misalnya peraturan pemerintah yang menjadi acuan, juga diidentifikasi dan dikendalikan. Catatan standar menambahkan bahwa keputusan akses dapat berupa izin melihat saja atau izin melihat sekaligus mengubah."
+   ],
+   "sumber": [
+    {
+     "k": "iso27001",
+     "at": "hlm. 6 sampai 7"
+    },
+    {
+     "k": "week2",
+     "at": "hlm. 34 sampai 43"
+    }
+   ]
+  },
+  {
+   "h": "Klausul 8 · Operasi",
+   "kind": "dosen",
+   "part": null,
+   "p": [
+    "Klausul 8.1 meminta organisasi merencanakan, menerapkan, dan mengendalikan proses yang diperlukan untuk memenuhi persyaratan dan menjalankan tindakan yang ditetapkan pada klausul 6. Caranya adalah menetapkan kriteria untuk proses itu dan mengendalikan proses sesuai kriteria tersebut. Informasi terdokumentasi disediakan sejauh diperlukan untuk memberi keyakinan bahwa proses telah berjalan sesuai rencana. Organisasi juga mengendalikan perubahan yang direncanakan, meninjau akibat perubahan yang tidak disengaja sambil mengurangi dampak buruknya bila perlu, dan memastikan proses, produk, atau layanan dari pihak luar yang relevan dengan SMKI tetap dikendalikan. Bila server Moodle sebuah kampus dikelola penyedia *hosting*, pekerjaan penyedia itu termasuk yang harus dikendalikan.",
+    "Klausul 8.2 mewajibkan penilaian risiko keamanan informasi dijalankan pada interval yang direncanakan, atau ketika perubahan signifikan diusulkan atau terjadi, dengan memakai kriteria dari 6.1.2 a. Hasil setiap penilaian disimpan sebagai informasi terdokumentasi. Klausul 8.3 meminta organisasi menerapkan rencana penanganan risiko dan menyimpan catatan hasil penanganannya. Pasangan ini mudah tertukar dengan 6.1.2 dan 6.1.3. Pada klausul 6 organisasi menetapkan dan menerapkan proses penilaian dan penanganan risiko, menyusun rencana penanganan, dan menyimpan dokumen tentang prosesnya. Pada klausul 8 penilaian diulang sesuai jadwal atau saat ada perubahan signifikan, rencana penanganan dijalankan, dan yang disimpan adalah hasil keduanya.",
+    "Slide tahap DO pada Pertemuan 2 (menerapkan dan menjalankan SMKI) memuat tujuh langkah: melaksanakan penanganan risiko, mengalokasikan sumber daya oleh manajemen, menerapkan kontrol dengan menyusun prosedur yang memang diperlukan, menyelenggarakan pendidikan dan pelatihan, mengelola operasi, mengelola sumber daya, dan menangani insiden keamanan. Contoh dokumen terkait pada slide antara lain rencana penanganan risiko, rencana pendidikan dan pelatihan keamanan informasi, prosedur identifikasi aset informasi, prosedur pengelolaan dokumen SMKI, laporan operasi keamanan informasi, serta rencana dan laporan penanganan insiden. Untuk langkah pertama, slide menyebut kriteria penerimaan risiko dan Annex A sebagai pertimbangan."
+   ],
+   "sumber": [
+    {
+     "k": "iso27001",
+     "at": "hlm. 4, 7 sampai 8"
+    },
+    {
+     "k": "week2",
+     "at": "hlm. 32 sampai 33, 44 sampai 45"
+    }
+   ]
+  },
+  {
+   "h": "Klausul 9 · Evaluasi kinerja",
+   "kind": "dosen",
+   "part": null,
+   "p": [
+    "Klausul 9.1 meminta organisasi menentukan enam hal: apa yang perlu dipantau dan diukur, termasuk proses dan kontrol keamanan informasi; metode pemantauan, pengukuran, analisis, dan evaluasi yang menjamin hasil valid; kapan pemantauan dan pengukuran dilakukan; siapa yang melakukannya; kapan hasilnya dianalisis dan dievaluasi; serta siapa yang menganalisis dan mengevaluasinya. Metode yang dipilih sebaiknya memberi hasil yang dapat dibandingkan dan dapat diulang agar dianggap valid. Hasil pemantauan dan pengukuran dibuktikan dengan informasi terdokumentasi. Atas dasar itu organisasi mengevaluasi kinerja keamanan informasi dan efektivitas SMKI. Slide langkah pemantauan prosedur dan kontrol menyebut sasaran SMKI, penilaian risiko, dan rencana mitigasi risiko sebagai pertimbangan.",
+    "Menurut 9.2.1, audit internal dilakukan pada selang waktu yang direncanakan untuk memberi informasi apakah SMKI sesuai dengan persyaratan organisasi sendiri dan persyaratan standar, serta apakah SMKI diterapkan dan dipelihara secara efektif. Klausul 9.2.2 meminta organisasi merencanakan, menetapkan, menerapkan, dan memelihara program audit yang mencakup frekuensi, metode, tanggung jawab, persyaratan perencanaan, dan pelaporan. Program itu mempertimbangkan pentingnya proses yang diaudit dan hasil audit sebelumnya. Untuk setiap audit, organisasi menetapkan kriteria dan ruang lingkup, memilih auditor yang menjamin objektivitas dan ketidakberpihakan, dan memastikan hasilnya dilaporkan kepada manajemen terkait. Organisasi wajib dapat menunjukkan dokumen yang membuktikan pelaksanaan program audit dan hasil auditnya. Slide langkah audit internal menambahkan tiga pertimbangan: ketersediaan auditor internal, kompetensi auditor internal, dan program audit.",
+    "Tinjauan manajemen menurut 9.3.1 dijalankan oleh manajemen puncak secara berkala sesuai rencana agar SMKI tetap sesuai, memadai, dan efektif. Masukannya ditetapkan pada 9.3.2: status tindakan dari tinjauan sebelumnya; perubahan isu eksternal dan internal; perubahan kebutuhan dan harapan pihak berkepentingan; umpan balik kinerja keamanan informasi, termasuk tren ketidaksesuaian dan tindakan korektif, hasil pemantauan dan pengukuran, hasil audit, serta pemenuhan sasaran; umpan balik pihak berkepentingan; hasil penilaian risiko dan status rencana penanganan risiko; serta peluang peningkatan berkelanjutan. Keluarannya menurut 9.3.3 berupa keputusan tentang peluang peningkatan dan kebutuhan perubahan SMKI, dan hasil tinjauan itu harus terekam dalam informasi terdokumentasi. Slide langkah tinjauan manajemen menyebut agenda masukan dan keluaran sebagai pertimbangan utamanya."
+   ],
+   "sumber": [
+    {
+     "k": "iso27001",
+     "at": "hlm. 8 sampai 9"
+    },
+    {
+     "k": "week2",
+     "at": "hlm. 47 sampai 54"
+    }
+   ]
+  },
+  {
+   "h": "Klausul 10 · Peningkatan",
+   "kind": "dosen",
+   "part": null,
+   "p": [
+    "Klausul 10.1 meminta organisasi terus meningkatkan kesesuaian, kecukupan, dan efektivitas SMKI. Tiga kata yang sama juga muncul pada 9.3.1. Di sana manajemen puncak meninjau SMKI pada waktu yang direncanakan, sedangkan 10.1 mewajibkan organisasi memperbaikinya secara terus-menerus. Slide tahap ACT memuat dua langkah, yaitu melaksanakan tindakan perbaikan (tindakan korektif dan tindakan pencegahan) dan mengomunikasikan tindakan yang telah diambil, dengan contoh dokumen rencana penanganan risiko serta prosedur tindakan korektif dan pencegahan. Pertimbangan langkah perbaikan pada slide adalah kebijakan, prosedur, dan kontrol; audit internal; tinjauan manajemen; serta ketidaksesuaian. Teks resmi 10.2 hanya menyebut tindakan korektif, sehingga istilah tindakan pencegahan berasal dari slide.",
+    "Klausul 10.2 mengatur langkah ketika ketidaksesuaian terjadi. Pertama, organisasi bereaksi dengan mengendalikan dan mengoreksi ketidaksesuaian serta menangani akibatnya. Kedua, organisasi mengevaluasi perlunya tindakan untuk menghilangkan penyebab agar ketidaksesuaian tidak terulang atau muncul di tempat lain, dengan meninjau ketidaksesuaian itu, menentukan penyebabnya, dan memeriksa apakah ketidaksesuaian serupa sudah ada atau dapat terjadi. Ketiga, organisasi menjalankan tindakan yang diperlukan, meninjau efektivitas tindakan korektif, dan mengubah SMKI bila perlu. Tindakan korektif harus sepadan dengan dampak ketidaksesuaian yang dihadapi.",
+    "Dua hal wajib tercatat pada 10.2: sifat ketidaksesuaian beserta tindakan lanjutan yang diambil, dan hasil setiap tindakan korektif. Klausul 10.1 tidak meminta dokumen. Sebagai contoh di laboratorium komputer, auditor menemukan cadangan data nilai praktikum tidak dibuat selama dua minggu. Menjalankan pencadangan yang terlewat adalah koreksi. Menelusuri penyebabnya, misalnya jadwal otomatis yang terhapus saat server diperbarui, lalu menambahkan pemeriksaan jadwal setelah setiap pembaruan adalah tindakan korektif."
+   ],
+   "sumber": [
+    {
+     "k": "iso27001",
+     "at": "hlm. 9 sampai 10"
+    },
+    {
+     "k": "week2",
+     "at": "hlm. 55 sampai 58"
+    }
+   ]
+  }
+ ],
+ "istilah": [
+  {
+   "t": "Penilaian risiko (*risk assessment*)",
+   "d": "Proses mengidentifikasi, menganalisis, dan mengevaluasi risiko keamanan informasi sesuai klausul 6.1.2.",
+   "k": "week2",
+   "at": "hlm. 7 sampai 8"
+  },
+  {
+   "t": "Kriteria risiko (*risk criteria*)",
+   "d": "Ukuran yang ditetapkan organisasi, memuat kriteria penerimaan risiko dan kriteria waktu atau kondisi penilaian.",
+   "k": "week2",
+   "at": "hlm. 7"
+  },
+  {
+   "t": "Pemilik risiko (*risk owner*)",
+   "d": "Pihak yang diidentifikasi untuk setiap risiko, yang menyetujui rencana penanganan dan penerimaan risiko sisa.",
+   "k": "iso27001",
+   "at": "hlm. 4 sampai 5"
+  },
+  {
+   "t": "Kemungkinan (*likelihood*)",
+   "d": "Peluang risiko terjadi. Skala contoh dosen: 1, 2, 4, 8, 10.",
+   "k": "week2",
+   "at": "hlm. 10"
+  },
+  {
+   "t": "Dampak (*impact*)",
+   "d": "Akibat bila risiko terjadi. Skala contoh dosen: 1, 10, 50, 100, 200.",
+   "k": "week2",
+   "at": "hlm. 10"
+  },
+  {
+   "t": "Skor risiko (*risk score*)",
+   "d": "Hasil kali kemungkinan dan dampak. Pada contoh dosen skornya berkisar dari 1 sampai 2000.",
+   "k": "week2",
+   "at": "hlm. 10"
+  },
+  {
+   "t": "Penanganan risiko (*risk treatment*)",
+   "d": "Pilihan menghindari, mengurangi, memindahkan, atau menerima risiko.",
+   "k": "week2",
+   "at": "hlm. 14"
+  },
+  {
+   "t": "Risiko sisa (*residual risk*)",
+   "d": "Risiko yang masih ada setelah penanganan; penerimaannya disetujui pemilik risiko.",
+   "k": "iso27001",
+   "at": "hlm. 5"
+  }
+ ],
+ "lanjut": "Meja berikutnya membahas Annex A dan *Statement of Applicability*: 93 kontrol dibandingkan dengan kontrol yang dipilih, lalu keputusan keberlakuan setiap kontrol dicatat beserta alasannya."
+}

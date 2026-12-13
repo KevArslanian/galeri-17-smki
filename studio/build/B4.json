@@ -1,0 +1,601 @@
+{
+ "room": "B4",
+ "unitsPerMm": 0.002,
+ "glb": "models/B4.glb",
+ "blend": "studio/B4.blend",
+ "clips": {
+  "UnrollPlan": 900,
+  "OpenFolder": 540
+ },
+ "ids": {
+  "B41": {
+   "engine": "GLB",
+   "clip": "UnrollPlan",
+   "durationMs": 900,
+   "targetNode": "B41_Roll",
+   "nodes": {
+    "B41_Roll": {
+     "pivot": [
+      -1.32,
+      0.03996,
+      -0.0
+     ],
+     "motion": "core tube travels +X from 60 to 418 mm (from the plan free end) while spinning 3.4 turns about Z, 0-760 ms"
+    },
+    "B41_Sheet": {
+     "pivot": [
+      -1.44,
+      0.0,
+      -0.0
+     ],
+     "bones": [
+      "B41_Sheet_b00",
+      "B41_Sheet_b01",
+      "B41_Sheet_b02",
+      "B41_Sheet_b03",
+      "B41_Sheet_b04",
+      "B41_Sheet_b05",
+      "B41_Sheet_b06",
+      "B41_Sheet_b07",
+      "B41_Sheet_b08",
+      "B41_Sheet_b09",
+      "B41_Sheet_b10",
+      "B41_Sheet_b11",
+      "B41_Sheet_b12",
+      "B41_Sheet_b13",
+      "B41_Sheet_b14",
+      "B41_Sheet_b15",
+      "B41_Sheet_b16",
+      "B41_Sheet_b17",
+      "B41_Sheet_b18",
+      "B41_Sheet_b19",
+      "B41_Sheet_b20",
+      "B41_Sheet_b21",
+      "B41_Sheet_b22",
+      "B41_Sheet_b23",
+      "B41_Sheet_b24",
+      "B41_Sheet_b25",
+      "B41_Sheet_b26",
+      "B41_Sheet_b27",
+      "B41_Sheet_b28",
+      "B41_Sheet_b29",
+      "B41_Sheet_b30",
+      "B41_Sheet_b31",
+      "B41_Sheet_b32",
+      "B41_Sheet_b33",
+      "B41_Sheet_b34",
+      "B41_Sheet_b35",
+      "B41_Sheet_b36",
+      "B41_Sheet_b37",
+      "B41_Sheet_b38",
+      "B41_Sheet_b39",
+      "B41_Sheet_b40",
+      "B41_Sheet_b41",
+      "B41_Sheet_b42",
+      "B41_Sheet_b43",
+      "B41_Sheet_b44",
+      "B41_Sheet_b45",
+      "B41_Sheet_b46",
+      "B41_Sheet_b47",
+      "B41_Sheet_b48",
+      "B41_Sheet_b49",
+      "B41_Sheet_b50",
+      "B41_Sheet_b51",
+      "B41_Sheet_b52",
+      "B41_Sheet_b53",
+      "B41_Sheet_b54",
+      "B41_Sheet_b55",
+      "B41_Sheet_b56",
+      "B41_Sheet_b57",
+      "B41_Sheet_b58",
+      "B41_Sheet_b59",
+      "B41_Sheet_b60",
+      "B41_Sheet_b61",
+      "B41_Sheet_b62",
+      "B41_Sheet_b63",
+      "B41_Sheet_b64",
+      "B41_Sheet_b65",
+      "B41_Sheet_b66",
+      "B41_Sheet_b67",
+      "B41_Sheet_b68",
+      "B41_Sheet_b69",
+      "B41_Sheet_b70",
+      "B41_Sheet_b71",
+      "B41_Sheet_b72",
+      "B41_Sheet_b73",
+      "B41_Sheet_b74",
+      "B41_Sheet_b75",
+      "B41_Sheet_b76",
+      "B41_Sheet_b77",
+      "B41_Sheet_b78",
+      "B41_Sheet_b79",
+      "B41_Sheet_b80",
+      "B41_Sheet_b81",
+      "B41_Sheet_b82",
+      "B41_Sheet_b83",
+      "B41_Sheet_b84",
+      "B41_Sheet_b85",
+      "B41_Sheet_b86",
+      "B41_Sheet_b87",
+      "B41_Sheet_b88",
+      "B41_Sheet_b89",
+      "B41_Sheet_b90",
+      "B41_Sheet_b91",
+      "B41_Sheet_b92",
+      "B41_Sheet_b93",
+      "B41_Sheet_b94",
+      "B41_Sheet_b95",
+      "B41_Sheet_b96",
+      "B41_Sheet_b97",
+      "B41_Sheet_b98",
+      "B41_Sheet_b99",
+      "B41_Sheet_b100",
+      "B41_Sheet_b101",
+      "B41_Sheet_b102",
+      "B41_Sheet_b103",
+      "B41_Sheet_b104",
+      "B41_Sheet_b105",
+      "B41_Sheet_b106",
+      "B41_Sheet_b107",
+      "B41_Sheet_b108",
+      "B41_Sheet_b109",
+      "B41_Sheet_b110",
+      "B41_Sheet_b111",
+      "B41_Sheet_b112",
+      "B41_Sheet_b113",
+      "B41_Sheet_b114",
+      "B41_Sheet_b115",
+      "B41_Sheet_b116",
+      "B41_Sheet_b117",
+      "B41_Sheet_b118",
+      "B41_Sheet_b119",
+      "B41_Sheet_b120",
+      "B41_Sheet_b121",
+      "B41_Sheet_b122"
+     ],
+     "motion": "wound strip flattens bone by bone as the roll passes, 0-760 ms; end = flat A3 plan 0.2 mm thick"
+    },
+    "B41_Weight": {
+     "pivot": [
+      -0.696,
+      0.0,
+      -0.38
+     ],
+     "motion": "lifts at 560 ms, peaks 34 mm up, moves +92 mm glTF Z (toward the viewer) and lands at 372 mm from the free end, 98 mm behind the centre line, 24 mm left of the rolled end, at 900 ms; at rest it sits behind the plan"
+    },
+    "B41_Ruler": {
+     "pivot": [
+      -1.16,
+      0.0,
+      0.38
+     ],
+     "motion": "static, 0-24 JAM scale, 300 mm"
+    }
+   },
+   "note": "Last frame (900 ms) = plan lies open, weight on its free end, roll core beside the right edge."
+  },
+  "B42": {
+   "engine": "RT",
+   "track": "separatePlan",
+   "nodes": {
+    "B42_Sheet0": {
+     "pivot": [
+      1.356,
+      0.0074,
+      0.297
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ]
+    },
+    "B42_Sheet1": {
+     "pivot": [
+      1.3528,
+      0.0063,
+      0.2948
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ]
+    },
+    "B42_Sheet2": {
+     "pivot": [
+      1.3586,
+      0.0052,
+      0.2988
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ]
+    },
+    "B42_Stack": {
+     "pivot": [
+      1.356,
+      0.0,
+      -0.0
+     ]
+    }
+   },
+   "note": "Runtime pulls one sheet forward (+Z), lifts and tilts it about X."
+  },
+  "B43": {
+   "engine": "RT",
+   "track": "setSession",
+   "nodes": {
+    "B43_HourPivot": {
+     "pivot": [
+      -1.02,
+      0.144,
+      -0.4814
+     ],
+     "axis": [
+      0,
+      0,
+      1
+     ]
+    },
+    "B43_MinutePivot": {
+     "pivot": [
+      -1.02,
+      0.144,
+      -0.4784
+     ],
+     "axis": [
+      0,
+      0,
+      1
+     ]
+    },
+    "B43_Clock": {
+     "pivot": [
+      -1.02,
+      0.144,
+      -0.5
+     ]
+    }
+   },
+   "note": "See notes.B43_time. Rest = 08:00."
+  },
+  "B44": {
+   "engine": "RT",
+   "track": "layoutAgenda",
+   "nodes": {
+    "B44_Strip": {
+     "pivot": [
+      -0.18,
+      0.0,
+      0.6
+     ]
+    },
+    "B44_Seg0": {
+     "pivot": [
+      -0.18,
+      0.007,
+      0.586
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ]
+    },
+    "B44_Seg1": {
+     "pivot": [
+      -0.0675,
+      0.007,
+      0.586
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ]
+    },
+    "B44_Seg2": {
+     "pivot": [
+      0.045,
+      0.007,
+      0.586
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ]
+    },
+    "B44_Seg3": {
+     "pivot": [
+      0.1575,
+      0.007,
+      0.586
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ]
+    },
+    "B44_Seg4": {
+     "pivot": [
+      0.27,
+      0.007,
+      0.586
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ]
+    },
+    "B44_Seg5": {
+     "pivot": [
+      0.3825,
+      0.007,
+      0.586
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ]
+    },
+    "B44_Seg6": {
+     "pivot": [
+      0.495,
+      0.007,
+      0.586
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ]
+    },
+    "B44_Seg7": {
+     "pivot": [
+      0.6075,
+      0.007,
+      0.586
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ]
+    }
+   },
+   "note": "See notes.B44_scale."
+  },
+  "B45": {
+   "engine": "GLB",
+   "clip": "OpenFolder",
+   "durationMs": 540,
+   "targetNode": "B45_Cover0",
+   "nodes": {
+    "B45_Cover0": {
+     "pivot": [
+      -0.254,
+      0.0236,
+      -0.306
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "motion": "cover opens 105 deg about the spine hinge, 0-330 ms"
+    },
+    "B45_Cover1": {
+     "pivot": [
+      0.266,
+      0.0236,
+      -0.306
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "motion": "cover opens 105 deg about the spine hinge, 60-390 ms"
+    },
+    "B45_Cover2": {
+     "pivot": [
+      0.786,
+      0.0236,
+      -0.306
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "motion": "cover opens 105 deg about the spine hinge, 120-450 ms"
+    },
+    "B45_Sample0": {
+     "pivot": [
+      -0.254,
+      0.0197,
+      0.286
+     ],
+     "motion": "sample sheet slides 40 mm toward the front, 90-420 ms"
+    },
+    "B45_Sample1": {
+     "pivot": [
+      0.266,
+      0.0197,
+      0.286
+     ],
+     "motion": "sample sheet slides 40 mm toward the front, 150-480 ms"
+    },
+    "B45_Sample2": {
+     "pivot": [
+      0.786,
+      0.0197,
+      0.286
+     ],
+     "motion": "sample sheet slides 40 mm toward the front, 210-540 ms"
+    }
+   },
+   "note": "Covers are staggered 60 ms; the 3 folders are PROGRAM, PROSEDUR, RENCANA from -X to +X."
+  }
+ },
+ "notes": {
+  "orientation": "glTF +Y up, front +Z (the viewer looks from +Z toward -Z). Everything rests on the desk plane y = 0. Plan roll at -X, agenda strip in front (+Z), folders centre, B42 board at +X.",
+  "scale": "Real millimetres times 0.002 (A3 plan 420 x 297 mm, A4 sheets, 300 mm ruler, 90 mm clock face).",
+  "camera": {
+   "rest": {
+    "target": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "dir_to_camera": [
+     0.0,
+     0.6,
+     0.8
+    ],
+    "lens_mm_equiv": 35,
+    "note": "whole desk; fit by bounding box"
+   },
+   "unroll_end": {
+    "target": [
+     -1.02,
+     0.0,
+     0.0
+    ],
+    "dir_to_camera": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "up": [
+     0,
+     0,
+     -1
+    ],
+    "lens_mm_equiv": 50,
+    "note": "B41 end: perpendicular to the desk, plan centre, plan title reads upright when screen-up is glTF -Z"
+   }
+  },
+  "B43_time": "Hands point at 12 in their pivot frames. For h:mm set B43_HourPivot to rotation about local +Z of -(30*(h%12) + 0.5*mm) deg and B43_MinutePivot to -(6*mm) deg (negative = clockwise seen from the front). Rest = 08:00 (hour -240 deg, minute 0).",
+  "B44_scale": "Strip local x: 0 mm = 08:00, 60 mm per hour (1 mm per minute), 450 mm = 15:30. Seg i rests at x = 56.25 i mm, 54.75 mm wide (1.5 mm gap). Scale a seg on X only; its origin is its left end.",
+  "B42_pose": "Sheets rest flat in a stack on B42_Board (Sheet0 top at z0 = TUJUAN, Sheet1 LINGKUP, Sheet2 KRITERIA below). Origin of each sheet = middle of its front (+Z) bottom edge, so rotate about X to tilt and translate Y/Z to pull.",
+  "shots": {
+   "CAM_B41_s01": {
+    "parent": "B4",
+    "distance_mm": 174.8,
+    "frame_mm": [
+     324,
+     182
+    ],
+    "paragraphs": "0.2 studi kasus UDN"
+   },
+   "CAM_B41_s02": {
+    "parent": "B4",
+    "distance_mm": 178.7,
+    "frame_mm": [
+     331,
+     186
+    ],
+    "paragraphs": "5.0 metode dan teknik sampling"
+   },
+   "CAM_B41_s03": {
+    "parent": "B4",
+    "distance_mm": 99.9,
+    "frame_mm": [
+     185,
+     104
+    ],
+    "paragraphs": "5.1 sampel 30 akun dan 12 pegawai"
+   },
+   "CAM_B42_s01": {
+    "parent": "B42_Sheet0",
+    "distance_mm": 122.9,
+    "frame_mm": [
+     228,
+     128
+    ],
+    "paragraphs": "2.0 tujuan dan contoh"
+   },
+   "CAM_B42_s02": {
+    "parent": "B42_Sheet0",
+    "distance_mm": 122.9,
+    "frame_mm": [
+     228,
+     128
+    ],
+    "paragraphs": "2.1 kurang tepat dan lebih tepat"
+   },
+   "CAM_B42_s03": {
+    "parent": "B42_Sheet1",
+    "distance_mm": 122.9,
+    "frame_mm": [
+     228,
+     128
+    ],
+    "paragraphs": "3.0 isi ruang lingkup"
+   },
+   "CAM_B42_s04": {
+    "parent": "B42_Sheet1",
+    "distance_mm": 122.9,
+    "frame_mm": [
+     228,
+     128
+    ],
+    "paragraphs": "3.1 ruang lingkup SIA"
+   },
+   "CAM_B42_s05": {
+    "parent": "B42_Sheet2",
+    "distance_mm": 122.9,
+    "frame_mm": [
+     228,
+     128
+    ],
+    "paragraphs": "4.0 sumber kriteria"
+   },
+   "CAM_B42_s06": {
+    "parent": "B42_Sheet2",
+    "distance_mm": 122.9,
+    "frame_mm": [
+     228,
+     128
+    ],
+    "paragraphs": "4.1 kriteria per area"
+   },
+   "CAM_B43_s01": {
+    "parent": "B4",
+    "distance_mm": 139.3,
+    "frame_mm": [
+     258,
+     145
+    ],
+    "paragraphs": "5.2 jadwal, jam 08.00"
+   },
+   "CAM_B45_s01": {
+    "parent": "B4",
+    "distance_mm": 153.7,
+    "frame_mm": [
+     284,
+     160
+    ],
+    "paragraphs": "1.0 program audit"
+   },
+   "CAM_B45_s02": {
+    "parent": "B4",
+    "distance_mm": 270.1,
+    "frame_mm": [
+     500,
+     281
+    ],
+    "paragraphs": "1.1 prosedur dan rencana audit"
+   }
+  },
+  "shots_note": "CAM_x is the camera, CAM_x_t the look target; vertical FOV 55 deg, world up. CAM_B42_* are children of their sheet and follow the runtime pull and tilt; they are framed for sheet = i + 1. CAM_B41_* assume UnrollPlan at its end, CAM_B45_* OpenFolder at its end, CAM_B43_s01 any session."
+ }
+}

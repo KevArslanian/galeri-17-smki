@@ -1,0 +1,238 @@
+{
+ "id": 1,
+ "title": "Rekam Akademik dan Tiga Aspek Keamanan Informasi",
+ "inti": "Rekam akademik mahasiswa adalah aset informasi yang dijaga dari tiga sisi: siapa yang boleh mengaksesnya (kerahasiaan), apakah isinya tetap benar (integritas), dan apakah dapat dipakai saat diperlukan (ketersediaan). SMKI mengatur penjagaan itu dengan proses manajemen risiko. Materi ini juga memuat istilah dasar ISO/IEC 27000, keluarga standarnya, regulasi di Indonesia, serta klausul 4 dan 5.",
+ "bagian": [
+  {
+   "h": "Informasi adalah aset yang punya siklus hidup",
+   "kind": "dosen",
+   "part": null,
+   "p": [
+    "Slide Pertemuan 1 menyebut informasi sebagai pengetahuan atau data yang bernilai bagi organisasi, sehingga harus dilindungi seperti aset bisnis penting lainnya. Informasi memiliki lima bentuk: tercetak di kertas, tersimpan secara elektronik di komputer, tablet, atau ponsel, dikirim lewat pos atau email, tampil dalam audio, video, atau gambar, dan diucapkan dalam percakapan. Standar ISO 27002 yang dikutip slide menuntut perlindungan yang memadai apa pun bentuknya, selama siklus hidup informasi itu.",
+    "Siklus hidup informasi adalah alur kegiatan sejak informasi dibuat sampai dibuang. Di sepanjang alur itu informasi disimpan, diproses, dikirim, disalin, dan akhirnya dihapus. Penyimpanannya dapat berupa *softcopy* atau *hardcopy*, termasuk di *cloud*, hard disk, dan laci. Informasi juga dapat dipakai untuk tujuan yang sah maupun yang tidak sah, dan pada akhirnya dapat hilang atau rusak."
+   ],
+   "sumber": [
+    {
+     "k": "week1",
+     "at": "hlm. 4, 37"
+    }
+   ]
+  },
+  {
+   "h": "SMKI menjaga tiga aspek melalui pengelolaan risiko",
+   "kind": "dosen",
+   "part": null,
+   "p": [
+    "Sistem manajemen keamanan informasi (SMKI, atau *information security management system*) menjaga kerahasiaan, integritas, dan ketersediaan informasi dengan menerapkan proses manajemen risiko, sekaligus memberi keyakinan kepada pihak berkepentingan bahwa risiko dikelola secara memadai. Slide menegaskan bahwa ISO/IEC 27001 pada dasarnya berurusan dengan risiko. Tujuan penerapannya adalah menghindari kegagalan keamanan yang merugikan operasional, keuangan, reputasi, dan hukum, serta menumbuhkan keyakinan pemangku kepentingan.",
+    "Persyaratan ISO/IEC 27001:2022 tersusun dalam tujuh komponen yang disebut *high level structure* (HLS): konteks organisasi, kepemimpinan, perencanaan, dukungan, operasi, evaluasi kinerja, dan peningkatan. Klausul 4 meminta organisasi mengenali isu internal dan eksternal, kebutuhan pihak berkepentingan, serta ruang lingkup SMKI. Klausul 5 meminta pimpinan puncak menunjukkan komitmen, menetapkan kebijakan keamanan informasi, dan membagi tugas serta wewenang. Slide struktur menempatkan ketujuh komponen itu pada empat tahap siklus PDCA (*Plan*, *Do*, *Check*, *Act*); pemetaan tiap klausul dijabarkan pada bagian klausul 4 dan 5 di bawah."
+   ],
+   "sumber": [
+    {
+     "k": "week1",
+     "at": "hlm. 10, 25, 27"
+    },
+    {
+     "k": "week1",
+     "at": "hlm. 44 sampai 45, 47 sampai 59"
+    }
+   ]
+  },
+  {
+   "h": "Istilah dasar menurut ISO/IEC 27000",
+   "kind": "dosen",
+   "part": null,
+   "p": [
+    "Klausul 3 ISO/IEC 27001:2022 menyatakan bahwa istilah dan definisinya mengikuti ISO/IEC 27000. Slide Pertemuan 1 mengutip dua definisi dari ISO 27000:2018. Sistem manajemen adalah kerangka yang mencakup pedoman, kebijakan, prosedur, proses, dan sumber daya terkait agar organisasi mencapai tujuannya. Keamanan informasi adalah keadaan ketika informasi tetap terjaga kerahasiaan, integritas, dan ketersediaannya. Slide istilah menambahkan *access control*, yaitu sarana untuk memastikan akses fisik dan logis ke aset diizinkan dan dibatasi sesuai kebutuhan bisnis dan keamanan informasi, serta *information system*, yaitu kumpulan aplikasi, layanan, aset teknologi informasi, atau komponen lain yang menangani informasi.",
+    "Serangan (*attack*) adalah upaya tanpa izin, berhasil maupun gagal, untuk menghancurkan, mengubah, melumpuhkan, atau memperoleh akses ke aset, termasuk upaya membuka, mencuri, atau memakai aset tanpa hak. Karena upaya yang gagal ikut terhitung, percobaan menebak kata sandi akun SIA yang akhirnya terblokir tetap tergolong serangan. Ancaman (*threat*) adalah sumber yang berpotensi memicu insiden yang tidak diinginkan, sedangkan kerentanan (*vulnerabilities*) adalah titik lemah yang dapat dimanfaatkan ancaman itu.",
+    "Slide istilah tidak memuat definisi peristiwa (*event*) dan insiden (*incident*). Hubungan keduanya terlihat pada Annex A. Kontrol A.6.8 meminta organisasi menyediakan jalur bagi personel untuk melaporkan peristiwa keamanan informasi yang teramati atau dicurigai. Kontrol A.5.25 meminta setiap peristiwa dinilai, lalu diputuskan apakah peristiwa itu dikategorikan sebagai insiden. Dari kedua kontrol itu dapat disimpulkan bahwa cakupan peristiwa lebih luas, dan hanya sebagian peristiwa yang setelah dinilai ditetapkan sebagai insiden. Pelanggaran keamanan informasi (*information security breach*) menurut slide adalah kompromi keamanan yang berujung pada perusakan, kehilangan, pengubahan, pengungkapan, atau akses yang tidak diinginkan terhadap informasi yang dilindungi. Sebagai ilustrasi, rangkaian *login* gagal ke SIA tercatat sebagai peristiwa, UPT TI menilainya dan dapat menetapkannya sebagai insiden, dan bila nilai mahasiswa sempat terbaca pihak luar, kejadian itu sudah menjadi pelanggaran.",
+    "Pihak berkepentingan (*interested party*) adalah orang atau organisasi yang dapat memengaruhi, dipengaruhi, atau merasa dipengaruhi oleh suatu keputusan atau kegiatan. Slide juga memisahkan dua jenis informasi. Informasi rahasia (*confidential information*) tidak boleh tersedia atau terbuka bagi orang, entitas, maupun proses yang tidak memiliki wewenang, sehingga cakupannya terbatas pada kerahasiaan. Informasi sensitif (*sensitive information*) perlu dilindungi dari ketidaktersediaan, akses tanpa izin, pengubahan, atau pengungkapan ke publik karena dapat merugikan individu, organisasi, keamanan nasional, atau keselamatan publik, sehingga cakupannya meliputi ketiga aspek.",
+    "Pemilik risiko (*risk owner*) ditetapkan untuk setiap risiko pada tahap identifikasi, sesuai klausul 6.1.2 c. Pada klausul 6.1.3 f, pemilik risiko menyetujui rencana penanganan risiko dan menerima risiko keamanan informasi yang tersisa. Risiko sisa (*residual risk*) adalah risiko yang masih ada setelah penanganan dijalankan. Diagram penanganan risiko pada slide Pertemuan 2 menempatkan persetujuan pemilik risiko atas kedua hal itu sebagai langkah terakhir.",
+    "Slide Pertemuan 1 juga memperkenalkan konsep 4P. *People* berkaitan dengan budaya, organisasi, dan kompetensi, dengan pertanyaan apakah keamanan informasi sudah menjadi bagian dari budaya perusahaan. *Process* berkaitan dengan apa yang dikerjakan, bagaimana, kapan, dan di mana, dengan pertanyaan apakah proses sudah selaras dengan konsep keamanan informasi. *Products* berkaitan dengan sistem, perangkat lunak, aplikasi, dan jaringan, dengan pertanyaan apakah teknologi sudah dimanfaatkan untuk mengendalikan risiko keamanan informasi. *Partners* berkaitan dengan pemasok, vendor, dan produsen, dengan pertanyaan apakah mitra mendukung kebijakan keamanan informasi organisasi. Pada gambar slide, kotak contoh untuk *Products*, *Process*, dan *Partners* terletak di samping kuadran yang lain, sehingga pasangan di atas mengikuti makna contoh dan pertanyaan setiap unsur. Pada Pertemuan 2, keempat unsur ini muncul lagi sebagai pertimbangan alokasi sumber daya menurut klausul 7.1."
+   ],
+   "sumber": [
+    {
+     "k": "iso27001",
+     "at": "hlm. 1, 4 sampai 5"
+    },
+    {
+     "k": "week1",
+     "at": "hlm. 11, 15, 24"
+    },
+    {
+     "k": "week2",
+     "at": "hlm. 12, 34 sampai 36"
+    },
+    {
+     "k": "annexa",
+     "at": "hlm. 3 sampai 4"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 38 sampai 39"
+    }
+   ]
+  },
+  {
+   "h": "Keluarga ISO/IEC 27000 dan regulasi di Indonesia",
+   "kind": "dosen",
+   "part": null,
+   "p": [
+    "Slide keluarga standar menyebut ISO/IEC 27001:2022 sebagai standar yang dipakai untuk audit karena isinya persyaratan SMKI, sedangkan standar lain dikelompokkan sebagai standar panduan. ISO 27000:2018 memuat gambaran umum dan kosakata SMKI. ISO/IEC 27002:2022 berisi *code of practice* teknik keamanan, dan slide mencantumkan nama lamanya, ISO/IEC 17799:2005. ISO/IEC 27003:2017 memuat pedoman penerapan SMKI, ISO/IEC 27004:2016 membahas metrik dan pengukuran, dan ISO/IEC 27005:2018 membahas manajemen risiko keamanan informasi.",
+    "Daftar yang sama memuat ISO 31000:2018 tentang prinsip dan pedoman manajemen risiko, ISO/IEC 27006:2015 tentang persyaratan bagi lembaga sertifikasi, ISO/IEC 27032:2012 tentang pedoman keamanan siber, ISO/IEC 27035:2016 tentang manajemen insiden keamanan informasi, dan ISO/IEC 27011:2016 tentang pedoman manajemen keamanan informasi untuk organisasi telekomunikasi. Slide menulis 31000 dengan awalan ISO/IEC, sedangkan teks ISO/IEC 27001 menyebutnya ISO 31000. Judul 27005 membatasi diri pada risiko keamanan informasi, sedangkan judul 31000 menyebut manajemen risiko tanpa batasan bidang.",
+    "Dari sisi regulasi, slide mengutip PP 71/2019 tentang Penyelenggaraan Sistem dan Transaksi Elektronik. Pasal 7 ayat 1 mewajibkan perangkat keras penyelenggara sistem elektronik memenuhi aspek keamanan, interkonektivitas, dan kompatibilitas, memiliki dukungan teknis, pemeliharaan, atau purnajual, serta menjamin keberlangsungan layanan. Pasal 8 mewajibkan perangkat lunak menjamin keamanan dan keandalan operasi serta keberlangsungan layanan. Pasal 11 ayat 1 tentang tata kelola sistem elektronik menyebut tersedianya perjanjian tingkat layanan (*service level agreement*), perjanjian keamanan informasi untuk layanan teknologi informasi yang dipakai, serta fasilitas keamanan informasi dan komunikasi internal.",
+    "Dua peraturan lain mengaitkan kewajiban standar dengan kategori sistem elektronik. Menurut Peraturan Menteri Kominfo Nomor 4 Tahun 2016 Pasal 7, penyelenggara sistem elektronik strategis wajib menerapkan SNI ISO/IEC 27001 ditambah ketentuan keamanan dari instansi pengawas dan pengatur sektornya, kategori tinggi cukup memakai standar SNI ISO/IEC 27001, dan kategori rendah memakai pedoman Indeks Keamanan Informasi (Indeks KAMI). Peraturan BSSN Nomor 8 Tahun 2020 Pasal 9 memakai kategori yang sama dengan rumusan lain. Kategori strategis memakai SNI ISO/IEC 27001. Kategori tinggi memakai SNI ISO/IEC 27001 dan/atau standar keamanan siber lain yang ditetapkan BSSN. Kategori rendah boleh memilih SNI ISO/IEC 27001 atau standar keamanan siber lain dari BSSN. Kategori rendah paling mudah tertukar, karena Permenkominfo menunjuk Indeks KAMI, sedangkan Peraturan BSSN menunjuk SNI ISO/IEC 27001 atau standar BSSN."
+   ],
+   "sumber": [
+    {
+     "k": "week1",
+     "at": "hlm. 20 sampai 21, 23"
+    },
+    {
+     "k": "iso27001",
+     "at": "hlm. 1"
+    }
+   ]
+  },
+  {
+   "h": "Klausul 4 dan 5 dalam siklus PDCA",
+   "kind": "dosen",
+   "part": null,
+   "p": [
+    "Slide struktur HLS Pertemuan 1 memetakan klausul 4 sampai 10 ke siklus PDCA. Tahap *Plan* memuat klausul 4 (konteks organisasi), 5 (kepemimpinan), 6 (perencanaan), dan 7 (dukungan). Tahap *Do* memuat klausul 8 (operasi), tahap *Check* memuat klausul 9 (evaluasi kinerja), dan tahap *Act* memuat klausul 10 (peningkatan). Bila soal menyebut struktur HLS ini, klausul 7 berada pada tahap *Plan*. Bahan lain mengelompokkannya secara berbeda. Gambar kecil siklus PDCA pada slide 4.1 menyatukan *Support* (7) dan *Operation* (8) dalam satu lingkaran, sedangkan Pertemuan 2 menyajikan materi klausul 7 dan 8 sesudah slide tahap DO dan mencantumkan alokasi sumber daya serta pendidikan dan pelatihan sebagai langkah DO. Teks standar menegaskan bahwa organisasi yang mengklaim kesesuaian tidak boleh mengecualikan persyaratan apa pun pada klausul 4 sampai 10.",
+    "Klausul 4.1 meminta organisasi menentukan isu eksternal dan internal yang relevan dengan tujuannya dan memengaruhi kemampuannya mencapai hasil yang diharapkan dari SMKI. Contoh pada slide: isu eksternal berupa hukum, teknologi, persaingan, pasar, budaya, masyarakat, dan lingkungan ekonomi pada tingkat internasional sampai lokal, dan isu internal berupa nilai, budaya, pengetahuan, dan kinerja. Klausul 4.2 meminta organisasi menentukan pihak berkepentingan yang relevan dengan SMKI, persyaratan mereka yang relevan, dan persyaratan mana yang akan ditangani melalui SMKI. Catatan standar menyebut persyaratan itu dapat berupa ketentuan hukum, regulasi, dan kewajiban kontrak. Slide untuk 4.1 dan 4.2 menambahkan pertimbangan perubahan iklim. Teks ISO/IEC 27001:2022 yang dibagikan dosen tidak memuat kalimat tentang perubahan iklim.",
+    "Klausul 4.3 meminta organisasi menentukan batas dan keberlakuan SMKI untuk menetapkan ruang lingkupnya. Pertimbangannya adalah isu pada 4.1, persyaratan pada 4.2, serta antarmuka dan ketergantungan antara kegiatan yang dilakukan organisasi dan kegiatan organisasi lain. Ruang lingkup wajib tersedia sebagai informasi terdokumentasi. Klausul 4.4 meminta organisasi membangun, menerapkan, memelihara, dan terus meningkatkan SMKI, termasuk proses yang diperlukan beserta interaksinya. Slide 4.4 merinci unsur pokoknya: ruang lingkup yang ditetapkan dan didokumentasikan; kebijakan, prosedur, dan sasaran keamanan informasi; kontrol untuk mengurangi risiko; penilaian risiko; pembagian tanggung jawab dan penyediaan sumber daya; pemantauan dan peninjauan kinerja SMKI; serta tindakan korektif.",
+    "Klausul 5.1 meminta manajemen puncak menunjukkan kepemimpinan dan komitmen dengan delapan cara: memastikan kebijakan dan sasaran keamanan informasi ditetapkan dan selaras dengan arah strategis organisasi, memadukan persyaratan SMKI ke dalam proses organisasi, memastikan sumber daya tersedia, mengomunikasikan pentingnya pengelolaan keamanan informasi yang efektif dan kepatuhan pada persyaratan SMKI, memastikan SMKI mencapai hasil yang diharapkan, mengarahkan dan mendukung orang agar berkontribusi pada efektivitas SMKI, mendorong peningkatan berkelanjutan, serta mendukung peran manajemen lain menunjukkan kepemimpinan di area tanggung jawabnya.",
+    "Klausul 5.2 meminta manajemen puncak menetapkan kebijakan keamanan informasi yang sesuai dengan tujuan organisasi, memuat sasaran keamanan informasi atau kerangka untuk menetapkannya, memuat komitmen memenuhi persyaratan keamanan informasi yang berlaku, dan memuat komitmen peningkatan berkelanjutan SMKI. Kebijakan itu harus tersedia sebagai informasi terdokumentasi, dikomunikasikan di dalam organisasi, dan tersedia bagi pihak berkepentingan sesuai kebutuhan. Slide hanya menulis bahwa kebijakan mencakup sasaran; teks standar juga menerima kebijakan yang memberi kerangka untuk menetapkan sasaran. Slide jenis kebijakan membedakan kebijakan umum tingkat tinggi, yang pada diagramnya disebut *Corporate Policy* dan memberi pedoman umum pengelolaan kegiatan sektor seperti TI, operasi, dan SDM; kebijakan tingkat tinggi per topik seperti kebijakan TI dan kebijakan SMKI; serta kebijakan rinci untuk pembaca yang lebih khusus, seperti kebijakan SDM, aset, insiden, dan pemasok.",
+    "Klausul 5.3 meminta manajemen puncak memastikan tanggung jawab dan wewenang untuk peran yang relevan dengan keamanan informasi ditetapkan dan dikomunikasikan di dalam organisasi. Manajemen puncak secara khusus menugaskan tanggung jawab dan wewenang untuk memastikan SMKI memenuhi persyaratan standar dan untuk melaporkan kinerja SMKI kepada manajemen puncak. Klausul 4.1, 4.2, 4.4, 5.1, dan 5.3 tidak meminta informasi terdokumentasi."
+   ],
+   "sumber": [
+    {
+     "k": "week1",
+     "at": "hlm. 44 sampai 45, 47 sampai 53, 55 sampai 59"
+    },
+    {
+     "k": "iso27001",
+     "at": "hlm. 1 sampai 3"
+    },
+    {
+     "k": "week2",
+     "at": "hlm. 32"
+    }
+   ]
+  },
+  {
+   "h": "Kerahasiaan menyangkut siapa yang boleh mengakses",
+   "kind": "dosen",
+   "part": 0,
+   "p": [
+    "Slide kegagalan keamanan memakai data mahasiswa sebagai contoh. Pada aspek kerahasiaan, dampaknya berupa data mahasiswa yang dapat diakses pihak yang tidak berwenang dan dapat dipakai tanpa persetujuan. Slide istilah melengkapinya: *confidential information* adalah informasi yang tidak dimaksudkan untuk tersedia atau dibuka bagi individu, entitas, atau proses yang tidak berwenang. Kerahasiaan karenanya berkaitan dengan siapa yang boleh membaca dan memakai informasi."
+   ],
+   "sumber": [
+    {
+     "k": "week2",
+     "at": "hlm. 20"
+    },
+    {
+     "k": "week1",
+     "at": "hlm. 15"
+    }
+   ]
+  },
+  {
+   "h": "Integritas dan pengubahan informasi",
+   "kind": "dosen",
+   "part": 1,
+   "p": [
+    "Pada aspek integritas, dosen menuliskan dampak berupa turunnya tingkat kepercayaan mahasiswa yang berujung pada kerusakan reputasi institusi atau perusahaan. Definisi pelanggaran keamanan informasi pada slide istilah menyebut pengubahan (*alteration*) informasi yang dilindungi sebagai salah satu bentuknya, di samping penghancuran, kehilangan, pengungkapan, dan akses."
+   ],
+   "sumber": [
+    {
+     "k": "week2",
+     "at": "hlm. 20"
+    },
+    {
+     "k": "week1",
+     "at": "hlm. 15"
+    }
+   ]
+  },
+  {
+   "h": "Ketersediaan menyangkut informasi yang dapat dipakai",
+   "kind": "dosen",
+   "part": 2,
+   "p": [
+    "Pada aspek ketersediaan, contoh dosen menyebut data mahasiswa yang tidak diperbarui dan data mahasiswa yang tidak tersedia. Slide istilah mendefinisikan *disruption* sebagai kejadian, terduga atau tidak, yang menyebabkan penyimpangan negatif dari penyampaian produk dan layanan sesuai tujuan organisasi. Slide ancaman umum menyebut sejumlah sumber gangguan, antara lain kegagalan sistem atau jaringan, bencana alam, kebakaran, dan perangkat lunak berbahaya."
+   ],
+   "sumber": [
+    {
+     "k": "week2",
+     "at": "hlm. 20"
+    },
+    {
+     "k": "week1",
+     "at": "hlm. 5 sampai 7, 15"
+    }
+   ]
+  },
+  {
+   "h": "Menentukan aspek yang terganggu pada satu kejadian",
+   "kind": "penalaran",
+   "part": null,
+   "p": [
+    "Penentuan aspek dimulai dari pertanyaan apa yang berubah pada informasi. Bila yang berubah adalah siapa yang dapat membaca atau memakainya, aspek utamanya kerahasiaan. Bila isinya menjadi berbeda dari data yang sah karena diubah tanpa hak, aspek utamanya integritas. Slide tidak merumuskan integritas dalam satu kalimat, sehingga rumusan ini adalah pembacaan buku ini dari dampak kepercayaan dan definisi pelanggaran pada slide. Bila informasi ada tetapi tidak dapat dipakai saat diperlukan, aspek utamanya ketersediaan.",
+    "Satu kejadian dapat mengenai lebih dari satu aspek. Akses tanpa hak, misalnya, sering disusul perubahan data, sehingga kerahasiaan dan integritas terganggu bersama. Karena itu pilih satu aspek utama berdasarkan akibat yang paling langsung, lalu catat aspek lain yang mungkin ikut terdampak. Pada latihan meja ini, pilih C, I, atau A untuk setiap kejadian lalu periksa pilihan itu. Di meja layanan arsip, filter privasi berputar untuk kerahasiaan, lembar rekaman disejajarkan untuk integritas, dan pembaca arsip tersendat untuk ketersediaan."
+   ]
+  }
+ ],
+ "istilah": [
+  {
+   "t": "Aset informasi",
+   "d": "Pengetahuan atau data yang bernilai bagi organisasi, baik tercetak, elektronik, dikirim, tampil sebagai media, maupun lisan.",
+   "k": "week1",
+   "at": "hlm. 4"
+  },
+  {
+   "t": "SMKI (*ISMS*)",
+   "d": "Bagian dari sistem manajemen yang menjaga kerahasiaan, integritas, dan ketersediaan informasi melalui proses manajemen risiko.",
+   "k": "week1",
+   "at": "hlm. 10, 25"
+  },
+  {
+   "t": "Kerahasiaan (*confidentiality*)",
+   "d": "Informasi tidak dibuka bagi pihak yang tidak berwenang. Contoh dosen: data mahasiswa diakses pihak yang tidak berwenang.",
+   "k": "week2",
+   "at": "hlm. 20"
+  },
+  {
+   "t": "Integritas (*integrity*)",
+   "d": "Terjaganya isi informasi dari perubahan tanpa hak, menurut pembacaan buku ini. Contoh dosen: kepercayaan mahasiswa turun dan reputasi institusi rusak.",
+   "k": "week2",
+   "at": "hlm. 20"
+  },
+  {
+   "t": "Ketersediaan (*availability*)",
+   "d": "Informasi dapat dipakai saat diperlukan. Contoh dosen: data mahasiswa tidak diperbarui atau tidak tersedia.",
+   "k": "week2",
+   "at": "hlm. 20"
+  },
+  {
+   "t": "Ancaman (*threat*)",
+   "d": "Penyebab potensial kejadian yang tidak diinginkan dan dapat merugikan sistem atau organisasi.",
+   "k": "week1",
+   "at": "hlm. 15"
+  },
+  {
+   "t": "Kerentanan (*vulnerability*)",
+   "d": "Titik lemah yang dapat dimanfaatkan oleh ancaman.",
+   "k": "week1",
+   "at": "hlm. 15"
+  },
+  {
+   "t": "Siklus hidup informasi",
+   "d": "Alur kegiatan dari pembuatan sampai pemusnahan informasi, termasuk penyimpanan, pemrosesan, pengiriman, dan penyalinan.",
+   "k": "week1",
+   "at": "hlm. 37"
+  }
+ ],
+ "lanjut": "Meja berikutnya membahas penilaian risiko: kemungkinan dan dampak suatu kejadian diberi angka, dikalikan menjadi skor, lalu dikelompokkan ke dalam kategori yang menentukan batas waktu tindakan."
+}

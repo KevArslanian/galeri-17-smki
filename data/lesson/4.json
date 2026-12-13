@@ -1,0 +1,227 @@
+{
+ "id": 4,
+ "title": "Perencanaan Audit Keamanan Informasi",
+ "inti": "Meja ini menunjukkan cara menyusun rencana audit keamanan informasi untuk kasus Universitas Digital Nusantara, mulai dari memahami konsep audit sampai menetapkan tujuan, ruang lingkup, kriteria, metode, sampel, dan jadwal pemeriksaan.",
+ "bagian": [
+  {
+   "h": "Apa itu audit keamanan informasi",
+   "kind": "dosen",
+   "part": null,
+   "p": [
+    "Audit keamanan sistem informasi adalah proses pemeriksaan yang sistematis, independen, dan terdokumentasi untuk mengumpulkan serta mengevaluasi bukti secara objektif, guna menentukan sejauh mana sistem, proses, dan kontrol keamanan informasi memenuhi kriteria yang telah ditetapkan. Kriteria itu dapat berupa kebijakan dan prosedur organisasi, persyaratan hukum atau kontrak, persyaratan *ISO/IEC 27001*, atau kontrol keamanan yang telah dipilih organisasi.",
+    "Inti kegiatannya adalah membandingkan kondisi aktual dengan kriteria tersebut memakai bukti yang dapat diverifikasi, lalu menyimpulkan apakah persyaratan sudah dipenuhi, bukan hanya mencari kesalahan atau kelemahan sistem.",
+    "Pada kasus yang dipakai di meja ini, Universitas Digital Nusantara (UDN) memakai Sistem Informasi Akademik (SIA) untuk sekitar 1.500 akun pengguna yang dikelola *UPT* Teknologi Informasi dengan tiga administrator. Manajemen meminta audit internal karena seorang pegawai yang sudah mengundurkan diri diduga masih memiliki akun aktif, dan audit sebelumnya pernah mencatat masalah penonaktifan akun."
+   ],
+   "sumber": [
+    {
+     "k": "audit8",
+     "at": "slide 2 sampai 3"
+    },
+    {
+     "k": "audit10",
+     "at": "slide 4 sampai 5"
+    }
+   ]
+  },
+  {
+   "h": "Program audit, prosedur audit, dan rencana audit",
+   "kind": "dosen",
+   "part": null,
+   "p": [
+    "Audit programme adalah seluruh kegiatan audit dalam satu siklus audit: mengatur prioritas, cakupan, jadwal, dan sumber daya, dengan memperhatikan status proses, perubahan besar, serta ketidaksesuaian yang pernah ditemukan sebelumnya.",
+    "Audit procedure adalah urutan langkah yang dipakai auditor untuk melaksanakan audit, mencakup peran dan tanggung jawab, kebutuhan kompetensi, metode, serta format pencatatan hasil. Audit plan hanya mengatur satu kegiatan audit tertentu: siapa mengaudit apa, kapan, dan di mana."
+   ],
+   "poin": [
+    "Audit programme menjawab apa yang diaudit dan kapan.",
+    "Audit procedure menjawab bagaimana audit dilakukan.",
+    "Audit plan menjawab siapa mengaudit apa, kapan, dan di mana."
+   ],
+   "sumber": [
+    {
+     "k": "audit9",
+     "at": "slide 2, 8"
+    }
+   ]
+  },
+  {
+   "h": "Persiapan sebelum audit dan kajian dokumen",
+   "kind": "dosen",
+   "part": null,
+   "p": [
+    "Slide dosen mendefinisikan *audit planning* sebagai proses merencanakan pelaksanaan suatu kegiatan audit agar berjalan sistematis, efektif, efisien, dan mencapai tujuan yang telah ditetapkan. Dalam kerangka ISO 19011, persiapan audit mencakup *document review* dan penyusunan rencana audit. Kegiatan pertamanya adalah *pre-audit management*, yang bertujuan memastikan alasan dan kebutuhan audit, menentukan tujuan umum audit, mengenali pihak yang bertanggung jawab dan pihak yang akan diaudit, memastikan sumber daya audit tersedia, memastikan auditor memiliki kompetensi dan independensi yang sesuai, mengenali hambatan yang mungkin muncul, dan memperoleh persetujuan awal dari pihak yang berwenang.",
+    "Auditor perlu memahami alasan audit dilakukan, karena alasan itu memengaruhi prioritas pemeriksaan. Slide dosen memberi lima contoh alasan: audit berkala setiap tahun, perubahan sistem seperti penerapan sistem akademik baru, insiden keamanan seperti kebocoran data mahasiswa, persyaratan kepatuhan seperti evaluasi pemenuhan ISO/IEC 27001, dan evaluasi pengendalian ketika manajemen ingin mengetahui efektivitas kontrol. Audit yang dipicu kebocoran data, misalnya, memberi perhatian lebih pada pengelolaan akses, pencatatan aktivitas sistem, pengelolaan insiden, dan perlindungan data. Sesudah itu tujuan awal dirumuskan secara spesifik. Rumusan 'memeriksa keamanan SIA' diganti dengan 'mengevaluasi penerapan pengendalian akses pada SIA', sedangkan 'memastikan data aman' diganti dengan 'mengevaluasi penerapan kontrol untuk melindungi kerahasiaan dan integritas data akademik'.",
+    "Pihak yang terlibat dalam audit meliputi pihak yang meminta atau menugaskan audit (*audit client*), ketua tim audit (*audit team leader*), auditor, *auditee* sebagai unit yang diaudit, serta pendamping atau narasumber teknis bila diperlukan. Pada contoh audit SIA, Wakil Rektor bidang terkait meminta atau menyetujui audit, ketua tim mengelola keseluruhan kegiatan, Auditor 1 memeriksa pengelolaan akun, Auditor 2 memeriksa *backup* dan pemulihan, Kepala UPT TIK menjadi koordinator pihak yang diaudit, dan Administrator SIA memberikan informasi teknis yang diperlukan.",
+    "Slide Pertemuan 8 juga membedakan audit menurut pihak pelaksananya. *First party audit* atau audit internal dilaksanakan oleh fungsi audit internal atau personel yang ditunjuk organisasi itu sendiri. *Second party audit* dilaksanakan oleh pihak di luar organisasi, seperti pemasok, pelanggan, atau kontraktor. *Third party audit* dilakukan oleh lembaga sertifikasi dalam proses penilaian kesesuaian terhadap standar yang dipersyaratkan. Audit SIA UDN adalah audit internal yang diminta manajemen UDN, sehingga termasuk *first party audit*. Independensi pada audit internal tidak mengharuskan auditor berasal dari luar organisasi, selama objektivitas dan konflik kepentingan dikelola dengan tepat.",
+    "Sebelum audit dimulai, auditor memeriksa kelayakannya: dokumen dan informasi yang diperlukan dapat diakses, pihak yang akan diwawancarai tersedia, auditor memiliki kompetensi yang dibutuhkan, waktu yang disediakan mencukupi, pembatasan akses terhadap sistem atau data sudah diketahui, dan audit tidak mengganggu operasional sistem. Dalam contoh dosen, auditor ingin memeriksa konfigurasi server produksi, padahal akses langsung ke server tidak diperbolehkan karena alasan keamanan. Pemeriksaan itu lalu direncanakan melalui administrator server, dokumentasi konfigurasi, log aktivitas, atau bukti lain yang dapat diverifikasi.",
+    "Pada akhir *pre-audit management*, auditor setidaknya memegang persetujuan atau penugasan audit, informasi awal tentang tujuan dan ruang lingkup, identifikasi pihak yang diaudit, informasi awal tentang sumber daya dan ketersediaan auditor, hasil koordinasi awal dengan *auditee*, serta daftar hambatan dan risiko awal. Untuk kasus UDN, alasan auditnya adalah evaluasi keamanan SIA dan tindak lanjut temuan audit sebelumnya, tujuannya menilai penerapan pengelolaan akun dan kontrol akses, pemohonnya manajemen UDN, dan *auditee*-nya UPT TIK. Tim dipimpin seorang auditor senior dengan tiga auditor sebagai anggota, durasinya satu hari, dan hambatan yang diperkirakan adalah keterbatasan akses ke server produksi serta keterbatasan waktu.",
+    "*Document review* adalah kegiatan menelaah dokumen dan informasi terdokumentasi yang relevan sebelum pemeriksaan audit, dengan tujuan memahami cara organisasi mengelola keamanan informasi dan cara kontrol seharusnya dilaksanakan. Dengan membandingkan beberapa dokumen, auditor mengenali kebijakan dan prosedur yang berlaku, pembagian tanggung jawab, kontrol yang direncanakan, bukti dokumentasi yang tersedia, potensi kelemahan, dan perubahan kondisi sejak audit sebelumnya. Auditor tidak harus memeriksa seluruh dokumen organisasi, cukup dokumen yang relevan dengan tujuan dan ruang lingkup audit. Contoh dosen mencakup kebijakan keamanan informasi, struktur organisasi dan uraian tugas, SOP pembuatan dan penonaktifan akun, SOP *backup* dan *recovery*, SOP penanganan insiden, inventaris aset informasi untuk mengetahui aset yang harus dilindungi, dan laporan audit terdahulu untuk mengenali masalah yang berulang. Slide Pertemuan 9 menambahkan dokumen SMKI seperti ruang lingkup SMKI, *risk assessment*, *risk treatment plan*, *Statement of Applicability* (SoA), notulen tinjauan manajemen, dan catatan tindakan korektif.",
+    "Kajian dokumen dijalankan dalam empat langkah. Pada langkah pertama, auditor mengirimkan daftar dokumen yang dibutuhkan kepada *auditee*, misalnya daftar akun aktif dan nonaktif, catatan pelaksanaan *backup*, dan laporan insiden keamanan. Pada langkah kedua, auditor memeriksa apakah dokumen tersedia, lengkap, masih berlaku, dan telah disahkan, dengan melihat nomor dan versi, tanggal pengesahan, pihak yang bertanggung jawab, serta konsistensi isinya dengan dokumen lain. Pada langkah ketiga, auditor membaca isi dokumen untuk mengenali kontrol yang seharusnya diterapkan. Bila SOP menyebut setiap akun harus memiliki pemilik yang jelas, pemberian akses memerlukan persetujuan atasan, akun pegawai yang mengundurkan diri dinonaktifkan, dan hak akses ditinjau berkala, ketentuan itu menjadi bahan pertanyaan pemeriksaan saat *on-site audit*. Langkah keempat adalah mengenali potensi masalah.",
+    "Contoh dosen untuk langkah keempat: SOP mewajibkan peninjauan hak akses setiap enam bulan, tetapi dokumen yang diterima tidak memuat catatan peninjauan selama satu tahun terakhir. Auditor belum boleh menyimpulkan bahwa kontrol tidak dilaksanakan. Ia menyiapkan pemeriksaan lanjutan untuk mengetahui apakah peninjauan memang tidak dilakukan atau hanya dokumentasinya yang belum diserahkan. Slide Pertemuan 9 memberi contoh serupa: SoA universitas menyatakan kontrol A.8.13 *Information backup* berlaku, tetapi informasi tentang pengujian pemulihan *backup* belum cukup, sehingga hal itu dicatat sebagai area pemeriksaan di lapangan. Hasil *document review* merupakan indikasi awal dan dasar penyusunan pemeriksaan, belum keputusan tentang kesesuaian atau ketidaksesuaian.",
+    "Pada kasus UDN, penelaahan awal menemukan SOP pengelolaan akun, 1.500 akun aktif di SIA, daftar 12 orang yang telah berhenti bekerja, formulir permintaan akses yang hanya tersedia untuk sebagian akun, dan catatan review akses terakhir yang dibuat satu tahun lalu. Dari tabel itu auditor menetapkan tiga area prioritas, yaitu akun milik pegawai yang sudah keluar, persetujuan pemberian hak akses, dan peninjauan hak akses secara berkala. Ringkasan hasil kajian dokumen UDN beserta pemeriksaan lanjutannya tercantum berikut ini."
+   ],
+   "poin": [
+    "SOP pengelolaan akun: tersedia, sehingga prosedur dan persetujuannya diperiksa lebih lanjut.",
+    "Daftar akun: sekitar 1.500 akun, dan dari daftar ini akun pegawai nonaktif diidentifikasi.",
+    "Daftar administrator: tanggal pembaruannya belum diketahui, sehingga pemilik dan hak aksesnya diverifikasi.",
+    "Catatan *backup*: tersedia, sedangkan pelaksanaan dan pengujian pemulihannya masih diperiksa.",
+    "Laporan audit sebelumnya: memuat temuan terkait akun, sehingga tindak lanjutnya ditelusuri."
+   ],
+   "sumber": [
+    {
+     "k": "audit10",
+     "at": "slide 2, 5 sampai 25"
+    },
+    {
+     "k": "audit8",
+     "at": "slide 10, 12"
+    },
+    {
+     "k": "audit9",
+     "at": "slide 20, 22"
+    }
+   ]
+  },
+  {
+   "h": "Menentukan tujuan audit",
+   "kind": "dosen",
+   "part": 0,
+   "p": [
+    "Tujuan audit menjelaskan hasil yang ingin dicapai melalui pemeriksaan, dan harus dirumuskan secara spesifik serta dapat diperiksa. Contoh tujuan yang dipakai dosen antara lain menilai kesesuaian pengelolaan akun pengguna dengan kebijakan keamanan informasi, mengevaluasi pelaksanaan pencadangan dan pemulihan data, menilai penerapan pengendalian akses terhadap data akademik, dan mengevaluasi pengelolaan insiden keamanan informasi.",
+    "Slide dosen membandingkan rumusan yang kurang tepat dengan yang lebih tepat. Rumusan 'memeriksa backup' dianggap kurang tepat karena terlalu umum dan sulit diperiksa hasilnya. Rumusan 'menilai kesesuaian pelaksanaan pencadangan data akademik dengan prosedur yang ditetapkan' dianggap lebih tepat karena menyebutkan proses yang dinilai dan acuan yang dipakai."
+   ],
+   "sumber": [
+    {
+     "k": "audit10",
+     "at": "slide 9 sampai 10"
+    }
+   ]
+  },
+  {
+   "h": "Menentukan ruang lingkup audit",
+   "kind": "dosen",
+   "part": 1,
+   "p": [
+    "Ruang lingkup audit menjelaskan batasan pemeriksaan, yaitu unit organisasi, sistem informasi, proses, lokasi, periode, serta jenis data atau aset informasi yang menjadi sasaran pemeriksaan. Penetapan batasan ini penting agar auditor tidak memeriksa hal yang berada di luar kewenangan atau waktu yang tersedia.",
+    "Pada kasus yang dipakai di meja ini, pemeriksaan dibatasi pada periode Januari sampai Oktober 2026, berlokasi di pusat data dan kantor *UPT* *TIK*, dan secara tegas tidak melakukan pengujian penetrasi terhadap server produksi. Batasan semacam ini penting supaya pemeriksaan tidak mengganggu layanan yang sedang berjalan."
+   ],
+   "sumber": [
+    {
+     "k": "audit10",
+     "at": "slide 29 sampai 31"
+    }
+   ]
+  },
+  {
+   "h": "Menentukan kriteria audit",
+   "kind": "dosen",
+   "part": 2,
+   "p": [
+    "Kriteria audit adalah acuan yang dipakai auditor untuk membandingkan bukti yang diperoleh. Sumbernya dapat berupa *ISO/IEC 27001:2022*, kebijakan keamanan informasi organisasi, *SOP* dan prosedur internal, persyaratan hukum atau regulasi yang relevan, serta kontrak atau persyaratan lain yang telah disepakati.",
+    "Setiap area pemeriksaan dapat memiliki kriteria yang berbeda. Misalnya untuk area hak istimewa, slide dosen menetapkan kriteria bahwa akses administrator harus dibatasi dan dikendalikan, dengan sumber *ISO/IEC 27001* Annex A dan prosedur internal organisasi. Auditor memilih kriteria ini sebelum memeriksa bukti, bukan menyusunnya setelah menemukan kondisi di lapangan."
+   ],
+   "sumber": [
+    {
+     "k": "audit10",
+     "at": "slide 32 sampai 33"
+    }
+   ]
+  },
+  {
+   "h": "Metode, sampel, dan jadwal pemeriksaan",
+   "kind": "dosen",
+   "part": null,
+   "p": [
+    "Auditor menentukan metode pemeriksaan untuk setiap area, biasanya memakai *interview*, *observation*, dan *document review* secara bersamaan agar keterangan lisan dapat dicocokkan dengan dokumen dan pengamatan langsung. Karena auditor tidak dapat memeriksa seluruh data, dipakai teknik sampling seperti *random sampling*, *judgmental sampling*, *risk-based sampling*, dan *stratified sampling*.",
+    "Pada kasus yang dipakai di meja ini, dari 1.500 akun SIA, auditor memilih 10 akun mahasiswa, 10 akun dosen, 5 akun staf, dan 5 akun administrator, sehingga jumlah sampelnya 30 akun, ditambah seluruh akun milik 12 pegawai yang sudah tidak bekerja karena kelompok ini memiliki risiko lebih tinggi.",
+    "Auditor menyusun jadwal agar setiap area pemeriksaan memiliki waktu yang cukup, misalnya sesi pembukaan pukul 08.00 sampai 08.30, dilanjutkan pemeriksaan pengelolaan akun dan hak akses administrator, sampai rapat penutupan pada sore hari. Bila ada dokumen yang belum lengkap diserahkan auditee, slide dosen mengingatkan agar auditor memeriksa lebih lanjut dulu sebelum mengambil kesimpulan tentang kontrolnya."
+   ],
+   "sumber": [
+    {
+     "k": "audit10",
+     "at": "slide 34 sampai 40"
+    }
+   ]
+  },
+  {
+   "h": "Daftar periksa audit dan pembagian tugas auditor",
+   "kind": "dosen",
+   "part": null,
+   "p": [
+    "Setelah memahami kondisi organisasi melalui *pre-audit management* dan *document review*, auditor menyusun rencana audit yang lebih terperinci. Slide dosen menyebut tahap ini *detailed planning for the on-site audit*, yaitu kegiatan untuk memastikan setiap proses pemeriksaan direncanakan secara sistematis. Rencana itu harus menjawab delapan hal: apa yang akan diperiksa, siapa yang diperiksa atau diwawancarai, kapan dan di mana pemeriksaan dilakukan, bagaimana cara pemeriksaannya, dokumen atau bukti apa yang diperlukan, berapa banyak sampel yang diperiksa, dan siapa anggota tim yang bertanggung jawab. Tujuan, ruang lingkup, kriteria, metode, *sampling*, dan jadwal sudah dibahas pada bagian sebelumnya, sehingga dua langkah yang tersisa adalah pembagian tugas tim dan penyusunan *checklist*.",
+    "Setiap auditor harus memiliki tanggung jawab yang jelas. Dalam contoh UDN, Auditor A memeriksa pembuatan, perubahan, dan penonaktifan akun dengan narasumber Administrator SIA. Auditor B memeriksa pengelolaan hak akses administrator dengan narasumber administrator server. Auditor C memeriksa dokumentasi dan persetujuan akses dengan narasumber staf pengelola akun. Ketua tim menangani koordinasi dan pengawasan audit dengan Kepala UPT TIK sebagai narasumbernya, serta memastikan tidak ada area yang terlewat atau diperiksa berulang tanpa alasan. Jadwal contoh dosen menempatkan pemeriksaan persetujuan akses pada Auditor A, sehingga jadwal dan tabel pembagian tugas pada slide tidak sepenuhnya sama.",
+    "*Checklist* audit adalah daftar pertanyaan atau poin pemeriksaan yang dipakai auditor agar aktivitas audit tetap terarah. *Checklist* yang baik menghubungkan area yang diperiksa, kriteria audit, pertanyaan pemeriksaan, bukti yang diharapkan, dan metode pemeriksaan. Contoh dosen untuk audit pengelolaan akun SIA memuat enam baris berikut, masing-masing dengan metode dan bukti yang diharapkan."
+   ],
+   "poin": [
+    "Proses permintaan pembuatan akun baru, diperiksa dengan *interview* dan *review* atas SOP serta formulir permintaan.",
+    "Persetujuan pihak berwenang untuk pembuatan akun, diperiksa melalui *review* formulir persetujuan.",
+    "Cara organisasi menonaktifkan akun pegawai yang sudah keluar, diperiksa dengan *interview* dan *review* atas SOP serta catatan penonaktifan.",
+    "Peninjauan berkala atas hak akses pengguna, dibuktikan dengan catatan review akses.",
+    "Pemegang hak akses administrator, dilihat dari daftar akun administrator.",
+    "Pemantauan aktivitas administrator, ditelusuri lewat *interview* dan *review* atas log aktivitas dan prosedur pemantauan."
+   ],
+   "sumber": [
+    {
+     "k": "audit10",
+     "at": "slide 26 sampai 27, 39 sampai 42"
+    }
+   ]
+  }
+ ],
+ "istilah": [
+  {
+   "t": "Audit programme",
+   "d": "Seluruh kegiatan audit dalam satu siklus audit, termasuk prioritas, cakupan, jadwal, dan sumber daya.",
+   "k": "audit9",
+   "at": "slide 2"
+  },
+  {
+   "t": "Audit procedure",
+   "d": "Urutan langkah yang dipakai auditor agar proses audit konsisten dan bukti dapat diverifikasi.",
+   "k": "audit9",
+   "at": "slide 6"
+  },
+  {
+   "t": "Audit plan",
+   "d": "Rencana satu kegiatan audit tertentu: siapa mengaudit apa, kapan, dan di mana.",
+   "k": "audit9",
+   "at": "slide 8"
+  },
+  {
+   "t": "Audit objectives",
+   "d": "Hasil yang ingin dicapai melalui pemeriksaan audit, dirumuskan secara spesifik dan dapat diperiksa.",
+   "k": "audit10",
+   "at": "slide 9"
+  },
+  {
+   "t": "Audit scope",
+   "d": "Batasan pemeriksaan: unit, sistem, proses, pengguna, periode, lokasi, dan jenis data yang diperiksa.",
+   "k": "audit10",
+   "at": "slide 29"
+  },
+  {
+   "t": "Audit criteria",
+   "d": "Acuan pembanding bukti, misalnya standar, kebijakan, SOP, atau persyaratan hukum yang relevan.",
+   "k": "audit10",
+   "at": "slide 32"
+  },
+  {
+   "t": "Auditee",
+   "d": "Unit atau pihak yang diperiksa dalam kegiatan audit.",
+   "k": "audit10",
+   "at": "slide 11"
+  },
+  {
+   "t": "Document review",
+   "d": "Kegiatan menelaah dokumen organisasi sebelum pemeriksaan langsung untuk memahami kontrol yang seharusnya diterapkan.",
+   "k": "audit10",
+   "at": "slide 16"
+  },
+  {
+   "t": "Sampling",
+   "d": "Teknik memilih sebagian data untuk diperiksa karena seluruh populasi tidak dapat diperiksa semua.",
+   "k": "audit10",
+   "at": "slide 36"
+  }
+ ],
+ "lanjut": "Meja berikutnya menjelaskan bagaimana auditor mengumpulkan dan memverifikasi bukti saat audit berlangsung di lapangan."
+}

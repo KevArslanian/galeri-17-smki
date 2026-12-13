@@ -1,0 +1,8 @@
+{
+  "package": "postprocessing",
+  "version": "6.39.6",
+  "license": "Zlib",
+  "source": "npm pack postprocessing@6.39.6 (build/index.js, unmodified)",
+  "why": "EffectComposer, Bloom, SMAA, vignette, tone mapping and depth of field for the Atrium renderer",
+  "peer": "three >=0.168 <0.188 (project uses r187)"
+}

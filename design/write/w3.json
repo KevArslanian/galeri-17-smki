@@ -1,0 +1,1004 @@
+{
+ "desk": 3,
+ "insert": [
+  {
+   "after": "Tema Fisik dan tema Teknologi",
+   "desk": 3,
+   "bagian": [
+    {
+     "h": "A.6.1 sampai A.6.8 · Kontrol orang",
+     "kind": "dosen",
+     "part": 1,
+     "p": [
+      "Kontrol tema Orang disusun menurut tahap hubungan kerja, yaitu pemeriksaan sebelum seseorang diterima, perjanjian dan pelatihan selama ia bekerja, penanganan pelanggaran, kewajiban yang tersisa setelah ia keluar, serta aturan kerja dari luar kantor dan pelaporan kejadian yang mencurigakan. Setiap kontrol pada deck Annex 6-8 ditulis dengan teks kontrol dan tujuan berbahasa Inggris, lalu sebagian diberi penjelasan berbahasa Indonesia.",
+      "**A.6.1 Penyaringan atau pemeriksaan latar belakang** (*Screening*). Organisasi memeriksa latar belakang setiap calon personel sebelum ia bergabung, lalu mengulanginya secara berkelanjutan selama ia bekerja. Pemeriksaan itu harus mematuhi hukum, regulasi, dan etika, serta sebanding dengan kebutuhan bisnis, klasifikasi informasi yang akan diakses, dan risiko yang dirasakan. Slide dosen menuliskan tujuannya, yaitu memastikan setiap personel layak dan cocok untuk perannya dan tetap layak selama masa kerjanya. Dengan prinsip proporsional ini, calon staf UPT TI yang akan memegang akun administrator SIA dapat diperiksa lebih dalam daripada calon staf yang hanya mengurus papan pengumuman.",
+      "**A.6.2 Syarat dan ketentuan kerja** (*Terms and conditions of employment*). Perjanjian kerja wajib menyatakan tanggung jawab keamanan informasi, baik tanggung jawab personel maupun tanggung jawab organisasi. Tujuan yang tertera pada slide adalah agar personel memahami tanggung jawab keamanan informasi untuk peran yang akan ia jalani. Dalam audit, buktinya biasanya naskah kontrak itu sendiri, misalnya pasal kewajiban menjaga kerahasiaan dan aturan pemakaian aset TI. Kontrol ini mudah tertukar dengan A.6.6. Kontrak kerja mengikat pegawai sebagai bagian dari hubungan kerjanya, sedangkan NDA adalah perjanjian kerahasiaan tersendiri di luar kontrak kerja.",
+      "**A.6.3 Kesadaran, pendidikan, dan pelatihan keamanan informasi** (*Information security awareness, education and training*). Personel dan pihak berkepentingan yang relevan harus memperoleh *awareness*, pendidikan, dan pelatihan yang sesuai dengan fungsi kerjanya, ditambah pembaruan rutin tentang kebijakan, kebijakan topik khusus, dan prosedur organisasi. Deck dosen memberi contoh jadwal dalam bentuk tabel. Seluruh karyawan mengikuti pelatihan keamanan informasi satu kali setahun secara tatap muka atau daring, serta menerima *awareness* satu kali sebulan melalui *email blast* dan poster. Tim *network security*, tim *system security*, serta tim risiko dan kepatuhan mengikuti pelatihan dan sertifikasi tahunan dari penyedia eksternal. Program yang belum menjangkau pegawai baru tetap merupakan celah pada kontrol ini.",
+      "**A.6.4 Proses disipliner** (*Disciplinary process*). Organisasi memformalkan dan mengomunikasikan proses disipliner untuk menindak personel dan pihak berkepentingan lain yang melanggar kebijakan keamanan informasi. Diagram pada slide menelusuri kejadian keamanan informasi melalui verifikasi dan investigasi, lalu memisahkan insiden yang masuk penanganan insiden dari pelanggaran yang berujung pada sanksi sesuai aturan yang berlaku. Investigasi pelanggaran mempertimbangkan penyebab, tingkat dampak, apakah pelanggaran itu pertama kali atau perulangan, tingkat kompetensi pelanggar, serta prasyarat bisnis dan hukum. Teguran lisan tanpa prosedur dan catatan formal belum memenuhi kontrol ini. Perbedaannya dengan A.6.3 terletak pada isinya: pelatihan membekali personel dengan pengetahuan, sedangkan proses disipliner mengatur akibat bagi pelanggar. Tujuan kontrol ini menyebut bahwa akibat yang sudah dikomunikasikan itu juga membuat personel enggan melanggar (*deter*).",
+      "**A.6.5 Tanggung jawab keamanan setelah berakhirnya atau berubahnya hubungan kerja** (*Responsibilities after termination or change of employment*). Kewajiban keamanan informasi yang tetap berlaku sesudah seseorang berhenti atau berganti jabatan harus ditetapkan, dikomunikasikan kepada personel dan pihak terkait, lalu ditegakkan. Slide dosen memberi contoh kewajiban menjaga kerahasiaan informasi organisasi selama dua tahun ke depan, yang diinformasikan melalui perjanjian kerja. Mutasi, promosi, dan demosi juga mengubah hak dan tanggung jawab, antara lain hak akses ke sistem, otoritas pada proses, serta alat dan ruang kerja. A.5.11 Pengembalian aset mengurus hal lain, yaitu barang milik organisasi yang harus diserahkan kembali, seperti laptop inventaris atau kartu akses.",
+      "**A.6.6 Perjanjian kerahasiaan atau nondisclosure agreement (NDA)** (*Confidentiality or non-disclosure agreements*). Perjanjian kerahasiaan yang mencerminkan kebutuhan organisasi untuk melindungi informasi harus diidentifikasi, didokumentasikan, ditinjau secara berkala, dan ditandatangani oleh personel serta pihak berkepentingan lain yang relevan. Menurut slide, isi NDA mencakup jenis informasi yang dilindungi, durasi perjanjian, persetujuan dan audit penggunaan informasi rahasia, proses pelaporan bila terjadi kebocoran, persyaratan keamanan saat perjanjian berakhir, serta aturan pengembalian dan pemusnahan informasi. Sebagai ilustrasi, mahasiswa magang yang membantu migrasi data nilai di UPT TI dapat diminta menandatangani NDA walaupun ia tidak memiliki kontrak kerja. Slide dosen A.5.20 menaruh NDA organisasi pemasok dan personelnya di A.5.20, sehingga di buku ini A.6.6 dipakai untuk NDA personel organisasi sendiri dan untuk isi sebuah NDA.",
+      "**A.6.7 Kerja jarak jauh** (*Remote working*). Saat personel bekerja dari luar lokasi organisasi, langkah keamanan harus diterapkan untuk melindungi informasi yang diakses, diproses, atau disimpan di luar lokasi itu. Slide dosen membagi pengamanannya menjadi kebijakan dan kontrol teknis. Kebijakan mengatur apa yang boleh dan tidak boleh, panduan penggunaan yang aman untuk lokasi dan perangkat, perangkat pribadi, serta klasifikasi dan penanganan informasi. Kontrol teknis mencakup pengendalian akses jarak jauh (*remote access*), pengamanan fisik, *anti malware*, *remote disabling* dan penghapusan, *backup*, serta pencabutan hak akses dan pengembalian perangkat. A.8.1 Perangkat endpoint pengguna menyentuh hal serupa, tetapi pusat perhatiannya perangkat itu sendiri di mana pun ia dipakai.",
+      "**A.6.8 Pelaporan peristiwa keamanan informasi** (*Information security event reporting*). Organisasi wajib menyediakan mekanisme agar personel dapat melaporkan peristiwa keamanan informasi yang diamati atau dicurigai melalui saluran yang tepat dan tanpa menunda. Slide dosen menekankan bahwa setiap pihak perlu dibuat peka terhadap kewajiban melapor secepat mungkin agar dampak insiden dapat ditekan. Contoh yang disebutkan adalah kebocoran informasi, kontrol yang tidak efektif, kesalahan manusia, pelanggaran akses, dan celah perangkat lunak. Di kampus, mekanisme ini dapat berupa formulir helpdesk UPT TI untuk melaporkan email *phishing* yang mengatasnamakan bagian keuangan."
+     ],
+     "sumber": [
+      {
+       "k": "annexa",
+       "at": "hlm. 1, 4 sampai 5"
+      },
+      {
+       "k": "annex68",
+       "at": "hlm. 3 sampai 11"
+      },
+      {
+       "k": "annex5",
+       "at": "slide 32"
+      }
+     ]
+    },
+    {
+     "h": "A.7.1 sampai A.7.14 · Kontrol fisik",
+     "kind": "dosen",
+     "part": 2,
+     "p": [
+      "Tema Fisik melindungi tempat, peralatan, dan media. Kontrolnya diurutkan kira-kira dari lapisan terluar ke dalam, yaitu garis batas area, pintu masuk, ruangan, dan pemantauan, kemudian ancaman lingkungan, perilaku di area aman, peralatan dan media di dalamnya, sampai saat peralatan itu dibuang atau dipakai ulang.",
+      "**A.7.1 Batas keamanan fisik** (*Physical security perimeters*). Organisasi menetapkan perimeter keamanan dan memakainya untuk melindungi area yang berisi informasi dan aset terkait. Tujuannya mencegah akses fisik tanpa izin, kerusakan, dan gangguan. Terjemahan pada slide menyebut area yang dilindungi adalah area dengan informasi atau fasilitas pengolahan informasi yang sensitif dan kritikal. Perimeter menjawab di mana garis batasnya, misalnya pagar gedung pusat data dan dinding ruang server. Cara orang melewati garis itu diatur oleh kontrol berikutnya.",
+      "**A.7.2 Pengendalian akses masuk fisik** (*Physical entry*). Area aman dilindungi dengan pengendalian masuk dan titik akses yang sesuai, sehingga hanya akses fisik yang berwenang yang terjadi. Slide dosen menegaskan bahwa akses hanya diberikan kepada personel yang berwenang. Dalam praktik, pengendaliannya dapat berupa kartu akses, buku tamu, atau pendampingan tamu. Bila pintu ruang server kampus memakai kartu, kartu milik pegawai yang sudah keluar harus dinonaktifkan, karena kartu yang masih aktif membuat titik masuk itu tidak lagi membatasi akses pada orang yang berwenang.",
+      "**A.7.3 Pengamanan kantor, ruangan, dan fasilitas** (*Securing offices, rooms and facilities*). Keamanan fisik untuk kantor, ruangan, dan fasilitas perlu dirancang lalu dijalankan, agar informasi di dalamnya aman dari orang yang tidak berwenang, kerusakan, maupun gangguan. Slide dosen memakai foto dan denah sebuah Ruang Server 407 sebagai contoh. Kontrol ini memandang ruangan sebagai satu kesatuan, misalnya ruang arsip bagian akademik yang letaknya jauh dari lalu lintas umum, tidak diberi papan nama yang menyebut isinya, dan jendelanya tidak memperlihatkan isi ruangan dari koridor.",
+      "**A.7.4 Pemantauan keamanan fisik** (*Physical security monitoring*). Lokasi organisasi dipantau terus-menerus untuk mendeteksi dan mencegah akses fisik tanpa izin. Slide dosen memuat enam langkah: menyiapkan sistem pengawasan seperti penjaga, alarm penyusup, CCTV, dan perangkat lunak manajemen informasi keamanan fisik; merahasiakan desain sistem pemantauan karena pengungkapannya dapat memudahkan pembobolan yang tidak terdeteksi; melindungi sistem itu dari akses tanpa izin; menempatkan panel kontrol alarm di zona yang beralarm; menguji sistem secara berkala; serta memperhatikan hukum setempat tentang perlindungan data pribadi dan masa simpan rekaman video. CCTV yang tidak pernah dicek fungsinya belum memenuhi langkah pengujian berkala.",
+      "**A.7.5 Perlindungan terhadap ancaman fisik dan lingkungan** (*Protecting against physical and environmental threats*). Organisasi merancang dan menerapkan perlindungan dari ancaman fisik dan lingkungan, seperti bencana alam serta ancaman fisik lain terhadap infrastruktur, baik yang disengaja maupun yang tidak disengaja. Slide untuk kontrol ini hanya memuat teks kontrol dan tujuannya, yaitu mencegah atau mengurangi akibat dari peristiwa semacam itu. Ancaman yang dimaksud misalnya banjir, kebakaran, gempa, dan kebocoran air, dengan perlindungan berupa sensor air, detektor asap, atau alat pemadam. Cakupan A.7.8 lebih sempit karena hanya menyangkut letak dan perlindungan tiap peralatan.",
+      "**A.7.6 Bekerja di area aman** (*Working in secure areas*). Organisasi menyusun dan menjalankan langkah keamanan bagi orang yang bekerja di area aman, untuk melindungi informasi dan aset di area itu dari kerusakan dan campur tangan tanpa izin oleh orang yang berada di dalamnya. Slide dosen menerjemahkannya sebagai prosedur bekerja di area aman yang didesain dan diimplementasikan. Perbedaannya dengan A.7.2 ada pada urutan: A.7.2 mengatur siapa boleh masuk, sedangkan A.7.6 mengatur perilaku setelah orang berada di dalam, misalnya larangan memotret rak server atau larangan bekerja seorang diri.",
+      "**A.7.7 Meja bersih dan layar bersih** (*Clear desk and clear screen*). Aturan meja bersih untuk kertas dan media penyimpanan lepas, serta aturan layar bersih untuk fasilitas pengolahan informasi, harus ditetapkan dan ditegakkan. Tujuannya mengurangi risiko akses tanpa izin, kehilangan, dan kerusakan informasi di meja, di layar, dan di tempat lain yang mudah dijangkau, baik selama maupun di luar jam kerja. Deck dosen menyertakan halaman bergambar berjudul *20 Information Security Risks*. Penerapannya terlihat pada layar komputer staf keuangan yang terkunci otomatis saat ditinggal makan siang dan berkas nilai yang disimpan di laci terkunci setiap sore.",
+      "**A.7.8 Penempatan dan perlindungan peralatan** (*Equipment siting and protection*). Peralatan ditempatkan secara aman dan dilindungi. Slide dosen membaginya menjadi dua kelompok. Agar aman dari ancaman lingkungan, peralatan dijauhkan dari panas, api, cairan, bahan korosif, magnet kuat, getaran, dan interferensi, ditempatkan di ruangan dengan suhu, kelembapan, dan debu yang terkendali, dijauhkan dari kegiatan makan, minum, dan merokok, serta dilengkapi pencegah lonjakan arus listrik. Agar aman dari akses tanpa izin, peralatan yang mengolah informasi sensitif diletakkan di lokasi yang sulit dijangkau umum atau di ruang, lemari, dan rak yang dapat dikendalikan aksesnya, sedangkan printer dan mesin fotokopi bersama diberi kontrol tambahan.",
+      "**A.7.9 Keamanan aset di luar lokasi organisasi** (*Security of assets off-premises*). Aset yang berada di luar lokasi organisasi harus dilindungi, agar perangkat tidak hilang, rusak, dicuri, atau disusupi dan operasi organisasi tidak terganggu. Menurut slide, perlindungannya mempertimbangkan risiko lokasi dan petunjuk pembuat perangkat. Peralatan tidak ditinggal tanpa pengawasan, peralatan beserta lokasi dan penanggung jawabnya didokumentasikan, dan pengamanannya mencakup informasi yang tersimpan maupun yang sedang dikirimkan. Contohnya laptop inventaris yang dibawa dosen ke seminar di luar kota.",
+      "**A.7.10 Media penyimpanan** (*Storage media*). Media penyimpanan dikelola sepanjang siklus hidupnya, yaitu pengadaan, penggunaan, pengangkutan, dan pembuangan, sesuai skema klasifikasi dan persyaratan penanganan organisasi. Teks kontrol pada slide terpotong dan baru dimulai dari bagian pembuangan, sehingga rumusan lengkapnya mengikuti teks resmi Annex A. Slide menyebut contoh media seperti *USB drive*, *hard disk* eksternal, *micro USB*, dan penyimpanan *smartphone*. Media yang akan dimusnahkan dianalisis dulu; bila berisi informasi sensitif, media itu dimusnahkan secara aman dengan penghancuran fisik, dibakar, dijadikan bubur kertas, *secure format*, atau *degaussing*, lalu prosesnya didokumentasikan. Halaman lanjutannya membahas pemindahan aset ke luar lokasi, yang memerlukan otorisasi lebih dahulu.",
+      "**A.7.11 Utilitas pendukung** (*Supporting utilities*). Fasilitas pengolahan informasi dilindungi dari putusnya aliran listrik dan gangguan lain akibat kegagalan utilitas pendukung. Slide dosen memberi lima ketentuan: penggunaannya sesuai spesifikasi perangkat yang didukung, perangkat pendukung selalu diperiksa dan dipelihara, kapasitasnya terus dievaluasi, utilitas dipantau dan diberi peringatan bila terjadi kerusakan, dan bila perlu pasokannya lebih dari satu. UPS untuk server SIA yang baterainya diperiksa berkala termasuk penerapan kontrol ini.",
+      "**A.7.12 Keamanan pengabelan** (*Cabling security*). Kabel yang membawa listrik, data, atau layanan pendukung informasi dilindungi dari penyadapan, interferensi, dan kerusakan. Tujuannya mencegah kehilangan atau kebocoran informasi serta gangguan operasi yang berasal dari kabel listrik dan komunikasi. Slide dosen menampilkan foto pemasangan kabel sebagai ilustrasi. Kabel jaringan yang terbuka di lorong gedung kuliah dan mudah dicabut atau disadap merupakan kelemahan pada kontrol ini, sementara pengamanan lalu lintas jaringan secara logis diatur di tema Teknologi.",
+      "**A.7.13 Pemeliharaan peralatan** (*Equipment maintenance*). Peralatan dipelihara dengan benar untuk menjaga ketersediaan, integritas, dan kerahasiaan informasi. Slide dosen menyebut tiga syarat pemeliharaan: dilakukan oleh personel yang kompeten, terdokumentasi, serta terawasi dan terverifikasi, dan menampilkan gambar contoh jadwal dan catatan pemeliharaan. Sebagai contoh, servis berkala server laboratorium dicatat dalam laporan pemeliharaan, dan teknisi dari luar diawasi staf UPT TI selama bekerja.",
+      "**A.7.14 Pembuangan atau penggunaan kembali peralatan secara aman** (*Secure disposal or re-use of equipment*). Peralatan yang memiliki media penyimpanan diverifikasi sebelum dibuang atau dipakai ulang, untuk memastikan data sensitif dan perangkat lunak berlisensi sudah dihapus atau ditimpa secara aman. Tujuannya mencegah kebocoran informasi dari peralatan tersebut. Gambar pada slide membedakan jalur *disposal* dan digunakan kembali, dengan label *backup*, *secure format*, dan penghancuran media penyimpanan. A.7.10 mengurus media sepanjang siklus hidupnya, sedangkan A.7.14 memeriksa perangkat utuh pada akhir pemakaiannya, misalnya PC laboratorium yang akan dihibahkan."
+     ],
+     "sumber": [
+      {
+       "k": "annexa",
+       "at": "hlm. 4 sampai 5"
+      },
+      {
+       "k": "annex68",
+       "at": "hlm. 14 sampai 29"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "w3-001",
+   "desk": 3,
+   "bagian": "A.6.1 sampai A.6.8 · Kontrol orang",
+   "type": "situasi",
+   "q": "Bagian kepegawaian sebuah universitas memeriksa riwayat kerja, ijazah, dan catatan kepolisian calon staf UPT TI yang akan mengelola server SIA, lalu memeriksanya lagi saat staf itu dipromosikan beberapa tahun kemudian. Kontrol yang diterapkan adalah ...",
+   "o": [
+    "A.6.3 Kesadaran, pendidikan, dan pelatihan keamanan informasi",
+    "A.6.1 Penyaringan atau pemeriksaan latar belakang (screening)",
+    "A.6.6 Perjanjian kerahasiaan atau nondisclosure agreement (NDA)",
+    "A.6.2 Syarat dan ketentuan kerja"
+   ],
+   "a": 1,
+   "e": "A.6.1 meminta pemeriksaan latar belakang calon personel sebelum bergabung dan secara berkelanjutan selama bekerja, sebanding dengan informasi yang akan diakses. A.6.2 mengatur isi kontrak kerja, sedangkan situasi ini menggambarkan kegiatan memeriksa riwayat orangnya.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 4"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 3"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w3-002",
+   "desk": 3,
+   "bagian": "A.6.1 sampai A.6.8 · Kontrol orang",
+   "type": "situasi",
+   "q": "Saat menyusun naskah perjanjian kerja untuk dosen baru, bagian SDM menambahkan pasal tentang kewajiban dosen menjaga data nilai mahasiswa dan kewajiban kampus menyediakan akun SIA yang aman bagi dosen. Kontrol yang dipenuhi adalah ...",
+   "o": [
+    "A.6.2 Syarat dan ketentuan kerja",
+    "A.6.5 Tanggung jawab keamanan setelah berakhirnya atau berubahnya hubungan kerja",
+    "A.6.3 Kesadaran, pendidikan, dan pelatihan keamanan informasi",
+    "A.6.1 Penyaringan atau pemeriksaan latar belakang (screening)"
+   ],
+   "a": 0,
+   "e": "A.6.2 meminta perjanjian kerja menyatakan tanggung jawab keamanan informasi milik personel dan milik organisasi, dan pasal ini memuat keduanya. A.6.5 hanya mengatur kewajiban yang tetap berlaku setelah hubungan kerja berakhir atau berubah.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 4"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 4"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w3-003",
+   "desk": 3,
+   "bagian": "A.6.1 sampai A.6.8 · Kontrol orang",
+   "type": "situasi",
+   "q": "Setiap awal semester, UPT TI mengirim poster digital tentang ciri email phishing kepada seluruh pegawai dan mengadakan kelas daring tentang kebijakan kata sandi yang baru. Kontrol yang dijalankan adalah ...",
+   "o": [
+    "A.6.4 Proses disipliner",
+    "A.6.8 Pelaporan peristiwa keamanan informasi",
+    "A.6.3 Kesadaran, pendidikan, dan pelatihan keamanan informasi",
+    "A.6.2 Syarat dan ketentuan kerja"
+   ],
+   "a": 2,
+   "e": "Poster dan kelas tentang kebijakan merupakan kegiatan awareness dan pelatihan menurut A.6.3. A.6.4 mengatur proses disipliner terhadap personel yang melanggar kebijakan, sedangkan poster dan kelas ini tidak menindak siapa pun.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 4"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 5 sampai 6"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w3-004",
+   "desk": 3,
+   "bagian": "A.6.1 sampai A.6.8 · Kontrol orang",
+   "type": "situasi",
+   "q": "Seorang staf akademik terbukti mengirim data nilai mahasiswa ke pihak luar. Kampus menelusuri penyebab dan dampaknya, memeriksa apakah ini pelanggaran pertamanya, lalu menjatuhkan sanksi menurut prosedur tertulis yang sudah disosialisasikan. Kontrol yang dijalankan adalah ...",
+   "o": [
+    "A.6.8 Pelaporan peristiwa keamanan informasi",
+    "A.6.3 Kesadaran, pendidikan, dan pelatihan keamanan informasi",
+    "A.6.5 Tanggung jawab keamanan setelah berakhirnya atau berubahnya hubungan kerja",
+    "A.6.4 Proses disipliner"
+   ],
+   "a": 3,
+   "e": "A.6.4 meminta proses disipliner yang formal dan dikomunikasikan, dan slide dosen menyebut penyebab, dampak, serta pelanggaran pertama atau perulangan sebagai bahan investigasi. A.6.8 hanya mengatur mekanisme melaporkan peristiwa, belum tindakan terhadap pelanggarnya.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 4"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 7"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w3-005",
+   "desk": 3,
+   "bagian": "A.6.1 sampai A.6.8 · Kontrol orang",
+   "type": "situasi",
+   "q": "Seorang dosen pindah ke universitas lain dan sudah mengembalikan laptop inventarisnya. Kampus juga menuliskan dan menyampaikan kepadanya bahwa ia tetap wajib merahasiakan data penelitian mitra industri selama dua tahun setelah keluar. Kewajiban yang tetap berlaku itu diatur oleh kontrol ...",
+   "o": [
+    "A.5.11 Pengembalian aset",
+    "A.6.5 Tanggung jawab keamanan setelah berakhirnya atau berubahnya hubungan kerja",
+    "A.6.2 Syarat dan ketentuan kerja",
+    "A.6.3 Kesadaran, pendidikan, dan pelatihan keamanan informasi"
+   ],
+   "a": 1,
+   "e": "A.6.5 meminta kewajiban keamanan yang tetap berlaku setelah hubungan kerja berakhir ditetapkan dan dikomunikasikan, dan slide dosen memakai contoh kerahasiaan selama dua tahun. A.5.11 hanya mengatur pengembalian barang seperti laptop, yang dalam situasi ini sudah selesai.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 4"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 8"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w3-006",
+   "desk": 3,
+   "bagian": "A.6.1 sampai A.6.8 · Kontrol orang",
+   "type": "situasi",
+   "q": "Sebuah perusahaan konsultan dikontrak untuk membantu migrasi data SIA. Sebelum diberi akses, perusahaan itu dan setiap konsultannya diminta menandatangani NDA. Menurut pembagian pada slide dosen, kontrol yang dipenuhi adalah ...",
+   "o": [
+    "A.6.2 Syarat dan ketentuan kerja",
+    "A.5.20 Penanganan keamanan informasi dalam perjanjian dengan pemasok",
+    "A.6.5 Tanggung jawab keamanan setelah berakhirnya atau berubahnya hubungan kerja",
+    "A.6.6 Perjanjian kerahasiaan atau nondisclosure agreement (NDA)"
+   ],
+   "a": 1,
+   "e": "Slide dosen untuk A.5.20 mencontohkan NDA organisasi pemasok atau setiap personelnya, dan perusahaan konsultan yang dikontrak adalah pemasok jasa, sehingga situasi ini masuk A.5.20. Teks resmi ISO menaruh NDA pihak luar di A.6.6, tetapi buku ini mengikuti pembagian slide dosen dan memakai A.6.6 untuk NDA pegawai sendiri serta isi NDA. A.6.2 mengatur kontrak kerja pegawai, dan A.6.5 mengatur kewajiban yang tetap berlaku setelah hubungan kerja berakhir.",
+   "src": [
+    {
+     "k": "annex5",
+     "at": "slide 32"
+    },
+    {
+     "k": "annexa",
+     "at": "hlm. 2, 4"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 9"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w3-007",
+   "desk": 3,
+   "bagian": "A.6.1 sampai A.6.8 · Kontrol orang",
+   "type": "situasi",
+   "q": "Selama gedung direnovasi, staf bagian keuangan bekerja dari rumah. Kampus mewajibkan mereka memakai VPN, melarang penyimpanan berkas gaji di laptop pribadi, dan menyiapkan penghapusan jarak jauh untuk laptop dinas yang hilang. Kontrol yang diterapkan adalah ...",
+   "o": [
+    "A.6.7 Kerja jarak jauh (remote working)",
+    "A.7.9 Keamanan aset di luar lokasi organisasi",
+    "A.5.14 Transfer informasi",
+    "A.6.8 Pelaporan peristiwa keamanan informasi"
+   ],
+   "a": 0,
+   "e": "Aturan tentang akses jarak jauh, perangkat pribadi, dan remote erasure saat pegawai bekerja dari rumah tercantum pada slide A.6.7. A.7.9 menjaga peralatan selama berada di luar lokasi, sedangkan situasi ini menetapkan aturan kerja dari rumah secara keseluruhan.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 4"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 10"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w3-008",
+   "desk": 3,
+   "bagian": "A.6.1 sampai A.6.8 · Kontrol orang",
+   "type": "situasi",
+   "q": "Seorang pegawai perpustakaan menerima email yang meminta kata sandi SIA dan mencurigainya sebagai phishing. Pada hari yang sama ia mengisi formulir laporan di portal helpdesk UPT TI sesuai panduan yang sudah diumumkan. Saluran laporan itu memenuhi kontrol ...",
+   "o": [
+    "A.5.26 Respons terhadap insiden keamanan informasi",
+    "A.5.25 Penilaian dan keputusan atas peristiwa keamanan informasi",
+    "A.6.8 Pelaporan peristiwa keamanan informasi",
+    "A.6.3 Kesadaran, pendidikan, dan pelatihan keamanan informasi"
+   ],
+   "a": 2,
+   "e": "A.6.8 meminta organisasi menyediakan mekanisme agar personel melaporkan peristiwa yang diamati atau dicurigai melalui saluran yang tepat dan tepat waktu. A.5.25 dan A.5.26 adalah langkah tim insiden sesudah laporan diterima, yaitu menilai peristiwa dan meresponsnya.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 4"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 11"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w3-011",
+   "desk": 3,
+   "bagian": "A.6.1 sampai A.6.8 · Kontrol orang",
+   "type": "cnc",
+   "q": "Temuan audit: perusahaan melakukan background verification hanya untuk direktur, sedangkan karyawan yang menangani data pelanggan tidak pernah diperiksa. Penilaian yang tepat adalah ...",
+   "o": [
+    "Sesuai, A.6.1 Penyaringan atau pemeriksaan latar belakang (screening)",
+    "Tidak sesuai, A.6.2 Syarat dan ketentuan kerja",
+    "Tidak sesuai, A.6.6 Perjanjian kerahasiaan atau nondisclosure agreement (NDA)",
+    "Tidak sesuai, A.6.1 Penyaringan atau pemeriksaan latar belakang (screening)"
+   ],
+   "a": 3,
+   "e": "A.6.1 meminta pemeriksaan latar belakang untuk semua calon personel, sebanding dengan klasifikasi informasi yang diakses dan risikonya. Karyawan yang memegang data pelanggan termasuk kelompok berisiko, sehingga pemeriksaan yang hanya untuk direktur tidak sesuai.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 4"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 3"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Annex 6-8 no. 12"
+  },
+  {
+   "id": "w3-012",
+   "desk": 3,
+   "bagian": "A.6.1 sampai A.6.8 · Kontrol orang",
+   "type": "cnc",
+   "q": "Temuan audit: perusahaan memiliki prosedur untuk bekerja secara remote yang mengatur penggunaan Wi-Fi, perangkat, penyimpanan data, dan akses ke sistem perusahaan. Penilaian yang tepat adalah ...",
+   "o": [
+    "Sesuai, A.6.7 Kerja jarak jauh (remote working)",
+    "Tidak sesuai, A.6.7 Kerja jarak jauh (remote working)",
+    "Sesuai, A.7.9 Keamanan aset di luar lokasi organisasi",
+    "Tidak sesuai, A.6.3 Kesadaran, pendidikan, dan pelatihan keamanan informasi"
+   ],
+   "a": 0,
+   "e": "Prosedur ini memuat isi kebijakan kerja jarak jauh pada slide A.6.7, yaitu panduan lokasi dan perangkat, penanganan informasi, dan akses ke sistem, jadi kondisinya sesuai. A.7.9 melindungi aset selama berada di luar lokasi, sedangkan prosedur ini mengatur cara bekerja jarak jauh secara menyeluruh.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 4"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 10"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Annex 6-8 no. 13"
+  },
+  {
+   "id": "w3-013",
+   "desk": 3,
+   "bagian": "A.6.1 sampai A.6.8 · Kontrol orang",
+   "type": "cnc",
+   "q": "Temuan audit: karyawan yang bekerja dari rumah menggunakan laptop pribadi untuk mengakses data perusahaan tanpa adanya aturan keamanan untuk perangkat pribadi. Penilaian yang tepat adalah ...",
+   "o": [
+    "Tidak sesuai, A.6.2 Syarat dan ketentuan kerja",
+    "Sesuai, A.6.7 Kerja jarak jauh (remote working)",
+    "Tidak sesuai, A.6.3 Kesadaran, pendidikan, dan pelatihan keamanan informasi",
+    "Tidak sesuai, A.6.7 Kerja jarak jauh (remote working)"
+   ],
+   "a": 3,
+   "e": "Slide A.6.7 menyebut perangkat pribadi sebagai bagian dari kebijakan kerja jarak jauh, jadi tidak adanya aturan itu merupakan ketidaksesuaian terhadap A.6.7. Pelatihan menurut A.6.3 dapat membantu karyawan, tetapi yang belum ada dalam temuan ini adalah aturan kerja jarak jauhnya.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 4"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 10"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Annex 6-8 no. 24"
+  },
+  {
+   "id": "w3-014",
+   "desk": 3,
+   "bagian": "A.6.1 sampai A.6.8 · Kontrol orang",
+   "type": "cnc",
+   "q": "Temuan audit: seorang karyawan yang melanggar kebijakan keamanan informasi hanya mendapat teguran lisan. Tidak ada prosedur atau catatan formal mengenai tindakan disipliner. Penilaian yang tepat adalah ...",
+   "o": [
+    "Tidak sesuai, A.6.4 Proses disipliner",
+    "Sesuai, A.6.4 Proses disipliner",
+    "Tidak sesuai, A.6.3 Kesadaran, pendidikan, dan pelatihan keamanan informasi",
+    "Tidak sesuai, A.6.8 Pelaporan peristiwa keamanan informasi"
+   ],
+   "a": 0,
+   "e": "A.6.4 meminta proses disipliner yang diformalkan dan dikomunikasikan, sehingga teguran lisan tanpa prosedur dan catatan tidak sesuai. Pelanggaran ini memang dapat menjadi bahan pelatihan menurut A.6.3, tetapi yang tidak ada di sini adalah proses penindakannya.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 4"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 7"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Annex 6-8 no. 25"
+  },
+  {
+   "id": "w3-015",
+   "desk": 3,
+   "bagian": "A.6.1 sampai A.6.8 · Kontrol orang",
+   "type": "pg",
+   "q": "Menurut tabel contoh pada slide A.6.3, kegiatan awareness keamanan informasi untuk seluruh karyawan dilakukan dengan frekuensi dan metode ...",
+   "o": [
+    "Satu kali setahun, melalui kelas tatap muka atau daring",
+    "Satu kali sebulan, melalui email blast dan poster",
+    "Satu kali setahun, oleh penyedia pelatihan eksternal",
+    "Satu kali sebulan, melalui sertifikasi penyedia eksternal"
+   ],
+   "a": 1,
+   "e": "Tabel pada slide A.6.3 menulis awareness keamanan informasi untuk seluruh karyawan satu kali sebulan melalui email blast dan poster. Satu kali setahun secara tatap muka atau daring adalah frekuensi pelatihan keamanan informasi, bukan awareness.",
+   "src": [
+    {
+     "k": "annex68",
+     "at": "hlm. 6"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w3-016",
+   "desk": 3,
+   "bagian": "A.6.1 sampai A.6.8 · Kontrol orang",
+   "type": "pg",
+   "q": "Slide A.6.5 memberi contoh kewajiban keamanan informasi yang tetap berlaku setelah karyawan berhenti. Contoh itu adalah ...",
+   "o": [
+    "Mengembalikan laptop dan kartu akses pada hari terakhir kerja",
+    "Mengikuti pelatihan keamanan informasi satu kali setahun",
+    "Menjaga kerahasiaan informasi organisasi selama dua tahun ke depan",
+    "Menandatangani NDA baru setiap kali pindah ke divisi lain"
+   ],
+   "a": 2,
+   "e": "Slide A.6.5 mencontohkan kewajiban menjaga kerahasiaan informasi organisasi selama dua tahun ke depan, yang diinformasikan melalui perjanjian kerja. Pengembalian laptop dan kartu akses adalah urusan A.5.11 Pengembalian aset.",
+   "src": [
+    {
+     "k": "annex68",
+     "at": "hlm. 8"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w3-017",
+   "desk": 3,
+   "bagian": "A.6.1 sampai A.6.8 · Kontrol orang",
+   "type": "bs",
+   "q": "Menurut teks resmi A.6.6, perjanjian kerahasiaan cukup ditandatangani satu kali saat pegawai mulai bekerja dan tidak perlu ditinjau lagi.",
+   "o": [
+    "Benar",
+    "Salah"
+   ],
+   "a": 1,
+   "e": "Teks resmi A.6.6 meminta perjanjian kerahasiaan diidentifikasi, didokumentasikan, ditinjau secara berkala, dan ditandatangani oleh personel serta pihak berkepentingan lain yang relevan. Peninjauan berkala adalah bagian dari kontrol itu.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 4"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 9"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w3-018",
+   "desk": 3,
+   "bagian": "A.7.1 sampai A.7.14 · Kontrol fisik",
+   "type": "situasi",
+   "q": "Saat merancang gedung pusat data baru, kampus menetapkan tiga lapis pelindung yang mengelilingi area berisi server: pagar luar halaman, dinding gedung, lalu dinding ruang server. Penetapan ketiga lapis itu menerapkan kontrol ...",
+   "o": [
+    "A.7.1 Batas keamanan fisik",
+    "A.7.2 Pengendalian akses masuk fisik",
+    "A.7.3 Pengamanan kantor, ruangan, dan fasilitas",
+    "A.7.4 Pemantauan keamanan fisik"
+   ],
+   "a": 0,
+   "e": "A.7.1 meminta perimeter keamanan ditetapkan dan dipakai untuk melindungi area yang berisi informasi dan aset terkait, dan lapisan pagar serta dinding adalah perimeter itu. A.7.2 mengatur cara orang melewati batas tersebut melalui titik masuk yang dikendalikan. A.7.3 mengatur rancangan keamanan satu ruangan tertentu, sedangkan situasi ini menetapkan lapisan yang mengelilingi seluruh area.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 4"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 14"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w3-019",
+   "desk": 3,
+   "bagian": "A.7.1 sampai A.7.14 · Kontrol fisik",
+   "type": "situasi",
+   "q": "Pintu ruang server UPT TI kini hanya terbuka dengan kartu akses yang terdaftar, dan tamu harus menukar identitas di meja keamanan sebelum diantar masuk. Kontrol yang diterapkan adalah ...",
+   "o": [
+    "A.7.1 Batas keamanan fisik",
+    "A.7.6 Bekerja di area aman",
+    "A.7.4 Pemantauan keamanan fisik",
+    "A.7.2 Pengendalian akses masuk fisik"
+   ],
+   "a": 3,
+   "e": "A.7.2 meminta area aman dilindungi dengan pengendalian masuk dan titik akses yang sesuai agar hanya orang berwenang yang masuk. A.7.6 baru mengatur perilaku orang setelah berada di dalam area aman.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 4"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 15"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w3-020",
+   "desk": 3,
+   "bagian": "A.7.1 sampai A.7.14 · Kontrol fisik",
+   "type": "situasi",
+   "q": "Ruang arsip bagian akademik yang menyimpan berkas ijazah ditempatkan di lantai yang jarang dilalui umum, tidak diberi papan nama yang menyebut isinya, dan jendelanya memakai kaca buram agar isinya tidak terlihat dari koridor. Kontrol yang paling tepat adalah ...",
+   "o": [
+    "A.7.3 Pengamanan kantor, ruangan, dan fasilitas",
+    "A.7.7 Meja bersih dan layar bersih (clear desk and clear screen)",
+    "A.7.1 Batas keamanan fisik",
+    "A.7.2 Pengendalian akses masuk fisik"
+   ],
+   "a": 0,
+   "e": "Rancangan keamanan untuk satu ruangan, termasuk letak, penanda, dan pandangan dari luar, termasuk A.7.3. A.7.1 menetapkan garis batas area secara keseluruhan, sedangkan situasi ini mengatur ruangan tertentu di dalamnya.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 4"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 16"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w3-021",
+   "desk": 3,
+   "bagian": "A.7.1 sampai A.7.14 · Kontrol fisik",
+   "type": "situasi",
+   "q": "Gedung pusat data kampus dipasangi alarm penyusup dan CCTV yang diawasi petugas keamanan sepanjang hari dan malam, dan alarm itu diuji setiap bulan. Kontrol yang diterapkan adalah ...",
+   "o": [
+    "A.7.2 Pengendalian akses masuk fisik",
+    "A.7.4 Pemantauan keamanan fisik",
+    "A.7.1 Batas keamanan fisik",
+    "A.7.5 Perlindungan terhadap ancaman fisik dan lingkungan"
+   ],
+   "a": 1,
+   "e": "A.7.4 meminta lokasi dipantau terus-menerus terhadap akses fisik tanpa izin, dan slide dosen menyebut alarm penyusup, CCTV, serta pengujian berkala. A.7.2 mencegah orang masuk, sedangkan pemantauan mendeteksi orang yang tetap berhasil masuk.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 4"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 17"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w3-022",
+   "desk": 3,
+   "bagian": "A.7.1 sampai A.7.14 · Kontrol fisik",
+   "type": "situasi",
+   "q": "Ruang server di lantai dasar pernah tergenang saat hujan deras. Kampus lalu memasang sensor air di bawah lantai panggung, detektor asap, dan alat pemadam api berbahan gas. Kontrol yang diterapkan adalah ...",
+   "o": [
+    "A.7.11 Utilitas pendukung",
+    "A.7.3 Pengamanan kantor, ruangan, dan fasilitas",
+    "A.7.13 Pemeliharaan peralatan",
+    "A.7.5 Perlindungan terhadap ancaman fisik dan lingkungan"
+   ],
+   "a": 3,
+   "e": "A.7.5 meminta perlindungan terhadap ancaman fisik dan lingkungan seperti banjir dan kebakaran dirancang dan diterapkan. A.7.11 mengurus kegagalan utilitas pendukung seperti listrik, sedangkan genangan air dan api adalah ancaman lingkungan.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 5"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 18"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w3-023",
+   "desk": 3,
+   "bagian": "A.7.1 sampai A.7.14 · Kontrol fisik",
+   "type": "situasi",
+   "q": "Kampus menetapkan aturan bagi siapa pun yang sudah berada di dalam ruang server: tidak boleh memotret rak, tidak boleh bekerja seorang diri, dan tidak boleh membawa media penyimpanan pribadi. Kontrol yang diterapkan adalah ...",
+   "o": [
+    "A.7.6 Bekerja di area aman",
+    "A.7.2 Pengendalian akses masuk fisik",
+    "A.7.3 Pengamanan kantor, ruangan, dan fasilitas",
+    "A.7.4 Pemantauan keamanan fisik"
+   ],
+   "a": 0,
+   "e": "A.7.6 meminta langkah keamanan untuk orang yang bekerja di area aman, yaitu aturan perilaku setelah berada di dalam. A.7.2 berhenti di pintu, karena hanya mengatur siapa yang boleh masuk.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 5"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 19"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w3-024",
+   "desk": 3,
+   "bagian": "A.7.1 sampai A.7.14 · Kontrol fisik",
+   "type": "situasi",
+   "q": "Sebelum pulang, staf bagian keuangan memasukkan slip gaji dan flashdisk ke laci terkunci, dan komputernya terkunci otomatis setiap kali ditinggal. Kontrol yang diterapkan adalah ...",
+   "o": [
+    "A.7.10 Media penyimpanan",
+    "A.7.8 Penempatan dan perlindungan peralatan",
+    "A.7.7 Meja bersih dan layar bersih (clear desk and clear screen)",
+    "A.7.3 Pengamanan kantor, ruangan, dan fasilitas"
+   ],
+   "a": 2,
+   "e": "Kertas dan media lepas yang disimpan dari meja serta layar yang terkunci saat ditinggal adalah aturan meja bersih dan layar bersih menurut A.7.7. A.7.10 mengatur media penyimpanan sepanjang siklus hidupnya, sedangkan situasi ini hanya tentang meja dan layar.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 5"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 20 sampai 21"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w3-025",
+   "desk": 3,
+   "bagian": "A.7.1 sampai A.7.14 · Kontrol fisik",
+   "type": "situasi",
+   "q": "Server laboratorium jaringan dipindahkan dari dekat dispenser air dan jendela yang terkena matahari ke rak terkunci di ruangan berpendingin, lalu dipasangi pelindung lonjakan arus listrik. Kontrol yang diterapkan adalah ...",
+   "o": [
+    "A.7.8 Penempatan dan perlindungan peralatan",
+    "A.7.11 Utilitas pendukung",
+    "A.7.5 Perlindungan terhadap ancaman fisik dan lingkungan",
+    "A.7.12 Keamanan pengabelan"
+   ],
+   "a": 0,
+   "e": "Slide A.7.8 menyebut menjauhkan peralatan dari panas dan cairan, ruangan dengan suhu terkendali, rak yang dapat dikendalikan aksesnya, dan perangkat pencegah lonjakan arus. A.7.11 melindungi pasokan utilitasnya, sedangkan situasi ini mengatur letak peralatan.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 5"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 22"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w3-026",
+   "desk": 3,
+   "bagian": "A.7.1 sampai A.7.14 · Kontrol fisik",
+   "type": "situasi",
+   "q": "Seorang dosen membawa laptop inventaris kampus ke konferensi di luar kota. Panduan kampus meminta laptop tidak ditinggal tanpa pengawasan, peminjamannya dicatat beserta penanggung jawabnya, dan pengamanannya disesuaikan dengan risiko lokasi tujuan. Kontrol yang paling tepat adalah ...",
+   "o": [
+    "A.6.7 Kerja jarak jauh (remote working)",
+    "A.7.10 Media penyimpanan",
+    "A.7.9 Keamanan aset di luar lokasi organisasi",
+    "A.5.11 Pengembalian aset"
+   ],
+   "a": 2,
+   "e": "Slide A.7.9 menyebut peralatan tidak ditinggal tanpa pengawasan, dokumentasi peralatan dan penanggung jawabnya, dan pertimbangan risiko lokasi. A.6.7 mengatur pegawai yang bekerja jarak jauh, sedangkan situasi ini tentang melindungi aset yang dibawa keluar.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 5"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 23"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w3-027",
+   "desk": 3,
+   "bagian": "A.7.1 sampai A.7.14 · Kontrol fisik",
+   "type": "situasi",
+   "q": "UPT TI mencatat setiap hard disk eksternal yang dibeli, memberi label sesuai klasifikasi isinya, mengirimkannya ke kampus cabang dalam wadah tersegel, dan memusnahkannya dengan degaussing saat tidak dipakai lagi. Kontrol yang diterapkan adalah ...",
+   "o": [
+    "A.7.14 Pembuangan atau penggunaan kembali peralatan secara aman",
+    "A.5.13 Pelabelan informasi",
+    "A.7.7 Meja bersih dan layar bersih (clear desk and clear screen)",
+    "A.7.10 Media penyimpanan"
+   ],
+   "a": 3,
+   "e": "A.7.10 meminta media penyimpanan dikelola sepanjang siklus hidupnya, dari pengadaan, penggunaan, pengangkutan, sampai pembuangan. A.7.14 memeriksa peralatan utuh sebelum dibuang atau dipakai ulang, sedangkan situasi ini mengikuti media dari awal sampai akhir.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 5"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 24 sampai 25"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w3-028",
+   "desk": 3,
+   "bagian": "A.7.1 sampai A.7.14 · Kontrol fisik",
+   "type": "situasi",
+   "q": "Server SIA dihubungkan ke UPS dan genset, pasokan listriknya diambil dari dua jalur PLN, dan kondisi baterai UPS dipantau dengan peringatan bila terjadi kerusakan. Kontrol yang diterapkan adalah ...",
+   "o": [
+    "A.7.11 Utilitas pendukung",
+    "A.7.12 Keamanan pengabelan",
+    "A.7.5 Perlindungan terhadap ancaman fisik dan lingkungan",
+    "A.7.13 Pemeliharaan peralatan"
+   ],
+   "a": 0,
+   "e": "A.7.11 melindungi fasilitas pengolahan informasi dari kegagalan listrik dan utilitas lain, dan slide dosen menyebut pasokan lebih dari satu serta pemantauan dengan peringatan. A.7.12 melindungi kabelnya dari penyadapan dan kerusakan, bukan ketersediaan pasokan listriknya.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 5"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 26"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w3-029",
+   "desk": 3,
+   "bagian": "A.7.1 sampai A.7.14 · Kontrol fisik",
+   "type": "situasi",
+   "q": "Kabel fiber optik antargedung ditanam di dalam pipa pelindung, kabel listrik dan kabel data di ruang server dipisahkan, dan panel patch dikunci. Kontrol yang diterapkan adalah ...",
+   "o": [
+    "A.8.20 Keamanan jaringan",
+    "A.7.11 Utilitas pendukung",
+    "A.7.12 Keamanan pengabelan",
+    "A.7.8 Penempatan dan perlindungan peralatan"
+   ],
+   "a": 2,
+   "e": "A.7.12 meminta kabel listrik dan data dilindungi secara fisik dari penyadapan, interferensi, dan kerusakan. A.8.20 mengamankan jaringan secara logis, misalnya konfigurasi perangkat jaringan, sedangkan pipa pelindung dan pemisahan kabel adalah pengamanan fisik.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 5"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 27"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w3-030",
+   "desk": 3,
+   "bagian": "A.7.1 sampai A.7.14 · Kontrol fisik",
+   "type": "situasi",
+   "q": "Server dan switch laboratorium diservis setiap tiga bulan oleh teknisi bersertifikat. Setiap servis dicatat, diawasi staf UPT TI, dan hasilnya diperiksa sebelum perangkat dipakai kembali. Kontrol yang diterapkan adalah ...",
+   "o": [
+    "A.7.8 Penempatan dan perlindungan peralatan",
+    "A.7.14 Pembuangan atau penggunaan kembali peralatan secara aman",
+    "A.7.11 Utilitas pendukung",
+    "A.7.13 Pemeliharaan peralatan"
+   ],
+   "a": 3,
+   "e": "Slide A.7.13 menyebut pemeliharaan dilakukan personel yang kompeten, terdokumentasi, serta terawasi dan terverifikasi. A.7.14 berlaku saat peralatan akan dibuang atau dipakai ulang, sedangkan di sini perangkat tetap dipakai setelah diservis.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 5"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 28"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w3-031",
+   "desk": 3,
+   "bagian": "A.7.1 sampai A.7.14 · Kontrol fisik",
+   "type": "situasi",
+   "q": "Sebelum PC laboratorium lama dihibahkan ke sekolah mitra, UPT TI menimpa seluruh isi hard disk-nya dengan alat penghapus aman, menghapus lisensi perangkat lunak kampus, dan mencatat hasil pemeriksaannya. Kontrol yang diterapkan adalah ...",
+   "o": [
+    "A.7.10 Media penyimpanan",
+    "A.7.14 Pembuangan atau penggunaan kembali peralatan secara aman",
+    "A.5.9 Inventarisasi informasi dan aset terkait lainnya",
+    "A.5.11 Pengembalian aset"
+   ],
+   "a": 1,
+   "e": "A.7.14 meminta peralatan yang berisi media penyimpanan diverifikasi bahwa data sensitif dan perangkat lunak berlisensi sudah dihapus atau ditimpa sebelum dibuang atau dipakai ulang. A.7.10 mengelola media penyimpanan lepas sepanjang siklus hidupnya, sedangkan yang diperiksa di sini adalah PC utuh.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 5"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 29"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w3-033",
+   "desk": 3,
+   "bagian": "A.7.1 sampai A.7.14 · Kontrol fisik",
+   "type": "cnc",
+   "q": "Temuan audit: UPS tersedia untuk server utama dan dilakukan pemeriksaan berkala terhadap kondisi baterainya. Penilaian yang tepat adalah ...",
+   "o": [
+    "Sesuai, A.7.12 Keamanan pengabelan",
+    "Sesuai, A.7.11 Utilitas pendukung",
+    "Tidak sesuai, A.7.11 Utilitas pendukung",
+    "Sesuai, A.7.5 Perlindungan terhadap ancaman fisik dan lingkungan"
+   ],
+   "a": 1,
+   "e": "UPS adalah perlindungan terhadap kegagalan listrik menurut A.7.11, dan slide dosen meminta perangkat pendukung selalu diperiksa dan dipelihara, jadi kondisinya sesuai. A.7.12 tentang perlindungan kabel, yang tidak disebut dalam temuan.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 5"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 26"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Annex 6-8 no. 6"
+  },
+  {
+   "id": "w3-034",
+   "desk": 3,
+   "bagian": "A.7.1 sampai A.7.14 · Kontrol fisik",
+   "type": "cnc",
+   "q": "Temuan audit: ruang server memiliki pintu dengan akses kartu. Namun, kartu milik tiga mantan karyawan masih aktif. Penilaian yang tepat adalah ...",
+   "o": [
+    "Sesuai, A.7.2 Pengendalian akses masuk fisik",
+    "Tidak sesuai, A.7.1 Batas keamanan fisik",
+    "Tidak sesuai, A.7.2 Pengendalian akses masuk fisik",
+    "Tidak sesuai, A.7.4 Pemantauan keamanan fisik"
+   ],
+   "a": 2,
+   "e": "A.7.2 bertujuan memastikan hanya akses fisik yang berwenang yang terjadi, dan mantan karyawan tidak lagi berwenang, sehingga kartu yang masih aktif tidak sesuai. Pintu berkartu membuat kontrol tampak ada, tetapi tidak membatasi akses pada orang yang berhak.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 4"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 15"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Annex 6-8 no. 15"
+  },
+  {
+   "id": "w3-038",
+   "desk": 3,
+   "bagian": "A.7.1 sampai A.7.14 · Kontrol fisik",
+   "type": "cnc",
+   "q": "Temuan audit: komputer bagian keuangan tetap menampilkan data gaji ketika pegawai meninggalkan meja untuk makan siang. Penilaian yang tepat adalah ...",
+   "o": [
+    "Tidak sesuai, A.7.8 Penempatan dan perlindungan peralatan",
+    "Tidak sesuai, A.7.7 Meja bersih dan layar bersih (clear desk and clear screen)",
+    "Tidak sesuai, A.7.3 Pengamanan kantor, ruangan, dan fasilitas",
+    "Tidak sesuai, A.7.6 Bekerja di area aman"
+   ],
+   "a": 1,
+   "e": "A.7.7 meminta aturan layar bersih untuk fasilitas pengolahan informasi, sehingga layar yang tetap menampilkan data gaji saat ditinggal tidak sesuai. A.7.8 mengatur letak peralatan agar aman dari ancaman lingkungan dan akses tanpa izin, bukan layar yang tidak dikunci.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 5"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 20 sampai 21"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Annex 6-8 no. 29"
+  },
+  {
+   "id": "w3-039",
+   "desk": 3,
+   "bagian": "A.7.1 sampai A.7.14 · Kontrol fisik",
+   "type": "pg",
+   "q": "Menurut slide A.7.4, desain sistem pemantauan keamanan fisik harus dirahasiakan karena ...",
+   "o": [
+    "Desain itu merupakan hak cipta penyedia layanan pemantauan",
+    "Pengungkapannya dapat memudahkan pembobolan yang tidak terdeteksi",
+    "Rekaman video harus dihapus setelah masa simpannya berakhir",
+    "Panel alarm hanya boleh diketahui oleh manajemen puncak"
+   ],
+   "a": 1,
+   "e": "Langkah kedua pada slide A.7.4 meminta desain sistem pemantauan dirahasiakan karena pengungkapannya dapat memudahkan pembobolan yang tidak terdeteksi. Masa simpan rekaman video memang disebut pada slide yang sama, tetapi sebagai pertimbangan hukum, bukan alasan kerahasiaan desain.",
+   "src": [
+    {
+     "k": "annex68",
+     "at": "hlm. 17"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w3-040",
+   "desk": 3,
+   "bagian": "A.7.1 sampai A.7.14 · Kontrol fisik",
+   "type": "pg",
+   "q": "Slide A.7.10 menyebut beberapa metode pemusnahan aman untuk media yang berisi informasi sensitif. Yang tidak termasuk metode tersebut adalah ...",
+   "o": [
+    "Degaussing",
+    "Dijadikan bubur kertas (pulped)",
+    "Menghapus berkas lalu mengosongkan recycle bin",
+    "Secure format"
+   ],
+   "a": 2,
+   "e": "Slide A.7.10 menyebut penghancuran fisik, dibakar, dijadikan bubur kertas, secure format, dan degaussing. Menghapus berkas biasa tidak tercantum dan tidak menjamin data hilang, sedangkan secure format memang tercantum walaupun terdengar mirip.",
+   "src": [
+    {
+     "k": "annex68",
+     "at": "hlm. 24"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w3-041",
+   "desk": 3,
+   "bagian": "A.7.1 sampai A.7.14 · Kontrol fisik",
+   "type": "bs",
+   "q": "Menurut teks resmi Annex A, kontrol A.7.10 Media penyimpanan hanya berlaku ketika media akan dibuang.",
+   "o": [
+    "Benar",
+    "Salah"
+   ],
+   "a": 1,
+   "e": "Teks resmi A.7.10 meminta media dikelola sepanjang siklus hidupnya: pengadaan, penggunaan, pengangkutan, dan pembuangan. Teks kontrol di slide terpotong dan baru dimulai dari kata disposal, sehingga yang diikuti adalah teks resmi.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 5"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 24"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  }
+ ]
+}

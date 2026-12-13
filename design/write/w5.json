@@ -1,0 +1,1564 @@
+{
+  "desk": 2,
+  "insert": [
+    {
+      "after": "Sasaran keamanan informasi dan prinsip SMART",
+      "desk": 2,
+      "bagian": [
+        {
+          "h": "Klausul 6.1.1 dan 6.3 · Tindakan umum dan perencanaan perubahan",
+          "kind": "dosen",
+          "part": null,
+          "p": [
+            "Klausul 6.1.1 adalah titik awal perencanaan SMKI. Saat merencanakan, organisasi mempertimbangkan isu yang ditentukan pada klausul 4.1 dan persyaratan pihak berkepentingan pada klausul 4.2, lalu menentukan risiko dan peluang yang perlu ditangani. Penanganan itu dimaksudkan agar SMKI mencapai hasil yang diharapkan, efek yang tidak diinginkan dapat dicegah atau dikurangi, dan peningkatan berkelanjutan tercapai. Organisasi kemudian merencanakan tindakan atas risiko dan peluang tersebut, cara memadukan serta menjalankan tindakan itu di dalam proses SMKI, dan cara mengevaluasi efektivitasnya.",
+            "Slide Pertemuan 2 membagi klausul 6 menjadi tiga bagian: 6.1 tentang tindakan terhadap risiko dan peluang (berisi 6.1.1, 6.1.2, dan 6.1.3), 6.2 tentang sasaran keamanan informasi dan rencana pencapaiannya, serta 6.3 tentang perencanaan perubahan. Langkah penerapan yang disebut slide adalah menetapkan kebijakan dan proses manajemen risiko, menyusun daftar risiko (*risk register*), menetapkan sasaran SMKI, dan menyusun *Statement of Applicability*, disertai pemantauan dan peninjauan agar SMKI tetap efektif dan terus membaik.",
+            "Klausul 6.1.1 dan 6.3 sendiri tidak meminta informasi terdokumentasi. Dokumen klausul 6 datang dari subklausul lain. Pada 6.1.2 organisasi menyimpan informasi terdokumentasi tentang proses penilaian risiko. Pada 6.1.3 organisasi menyimpan informasi terdokumentasi tentang proses penanganan risiko, menghasilkan *Statement of Applicability* (butir d), dan merumuskan rencana penanganan risiko (butir e). Pada 6.2 sasaran keamanan informasi tersedia sebagai informasi terdokumentasi.",
+            "Klausul 6.2 juga meminta organisasi merencanakan cara mencapai sasaran tersebut. Rencana itu menetapkan apa yang akan dikerjakan, sumber daya yang dibutuhkan, siapa penanggung jawabnya, kapan pekerjaan selesai, dan bagaimana hasilnya dievaluasi. Sebagai contoh, sasaran agar semua akun dosen di Moodle memakai autentikasi dua faktor perlu dilengkapi nama penanggung jawab di UPT TI, anggaran lisensi, tenggat, dan ukuran keberhasilannya.",
+            "Klausul 6.3 hanya memuat satu ketentuan: bila organisasi menyimpulkan SMKI perlu diubah, perubahan itu dilaksanakan secara terencana. Ketentuan ini menyangkut sistem manajemennya, misalnya perluasan ruang lingkup SMKI ke kampus cabang atau penggabungan dua unit pengelola data. Klausul 8.1 mengatur hal yang berdekatan pada tingkat operasi, yaitu mengendalikan perubahan yang direncanakan dan meninjau akibat perubahan yang tidak disengaja."
+          ],
+          "sumber": [
+            {
+              "k": "iso27001",
+              "at": "hlm. 3 sampai 5, 7"
+            },
+            {
+              "k": "week2",
+              "at": "hlm. 3 sampai 4, 6, 22"
+            }
+          ]
+        },
+        {
+          "h": "Klausul 7 · Dukungan",
+          "kind": "dosen",
+          "part": null,
+          "p": [
+            "Klausul 7.1 meminta organisasi menentukan dan menyediakan sumber daya untuk membangun, menerapkan, memelihara, dan terus meningkatkan SMKI. Slide Pertemuan 2 menyebut kompetensi dan konsep 4P sebagai pertimbangan saat mengalokasikan sumber daya. Slide berjudul 7.1 *Resources* memberi contoh susunan organisasi SMKI: *Top Management* SMKI membawahi Koordinator SMKI dan Koordinator Audit SMKI, lalu Koordinator SMKI membawahi koordinator unit kerja, pengelolaan aset, manajemen risiko, keamanan fisik dan lingkungan, akses *logical*, standar dan kepatuhan, keamanan operasional sistem informasi, insiden keamanan informasi, serta *business continuity plan*. Lapisan paling bawah diagram itu adalah personel organisasi.",
+            "Klausul 7.2 tentang kompetensi memuat empat kewajiban. Organisasi menentukan kompetensi yang dibutuhkan dari orang yang bekerja di bawah kendalinya dan memengaruhi kinerja keamanan informasi. Organisasi memastikan orang tersebut kompeten atas dasar pendidikan, pelatihan, atau pengalaman yang sesuai. Bila perlu, organisasi mengambil tindakan untuk memperoleh kompetensi itu lalu mengevaluasi efektivitas tindakannya. Organisasi juga menyimpan informasi terdokumentasi yang sesuai sebagai bukti kompetensi. Catatan standar memberi contoh tindakan berupa pelatihan, pembimbingan (*mentoring*), pemindahan tugas pegawai, atau perekrutan dan pengontrakan orang yang kompeten. Sertifikat pelatihan administrator jaringan UPT TI, misalnya, dapat menjadi bukti untuk kewajiban terakhir.",
+            "Klausul 7.3 tentang kesadaran (*awareness*) meminta setiap orang yang bekerja di bawah kendali organisasi memahami kebijakan keamanan informasi, kontribusinya terhadap efektivitas SMKI termasuk manfaat kinerja keamanan yang lebih baik, dan akibat bila tidak memenuhi persyaratan SMKI. Kompetensi menyangkut kemampuan melakukan pekerjaan, sedangkan kesadaran menyangkut pemahaman atas kebijakan dan konsekuensinya. Klausul 7.4 meminta organisasi menentukan kebutuhan komunikasi internal dan eksternal yang relevan dengan SMKI: apa yang dikomunikasikan, kapan, dengan siapa, dan bagaimana caranya. Teks 7.1, 7.3, dan 7.4 tidak mewajibkan informasi terdokumentasi.",
+            "Menurut 7.5.1, SMKI memuat dua jenis informasi terdokumentasi, yaitu yang diwajibkan standar dan yang ditetapkan organisasi karena diperlukan agar SMKI efektif. Catatan standar menjelaskan bahwa banyaknya dokumen dapat berbeda antarorganisasi karena ukuran dan jenis kegiatan, kerumitan proses dan interaksinya, serta kompetensi orang-orangnya. Klausul 7.5.2 mengatur pembuatan dan pembaruan dokumen. Setiap dokumen perlu memiliki identitas dan deskripsi seperti judul, tanggal, penulis, atau nomor rujukan; format seperti bahasa, versi perangkat lunak, dan grafik; media kertas atau elektronik; serta tinjauan dan persetujuan atas kesesuaian dan kecukupannya.",
+            "Klausul 7.5.3 menyebut dua tujuan pengendalian dokumen. Dokumen harus tersedia dan layak dipakai di tempat dan pada saat diperlukan, dan dokumen harus terlindungi secara memadai, misalnya dari hilangnya kerahasiaan, penggunaan yang tidak semestinya, atau hilangnya integritas. Untuk itu organisasi menangani distribusi, akses, pengambilan, dan penggunaan; penyimpanan dan pemeliharaan, termasuk menjaga dokumen tetap terbaca; pengendalian perubahan seperti kontrol versi; serta retensi dan disposisi. Dokumen yang berasal dari luar organisasi dan diperlukan untuk SMKI, misalnya peraturan pemerintah yang menjadi acuan, juga diidentifikasi dan dikendalikan. Catatan standar menambahkan bahwa keputusan akses dapat berupa izin melihat saja atau izin melihat sekaligus mengubah."
+          ],
+          "sumber": [
+            {
+              "k": "iso27001",
+              "at": "hlm. 6 sampai 7"
+            },
+            {
+              "k": "week2",
+              "at": "hlm. 34 sampai 43"
+            }
+          ]
+        },
+        {
+          "h": "Klausul 8 · Operasi",
+          "kind": "dosen",
+          "part": null,
+          "p": [
+            "Klausul 8.1 meminta organisasi merencanakan, menerapkan, dan mengendalikan proses yang diperlukan untuk memenuhi persyaratan dan menjalankan tindakan yang ditetapkan pada klausul 6. Caranya adalah menetapkan kriteria untuk proses itu dan mengendalikan proses sesuai kriteria tersebut. Informasi terdokumentasi disediakan sejauh diperlukan untuk memberi keyakinan bahwa proses telah berjalan sesuai rencana. Organisasi juga mengendalikan perubahan yang direncanakan, meninjau akibat perubahan yang tidak disengaja sambil mengurangi dampak buruknya bila perlu, dan memastikan proses, produk, atau layanan dari pihak luar yang relevan dengan SMKI tetap dikendalikan. Bila server Moodle sebuah kampus dikelola penyedia *hosting*, pekerjaan penyedia itu termasuk yang harus dikendalikan.",
+            "Klausul 8.2 mewajibkan penilaian risiko keamanan informasi dijalankan pada interval yang direncanakan, atau ketika perubahan signifikan diusulkan atau terjadi, dengan memakai kriteria dari 6.1.2 a. Hasil setiap penilaian disimpan sebagai informasi terdokumentasi. Klausul 8.3 meminta organisasi menerapkan rencana penanganan risiko dan menyimpan catatan hasil penanganannya. Pasangan ini mudah tertukar dengan 6.1.2 dan 6.1.3. Pada klausul 6 organisasi menetapkan dan menerapkan proses penilaian dan penanganan risiko, menyusun rencana penanganan, dan menyimpan dokumen tentang prosesnya. Pada klausul 8 penilaian diulang sesuai jadwal atau saat ada perubahan signifikan, rencana penanganan dijalankan, dan yang disimpan adalah hasil keduanya.",
+            "Slide tahap DO pada Pertemuan 2 (menerapkan dan menjalankan SMKI) memuat tujuh langkah: melaksanakan penanganan risiko, mengalokasikan sumber daya oleh manajemen, menerapkan kontrol dengan menyusun prosedur yang memang diperlukan, menyelenggarakan pendidikan dan pelatihan, mengelola operasi, mengelola sumber daya, dan menangani insiden keamanan. Contoh dokumen terkait pada slide antara lain rencana penanganan risiko, rencana pendidikan dan pelatihan keamanan informasi, prosedur identifikasi aset informasi, prosedur pengelolaan dokumen SMKI, laporan operasi keamanan informasi, serta rencana dan laporan penanganan insiden. Untuk langkah pertama, slide menyebut kriteria penerimaan risiko dan Annex A sebagai pertimbangan."
+          ],
+          "sumber": [
+            {
+              "k": "iso27001",
+              "at": "hlm. 4, 7 sampai 8"
+            },
+            {
+              "k": "week2",
+              "at": "hlm. 32 sampai 33, 44 sampai 45"
+            }
+          ]
+        },
+        {
+          "h": "Klausul 9 · Evaluasi kinerja",
+          "kind": "dosen",
+          "part": null,
+          "p": [
+            "Klausul 9.1 meminta organisasi menentukan enam hal: apa yang perlu dipantau dan diukur, termasuk proses dan kontrol keamanan informasi; metode pemantauan, pengukuran, analisis, dan evaluasi yang menjamin hasil valid; kapan pemantauan dan pengukuran dilakukan; siapa yang melakukannya; kapan hasilnya dianalisis dan dievaluasi; serta siapa yang menganalisis dan mengevaluasinya. Metode yang dipilih sebaiknya memberi hasil yang dapat dibandingkan dan dapat diulang agar dianggap valid. Hasil pemantauan dan pengukuran dibuktikan dengan informasi terdokumentasi. Atas dasar itu organisasi mengevaluasi kinerja keamanan informasi dan efektivitas SMKI. Slide langkah pemantauan prosedur dan kontrol menyebut sasaran SMKI, penilaian risiko, dan rencana mitigasi risiko sebagai pertimbangan.",
+            "Menurut 9.2.1, audit internal dilakukan pada selang waktu yang direncanakan untuk memberi informasi apakah SMKI sesuai dengan persyaratan organisasi sendiri dan persyaratan standar, serta apakah SMKI diterapkan dan dipelihara secara efektif. Klausul 9.2.2 meminta organisasi merencanakan, menetapkan, menerapkan, dan memelihara program audit yang mencakup frekuensi, metode, tanggung jawab, persyaratan perencanaan, dan pelaporan. Program itu mempertimbangkan pentingnya proses yang diaudit dan hasil audit sebelumnya. Untuk setiap audit, organisasi menetapkan kriteria dan ruang lingkup, memilih auditor yang menjamin objektivitas dan ketidakberpihakan, dan memastikan hasilnya dilaporkan kepada manajemen terkait. Organisasi wajib dapat menunjukkan dokumen yang membuktikan pelaksanaan program audit dan hasil auditnya. Slide langkah audit internal menambahkan tiga pertimbangan: ketersediaan auditor internal, kompetensi auditor internal, dan program audit.",
+            "Tinjauan manajemen menurut 9.3.1 dijalankan oleh manajemen puncak secara berkala sesuai rencana agar SMKI tetap sesuai, memadai, dan efektif. Masukannya ditetapkan pada 9.3.2: status tindakan dari tinjauan sebelumnya; perubahan isu eksternal dan internal; perubahan kebutuhan dan harapan pihak berkepentingan; umpan balik kinerja keamanan informasi, termasuk tren ketidaksesuaian dan tindakan korektif, hasil pemantauan dan pengukuran, hasil audit, serta pemenuhan sasaran; umpan balik pihak berkepentingan; hasil penilaian risiko dan status rencana penanganan risiko; serta peluang peningkatan berkelanjutan. Keluarannya menurut 9.3.3 berupa keputusan tentang peluang peningkatan dan kebutuhan perubahan SMKI, dan hasil tinjauan itu harus terekam dalam informasi terdokumentasi. Slide langkah tinjauan manajemen menyebut agenda masukan dan keluaran sebagai pertimbangan utamanya."
+          ],
+          "sumber": [
+            {
+              "k": "iso27001",
+              "at": "hlm. 8 sampai 9"
+            },
+            {
+              "k": "week2",
+              "at": "hlm. 47 sampai 54"
+            }
+          ]
+        },
+        {
+          "h": "Klausul 10 · Peningkatan",
+          "kind": "dosen",
+          "part": null,
+          "p": [
+            "Klausul 10.1 meminta organisasi terus meningkatkan kesesuaian, kecukupan, dan efektivitas SMKI. Tiga kata yang sama juga muncul pada 9.3.1. Di sana manajemen puncak meninjau SMKI pada waktu yang direncanakan, sedangkan 10.1 mewajibkan organisasi memperbaikinya secara terus-menerus. Slide tahap ACT memuat dua langkah, yaitu melaksanakan tindakan perbaikan (tindakan korektif dan tindakan pencegahan) dan mengomunikasikan tindakan yang telah diambil, dengan contoh dokumen rencana penanganan risiko serta prosedur tindakan korektif dan pencegahan. Pertimbangan langkah perbaikan pada slide adalah kebijakan, prosedur, dan kontrol; audit internal; tinjauan manajemen; serta ketidaksesuaian. Teks resmi 10.2 hanya menyebut tindakan korektif, sehingga istilah tindakan pencegahan berasal dari slide.",
+            "Klausul 10.2 mengatur langkah ketika ketidaksesuaian terjadi. Pertama, organisasi bereaksi dengan mengendalikan dan mengoreksi ketidaksesuaian serta menangani akibatnya. Kedua, organisasi mengevaluasi perlunya tindakan untuk menghilangkan penyebab agar ketidaksesuaian tidak terulang atau muncul di tempat lain, dengan meninjau ketidaksesuaian itu, menentukan penyebabnya, dan memeriksa apakah ketidaksesuaian serupa sudah ada atau dapat terjadi. Ketiga, organisasi menjalankan tindakan yang diperlukan, meninjau efektivitas tindakan korektif, dan mengubah SMKI bila perlu. Tindakan korektif harus sepadan dengan dampak ketidaksesuaian yang dihadapi.",
+            "Dua hal wajib tercatat pada 10.2: sifat ketidaksesuaian beserta tindakan lanjutan yang diambil, dan hasil setiap tindakan korektif. Klausul 10.1 tidak meminta dokumen. Sebagai contoh di laboratorium komputer, auditor menemukan cadangan data nilai praktikum tidak dibuat selama dua minggu. Menjalankan pencadangan yang terlewat adalah koreksi. Menelusuri penyebabnya, misalnya jadwal otomatis yang terhapus saat server diperbarui, lalu menambahkan pemeriksaan jadwal setelah setiap pembaruan adalah tindakan korektif."
+          ],
+          "sumber": [
+            {
+              "k": "iso27001",
+              "at": "hlm. 9 sampai 10"
+            },
+            {
+              "k": "week2",
+              "at": "hlm. 55 sampai 58"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "after": "SMKI menjaga tiga aspek melalui pengelolaan risiko",
+      "desk": 1,
+      "bagian": [
+        {
+          "h": "Istilah dasar menurut ISO/IEC 27000",
+          "kind": "dosen",
+          "part": null,
+          "p": [
+            "Klausul 3 ISO/IEC 27001:2022 menyatakan bahwa istilah dan definisinya mengikuti ISO/IEC 27000. Slide Pertemuan 1 mengutip dua definisi dari ISO 27000:2018. Sistem manajemen adalah kerangka yang mencakup pedoman, kebijakan, prosedur, proses, dan sumber daya terkait agar organisasi mencapai tujuannya. Keamanan informasi adalah keadaan ketika informasi tetap terjaga kerahasiaan, integritas, dan ketersediaannya. Slide istilah menambahkan *access control*, yaitu sarana untuk memastikan akses fisik dan logis ke aset diizinkan dan dibatasi sesuai kebutuhan bisnis dan keamanan informasi, serta *information system*, yaitu kumpulan aplikasi, layanan, aset teknologi informasi, atau komponen lain yang menangani informasi.",
+            "Serangan (*attack*) adalah upaya tanpa izin, berhasil maupun gagal, untuk menghancurkan, mengubah, melumpuhkan, atau memperoleh akses ke aset, termasuk upaya membuka, mencuri, atau memakai aset tanpa hak. Karena upaya yang gagal ikut terhitung, percobaan menebak kata sandi akun SIA yang akhirnya terblokir tetap tergolong serangan. Ancaman (*threat*) adalah sumber yang berpotensi memicu insiden yang tidak diinginkan, sedangkan kerentanan (*vulnerabilities*) adalah titik lemah yang dapat dimanfaatkan ancaman itu.",
+            "Slide istilah tidak memuat definisi peristiwa (*event*) dan insiden (*incident*). Hubungan keduanya terlihat pada Annex A. Kontrol A.6.8 meminta organisasi menyediakan jalur bagi personel untuk melaporkan peristiwa keamanan informasi yang teramati atau dicurigai. Kontrol A.5.25 meminta setiap peristiwa dinilai, lalu diputuskan apakah peristiwa itu dikategorikan sebagai insiden. Dari kedua kontrol itu dapat disimpulkan bahwa cakupan peristiwa lebih luas, dan hanya sebagian peristiwa yang setelah dinilai ditetapkan sebagai insiden. Pelanggaran keamanan informasi (*information security breach*) menurut slide adalah kompromi keamanan yang berujung pada perusakan, kehilangan, pengubahan, pengungkapan, atau akses yang tidak diinginkan terhadap informasi yang dilindungi. Sebagai ilustrasi, rangkaian *login* gagal ke SIA tercatat sebagai peristiwa, UPT TI menilainya dan dapat menetapkannya sebagai insiden, dan bila nilai mahasiswa sempat terbaca pihak luar, kejadian itu sudah menjadi pelanggaran.",
+            "Pihak berkepentingan (*interested party*) adalah orang atau organisasi yang dapat memengaruhi, dipengaruhi, atau merasa dipengaruhi oleh suatu keputusan atau kegiatan. Slide juga memisahkan dua jenis informasi. Informasi rahasia (*confidential information*) tidak boleh tersedia atau terbuka bagi orang, entitas, maupun proses yang tidak memiliki wewenang, sehingga cakupannya terbatas pada kerahasiaan. Informasi sensitif (*sensitive information*) perlu dilindungi dari ketidaktersediaan, akses tanpa izin, pengubahan, atau pengungkapan ke publik karena dapat merugikan individu, organisasi, keamanan nasional, atau keselamatan publik, sehingga cakupannya meliputi ketiga aspek.",
+            "Pemilik risiko (*risk owner*) ditetapkan untuk setiap risiko pada tahap identifikasi, sesuai klausul 6.1.2 c. Pada klausul 6.1.3 f, pemilik risiko menyetujui rencana penanganan risiko dan menerima risiko keamanan informasi yang tersisa. Risiko sisa (*residual risk*) adalah risiko yang masih ada setelah penanganan dijalankan. Diagram penanganan risiko pada slide Pertemuan 2 menempatkan persetujuan pemilik risiko atas kedua hal itu sebagai langkah terakhir.",
+            "Slide Pertemuan 1 juga memperkenalkan konsep 4P. *People* berkaitan dengan budaya, organisasi, dan kompetensi, dengan pertanyaan apakah keamanan informasi sudah menjadi bagian dari budaya perusahaan. *Process* berkaitan dengan apa yang dikerjakan, bagaimana, kapan, dan di mana, dengan pertanyaan apakah proses sudah selaras dengan konsep keamanan informasi. *Products* berkaitan dengan sistem, perangkat lunak, aplikasi, dan jaringan, dengan pertanyaan apakah teknologi sudah dimanfaatkan untuk mengendalikan risiko keamanan informasi. *Partners* berkaitan dengan pemasok, vendor, dan produsen, dengan pertanyaan apakah mitra mendukung kebijakan keamanan informasi organisasi. Pada gambar slide, kotak contoh untuk *Products*, *Process*, dan *Partners* terletak di samping kuadran yang lain, sehingga pasangan di atas mengikuti makna contoh dan pertanyaan setiap unsur. Pada Pertemuan 2, keempat unsur ini muncul lagi sebagai pertimbangan alokasi sumber daya menurut klausul 7.1."
+          ],
+          "sumber": [
+            {
+              "k": "iso27001",
+              "at": "hlm. 1, 4 sampai 5"
+            },
+            {
+              "k": "week1",
+              "at": "hlm. 11, 15, 24"
+            },
+            {
+              "k": "week2",
+              "at": "hlm. 12, 34 sampai 36"
+            },
+            {
+              "k": "annexa",
+              "at": "hlm. 3 sampai 4"
+            },
+            {
+              "k": "annex5",
+              "at": "slide 38 sampai 39"
+            }
+          ]
+        },
+        {
+          "h": "Keluarga ISO/IEC 27000 dan regulasi di Indonesia",
+          "kind": "dosen",
+          "part": null,
+          "p": [
+            "Slide keluarga standar menyebut ISO/IEC 27001:2022 sebagai standar yang dipakai untuk audit karena isinya persyaratan SMKI, sedangkan standar lain dikelompokkan sebagai standar panduan. ISO 27000:2018 memuat gambaran umum dan kosakata SMKI. ISO/IEC 27002:2022 berisi *code of practice* teknik keamanan, dan slide mencantumkan nama lamanya, ISO/IEC 17799:2005. ISO/IEC 27003:2017 memuat pedoman penerapan SMKI, ISO/IEC 27004:2016 membahas metrik dan pengukuran, dan ISO/IEC 27005:2018 membahas manajemen risiko keamanan informasi.",
+            "Daftar yang sama memuat ISO 31000:2018 tentang prinsip dan pedoman manajemen risiko, ISO/IEC 27006:2015 tentang persyaratan bagi lembaga sertifikasi, ISO/IEC 27032:2012 tentang pedoman keamanan siber, ISO/IEC 27035:2016 tentang manajemen insiden keamanan informasi, dan ISO/IEC 27011:2016 tentang pedoman manajemen keamanan informasi untuk organisasi telekomunikasi. Slide menulis 31000 dengan awalan ISO/IEC, sedangkan teks ISO/IEC 27001 menyebutnya ISO 31000. Judul 27005 membatasi diri pada risiko keamanan informasi, sedangkan judul 31000 menyebut manajemen risiko tanpa batasan bidang.",
+            "Dari sisi regulasi, slide mengutip PP 71/2019 tentang Penyelenggaraan Sistem dan Transaksi Elektronik. Pasal 7 ayat 1 mewajibkan perangkat keras penyelenggara sistem elektronik memenuhi aspek keamanan, interkonektivitas, dan kompatibilitas, memiliki dukungan teknis, pemeliharaan, atau purnajual, serta menjamin keberlangsungan layanan. Pasal 8 mewajibkan perangkat lunak menjamin keamanan dan keandalan operasi serta keberlangsungan layanan. Pasal 11 ayat 1 tentang tata kelola sistem elektronik menyebut tersedianya perjanjian tingkat layanan (*service level agreement*), perjanjian keamanan informasi untuk layanan teknologi informasi yang dipakai, serta fasilitas keamanan informasi dan komunikasi internal.",
+            "Dua peraturan lain mengaitkan kewajiban standar dengan kategori sistem elektronik. Menurut Peraturan Menteri Kominfo Nomor 4 Tahun 2016 Pasal 7, penyelenggara sistem elektronik strategis wajib menerapkan SNI ISO/IEC 27001 ditambah ketentuan keamanan dari instansi pengawas dan pengatur sektornya, kategori tinggi cukup memakai standar SNI ISO/IEC 27001, dan kategori rendah memakai pedoman Indeks Keamanan Informasi (Indeks KAMI). Peraturan BSSN Nomor 8 Tahun 2020 Pasal 9 memakai kategori yang sama dengan rumusan lain. Kategori strategis memakai SNI ISO/IEC 27001. Kategori tinggi memakai SNI ISO/IEC 27001 dan/atau standar keamanan siber lain yang ditetapkan BSSN. Kategori rendah boleh memilih SNI ISO/IEC 27001 atau standar keamanan siber lain dari BSSN. Kategori rendah paling mudah tertukar, karena Permenkominfo menunjuk Indeks KAMI, sedangkan Peraturan BSSN menunjuk SNI ISO/IEC 27001 atau standar BSSN."
+          ],
+          "sumber": [
+            {
+              "k": "week1",
+              "at": "hlm. 20 sampai 21, 23"
+            },
+            {
+              "k": "iso27001",
+              "at": "hlm. 1"
+            }
+          ]
+        },
+        {
+          "h": "Klausul 4 dan 5 dalam siklus PDCA",
+          "kind": "dosen",
+          "part": null,
+          "p": [
+            "Slide struktur HLS Pertemuan 1 memetakan klausul 4 sampai 10 ke siklus PDCA. Tahap *Plan* memuat klausul 4 (konteks organisasi), 5 (kepemimpinan), 6 (perencanaan), dan 7 (dukungan). Tahap *Do* memuat klausul 8 (operasi), tahap *Check* memuat klausul 9 (evaluasi kinerja), dan tahap *Act* memuat klausul 10 (peningkatan). Bila soal menyebut struktur HLS ini, klausul 7 berada pada tahap *Plan*. Bahan lain mengelompokkannya secara berbeda. Gambar kecil siklus PDCA pada slide 4.1 menyatukan *Support* (7) dan *Operation* (8) dalam satu lingkaran, sedangkan Pertemuan 2 menyajikan materi klausul 7 dan 8 sesudah slide tahap DO dan mencantumkan alokasi sumber daya serta pendidikan dan pelatihan sebagai langkah DO. Teks standar menegaskan bahwa organisasi yang mengklaim kesesuaian tidak boleh mengecualikan persyaratan apa pun pada klausul 4 sampai 10.",
+            "Klausul 4.1 meminta organisasi menentukan isu eksternal dan internal yang relevan dengan tujuannya dan memengaruhi kemampuannya mencapai hasil yang diharapkan dari SMKI. Contoh pada slide: isu eksternal berupa hukum, teknologi, persaingan, pasar, budaya, masyarakat, dan lingkungan ekonomi pada tingkat internasional sampai lokal, dan isu internal berupa nilai, budaya, pengetahuan, dan kinerja. Klausul 4.2 meminta organisasi menentukan pihak berkepentingan yang relevan dengan SMKI, persyaratan mereka yang relevan, dan persyaratan mana yang akan ditangani melalui SMKI. Catatan standar menyebut persyaratan itu dapat berupa ketentuan hukum, regulasi, dan kewajiban kontrak. Slide untuk 4.1 dan 4.2 menambahkan pertimbangan perubahan iklim. Teks ISO/IEC 27001:2022 yang dibagikan dosen tidak memuat kalimat tentang perubahan iklim.",
+            "Klausul 4.3 meminta organisasi menentukan batas dan keberlakuan SMKI untuk menetapkan ruang lingkupnya. Pertimbangannya adalah isu pada 4.1, persyaratan pada 4.2, serta antarmuka dan ketergantungan antara kegiatan yang dilakukan organisasi dan kegiatan organisasi lain. Ruang lingkup wajib tersedia sebagai informasi terdokumentasi. Klausul 4.4 meminta organisasi membangun, menerapkan, memelihara, dan terus meningkatkan SMKI, termasuk proses yang diperlukan beserta interaksinya. Slide 4.4 merinci unsur pokoknya: ruang lingkup yang ditetapkan dan didokumentasikan; kebijakan, prosedur, dan sasaran keamanan informasi; kontrol untuk mengurangi risiko; penilaian risiko; pembagian tanggung jawab dan penyediaan sumber daya; pemantauan dan peninjauan kinerja SMKI; serta tindakan korektif.",
+            "Klausul 5.1 meminta manajemen puncak menunjukkan kepemimpinan dan komitmen dengan delapan cara: memastikan kebijakan dan sasaran keamanan informasi ditetapkan dan selaras dengan arah strategis organisasi, memadukan persyaratan SMKI ke dalam proses organisasi, memastikan sumber daya tersedia, mengomunikasikan pentingnya pengelolaan keamanan informasi yang efektif dan kepatuhan pada persyaratan SMKI, memastikan SMKI mencapai hasil yang diharapkan, mengarahkan dan mendukung orang agar berkontribusi pada efektivitas SMKI, mendorong peningkatan berkelanjutan, serta mendukung peran manajemen lain menunjukkan kepemimpinan di area tanggung jawabnya.",
+            "Klausul 5.2 meminta manajemen puncak menetapkan kebijakan keamanan informasi yang sesuai dengan tujuan organisasi, memuat sasaran keamanan informasi atau kerangka untuk menetapkannya, memuat komitmen memenuhi persyaratan keamanan informasi yang berlaku, dan memuat komitmen peningkatan berkelanjutan SMKI. Kebijakan itu harus tersedia sebagai informasi terdokumentasi, dikomunikasikan di dalam organisasi, dan tersedia bagi pihak berkepentingan sesuai kebutuhan. Slide hanya menulis bahwa kebijakan mencakup sasaran; teks standar juga menerima kebijakan yang memberi kerangka untuk menetapkan sasaran. Slide jenis kebijakan membedakan kebijakan umum tingkat tinggi, yang pada diagramnya disebut *Corporate Policy* dan memberi pedoman umum pengelolaan kegiatan sektor seperti TI, operasi, dan SDM; kebijakan tingkat tinggi per topik seperti kebijakan TI dan kebijakan SMKI; serta kebijakan rinci untuk pembaca yang lebih khusus, seperti kebijakan SDM, aset, insiden, dan pemasok.",
+            "Klausul 5.3 meminta manajemen puncak memastikan tanggung jawab dan wewenang untuk peran yang relevan dengan keamanan informasi ditetapkan dan dikomunikasikan di dalam organisasi. Manajemen puncak secara khusus menugaskan tanggung jawab dan wewenang untuk memastikan SMKI memenuhi persyaratan standar dan untuk melaporkan kinerja SMKI kepada manajemen puncak. Klausul 4.1, 4.2, 4.4, 5.1, dan 5.3 tidak meminta informasi terdokumentasi."
+          ],
+          "sumber": [
+            {
+              "k": "week1",
+              "at": "hlm. 44 sampai 45, 47 sampai 53, 55 sampai 59"
+            },
+            {
+              "k": "iso27001",
+              "at": "hlm. 1 sampai 3"
+            },
+            {
+              "k": "week2",
+              "at": "hlm. 32"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "w5-001",
+      "desk": 2,
+      "bagian": "Klausul 6.1.1 dan 6.3 · Tindakan umum dan perencanaan perubahan",
+      "type": "pg",
+      "q": "Menurut klausul 6 ISO/IEC 27001:2022, tiga hal yang direncanakan organisasi adalah ...",
+      "o": [
+        "Ruang lingkup SMKI, kebijakan keamanan informasi, serta pembagian peran dan wewenang",
+        "Program audit internal, agenda tinjauan manajemen, serta prosedur tindakan korektif dan pencegahan",
+        "Tindakan atas risiko dan peluang, sasaran beserta cara mencapainya, dan perubahan SMKI",
+        "Sumber daya SMKI, kompetensi personel, serta komunikasi internal dan eksternal"
+      ],
+      "a": 2,
+      "e": "Klausul 6 terdiri atas 6.1 (tindakan menangani risiko dan peluang), 6.2 (sasaran dan perencanaan pencapaiannya), dan 6.3 (perencanaan perubahan). Ruang lingkup, kebijakan, dan peran adalah isi klausul 4 dan 5.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 3 sampai 5"
+        },
+        {
+          "k": "week2",
+          "at": "hlm. 4"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "tugas Klausul 6-10 no. 1"
+    },
+    {
+      "id": "w5-002",
+      "desk": 2,
+      "bagian": "Klausul 6.1.1 dan 6.3 · Tindakan umum dan perencanaan perubahan",
+      "type": "pg",
+      "q": "Dokumen manakah yang diwajibkan oleh klausul 6 ISO/IEC 27001:2022?",
+      "o": [
+        "Catatan proses penilaian dan penanganan risiko, SoA, serta sasaran keamanan informasi",
+        "Pernyataan ruang lingkup SMKI dan dokumen kebijakan keamanan informasi yang disahkan pimpinan",
+        "Hasil penilaian risiko berkala dan hasil penanganan risiko yang sudah dijalankan",
+        "Bukti hasil pemantauan, bukti program audit, dan bukti hasil tinjauan manajemen"
+      ],
+      "a": 0,
+      "e": "Klausul 6.1.2 dan 6.1.3 meminta informasi terdokumentasi tentang proses penilaian dan penanganan risiko, 6.1.3 d meminta SoA disusun (bersama rencana penanganan risiko pada 6.1.3 e), dan 6.2 meminta sasaran keamanan informasi tersedia sebagai informasi terdokumentasi. Hasil penilaian dan penanganan risiko yang sudah dijalankan adalah dokumen klausul 8.2 dan 8.3.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 4 sampai 5"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "tugas Klausul 6-10 no. 2"
+    },
+    {
+      "id": "w5-003",
+      "desk": 2,
+      "bagian": "Klausul 6.1.1 dan 6.3 · Tindakan umum dan perencanaan perubahan",
+      "type": "pg",
+      "q": "Saat merencanakan cara mencapai sasaran keamanan informasi, klausul 6.2 meminta organisasi menentukan hal berikut, KECUALI ...",
+      "o": [
+        "Apa yang akan dikerjakan dan sumber daya yang dibutuhkan",
+        "Siapa penanggung jawabnya dan kapan pekerjaan selesai",
+        "Bagaimana hasil pekerjaan itu akan dievaluasi",
+        "Pemasok mana yang akan menyediakan perangkat keamanan"
+      ],
+      "a": 3,
+      "e": "Klausul 6.2 butir h sampai l menyebut lima hal: apa yang dikerjakan, sumber daya, penanggung jawab, waktu selesai, dan cara mengevaluasi hasil. Pemilihan pemasok tidak termasuk daftar itu.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 5"
+        },
+        {
+          "k": "week2",
+          "at": "hlm. 22"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "tugas Klausul 6-10 no. 5"
+    },
+    {
+      "id": "w5-004",
+      "desk": 2,
+      "bagian": "Klausul 6.1.1 dan 6.3 · Tindakan umum dan perencanaan perubahan",
+      "type": "bs",
+      "q": "Klausul 6.3 ISO/IEC 27001:2022 mewajibkan organisasi menyimpan informasi terdokumentasi untuk setiap perubahan SMKI.",
+      "o": [
+        "Benar",
+        "Salah"
+      ],
+      "a": 1,
+      "e": "Klausul 6.3 hanya meminta perubahan SMKI dilaksanakan secara terencana. Teks klausul itu tidak menyebut kewajiban informasi terdokumentasi.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 5"
+        },
+        {
+          "k": "week2",
+          "at": "hlm. 22"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "baru"
+    },
+    {
+      "id": "w5-005",
+      "desk": 2,
+      "bagian": "Klausul 6.1.1 dan 6.3 · Tindakan umum dan perencanaan perubahan",
+      "type": "pg",
+      "q": "Menurut klausul 6.1.1, isu dari klausul 4.1 dan persyaratan dari klausul 4.2 dipertimbangkan saat merencanakan SMKI untuk menentukan ...",
+      "o": [
+        "Batas dan keberlakuan ruang lingkup SMKI",
+        "Kriteria penerimaan risiko organisasi",
+        "Risiko dan peluang yang perlu ditangani",
+        "Kontrol Annex A yang tidak berlaku"
+      ],
+      "a": 2,
+      "e": "Klausul 6.1.1 memakai isu 4.1 dan persyaratan 4.2 untuk menentukan risiko dan peluang yang perlu ditangani agar SMKI mencapai hasilnya, mencegah efek yang tidak diinginkan, dan mencapai peningkatan berkelanjutan. Batas ruang lingkup memang juga memakai 4.1 dan 4.2, tetapi ditentukan pada klausul 4.3.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 3"
+        },
+        {
+          "k": "week2",
+          "at": "hlm. 6"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "baru"
+    },
+    {
+      "id": "w5-006",
+      "desk": 2,
+      "bagian": "Klausul 7 · Dukungan",
+      "type": "pg",
+      "q": "Untuk memastikan kompetensi personel, klausul 7.2 mewajibkan organisasi melakukan hal berikut, KECUALI ...",
+      "o": [
+        "Menentukan kompetensi yang dibutuhkan dari orang yang memengaruhi kinerja keamanan informasi",
+        "Mewajibkan setiap personel memiliki sertifikat ISO/IEC 27001 dari lembaga resmi",
+        "Memastikan orang tersebut kompeten atas dasar pendidikan, pelatihan, atau pengalaman",
+        "Menyimpan informasi terdokumentasi yang sesuai sebagai bukti kompetensi"
+      ],
+      "a": 1,
+      "e": "Butir a sampai d klausul 7.2 adalah menentukan kompetensi, memastikan orang kompeten, mengambil tindakan bila perlu lalu mengevaluasi efektivitasnya, dan menyimpan bukti kompetensi. Klausul itu tidak mewajibkan sertifikat tertentu; pelatihan, pembimbingan, atau perekrutan hanya contoh tindakan.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 6"
+        },
+        {
+          "k": "week2",
+          "at": "hlm. 38"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "tugas Klausul 6-10 no. 6"
+    },
+    {
+      "id": "w5-007",
+      "desk": 2,
+      "bagian": "Klausul 7 · Dukungan",
+      "type": "pg",
+      "q": "Klausul 7.3 meminta orang yang bekerja di bawah kendali organisasi menyadari tiga hal. Manakah yang termasuk di dalamnya?",
+      "o": [
+        "Hasil penilaian risiko terbaru organisasi",
+        "Jadwal audit internal dan audit eksternal tahun berjalan",
+        "Isi lengkap seluruh kontrol Annex A",
+        "Akibat bila tidak memenuhi persyaratan SMKI"
+      ],
+      "a": 3,
+      "e": "Kesadaran menurut 7.3 mencakup kebijakan keamanan informasi, kontribusi orang itu terhadap efektivitas SMKI, dan akibat bila tidak memenuhi persyaratan SMKI. Hasil penilaian risiko tidak termasuk daftar itu; hasil tersebut menjadi masukan tinjauan manajemen pada 9.3.2.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 6"
+        },
+        {
+          "k": "week2",
+          "at": "hlm. 39"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "tugas Klausul 6-10 no. 7"
+    },
+    {
+      "id": "w5-008",
+      "desk": 2,
+      "bagian": "Klausul 7 · Dukungan",
+      "type": "pg",
+      "q": "Informasi terdokumentasi yang secara tegas diwajibkan oleh klausul 7 ISO/IEC 27001:2022 adalah ...",
+      "o": [
+        "Bukti kompetensi (7.2) dan dokumen yang ditetapkan organisasi sebagai perlu (7.5.1)",
+        "Rencana komunikasi internal dan eksternal (7.4) serta daftar sumber daya SMKI (7.1)",
+        "Daftar hadir sosialisasi kebijakan (7.3) serta rencana komunikasi eksternal tertulis (7.4)",
+        "Struktur organisasi SMKI (7.1) dan catatan kesadaran setiap personel (7.3)"
+      ],
+      "a": 0,
+      "e": "Klausul 7.2 d meminta bukti kompetensi disimpan, dan 7.5.1 b memasukkan informasi terdokumentasi yang ditetapkan organisasi sebagai perlu untuk efektivitas SMKI. Teks 7.1, 7.3, dan 7.4 tidak mewajibkan dokumen, sehingga rencana komunikasi tertulis menjadi pilihan organisasi.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 6"
+        },
+        {
+          "k": "week2",
+          "at": "hlm. 38, 41"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "tugas Klausul 6-10 no. 8"
+    },
+    {
+      "id": "w5-009",
+      "desk": 2,
+      "bagian": "Klausul 7 · Dukungan",
+      "type": "pg",
+      "q": "Kegiatan yang termasuk pengendalian informasi terdokumentasi menurut klausul 7.5.3 adalah ...",
+      "o": [
+        "Distribusi, akses, penyimpanan, kontrol perubahan, serta retensi dan disposisi",
+        "Identifikasi dan deskripsi, format dan media, serta tinjauan dan persetujuan dokumen",
+        "Penentuan kompetensi, pelatihan, dan evaluasi efektivitas pelatihan",
+        "Penentuan apa, kapan, dengan siapa, dan bagaimana berkomunikasi"
+      ],
+      "a": 0,
+      "e": "Klausul 7.5.3 menyebut distribusi, akses, pengambilan, dan penggunaan; penyimpanan dan pemeliharaan; pengendalian perubahan; serta retensi dan disposisi. Identifikasi, format, media, tinjauan, dan persetujuan adalah ketentuan 7.5.2 saat dokumen dibuat atau diperbarui.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 7"
+        },
+        {
+          "k": "week2",
+          "at": "hlm. 42 sampai 43"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "tugas Klausul 6-10 no. 9"
+    },
+    {
+      "id": "w5-010",
+      "desk": 2,
+      "bagian": "Klausul 7 · Dukungan",
+      "type": "pg",
+      "q": "Menurut klausul 7.5.3, informasi terdokumentasi dikendalikan dengan tujuan ...",
+      "o": [
+        "Agar jumlah dokumen SMKI sama di semua organisasi yang bergerak di bidang sejenis",
+        "Agar setiap perubahan dokumen disetujui auditor internal",
+        "Agar dokumen tersedia saat diperlukan dan terlindungi secara memadai",
+        "Agar lembaga sertifikasi dapat menerbitkan sertifikat lebih cepat"
+      ],
+      "a": 2,
+      "e": "Klausul 7.5.3 a dan b menyebut dua tujuan: dokumen tersedia dan layak dipakai di tempat dan waktu yang diperlukan, serta terlindungi dari hilangnya kerahasiaan, penggunaan yang tidak semestinya, atau hilangnya integritas. Catatan 7.5.1 justru menyatakan banyaknya dokumen dapat berbeda antarorganisasi.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 6 sampai 7"
+        },
+        {
+          "k": "week2",
+          "at": "hlm. 43"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "tugas Klausul 6-10 no. 10"
+    },
+    {
+      "id": "w5-011",
+      "desk": 2,
+      "bagian": "Klausul 8 · Operasi",
+      "type": "bs",
+      "q": "Menurut klausul 8.2, penilaian risiko keamanan informasi cukup dilakukan pada interval yang direncanakan, sehingga perubahan signifikan di antara dua jadwal tidak memerlukan penilaian tambahan.",
+      "o": [
+        "Benar",
+        "Salah"
+      ],
+      "a": 1,
+      "e": "Klausul 8.2 menyebut dua pemicu: interval yang direncanakan, atau saat perubahan signifikan diusulkan atau terjadi. Perubahan signifikan di antara dua jadwal tetap memerlukan penilaian risiko dengan kriteria dari 6.1.2 a.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 8"
+        },
+        {
+          "k": "week2",
+          "at": "hlm. 45"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "tugas Klausul 6-10 no. 11"
+    },
+    {
+      "id": "w5-012",
+      "desk": 2,
+      "bagian": "Klausul 8 · Operasi",
+      "type": "pg",
+      "q": "Informasi terdokumentasi yang diwajibkan klausul 8 ISO/IEC 27001:2022 adalah ...",
+      "o": [
+        "Proses penilaian risiko, proses penanganan risiko, *Statement of Applicability*, dan sasaran keamanan informasi",
+        "Hasil penilaian risiko, hasil penanganan risiko, dan dokumen yang meyakinkan proses berjalan sesuai rencana",
+        "Bukti hasil pemantauan, bukti program dan hasil audit internal, serta hasil tinjauan manajemen",
+        "Ruang lingkup SMKI, kebijakan keamanan informasi, dan bukti kompetensi personel yang terlibat"
+      ],
+      "a": 1,
+      "e": "Klausul 8.1 meminta informasi terdokumentasi sejauh diperlukan untuk yakin proses berjalan sesuai rencana, 8.2 meminta hasil penilaian risiko disimpan, dan 8.3 meminta hasil penanganan risiko disimpan. Proses penilaian dan penanganan risiko beserta SoA adalah dokumen klausul 6.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 7 sampai 8"
+        },
+        {
+          "k": "week2",
+          "at": "hlm. 44 sampai 45"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "tugas Klausul 6-10 no. 12"
+    },
+    {
+      "id": "w5-013",
+      "desk": 2,
+      "bagian": "Klausul 8 · Operasi",
+      "type": "bs",
+      "q": "Klausul 8.3 meminta organisasi menerapkan rencana penanganan risiko dan menyimpan informasi terdokumentasi tentang hasil penanganan risiko.",
+      "o": [
+        "Benar",
+        "Salah"
+      ],
+      "a": 0,
+      "e": "Teks 8.3 berisi dua kalimat: organisasi menerapkan rencana penanganan risiko, dan organisasi menyimpan informasi terdokumentasi tentang hasil penanganan risiko. Penyusunan rencananya sendiri adalah ketentuan 6.1.3 e.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 8"
+        },
+        {
+          "k": "week2",
+          "at": "hlm. 45"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "baru"
+    },
+    {
+      "id": "w5-014",
+      "desk": 2,
+      "bagian": "Klausul 8 · Operasi",
+      "type": "pg",
+      "q": "Menurut klausul 8.1, informasi terdokumentasi harus tersedia sejauh diperlukan untuk ...",
+      "o": [
+        "Memberi keyakinan bahwa proses telah dijalankan sesuai rencana",
+        "Membuktikan setiap personel sudah mengikuti pelatihan keamanan",
+        "Menunjukkan hasil tinjauan manajemen kepada lembaga sertifikasi",
+        "Mencatat seluruh kontrol Annex A yang tidak dipilih organisasi"
+      ],
+      "a": 0,
+      "e": "Klausul 8.1 meminta informasi terdokumentasi tersedia sejauh diperlukan untuk memberi keyakinan bahwa proses telah dijalankan sesuai rencana. Bukti pelatihan termasuk 7.2, dan hasil tinjauan manajemen termasuk 9.3.3.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 7"
+        },
+        {
+          "k": "week2",
+          "at": "hlm. 44"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "baru"
+    },
+    {
+      "id": "w5-015",
+      "desk": 2,
+      "bagian": "Klausul 9 · Evaluasi kinerja",
+      "type": "pg",
+      "q": "Hal-hal yang harus ditentukan organisasi menurut klausul 9.1 meliputi ...",
+      "o": [
+        "Kriteria dan ruang lingkup tiap audit, pemilihan auditor, serta pelaporan hasil audit kepada manajemen terkait",
+        "Status tindakan sebelumnya, perubahan isu, umpan balik kinerja, dan peluang peningkatan SMKI",
+        "Apa yang dipantau dan diukur, metodenya, kapan dan oleh siapa, serta kapan dan oleh siapa dianalisis",
+        "Apa yang dikerjakan, sumber daya, penanggung jawab, waktu selesai, dan cara evaluasi hasilnya"
+      ],
+      "a": 2,
+      "e": "Klausul 9.1 butir a sampai f meminta organisasi menentukan apa yang dipantau dan diukur, metode, kapan dan siapa yang memantau, serta kapan dan siapa yang menganalisis dan mengevaluasi hasilnya. Opsi lain adalah isi 9.2.2, 9.3.2, dan 6.2.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 8"
+        },
+        {
+          "k": "week2",
+          "at": "hlm. 48"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "tugas Klausul 6-10 no. 13"
+    },
+    {
+      "id": "w5-016",
+      "desk": 2,
+      "bagian": "Klausul 9 · Evaluasi kinerja",
+      "type": "pg",
+      "q": "Sebuah universitas menjalankan audit internal SMKI setiap semester. Menurut klausul 9.2.1, informasi yang ingin diperoleh dari audit itu adalah ...",
+      "o": [
+        "Apakah SMKI memenuhi persyaratan organisasi dan standar serta efektif diterapkan dan dipelihara",
+        "Apakah SMKI masih sesuai, memadai, dan efektif menurut hasil penilaian manajemen puncak organisasi",
+        "Apakah seluruh risiko keamanan informasi sudah turun ke kategori rendah",
+        "Apakah organisasi sudah layak memperoleh sertifikat ISO/IEC 27001 dari lembaga sertifikasi"
+      ],
+      "a": 0,
+      "e": "Klausul 9.2.1 menyebut dua hal: kesesuaian SMKI dengan persyaratan organisasi sendiri dan persyaratan standar, serta penerapan dan pemeliharaan yang efektif. Menilai apakah SMKI tetap sesuai, memadai, dan efektif adalah tujuan tinjauan manajemen pada 9.3.1.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 8"
+        },
+        {
+          "k": "week2",
+          "at": "hlm. 49"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "tugas Klausul 6-10 no. 14"
+    },
+    {
+      "id": "w5-017",
+      "desk": 2,
+      "bagian": "Klausul 9 · Evaluasi kinerja",
+      "type": "pg",
+      "q": "Menurut klausul 9.2.2, kewajiban organisasi terkait audit internal mencakup ...",
+      "o": [
+        "Menyerahkan seluruh audit internal kepada lembaga sertifikasi agar hasilnya langsung dipakai untuk sertifikasi",
+        "Menunjuk pemilik proses sebagai auditor bagi prosesnya sendiri karena paling memahami cara kerjanya",
+        "Menetapkan kriteria dan ruang lingkup tiap audit, memilih auditor yang objektif, dan melaporkan hasilnya",
+        "Menjalankan audit hanya setelah insiden terjadi dan melaporkan hasilnya langsung kepada pemilik risiko"
+      ],
+      "a": 2,
+      "e": "Klausul 9.2.2 meminta program audit yang memuat frekuensi, metode, tanggung jawab, persyaratan perencanaan, dan pelaporan, lalu butir a sampai c: kriteria dan ruang lingkup tiap audit, auditor yang menjamin objektivitas dan ketidakberpihakan, serta pelaporan hasil kepada manajemen terkait. Mengaudit proses sendiri bertentangan dengan butir b.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 9"
+        },
+        {
+          "k": "week2",
+          "at": "hlm. 50"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "tugas Klausul 6-10 no. 15"
+    },
+    {
+      "id": "w5-018",
+      "desk": 2,
+      "bagian": "Klausul 9 · Evaluasi kinerja",
+      "type": "pg",
+      "q": "Menurut klausul 9.3.1, manajemen puncak meninjau SMKI pada interval terencana untuk memastikan ...",
+      "o": [
+        "SMKI sesuai persyaratan standar serta diterapkan dan dipelihara secara efektif",
+        "Seluruh ketidaksesuaian sudah ditutup sebelum audit eksternal dimulai",
+        "Seluruh kontrol Annex A sudah berstatus diterapkan penuh di SoA",
+        "SMKI tetap sesuai, memadai, dan efektif secara berkelanjutan"
+      ],
+      "a": 3,
+      "e": "Klausul 9.3.1 menyebut tujuan tinjauan manajemen: SMKI tetap sesuai (*suitability*), memadai (*adequacy*), dan efektif (*effectiveness*). Kesesuaian dengan persyaratan serta penerapan yang efektif adalah informasi yang dicari audit internal pada 9.2.1.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 9"
+        },
+        {
+          "k": "week2",
+          "at": "hlm. 53"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "tugas Klausul 6-10 no. 16"
+    },
+    {
+      "id": "w5-019",
+      "desk": 2,
+      "bagian": "Klausul 9 · Evaluasi kinerja",
+      "type": "pg",
+      "q": "Dokumen yang wajib disiapkan organisasi untuk memenuhi klausul 9 adalah ...",
+      "o": [
+        "Daftar hadir rapat tinjauan manajemen, notulen setiap audit, dan foto kegiatan pemantauan setiap bulan",
+        "Bukti hasil pemantauan, bukti program audit beserta hasilnya, dan bukti hasil tinjauan manajemen",
+        "Hasil penilaian risiko, hasil penanganan risiko, dan bukti bahwa proses berjalan sesuai rencana",
+        "Sifat ketidaksesuaian, tindakan lanjutan yang diambil, dan hasil setiap tindakan korektif"
+      ],
+      "a": 1,
+      "e": "Klausul 9.1 meminta bukti hasil pemantauan dan pengukuran, 9.2.2 meminta bukti pelaksanaan program audit dan hasil audit, dan 9.3.3 meminta bukti hasil tinjauan manajemen. Sifat ketidaksesuaian dan hasil tindakan korektif adalah dokumen klausul 10.2.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 8 sampai 9"
+        },
+        {
+          "k": "week2",
+          "at": "hlm. 48, 54"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "tugas Klausul 6-10 no. 17"
+    },
+    {
+      "id": "w5-020",
+      "desk": 2,
+      "bagian": "Klausul 10 · Peningkatan",
+      "type": "pg",
+      "q": "Menurut klausul 10.1, organisasi terus meningkatkan SMKI dengan sasaran ...",
+      "o": [
+        "Jumlah kontrol Annex A yang diterapkan organisasi terus bertambah",
+        "Kesesuaian, kecukupan, dan efektivitas SMKI terus membaik",
+        "Skor risiko seluruh aset turun ke kategori Low",
+        "Biaya pengelolaan keamanan informasi terus berkurang"
+      ],
+      "a": 1,
+      "e": "Klausul 10.1 meminta organisasi terus meningkatkan kesesuaian (*suitability*), kecukupan (*adequacy*), dan efektivitas SMKI. Standar tidak menjadikan jumlah kontrol atau kategori skor risiko sebagai ukuran peningkatan.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 10"
+        },
+        {
+          "k": "week2",
+          "at": "hlm. 57"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "tugas Klausul 6-10 no. 18"
+    },
+    {
+      "id": "w5-021",
+      "desk": 2,
+      "bagian": "Klausul 10 · Peningkatan",
+      "type": "pg",
+      "q": "Saat terjadi ketidaksesuaian, urutan tindakan menurut klausul 10.2 adalah ...",
+      "o": [
+        "Mencari akar penyebab lebih dahulu, menunda koreksi sampai analisis selesai, lalu melaporkannya pada tinjauan manajemen berikutnya",
+        "Menunggu audit internal berikutnya, mencatat temuan, lalu meminta auditor menetapkan tindakan korektif yang dijalankan",
+        "Mengganti kebijakan keamanan informasi, mengumumkannya kepada personel, lalu menutup ketidaksesuaian tanpa pemeriksaan",
+        "Bereaksi dan mengoreksi, mengevaluasi perlunya menghilangkan penyebab, menjalankan tindakan, lalu meninjau efektivitasnya"
+      ],
+      "a": 3,
+      "e": "Klausul 10.2 a sampai e dimulai dengan bereaksi, yaitu mengendalikan dan mengoreksi serta menangani akibatnya, lalu mengevaluasi perlunya menghilangkan penyebab, menjalankan tindakan, meninjau efektivitas tindakan korektif, dan mengubah SMKI bila perlu. Menunda koreksi sampai analisis penyebab selesai berlawanan dengan butir a.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 10"
+        },
+        {
+          "k": "week2",
+          "at": "hlm. 57 sampai 58"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "tugas Klausul 6-10 no. 19"
+    },
+    {
+      "id": "w5-022",
+      "desk": 2,
+      "bagian": "Klausul 10 · Peningkatan",
+      "type": "pg",
+      "q": "Untuk klausul 10, informasi terdokumentasi yang harus tersedia sebagai bukti adalah ...",
+      "o": [
+        "Daftar seluruh peluang peningkatan yang pernah diusulkan personel dan pihak luar",
+        "Notulen rapat tinjauan manajemen beserta daftar hadirnya",
+        "Sifat ketidaksesuaian dan tindakan lanjutannya, serta hasil tindakan korektif",
+        "Prosedur tindakan pencegahan yang disahkan manajemen puncak"
+      ],
+      "a": 2,
+      "e": "Klausul 10.2 butir f dan g meminta bukti tentang sifat ketidaksesuaian dan tindakan yang diambil sesudahnya, serta hasil setiap tindakan korektif. Klausul 10.1 tidak meminta dokumen, dan istilah tindakan pencegahan hanya muncul pada slide.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 10"
+        },
+        {
+          "k": "week2",
+          "at": "hlm. 55, 58"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "tugas Klausul 6-10 no. 20"
+    },
+    {
+      "id": "w5-023",
+      "desk": 2,
+      "bagian": "Klausul 10 · Peningkatan",
+      "type": "bs",
+      "q": "Menurut klausul 10.2, memperbaiki kondisi yang tidak sesuai belum cukup; organisasi juga mengevaluasi perlunya tindakan untuk menghilangkan penyebabnya agar tidak terulang.",
+      "o": [
+        "Benar",
+        "Salah"
+      ],
+      "a": 0,
+      "e": "Memperbaiki kondisi hanya memenuhi butir a, yaitu bereaksi dan mengoreksi. Butir b sampai d juga meminta evaluasi penyebab, tindakan agar tidak terulang atau muncul di tempat lain, dan peninjauan efektivitas tindakan korektif.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 10"
+        },
+        {
+          "k": "week2",
+          "at": "hlm. 57 sampai 58"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "baru"
+    },
+    {
+      "id": "w5-024",
+      "desk": 2,
+      "bagian": "Penilaian risiko menurut klausul 6.1.2",
+      "type": "pg",
+      "q": "Proses penilaian risiko keamanan informasi menurut klausul 6.1.2 mencakup ...",
+      "o": [
+        "Mengidentifikasi risiko, memilih kontrol Annex A, lalu menyusun *Statement of Applicability*",
+        "Menganalisis risiko, menjalankan rencana penanganan, lalu menerima risiko sisa",
+        "Mengidentifikasi aset, mengasuransikan risiko, lalu melaporkannya kepada auditor",
+        "Menetapkan kriteria risiko, lalu mengidentifikasi, menganalisis, dan mengevaluasi risiko"
+      ],
+      "a": 3,
+      "e": "Klausul 6.1.2 meminta proses yang menetapkan kriteria risiko (a), menjamin hasil konsisten, valid, dan dapat dibandingkan (b), mengidentifikasi risiko dan pemiliknya (c), menganalisis konsekuensi, kemungkinan, dan tingkat risiko (d), serta mengevaluasi dan memprioritaskan risiko (e). Memilih kontrol dan menyusun SoA adalah langkah penanganan risiko pada 6.1.3.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 4"
+        },
+        {
+          "k": "week2",
+          "at": "hlm. 7 sampai 8"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "tugas Klausul 6-10 no. 3"
+    },
+    {
+      "id": "w5-025",
+      "desk": 3,
+      "bagian": "Isi dan dasar penyusunan SoA",
+      "type": "pg",
+      "q": "Menurut klausul 6.1.3 d, *Statement of Applicability* memuat ...",
+      "o": [
+        "Kontrol yang diperlukan, alasan memilihnya, status penerapannya, dan alasan mengecualikan kontrol Annex A",
+        "Daftar aset informasi, pemilik aset, klasifikasi, dan label setiap aset organisasi",
+        "Skor kemungkinan, skor dampak, kategori risiko, dan batas waktu tindakan setiap risiko",
+        "Kontrol yang sudah diterapkan penuh saja, tanpa mencantumkan kontrol yang belum diterapkan atau tidak dipilih"
+      ],
+      "a": 0,
+      "e": "Klausul 6.1.3 d menyebut empat isi SoA: kontrol yang diperlukan, justifikasi memasukkannya, apakah kontrol itu sudah diterapkan, dan justifikasi bila ada kontrol Annex A yang dikecualikan. Kontrol yang belum diterapkan tetap tercatat beserta status penerapannya.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 4 sampai 5"
+        },
+        {
+          "k": "week2",
+          "at": "hlm. 25"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "tugas Klausul 6-10 no. 4"
+    },
+    {
+      "id": "w5-026",
+      "desk": 2,
+      "bagian": null,
+      "type": "pg",
+      "q": "Tim audit UPT TI memeriksa layanan SIA tanpa dokumen apa pun yang menetapkan frekuensi, metode, tanggung jawab, dan pelaporan audit; auditor memilih area pemeriksaan sendiri pada hari pelaksanaan. Klausul yang paling jelas tidak dipenuhi adalah ...",
+      "o": [
+        "9.2.2 Program audit internal",
+        "9.1 Pemantauan dan pengukuran",
+        "9.3.1 Tinjauan manajemen",
+        "7.2 Kompetensi"
+      ],
+      "a": 0,
+      "e": "Klausul 9.2.2 meminta organisasi merencanakan dan menjalankan program audit yang memuat frekuensi, metode, tanggung jawab, persyaratan perencanaan, dan pelaporan, serta menetapkan kriteria dan ruang lingkup tiap audit. Klausul 9.1 mengatur pemantauan dan pengukuran rutin yang terpisah dari program audit.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 9"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "baru"
+    },
+    {
+      "id": "w5-027",
+      "desk": 2,
+      "bagian": null,
+      "type": "pg",
+      "q": "Rektorat mengaku rutin membahas kinerja SMKI bersama direktur UPT TI, tetapi saat audit tidak ada notulen, daftar keputusan, atau catatan lain dari pertemuan tersebut. Ketentuan yang tidak dipenuhi adalah ...",
+      "o": [
+        "9.2.2 Program audit internal",
+        "7.5.2 Pembuatan dan pembaruan dokumen",
+        "9.3.3 Hasil tinjauan manajemen",
+        "10.2 Ketidaksesuaian dan tindakan korektif"
+      ],
+      "a": 2,
+      "e": "Klausul 9.3.3 meminta informasi terdokumentasi tersedia sebagai bukti hasil tinjauan manajemen. Klausul 7.5.2 mengatur identitas, format, dan persetujuan dokumen yang dibuat, sehingga tidak menjawab masalah catatan yang sama sekali tidak ada.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 9"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "baru"
+    },
+    {
+      "id": "w5-028",
+      "desk": 2,
+      "bagian": null,
+      "type": "pg",
+      "q": "UPT TI memutuskan memperluas SMKI ke kampus cabang. Perluasan itu langsung dijalankan minggu berikutnya tanpa jadwal, penanggung jawab, atau pembahasan dampaknya terhadap SMKI. Klausul yang paling terkait adalah ...",
+      "o": [
+        "4.3 Menentukan ruang lingkup SMKI",
+        "6.3 Perencanaan perubahan",
+        "10.1 Peningkatan berkelanjutan",
+        "9.3.2 Masukan tinjauan manajemen"
+      ],
+      "a": 1,
+      "e": "Klausul 6.3 meminta perubahan pada SMKI dilaksanakan secara terencana, dan masalah kasus ini terletak pada cara perubahan dijalankan. Klausul 4.3 mengatur penentuan batas ruang lingkup itu sendiri.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 5"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "baru"
+    },
+    {
+      "id": "w5-029",
+      "desk": 2,
+      "bagian": null,
+      "type": "pg",
+      "q": "Kampus mengganti cara masuk semua layanan menjadi *single sign-on* milik penyedia luar. Penilaian risiko tahun lalu tetap dipakai tanpa diperbarui. Klausul yang tidak dipenuhi adalah ...",
+      "o": [
+        "6.1.2 Proses penilaian risiko",
+        "8.3 Pelaksanaan penanganan risiko",
+        "8.2 Pelaksanaan penilaian risiko",
+        "9.1 Pemantauan dan pengukuran"
+      ],
+      "a": 2,
+      "e": "Klausul 8.2 meminta penilaian risiko dilakukan pada interval terencana dan saat perubahan signifikan diusulkan atau terjadi; penggantian sistem autentikasi adalah perubahan signifikan. Klausul 6.1.2 meminta proses penilaian beserta kriterianya ditetapkan dan diterapkan, dan proses itu sudah ada pada kasus ini; kewajiban mengulang penilaian saat terjadi perubahan signifikan disebut khusus pada 8.2.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 4, 8"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "baru"
+    },
+    {
+      "id": "w5-030",
+      "desk": 2,
+      "bagian": null,
+      "type": "pg",
+      "q": "Rencana penanganan risiko UPT TI sudah disetujui pemilik risiko pada awal tahun, termasuk pemasangan *firewall* baru untuk SIA. Sampai akhir tahun pemasangan belum dimulai dan tidak ada catatan hasil penanganan. Klausul yang tidak dipenuhi adalah ...",
+      "o": [
+        "8.3 Pelaksanaan penanganan risiko",
+        "6.1.3 Proses penanganan risiko",
+        "6.2 Sasaran keamanan informasi dan rencananya",
+        "5.1 Kepemimpinan dan komitmen"
+      ],
+      "a": 0,
+      "e": "Klausul 8.3 meminta organisasi menjalankan rencana penanganan risiko dan menyimpan hasilnya. Ketentuan 6.1.3 sudah terpenuhi karena rencana telah disusun dan disetujui pemilik risiko.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 4 sampai 5, 8"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "baru"
+    },
+    {
+      "id": "w5-031",
+      "desk": 2,
+      "bagian": null,
+      "type": "pg",
+      "q": "Dalam wawancara audit, beberapa staf administrasi fakultas tidak tahu bahwa kampus memiliki kebijakan keamanan informasi, padahal mereka terampil memakai SIA. Klausul yang paling terkait adalah ...",
+      "o": [
+        "7.2 Kompetensi",
+        "7.1 Sumber daya",
+        "7.3 Kesadaran",
+        "6.2 Sasaran keamanan informasi"
+      ],
+      "a": 2,
+      "e": "Klausul 7.3 a meminta orang yang bekerja di bawah kendali organisasi menyadari kebijakan keamanan informasi. Keterampilan memakai SIA menyangkut kompetensi (7.2), yang pada kasus ini tidak bermasalah.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 6"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "baru"
+    },
+    {
+      "id": "w5-032",
+      "desk": 2,
+      "bagian": null,
+      "type": "pg",
+      "q": "Bagian hukum kampus menyimpan salinan peraturan pemerintah yang menjadi acuan SMKI. Salinan itu tidak tercatat di daftar dokumen, dan beberapa unit masih memakai versi lama. Klausul yang tidak dipenuhi adalah ...",
+      "o": [
+        "7.5.2 Pembuatan dan pembaruan dokumen",
+        "7.5.3 Pengendalian informasi terdokumentasi",
+        "4.2 Kebutuhan dan harapan pihak berkepentingan",
+        "7.4 Komunikasi"
+      ],
+      "a": 1,
+      "e": "Klausul 7.5.3 meminta dokumen dari luar organisasi yang diperlukan untuk SMKI diidentifikasi dan dikendalikan, termasuk pengendalian perubahan atau versi. Klausul 7.5.2 berlaku untuk dokumen yang dibuat dan diperbarui organisasi sendiri.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 7"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "baru"
+    },
+    {
+      "id": "w5-033",
+      "desk": 2,
+      "bagian": null,
+      "type": "pg",
+      "q": "Auditor meminta bukti pelatihan administrator basis data. Kepala UPT TI menyatakan semua administrator sudah dilatih, tetapi tidak ada sertifikat, daftar hadir, atau catatan lain yang dapat diperiksa. Ketentuan yang tidak dipenuhi adalah ...",
+      "o": [
+        "7.3 Kesadaran",
+        "7.1 Sumber daya",
+        "9.1 Pemantauan dan pengukuran",
+        "7.2 Kompetensi"
+      ],
+      "a": 3,
+      "e": "Klausul 7.2 d meminta informasi terdokumentasi yang sesuai disimpan sebagai bukti kompetensi. Klausul 7.3 menyangkut kesadaran tentang kebijakan dan akibat ketidakpatuhan, yang tidak dipersoalkan auditor di sini.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 6"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "baru"
+    },
+    {
+      "id": "w5-034",
+      "desk": 2,
+      "bagian": null,
+      "type": "pg",
+      "q": "UPT TI memperbarui versi basis data SIA pada jam kerja tanpa jadwal dan tanpa rencana pemulihan. Layanan sempat terhenti, dan akibat perubahan itu tidak pernah ditinjau. Klausul ISO/IEC 27001 yang paling terkait adalah ...",
+      "o": [
+        "8.1 Perencanaan dan pengendalian operasional",
+        "6.3 Perencanaan perubahan sistem manajemen",
+        "9.1 Pemantauan, pengukuran, analisis, dan evaluasi",
+        "10.1 Peningkatan berkelanjutan"
+      ],
+      "a": 0,
+      "e": "Klausul 8.1 meminta organisasi mengendalikan perubahan yang direncanakan dan meninjau akibat perubahan yang tidak disengaja pada proses operasional. Klausul 6.3 berlaku untuk perubahan pada SMKI itu sendiri, misalnya perluasan ruang lingkup, sedangkan pembaruan basis data adalah perubahan operasional.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 5, 7"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "baru"
+    },
+    {
+      "id": "w5-035",
+      "desk": 2,
+      "bagian": null,
+      "type": "pg",
+      "q": "Audit internal SMKI kampus selesai dan seluruh temuannya disimpan di folder tim auditor, tetapi tidak pernah disampaikan kepada pimpinan unit maupun rektorat. Ketentuan yang tidak dipenuhi adalah ...",
+      "o": [
+        "9.3.3 Hasil tinjauan manajemen",
+        "10.2 Ketidaksesuaian dan tindakan korektif",
+        "7.4 Komunikasi",
+        "9.2.2 Program audit internal"
+      ],
+      "a": 3,
+      "e": "Klausul 9.2.2 c meminta organisasi memastikan hasil audit dilaporkan kepada manajemen terkait. Klausul 7.4 mengatur kebutuhan komunikasi SMKI secara umum, sedangkan pelaporan hasil audit disebut khusus pada 9.2.2.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 6, 9"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "baru"
+    },
+    {
+      "id": "w5-036",
+      "desk": 2,
+      "bagian": null,
+      "type": "pg",
+      "q": "UPT TI memantau jumlah percobaan *login* gagal di SIA setiap hari, tetapi angka itu hanya dibaca di layar dan tidak pernah disimpan. Saat audit tidak ada bukti hasil pemantauan setahun terakhir. Klausul yang tidak dipenuhi adalah ...",
+      "o": [
+        "9.1 Pemantauan dan pengukuran",
+        "9.3.3 Hasil tinjauan manajemen",
+        "8.1 Perencanaan dan pengendalian operasional",
+        "10.2 Ketidaksesuaian dan tindakan korektif"
+      ],
+      "a": 0,
+      "e": "Klausul 9.1 meminta informasi terdokumentasi tersedia sebagai bukti hasil pemantauan dan pengukuran. Klausul 8.1 juga menyebut dokumen, tetapi untuk keyakinan bahwa proses operasional berjalan sesuai rencana.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 7 sampai 8"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "baru"
+    },
+    {
+      "id": "w5-037",
+      "desk": 2,
+      "bagian": null,
+      "type": "pg",
+      "q": "Auditor menemukan akun pegawai yang sudah keluar masih aktif. UPT TI menonaktifkan akun itu hari itu juga, tetapi tidak mencari penyebabnya dan tidak memeriksa akun lain yang mungkin bermasalah sama. Klausul yang belum dipenuhi sepenuhnya adalah ...",
+      "o": [
+        "10.1 Peningkatan berkelanjutan SMKI",
+        "10.2 Ketidaksesuaian dan tindakan korektif",
+        "9.2.1 Audit internal",
+        "6.1.3 Proses penanganan risiko keamanan informasi"
+      ],
+      "a": 1,
+      "e": "Klausul 10.2 b meminta organisasi meninjau ketidaksesuaian, menentukan penyebabnya, dan memeriksa apakah ketidaksesuaian serupa ada atau dapat terjadi. Menonaktifkan akun baru memenuhi butir a, yaitu mengoreksi ketidaksesuaian.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 10"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "baru"
+    },
+    {
+      "id": "w5-038",
+      "desk": 2,
+      "bagian": null,
+      "type": "pg",
+      "q": "Agenda tinjauan manajemen kampus hanya membahas anggaran TI. Hasil audit, status rencana penanganan risiko, dan status tindakan dari tinjauan sebelumnya tidak pernah dibahas. Klausul yang tidak dipenuhi adalah ...",
+      "o": [
+        "9.3.3 Hasil dan keputusan tinjauan manajemen",
+        "9.2.2 Program audit internal",
+        "7.1 Sumber daya",
+        "9.3.2 Masukan tinjauan manajemen"
+      ],
+      "a": 3,
+      "e": "Klausul 9.3.2 menetapkan hal yang harus dipertimbangkan dalam tinjauan manajemen, antara lain status tindakan sebelumnya, hasil audit, serta hasil penilaian risiko dan status rencana penanganan risiko. Klausul 9.3.3 mengatur keluaran tinjauan, yaitu keputusan dan bukti hasilnya.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 9"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "baru"
+    },
+    {
+      "id": "w5-039",
+      "desk": 2,
+      "bagian": null,
+      "type": "pg",
+      "q": "Seorang staf UPT TI menyusun prosedur baru pencadangan data SIA. Prosedur itu mulai berlaku tanpa judul, tanggal, dan nama penyusun, serta tanpa tinjauan dan persetujuan atasan. Ketentuan yang paling terkait adalah ...",
+      "o": [
+        "7.5.3 Pengendalian informasi terdokumentasi",
+        "7.5.2 Pembuatan dan pembaruan dokumen",
+        "7.4 Komunikasi",
+        "8.1 Perencanaan dan pengendalian operasional"
+      ],
+      "a": 1,
+      "e": "Klausul 7.5.2 meminta dokumen yang dibuat atau diperbarui memiliki identitas dan deskripsi seperti judul, tanggal, penulis, atau nomor rujukan, serta melalui tinjauan dan persetujuan atas kesesuaian dan kecukupannya. Klausul 7.5.3 mengatur kegiatan pengendalian seperti distribusi, penyimpanan, dan kontrol versi, sedangkan semua kekurangan pada kasus ini adalah butir 7.5.2.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 7"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "baru"
+    },
+    {
+      "id": "w5-040",
+      "desk": 1,
+      "bagian": "Istilah dasar menurut ISO/IEC 27000",
+      "type": "pg",
+      "q": "Sebuah skrip dari luar kampus mencoba mengunduh seluruh data mahasiswa dari server SIA, tetapi *firewall* memblokirnya sebelum skrip itu terhubung ke server. Menurut definisi pada slide istilah, kejadian ini termasuk ...",
+      "o": [
+        "Pelanggaran keamanan informasi (*breach*), karena data menjadi sasaran",
+        "Serangan (*attack*), karena definisinya mencakup upaya yang gagal",
+        "Gangguan (*disruption*), karena layanan SIA ikut terganggu",
+        "Belum termasuk istilah apa pun, karena tidak ada data yang keluar"
+      ],
+      "a": 1,
+      "e": "*Attack* adalah upaya tanpa izin, berhasil maupun tidak, untuk mengakses, mencuri, atau memakai aset tanpa hak. *Breach* mensyaratkan kompromi yang berujung pada perusakan, kehilangan, pengubahan, pengungkapan, atau akses terhadap informasi yang dilindungi, dan hal itu tidak terjadi di sini.",
+      "src": [
+        {
+          "k": "week1",
+          "at": "hlm. 15"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "baru"
+    },
+    {
+      "id": "w5-041",
+      "desk": 1,
+      "bagian": "Istilah dasar menurut ISO/IEC 27000",
+      "type": "pg",
+      "q": "Menurut kontrol A.5.25, hubungan antara peristiwa (*event*) dan insiden (*incident*) keamanan informasi adalah ...",
+      "o": [
+        "Insiden dinilai lebih dahulu, lalu diputuskan apakah dilaporkan sebagai peristiwa",
+        "Peristiwa dan insiden adalah dua istilah dengan arti yang sama persis",
+        "Peristiwa dinilai lebih dahulu, lalu diputuskan apakah tergolong insiden",
+        "Peristiwa hanya mencakup serangan yang berhasil menembus sistem"
+      ],
+      "a": 2,
+      "e": "A.5.25 meminta organisasi menilai peristiwa keamanan informasi dan memutuskan apakah peristiwa itu dikategorikan sebagai insiden, sehingga tidak setiap peristiwa menjadi insiden. A.6.8 juga meminta personel melaporkan peristiwa yang teramati maupun yang baru dicurigai.",
+      "src": [
+        {
+          "k": "annexa",
+          "at": "hlm. 3 sampai 4"
+        },
+        {
+          "k": "annex5",
+          "at": "slide 38 sampai 39"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "baru"
+    },
+    {
+      "id": "w5-042",
+      "desk": 1,
+      "bagian": "Istilah dasar menurut ISO/IEC 27000",
+      "type": "pg",
+      "q": "Menurut slide istilah, perbedaan *confidential information* dan *sensitive information* adalah ...",
+      "o": [
+        "*Sensitive* menyangkut kerahasiaan saja, sedangkan *confidential* juga mencakup ketersediaan serta pengubahan data",
+        "*Confidential* menyangkut kerahasiaan saja, sedangkan *sensitive* juga mencakup ketersediaan dan pengubahan",
+        "*Confidential* berlaku untuk data organisasi, sedangkan *sensitive* hanya untuk data pribadi individu",
+        "*Sensitive* wajib dipublikasikan kepada pihak berkepentingan, sedangkan *confidential* tidak boleh dibuka"
+      ],
+      "a": 1,
+      "e": "Slide mendefinisikan *confidential information* sebagai informasi yang tidak boleh dibuka bagi pihak yang tidak berwenang, jadi hanya aspek kerahasiaan. *Sensitive information* perlu dilindungi dari ketidaktersediaan, akses tanpa izin, pengubahan, dan pengungkapan ke publik karena dampak buruknya.",
+      "src": [
+        {
+          "k": "week1",
+          "at": "hlm. 15"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "baru"
+    },
+    {
+      "id": "w5-043",
+      "desk": 1,
+      "bagian": "Istilah dasar menurut ISO/IEC 27000",
+      "type": "pg",
+      "q": "Setelah UPT TI mewajibkan autentikasi dua faktor di SIA, masih ada kemungkinan kecil akun diambil alih lewat ponsel pengguna yang dicuri. Menurut ISO/IEC 27001:2022, istilah untuk kemungkinan ini dan pihak yang menerimanya adalah ...",
+      "o": [
+        "Risiko sisa (*residual risk*), diterima oleh auditor internal",
+        "Kerentanan (*vulnerability*), diterima oleh koordinator SMKI",
+        "Risiko sisa (*residual risk*), diterima oleh pemilik risiko",
+        "Ancaman (*threat*), diterima oleh manajemen puncak organisasi"
+      ],
+      "a": 2,
+      "e": "Risiko yang masih ada setelah penanganan adalah risiko sisa, dan klausul 6.1.3 f meminta pemilik risiko menerima risiko sisa itu serta menyetujui rencana penanganannya. Auditor internal tidak disebut pada 6.1.3 f.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 5"
+        },
+        {
+          "k": "week2",
+          "at": "hlm. 12"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "baru"
+    },
+    {
+      "id": "w5-044",
+      "desk": 1,
+      "bagian": "Istilah dasar menurut ISO/IEC 27000",
+      "type": "pg",
+      "q": "Dalam konsep 4P pada materi, pertanyaan 'apakah mitra mendukung kebijakan keamanan informasi organisasi?' termasuk unsur ...",
+      "o": [
+        "*People*",
+        "*Process*",
+        "*Products*",
+        "*Partners*"
+      ],
+      "a": 3,
+      "e": "Pada slide 4P, pertanyaan apakah mitra mendukung kebijakan keamanan informasi organisasi tercantum di bawah *Partners*. Pertanyaan untuk *People* adalah apakah keamanan informasi sudah menjadi bagian dari budaya perusahaan.",
+      "src": [
+        {
+          "k": "week1",
+          "at": "hlm. 11"
+        },
+        {
+          "k": "week2",
+          "at": "hlm. 35"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "baru"
+    },
+    {
+      "id": "w5-045",
+      "desk": 1,
+      "bagian": "Keluarga ISO/IEC 27000 dan regulasi di Indonesia",
+      "type": "pg",
+      "q": "Pada slide keluarga ISO/IEC 27000, ISO 31000:2018 dicantumkan sebagai standar tentang ...",
+      "o": [
+        "Manajemen risiko yang khusus untuk keamanan informasi",
+        "Metrik dan pengukuran kinerja SMKI",
+        "Prinsip dan pedoman manajemen risiko secara umum",
+        "Persyaratan bagi lembaga sertifikasi SMKI"
+      ],
+      "a": 2,
+      "e": "Slide mencantumkan 31000:2018 (ditulis dengan awalan ISO/IEC) sebagai *Risk Management-Principles and guidelines*, tanpa membatasi bidangnya. Manajemen risiko yang khusus untuk keamanan informasi adalah ISO/IEC 27005:2018.",
+      "src": [
+        {
+          "k": "week1",
+          "at": "hlm. 23"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "baru"
+    },
+    {
+      "id": "w5-046",
+      "desk": 1,
+      "bagian": "Keluarga ISO/IEC 27000 dan regulasi di Indonesia",
+      "type": "pg",
+      "q": "Tim tanggap insiden kampus mencari panduan pengelolaan insiden keamanan informasi. Standar pada slide keluarga ISO/IEC 27000 yang sesuai adalah ...",
+      "o": [
+        "ISO/IEC 27035:2016",
+        "ISO/IEC 27032:2012",
+        "ISO/IEC 27006:2015",
+        "ISO/IEC 27011:2016"
+      ],
+      "a": 0,
+      "e": "Slide mencantumkan ISO/IEC 27035:2016 untuk manajemen insiden keamanan informasi. ISO/IEC 27032:2012 berisi pedoman keamanan siber, dan ISO/IEC 27006:2015 berisi persyaratan bagi lembaga sertifikasi.",
+      "src": [
+        {
+          "k": "week1",
+          "at": "hlm. 23"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "baru"
+    },
+    {
+      "id": "w5-047",
+      "desk": 1,
+      "bagian": "Keluarga ISO/IEC 27000 dan regulasi di Indonesia",
+      "type": "bs",
+      "q": "Menurut slide keluarga standar, pedoman penerapan SMKI (*implementation guidelines*) terdapat pada ISO/IEC 27004:2016.",
+      "o": [
+        "Benar",
+        "Salah"
+      ],
+      "a": 1,
+      "e": "Slide mencantumkan pedoman penerapan SMKI pada ISO/IEC 27003:2017. ISO/IEC 27004:2016 membahas metrik dan pengukuran SMKI.",
+      "src": [
+        {
+          "k": "week1",
+          "at": "hlm. 23"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "baru"
+    },
+    {
+      "id": "w5-048",
+      "desk": 1,
+      "bagian": "Keluarga ISO/IEC 27000 dan regulasi di Indonesia",
+      "type": "pg",
+      "q": "Menurut Peraturan Menteri Kominfo Nomor 4 Tahun 2016 Pasal 7, penyelenggara sistem elektronik kategori strategis wajib menerapkan ...",
+      "o": [
+        "Pedoman Indeks Keamanan Informasi (Indeks KAMI) tanpa standar lain",
+        "SNI ISO/IEC 27001 atau standar keamanan siber lain yang ditetapkan BSSN",
+        "ISO/IEC 27002 dan ISO/IEC 27005 secara bersamaan tanpa SNI",
+        "SNI ISO/IEC 27001 ditambah ketentuan dari instansi pengawas sektor"
+      ],
+      "a": 3,
+      "e": "Pasal 7 ayat 1 Permenkominfo 4/2016 mewajibkan kategori strategis menerapkan SNI ISO/IEC 27001 ditambah ketentuan keamanan dari instansi pengawas dan pengatur sektor. Pedoman Indeks Keamanan Informasi adalah kewajiban kategori rendah pada peraturan yang sama.",
+      "src": [
+        {
+          "k": "week1",
+          "at": "hlm. 21"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "baru"
+    },
+    {
+      "id": "w5-049",
+      "desk": 1,
+      "bagian": "Keluarga ISO/IEC 27000 dan regulasi di Indonesia",
+      "type": "pg",
+      "q": "Menurut PP 71/2019 Pasal 8, perangkat lunak yang dipakai penyelenggara sistem elektronik wajib ...",
+      "o": [
+        "Menjamin keamanan dan keandalan operasi serta keberlangsungan layanan",
+        "Memiliki dukungan teknis, pemeliharaan, dan purnajual dari penjual atau penyedia",
+        "Memiliki perjanjian tingkat layanan dengan seluruh pengguna",
+        "Bersertifikat SNI ISO/IEC 27001 dari lembaga sertifikasi"
+      ],
+      "a": 0,
+      "e": "Pasal 8 PP 71/2019 meminta perangkat lunak menjamin keamanan dan keandalan operasi serta keberlangsungan layanan. Dukungan teknis, pemeliharaan, dan purnajual adalah syarat perangkat keras pada Pasal 7 ayat 1.",
+      "src": [
+        {
+          "k": "week1",
+          "at": "hlm. 20"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "baru"
+    },
+    {
+      "id": "w5-050",
+      "desk": 1,
+      "bagian": "Klausul 4 dan 5 dalam siklus PDCA",
+      "type": "pg",
+      "q": "Menurut slide struktur HLS ISO/IEC 27001:2022 pada Pertemuan 1, tahap *Plan* dalam siklus PDCA mencakup klausul ...",
+      "o": [
+        "4, 5, dan 6",
+        "4, 5, 6, dan 7",
+        "4, 5, 6, 7, dan 8",
+        "5, 6, dan 7"
+      ],
+      "a": 1,
+      "e": "Slide struktur menempatkan klausul 4, 5, 6, dan 7 pada *Plan*, klausul 8 pada *Do*, klausul 9 pada *Check*, dan klausul 10 pada *Act*. Bahan lain mengelompokkan secara berbeda: gambar kecil PDCA pada slide 4.1 menyatukan klausul 7 dengan klausul 8, dan Pertemuan 2 menyajikan materi klausul 7 dan 8 sesudah slide tahap DO, sehingga kunci ini berlaku untuk slide struktur yang disebut pada soal.",
+      "src": [
+        {
+          "k": "week1",
+          "at": "hlm. 45, 49"
+        },
+        {
+          "k": "week2",
+          "at": "hlm. 32 sampai 36"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "baru"
+    },
+    {
+      "id": "w5-051",
+      "desk": 1,
+      "bagian": "Klausul 4 dan 5 dalam siklus PDCA",
+      "type": "pg",
+      "q": "Menurut teks ISO/IEC 27001:2022 klausul 5.2 b, kebijakan keamanan informasi harus ...",
+      "o": [
+        "Memuat daftar seluruh kontrol Annex A yang dipilih beserta status penerapannya",
+        "Memuat hasil penilaian risiko terbaru beserta skornya",
+        "Disetujui lembaga sertifikasi sebelum diberlakukan",
+        "Memuat sasaran keamanan informasi atau kerangka untuk menetapkannya"
+      ],
+      "a": 3,
+      "e": "Klausul 5.2 b meminta kebijakan memuat sasaran keamanan informasi atau menyediakan kerangka untuk menetapkan sasaran itu. Slide hanya menulis bahwa kebijakan mencakup sasaran, sedangkan daftar kontrol dan status penerapannya termasuk isi SoA.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 3"
+        },
+        {
+          "k": "week1",
+          "at": "hlm. 57"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "baru"
+    },
+    {
+      "id": "w5-052",
+      "desk": 1,
+      "bagian": "Klausul 4 dan 5 dalam siklus PDCA",
+      "type": "bs",
+      "q": "Klausul 5.3 meminta manajemen puncak menugaskan tanggung jawab dan wewenang untuk melaporkan kinerja SMKI kepada manajemen puncak.",
+      "o": [
+        "Benar",
+        "Salah"
+      ],
+      "a": 0,
+      "e": "Klausul 5.3 b menyebut tugas pelaporan kinerja SMKI kepada manajemen puncak, di samping tugas memastikan SMKI sesuai dengan persyaratan standar (5.3 a). Catatan klausul itu juga mengizinkan penugasan pelaporan kinerja di dalam organisasi.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 3"
+        },
+        {
+          "k": "week1",
+          "at": "hlm. 59"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "baru"
+    },
+    {
+      "id": "w5-053",
+      "desk": 1,
+      "bagian": "Klausul 4 dan 5 dalam siklus PDCA",
+      "type": "pg",
+      "q": "Dokumen ruang lingkup SMKI kampus hanya menyebut layanan di gedung rektorat. Layanan Moodle yang dijalankan penyedia luar dan terhubung ke SIA tidak dipertimbangkan sama sekali saat ruang lingkup ditetapkan. Klausul yang paling terkait adalah ...",
+      "o": [
+        "8.1 Perencanaan dan pengendalian operasional",
+        "4.3 Menentukan ruang lingkup SMKI",
+        "4.1 Memahami organisasi dan konteksnya",
+        "5.2 Kebijakan"
+      ],
+      "a": 1,
+      "e": "Klausul 4.3 c meminta organisasi mempertimbangkan antarmuka dan ketergantungan antara kegiatannya dan kegiatan organisasi lain saat menetapkan ruang lingkup. Klausul 8.1 mengatur pengendalian layanan pihak luar dalam operasi sehari-hari, sedangkan kasus ini menyangkut cara ruang lingkup ditentukan.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 2"
+        },
+        {
+          "k": "week1",
+          "at": "hlm. 52"
+        }
+      ],
+      "kind": "latihan",
+      "asal": "baru"
+    },
+    {
+      "id": "w5-054",
+      "desk": 1,
+      "bagian": "Klausul 4 dan 5 dalam siklus PDCA",
+      "type": "pg",
+      "q": "Menurut klausul 5.1, manajemen puncak menunjukkan kepemimpinan dan komitmen antara lain dengan ...",
+      "o": [
+        "Melaksanakan sendiri audit internal SMKI",
+        "Menyusun sendiri seluruh prosedur operasional",
+        "Memastikan sumber daya yang diperlukan SMKI tersedia",
+        "Menilai sendiri setiap risiko keamanan informasi organisasi"
+      ],
+      "a": 2,
+      "e": "Klausul 5.1 c meminta manajemen puncak memastikan sumber daya yang diperlukan SMKI tersedia. Audit internal, penyusunan prosedur, dan penilaian risiko diatur pada klausul lain dan tidak harus dijalankan sendiri oleh manajemen puncak.",
+      "src": [
+        {
+          "k": "iso27001",
+          "at": "hlm. 2"
+        },
+        {
+          "k": "week1",
+          "at": "hlm. 55"
+        }
+      ],
+      "kind": "dosen",
+      "asal": "baru"
+    }
+  ]
+}

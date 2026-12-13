@@ -1,0 +1,80 @@
+{
+  "id": 8,
+  "title": "Penutup Kasus P–17",
+  "inti": "Log mencatat akun P–17 nonaktif setelah 28 jam, 4 jam lebih lama dari batas 24 jam. Persetujuan atasan dan pengembalian kartu fisik belum membuktikan kapan akses dicabut.",
+  "bagian": [
+    {
+      "h": "Hitungan waktu pada kasus P–17",
+      "kind": "penalaran",
+      "part": null,
+      "p": [
+        "Pegawai P–17 berhenti pada 3 Mei pukul 08.00, dan atasan menyetujui pencabutan akses dua jam kemudian. Log sistem mencatat akun nonaktif pada 4 Mei pukul 12.00. Dari saat berhenti sampai saat itu berlalu 28 jam, sedangkan kebijakan simulasi membatasi 24 jam, sehingga akun terlambat dinonaktifkan selama 4 jam."
+      ]
+    },
+    {
+      "h": "Alasan persetujuan dan kartu belum cukup",
+      "kind": "penalaran",
+      "part": null,
+      "p": [
+        "Persetujuan atasan menunjukkan bahwa pencabutan boleh diproses, tetapi waktu perubahan di sistem dicatat oleh log. Pengembalian kartu fisik juga tidak membuktikan akun sudah nonaktif. Annex A memuat dua kontrol terpisah untuk kedua hal itu, yaitu pengembalian aset saat pegawai berhenti (A.5.11) dan pencabutan hak akses (A.5.18)."
+      ],
+      "sumber": [
+        {
+          "k": "annexa",
+          "at": "hlm. 1 sampai 2"
+        },
+        {
+          "k": "audit11",
+          "at": "slide 13"
+        }
+      ]
+    },
+    {
+      "h": "Menuliskan kasus sebagai temuan audit",
+      "kind": "penalaran",
+      "part": null,
+      "p": [
+        "Dengan empat unsur dari slide dosen, kasus ini dapat dirumuskan seperti berikut. Kriteria: akun dinonaktifkan paling lambat 24 jam setelah pegawai berhenti. Kondisi: log mencatat penonaktifan setelah 28 jam. Bukti: data SDM dan log akun. Kesenjangan: terlambat 4 jam dari batas. Kasus ini hanya memuat satu akun, sehingga rumusan tersebut berlaku untuk akun P–17 saja."
+      ],
+      "sumber": [
+        {
+          "k": "audit11",
+          "at": "slide 27 sampai 28"
+        }
+      ]
+    }
+  ],
+  "istilah": [
+    {
+      "t": "Log sistem",
+      "d": "Catatan otomatis atas kejadian di sistem, misalnya penonaktifan akun beserta waktunya.",
+      "k": "audit11",
+      "at": "slide 21"
+    },
+    {
+      "t": "Kriteria (criteria)",
+      "d": "Aturan atau standar yang menjadi pembanding bagi kondisi yang ditemukan.",
+      "k": "audit11",
+      "at": "slide 27"
+    },
+    {
+      "t": "Kondisi (condition)",
+      "d": "Fakta yang diperoleh auditor dari hasil pemeriksaan.",
+      "k": "audit11",
+      "at": "slide 27"
+    },
+    {
+      "t": "Kesenjangan (gap)",
+      "d": "Ketidaksamaan antara aturan yang seharusnya berlaku dan keadaan yang ditemukan.",
+      "k": "audit11",
+      "at": "slide 27"
+    },
+    {
+      "t": "Pengembalian aset (return of assets)",
+      "d": "Kontrol Annex A.5.11: aset organisasi dikembalikan ketika hubungan kerja berubah atau berakhir.",
+      "k": "annexa",
+      "at": "hlm. 1"
+    }
+  ],
+  "lanjut": "Buka jurnal pemeriksaan untuk melihat tes kasus yang sudah terjawab, atau kembali ke pintu masuk untuk memeriksa ulang kartu P–17."
+}

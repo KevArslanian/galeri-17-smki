@@ -1,0 +1,1344 @@
+{
+ "sumber": "Lampiran Tugas/Simulasi Audit/Dokumen_Awal_Bukti_Audit_8_Kelompok_dengan_Wawancara.docx",
+ "petunjuk": [
+  "Pelajari dokumen awal dan identifikasi kriteria audit yang relevan.",
+  "Catat informasi yang belum jelas atau perlu diverifikasi.",
+  "Susun pertanyaan wawancara dan permintaan bukti tambahan.",
+  "Jelaskan alasan setiap permintaan bukti dan kriteria yang diuji.",
+  "Jangan menyimpulkan aktivitas tidak dilakukan hanya karena satu dokumen tidak ditemukan.",
+  "Catat bukti yang diberikan, tidak tersedia, atau menunggu konfirmasi."
+ ],
+ "organisasi": "UCD adalah universitas swasta fiktif dengan 5.000 mahasiswa, 300 dosen/tenaga kependidikan, satu pusat data, lima laboratorium komputer, SIAKAD, LMS, sistem keuangan, dan jaringan kampus.",
+ "catatan_annex": "Annex A merupakan referensi kontrol. Kriteria audit juga harus mempertimbangkan kebijakan internal, ruang lingkup ISMS, penilaian risiko, dan Statement of Applicability.",
+ "pengingat": "Pengingat bagi auditor: catat siapa yang diwawancarai, waktu wawancara, konteks jawaban, dan bukti yang perlu diverifikasi. Jangan memperlakukan pernyataan wawancara sebagai bukti tunggal apabila diperlukan konfirmasi tambahan.",
+ "paket": [
+  {
+   "no": 1,
+   "area": "Access Control & User Management",
+   "lingkup": "Pengelolaan identitas, pemberian, peninjauan, dan pencabutan akses SIAKAD.",
+   "kriteria": "Access Control Policy; Annex A.5.15, A.5.16, A.5.18",
+   "dokumen": [
+    {
+     "kode": "AC-01",
+     "judul": "Access Control Policy",
+     "identitas": {
+      "Organisasi": "Universitas Cendekia Digital (UCD), fiktif",
+      "Pemilik dokumen": "Kepala Unit TI",
+      "Versi/tanggal": "1.0 / 1 Oktober 2026",
+      "Status": "Salinan simulasi"
+     },
+     "isi": [
+      "1) Akun dibuat berdasarkan permintaan resmi. 2) Hak akses mengikuti kebutuhan pekerjaan. 3) Akun pegawai berhenti dinonaktifkan maksimal 1×24 jam setelah tanggal efektif berhenti. 4) Hak akses ditinjau setiap enam bulan. 5) Akun administrator harus disetujui Kepala TI dan pemilik sistem."
+     ]
+    },
+    {
+     "kode": "AC-02",
+     "judul": "User Account List",
+     "identitas": {
+      "Organisasi": "Universitas Cendekia Digital (UCD), fiktif",
+      "Pemilik dokumen": "Administrator SIAKAD",
+      "Versi/tanggal": "1.0 / 1 Oktober 2026",
+      "Status": "Salinan simulasi"
+     },
+     "isi": [
+      [
+       "User ID",
+       "Unit",
+       "Jenis akun",
+       "Status daftar",
+       "Catatan"
+      ],
+      [
+       "Dosen-014",
+       "Fakultas A",
+       "Dosen",
+       "Active",
+       "Ditandai untuk pemeriksaan"
+      ],
+      [
+       "Staf-022",
+       "Biro Akademik",
+       "Staf",
+       "Active",
+       "Ditandai untuk pemeriksaan"
+      ],
+      [
+       "Staf-031",
+       "Biro Keuangan",
+       "Staf",
+       "Active",
+       "Ditandai untuk pemeriksaan"
+      ],
+      [
+       "Admin-001",
+       "Unit TI",
+       "Administrator",
+       "Active",
+       "Persetujuan tercatat"
+      ],
+      [
+       "Admin-002",
+       "Unit TI",
+       "Administrator",
+       "Active",
+       "Persetujuan tercatat"
+      ]
+     ]
+    },
+    {
+     "kode": "AC-03",
+     "judul": "HR Termination Summary",
+     "identitas": {
+      "Organisasi": "Universitas Cendekia Digital (UCD), fiktif",
+      "Pemilik dokumen": "Unit SDM",
+      "Versi/tanggal": "1.0 / 1 Oktober 2026",
+      "Status": "Salinan simulasi"
+     },
+     "isi": [
+      [
+       "Employee ID",
+       "Unit",
+       "Tanggal efektif berhenti",
+       "Status"
+      ],
+      [
+       "EMP-014",
+       "Fakultas A",
+       "21 September 2026",
+       "Selesai"
+      ],
+      [
+       "EMP-022",
+       "Biro Akademik",
+       "14 September 2026",
+       "Selesai"
+      ],
+      [
+       "EMP-031",
+       "Biro Keuangan",
+       "26 Agustus 2026",
+       "Selesai"
+      ]
+     ]
+    },
+    {
+     "kode": "AC-04",
+     "judul": "Access Review Summary",
+     "identitas": {
+      "Organisasi": "Universitas Cendekia Digital (UCD), fiktif",
+      "Pemilik dokumen": "Koordinator Keamanan Informasi",
+      "Versi/tanggal": "1.0 / 1 Oktober 2026",
+      "Status": "Salinan simulasi"
+     },
+     "isi": [
+      [
+       "Elemen",
+       "Informasi"
+      ],
+      [
+       "Peninjauan terakhir",
+       "1 Februari 2026"
+      ],
+      [
+       "Cakupan",
+       "Akun SIAKAD dan administrator"
+      ],
+      [
+       "Pelaksana",
+       "Administrator SIAKAD dan pemilik sistem"
+      ],
+      [
+       "Jadwal berikutnya",
+       "Direncanakan Agustus 2026"
+      ],
+      [
+       "Hasil",
+       "Ringkasan hasil tidak dilampirkan pada salinan ini"
+      ]
+     ]
+    }
+   ],
+   "catatan": "Paket awal ini tidak memuat seluruh bukti operasional. Tentukan bukti tambahan yang diperlukan, alasan permintaan, dan kriteria yang ingin diverifikasi.",
+   "wawancara": [
+    {
+     "pihak": "Auditor",
+     "teks": "Bagaimana proses pemberian dan pencabutan akses pengguna SIAKAD dilakukan?"
+    },
+    {
+     "pihak": "IT Manager",
+     "teks": "Akses baru diberikan setelah ada permintaan dari unit kerja dan persetujuan pemilik sistem. Untuk pegawai yang berhenti, Unit SDM menyampaikan informasi kepada TI agar akun dinonaktifkan."
+    },
+    {
+     "pihak": "Auditor",
+     "teks": "Bagaimana Unit TI memastikan informasi pegawai berhenti diterima tepat waktu?"
+    },
+    {
+     "pihak": "IT Manager",
+     "teks": "Informasi biasanya diterima melalui rekap dari SDM. Kami menindaklanjuti berdasarkan informasi yang masuk."
+    },
+    {
+     "pihak": "Auditor",
+     "teks": "Apakah peninjauan hak akses dilakukan secara berkala?"
+    },
+    {
+     "pihak": "IT Staff",
+     "teks": "Peninjauan dilakukan dengan melihat daftar akun dan konfirmasi kepada pemilik sistem. Pelaksanaannya mengikuti jadwal unit, dan catatan review disimpan oleh koordinator."
+    }
+   ],
+   "catatan_auditor": "Wawancara belum membuktikan status akun terkini atau waktu pencabutan akses. Perlu meminta bukti status akun, log/tiket pencabutan, alur notifikasi SDM–TI, serta catatan review terbaru."
+  },
+  {
+   "no": 2,
+   "area": "Asset Management",
+   "lingkup": "Inventaris, pemilik, peminjaman, penggunaan, dan pengembalian aset TI.",
+   "kriteria": "Asset Management Procedure; Annex A.5.9, A.5.10, A.5.11",
+   "dokumen": [
+    {
+     "kode": "AM-01",
+     "judul": "Asset Management Procedure",
+     "identitas": {
+      "Organisasi": "Universitas Cendekia Digital (UCD), fiktif",
+      "Pemilik dokumen": "Manajer Infrastruktur TI",
+      "Versi/tanggal": "1.0 / 1 Oktober 2026",
+      "Status": "Salinan simulasi"
+     },
+     "isi": [
+      "1) Seluruh aset TI harus dicatat dalam register. 2) Setiap aset memiliki ID, pemilik, lokasi, dan status. 3) Perubahan pengguna/lokasi diperbarui maksimal lima hari kerja. 4) Peminjaman memakai formulir yang disetujui. 5) Pengembalian aset pegawai keluar diverifikasi."
+     ]
+    },
+    {
+     "kode": "AM-02",
+     "judul": "Asset Register Extract",
+     "identitas": {
+      "Organisasi": "Universitas Cendekia Digital (UCD), fiktif",
+      "Pemilik dokumen": "Administrator Aset",
+      "Versi/tanggal": "1.0 / 1 Oktober 2026",
+      "Status": "Salinan simulasi"
+     },
+     "isi": [
+      [
+       "Asset ID",
+       "Jenis/serial",
+       "Pemilik/unit",
+       "Lokasi",
+       "Status"
+      ],
+      [
+       "LT-001",
+       "Laptop/UCD-LT-1001",
+       "Biro Akademik",
+       "Kampus",
+       "Digunakan"
+      ],
+      [
+       "LT-002",
+       "Laptop/UCD-LT-1002",
+       "Fakultas A",
+       "Kampus",
+       "Digunakan"
+      ],
+      [
+       "LT-003",
+       "Laptop/UCD-LT-1003",
+       "Unit TI",
+       "Kampus",
+       "Digunakan"
+      ],
+      [
+       "LT-004",
+       "Laptop/UCD-LT-1004",
+       "Biro Keuangan",
+       "Kampus",
+       "Digunakan"
+      ],
+      [
+       "LT-005",
+       "Laptop/UCD-LT-1005",
+       "Fakultas B",
+       "Kampus",
+       "Dipinjamkan"
+      ],
+      [
+       "LT-006",
+       "Laptop/UCD-LT-1006",
+       "Unit TI",
+       "Kampus",
+       "Cadangan"
+      ]
+     ]
+    },
+    {
+     "kode": "AM-03",
+     "judul": "Loan Register Extract",
+     "identitas": {
+      "Organisasi": "Universitas Cendekia Digital (UCD), fiktif",
+      "Pemilik dokumen": "Petugas Inventaris",
+      "Versi/tanggal": "1.0 / 1 Oktober 2026",
+      "Status": "Salinan simulasi"
+     },
+     "isi": [
+      [
+       "Formulir",
+       "Serial number",
+       "Peminjam",
+       "Tanggal pinjam",
+       "Rencana kembali"
+      ],
+      [
+       "LOAN-026",
+       "UCD-LT-1005",
+       "Dosen Fak. B",
+       "3 Okt 2026",
+       "17 Okt 2026"
+      ],
+      [
+       "LOAN-027",
+       "UCD-LT-1011",
+       "Dosen Fak. A",
+       "5 Okt 2026",
+       "19 Okt 2026"
+      ],
+      [
+       "LOAN-028",
+       "UCD-LT-1012",
+       "Staf Akademik",
+       "6 Okt 2026",
+       "20 Okt 2026"
+      ]
+     ]
+    },
+    {
+     "kode": "AM-04",
+     "judul": "Employee Exit Checklist",
+     "identitas": {
+      "Organisasi": "Universitas Cendekia Digital (UCD), fiktif",
+      "Pemilik dokumen": "Unit SDM",
+      "Versi/tanggal": "1.0 / 1 Oktober 2026",
+      "Status": "Salinan simulasi"
+     },
+     "isi": [
+      [
+       "Pegawai",
+       "Pengembalian laptop",
+       "Kartu akses",
+       "Verifikasi TI"
+      ],
+      [
+       "EMP-044",
+       "Ditandatangani",
+       "Ditandatangani",
+       "Ditandatangani"
+      ],
+      [
+       "EMP-052",
+       "Belum ditandatangani",
+       "Ditandatangani",
+       "Belum ditandatangani"
+      ],
+      [
+       "EMP-061",
+       "Belum ditandatangani",
+       "Ditandatangani",
+       "Belum ditandatangani"
+      ]
+     ]
+    }
+   ],
+   "catatan": "Paket awal ini tidak memuat seluruh bukti operasional. Tentukan bukti tambahan yang diperlukan, alasan permintaan, dan kriteria yang ingin diverifikasi.",
+   "wawancara": [
+    {
+     "pihak": "Auditor",
+     "teks": "Bagaimana universitas memastikan seluruh perangkat TI tercatat dalam inventaris?"
+    },
+    {
+     "pihak": "IT Manager",
+     "teks": "Unit TI memiliki register aset utama. Beberapa unit juga mengelola daftar peminjaman atau daftar kerja untuk memantau perangkat yang sedang digunakan."
+    },
+    {
+     "pihak": "Auditor",
+     "teks": "Bagaimana perubahan pengguna atau lokasi perangkat diperbarui?"
+    },
+    {
+     "pihak": "IT Staff",
+     "teks": "Biasanya pengguna menghubungi petugas inventaris ketika perangkat berpindah. Informasi tersebut kemudian diperbarui pada daftar yang digunakan petugas."
+    },
+    {
+     "pihak": "Auditor",
+     "teks": "Bagaimana proses pengembalian aset ketika pegawai berhenti?"
+    },
+    {
+     "pihak": "IT Manager",
+     "teks": "SDM menggunakan exit checklist dan meminta konfirmasi dari TI untuk perangkat yang menjadi tanggung jawab pegawai."
+    }
+   ],
+   "catatan_auditor": "Perlu memastikan apakah daftar lokal direkonsiliasi dengan register utama, memeriksa keberadaan aset yang tercantum pada loan register, dan memverifikasi status pengembalian aset pegawai keluar."
+  },
+  {
+   "no": 3,
+   "area": "Human Resource Security",
+   "lingkup": "Kesadaran, pelatihan keamanan informasi, onboarding, dan proses pegawai keluar.",
+   "kriteria": "HR Security Procedure; Annex A.6.2, A.6.3, A.6.5",
+   "dokumen": [
+    {
+     "kode": "HR-01",
+     "judul": "Security Awareness Procedure",
+     "identitas": {
+      "Organisasi": "Universitas Cendekia Digital (UCD), fiktif",
+      "Pemilik dokumen": "Manajer SDM",
+      "Versi/tanggal": "1.0 / 1 Oktober 2026",
+      "Status": "Salinan simulasi"
+     },
+     "isi": [
+      "1) Seluruh pegawai wajib mengikuti pelatihan keamanan minimal sekali setahun. 2) Pegawai baru mendapat pengarahan keamanan saat onboarding. 3) SDM menyimpan catatan peserta, materi, tanggal, dan evaluasi. 4) Atasan unit memantau penyelesaian pelatihan."
+     ]
+    },
+    {
+     "kode": "HR-02",
+     "judul": "Annual Training Attendance",
+     "identitas": {
+      "Organisasi": "Universitas Cendekia Digital (UCD), fiktif",
+      "Pemilik dokumen": "Staf Pengembangan SDM",
+      "Versi/tanggal": "1.0 / 1 Oktober 2026",
+      "Status": "Salinan simulasi"
+     },
+     "isi": [
+      [
+       "Kategori",
+       "Sampel",
+       "Ada catatan hadir",
+       "Belum ada catatan"
+      ],
+      [
+       "Dosen",
+       "40",
+       "29",
+       "11"
+      ],
+      [
+       "Tenaga kependidikan",
+       "60",
+       "43",
+       "17"
+      ],
+      [
+       "Total",
+       "100",
+       "72",
+       "28"
+      ]
+     ]
+    },
+    {
+     "kode": "HR-03",
+     "judul": "New Employee Onboarding",
+     "identitas": {
+      "Organisasi": "Universitas Cendekia Digital (UCD), fiktif",
+      "Pemilik dokumen": "Staf Rekrutmen",
+      "Versi/tanggal": "1.0 / 1 Oktober 2026",
+      "Status": "Salinan simulasi"
+     },
+     "isi": [
+      [
+       "ID pegawai",
+       "Tanggal mulai",
+       "Orientasi umum",
+       "Pengarahan keamanan"
+      ],
+      [
+       "NEW-101",
+       "1 Agu 2026",
+       "Selesai",
+       "Selesai"
+      ],
+      [
+       "NEW-102",
+       "15 Agu 2026",
+       "Selesai",
+       "Selesai"
+      ],
+      [
+       "NEW-103",
+       "1 Sep 2026",
+       "Selesai",
+       "Belum tercatat"
+      ],
+      [
+       "NEW-104",
+       "15 Sep 2026",
+       "Selesai",
+       "Selesai"
+      ],
+      [
+       "NEW-105",
+       "1 Okt 2026",
+       "Selesai",
+       "Belum tercatat"
+      ]
+     ]
+    },
+    {
+     "kode": "HR-04",
+     "judul": "Employment Agreement Clause",
+     "identitas": {
+      "Organisasi": "Universitas Cendekia Digital (UCD), fiktif",
+      "Pemilik dokumen": "Unit SDM",
+      "Versi/tanggal": "1.0 / 1 Oktober 2026",
+      "Status": "Salinan simulasi"
+     },
+     "isi": [
+      "Klausul pada lima kontrak sampel menyatakan pegawai wajib menjaga kerahasiaan informasi selama bekerja dan setelah hubungan kerja berakhir sesuai perjanjian."
+     ]
+    }
+   ],
+   "catatan": "Paket awal ini tidak memuat seluruh bukti operasional. Tentukan bukti tambahan yang diperlukan, alasan permintaan, dan kriteria yang ingin diverifikasi.",
+   "wawancara": [
+    {
+     "pihak": "Auditor",
+     "teks": "Bagaimana pelatihan kesadaran keamanan informasi diberikan kepada pegawai?"
+    },
+    {
+     "pihak": "HR Manager",
+     "teks": "Pelatihan diselenggarakan secara berkala. Undangan disampaikan kepada seluruh unit dan materi disediakan oleh tim keamanan informasi."
+    },
+    {
+     "pihak": "Auditor",
+     "teks": "Bagaimana universitas memantau pegawai yang belum mengikuti pelatihan?"
+    },
+    {
+     "pihak": "HR Manager",
+     "teks": "SDM mengumpulkan daftar kehadiran dari penyelenggara dan unit kerja. Data tersebut menjadi dasar rekap pelatihan tahunan."
+    },
+    {
+     "pihak": "Auditor",
+     "teks": "Bagaimana pengarahan keamanan diberikan kepada pegawai baru?"
+    },
+    {
+     "pihak": "Staf SDM",
+     "teks": "Pengarahan termasuk dalam rangkaian onboarding. Checklist onboarding digunakan untuk mencatat penyelesaian setiap materi."
+    }
+   ],
+   "catatan_auditor": "Undangan pelatihan tidak dengan sendirinya membuktikan penyelesaian pelatihan. Perlu rekonsiliasi daftar pegawai, catatan kehadiran, materi, dan checklist onboarding."
+  },
+  {
+   "no": 4,
+   "area": "Physical Security",
+   "lingkup": "Pengamanan ruang server, kontrol akses fisik, pencatatan pengunjung, dan pemantauan.",
+   "kriteria": "Physical Security Policy; Annex A.7.1, A.7.2, A.7.4",
+   "dokumen": [
+    {
+     "kode": "PS-01",
+     "judul": "Data Center Access Procedure",
+     "identitas": {
+      "Organisasi": "Universitas Cendekia Digital (UCD), fiktif",
+      "Pemilik dokumen": "Manajer Infrastruktur TI",
+      "Versi/tanggal": "1.0 / 1 Oktober 2026",
+      "Status": "Salinan simulasi"
+     },
+     "isi": [
+      "1) Ruang server merupakan area terbatas. 2) Akses hanya bagi personel pada daftar otorisasi. 3) Pengunjung/vendor wajib dicatat dan didampingi personel berwenang. 4) Rekaman akses dan pemantauan ditinjau sesuai jadwal."
+     ]
+    },
+    {
+     "kode": "PS-02",
+     "judul": "Authorized Access List",
+     "identitas": {
+      "Organisasi": "Universitas Cendekia Digital (UCD), fiktif",
+      "Pemilik dokumen": "Manajer Infrastruktur",
+      "Versi/tanggal": "1.0 / 1 Oktober 2026",
+      "Status": "Salinan simulasi"
+     },
+     "isi": [
+      [
+       "ID",
+       "Unit",
+       "Status otorisasi",
+       "Pemberi persetujuan"
+      ],
+      [
+       "IT-001",
+       "Unit TI",
+       "Aktif",
+       "Kepala Unit TI"
+      ],
+      [
+       "IT-002",
+       "Unit TI",
+       "Aktif",
+       "Kepala Unit TI"
+      ],
+      [
+       "IT-003",
+       "Unit TI",
+       "Aktif",
+       "Kepala Unit TI"
+      ],
+      [
+       "SEC-001",
+       "Keamanan",
+       "Aktif",
+       "Kepala Unit TI"
+      ],
+      [
+       "SEC-002",
+       "Keamanan",
+       "Aktif",
+       "Kepala Unit TI"
+      ],
+      [
+       "NET-001",
+       "Jaringan",
+       "Aktif",
+       "Kepala Unit TI"
+      ]
+     ]
+    },
+    {
+     "kode": "PS-03",
+     "judul": "Visitor Log Extract",
+     "identitas": {
+      "Organisasi": "Universitas Cendekia Digital (UCD), fiktif",
+      "Pemilik dokumen": "Petugas Keamanan",
+      "Versi/tanggal": "1.0 / 1 Oktober 2026",
+      "Status": "Salinan simulasi"
+     },
+     "isi": [
+      [
+       "Tanggal",
+       "Pengunjung/vendor",
+       "Tujuan",
+       "Pendamping",
+       "Masuk/keluar"
+      ],
+      [
+       "2 Okt",
+       "R. Putra/Vendor A",
+       "Pemeliharaan server",
+       "IT-002",
+       "09.00/10.10"
+      ],
+      [
+       "5 Okt",
+       "M. Sari/Vendor B",
+       "Pemeriksaan UPS",
+       "Kosong",
+       "10.15/11.00"
+      ],
+      [
+       "8 Okt",
+       "A. Wijaya/Vendor A",
+       "Pemeriksaan jaringan",
+       "Kosong",
+       "13.00/14.20"
+      ],
+      [
+       "11 Okt",
+       "D. Kurnia/Vendor C",
+       "Penggantian perangkat",
+       "Kosong",
+       "09.30/10.45"
+      ],
+      [
+       "14 Okt",
+       "T. Hadi/Vendor A",
+       "Pemeliharaan server",
+       "IT-001",
+       "14.00/15.00"
+      ]
+     ]
+    },
+    {
+     "kode": "PS-04",
+     "judul": "CCTV Maintenance Log",
+     "identitas": {
+      "Organisasi": "Universitas Cendekia Digital (UCD), fiktif",
+      "Pemilik dokumen": "Petugas Sarana",
+      "Versi/tanggal": "1.0 / 1 Oktober 2026",
+      "Status": "Salinan simulasi"
+     },
+     "isi": [
+      [
+       "Tanggal",
+       "Lokasi kamera",
+       "Hasil",
+       "Petugas"
+      ],
+      [
+       "1 Agu 2026",
+       "Pintu ruang server",
+       "Berfungsi",
+       "Teknisi A"
+      ],
+      [
+       "1 Sep 2026",
+       "Pintu ruang server",
+       "Berfungsi",
+       "Teknisi A"
+      ],
+      [
+       "1 Okt 2026",
+       "Pintu ruang server",
+       "Berfungsi",
+       "Teknisi B"
+      ]
+     ]
+    }
+   ],
+   "catatan": "Paket awal ini tidak memuat seluruh bukti operasional. Tentukan bukti tambahan yang diperlukan, alasan permintaan, dan kriteria yang ingin diverifikasi.",
+   "wawancara": [
+    {
+     "pihak": "Auditor",
+     "teks": "Bagaimana akses ke ruang server dikendalikan?"
+    },
+    {
+     "pihak": "IT Manager",
+     "teks": "Akses diberikan kepada personel yang telah disetujui. Petugas keamanan juga membantu memantau akses ke area pusat data."
+    },
+    {
+     "pihak": "Auditor",
+     "teks": "Bagaimana kunjungan vendor atau pihak eksternal dicatat?"
+    },
+    {
+     "pihak": "Petugas Keamanan",
+     "teks": "Pengunjung mengisi visitor log, menyampaikan tujuan kunjungan, dan menghubungi unit yang akan menerima kunjungan."
+    },
+    {
+     "pihak": "Auditor",
+     "teks": "Bagaimana universitas memastikan pengunjung didampingi selama berada di area terbatas?"
+    },
+    {
+     "pihak": "IT Manager",
+     "teks": "Unit penerima kunjungan bertanggung jawab mendampingi vendor. Catatan kunjungan tersedia pada petugas keamanan."
+    }
+   ],
+   "catatan_auditor": "Perlu mencocokkan visitor log dengan bukti pendampingan, daftar otorisasi, dan bila diperlukan catatan akses pintu atau CCTV. Kolom kosong belum otomatis membuktikan tidak ada pendamping."
+  },
+  {
+   "no": 5,
+   "area": "Endpoint & Malware Protection",
+   "lingkup": "Perlindungan endpoint, malware, patch, dan kerentanan teknis.",
+   "kriteria": "Endpoint Security Standard; Annex A.8.1, A.8.7, A.8.8",
+   "dokumen": [
+    {
+     "kode": "EP-01",
+     "judul": "Endpoint Security Standard",
+     "identitas": {
+      "Organisasi": "Universitas Cendekia Digital (UCD), fiktif",
+      "Pemilik dokumen": "Manajer Infrastruktur TI",
+      "Versi/tanggal": "1.0 / 1 Oktober 2026",
+      "Status": "Salinan simulasi"
+     },
+     "isi": [
+      "1) Laptop universitas menggunakan endpoint protection terpusat. 2) Status proteksi dan pembaruan dipantau. 3) Perangkat yang tidak melaporkan status ditindaklanjuti untuk memastikan status keamanannya."
+     ]
+    },
+    {
+     "kode": "EP-02",
+     "judul": "Endpoint Dashboard Summary",
+     "identitas": {
+      "Organisasi": "Universitas Cendekia Digital (UCD), fiktif",
+      "Pemilik dokumen": "Administrator Endpoint",
+      "Versi/tanggal": "1.0 / 1 Oktober 2026",
+      "Status": "Salinan simulasi"
+     },
+     "isi": [
+      [
+       "Status",
+       "Jumlah dari sampel 50",
+       "Catatan"
+      ],
+      [
+       "Proteksi aktif dan melapor",
+       "46",
+       "Status diterima dalam 30 hari"
+      ],
+      [
+       "Tidak melapor >30 hari",
+       "4",
+       "Perlu verifikasi"
+      ],
+      [
+       "Total",
+       "50",
+       "Sampel dashboard"
+      ]
+     ]
+    },
+    {
+     "kode": "EP-03",
+     "judul": "Patch Report",
+     "identitas": {
+      "Organisasi": "Universitas Cendekia Digital (UCD), fiktif",
+      "Pemilik dokumen": "Manajer Infrastruktur",
+      "Versi/tanggal": "1.0 / 1 Oktober 2026",
+      "Status": "Salinan simulasi"
+     },
+     "isi": [
+      [
+       "Server",
+       "Patch kritis disetujui",
+       "Tanggal persetujuan",
+       "Status",
+       "Catatan"
+      ],
+      [
+       "SRV-01",
+       "PATCH-C-101",
+       "1 Okt 2026",
+       "Terpasang",
+       "—"
+      ],
+      [
+       "SRV-02",
+       "PATCH-C-102",
+       "1 Okt 2026",
+       "Terpasang",
+       "—"
+      ],
+      [
+       "SRV-03",
+       "PATCH-C-103",
+       "1 Okt 2026",
+       "Belum",
+       "Jadwal pemeliharaan"
+      ],
+      [
+       "SRV-04",
+       "PATCH-C-104",
+       "25 Sep 2026",
+       "Belum",
+       "Menunggu jadwal"
+      ]
+     ]
+    },
+    {
+     "kode": "EP-04",
+     "judul": "Vulnerability Scan Summary",
+     "identitas": {
+      "Organisasi": "Universitas Cendekia Digital (UCD), fiktif",
+      "Pemilik dokumen": "Analis Keamanan",
+      "Versi/tanggal": "1.0 / 1 Oktober 2026",
+      "Status": "Salinan simulasi"
+     },
+     "isi": [
+      [
+       "ID",
+       "Aset",
+       "Risiko",
+       "Status tiket"
+      ],
+      [
+       "VUL-021",
+       "SRV-01",
+       "Tinggi",
+       "Ada"
+      ],
+      [
+       "VUL-022",
+       "SRV-02",
+       "Sedang",
+       "Ada"
+      ],
+      [
+       "VUL-023",
+       "SRV-03",
+       "Tinggi",
+       "Tidak tercantum"
+      ],
+      [
+       "VUL-024",
+       "SRV-04",
+       "Sedang",
+       "Tidak tercantum"
+      ]
+     ]
+    }
+   ],
+   "catatan": "Paket awal ini tidak memuat seluruh bukti operasional. Tentukan bukti tambahan yang diperlukan, alasan permintaan, dan kriteria yang ingin diverifikasi.",
+   "wawancara": [
+    {
+     "pihak": "Auditor",
+     "teks": "Bagaimana status keamanan laptop dan endpoint dipantau?"
+    },
+    {
+     "pihak": "IT Manager",
+     "teks": "Tim menggunakan dashboard pengelolaan endpoint untuk memantau status perlindungan dan perangkat yang melapor."
+    },
+    {
+     "pihak": "Auditor",
+     "teks": "Apa tindak lanjut jika perangkat tidak mengirim status?"
+    },
+    {
+     "pihak": "IT Staff",
+     "teks": "Kami memeriksa konektivitas dan status perangkat. Perangkat yang lama tidak melapor perlu dikonfirmasi kepada unit pemilik."
+    },
+    {
+     "pihak": "Auditor",
+     "teks": "Bagaimana pembaruan keamanan server dikelola?"
+    },
+    {
+     "pihak": "IT Manager",
+     "teks": "Pembaruan mengikuti prosedur patch management. Jadwal pemasangan mempertimbangkan persetujuan perubahan dan jadwal pemeliharaan."
+    }
+   ],
+   "catatan_auditor": "Perlu memeriksa status aktual endpoint yang tidak melapor, tenggat patch yang berlaku, bukti pengecualian/penundaan, serta tiket tindak lanjut vulnerability."
+  },
+  {
+   "no": 6,
+   "area": "Logging & Monitoring",
+   "lingkup": "Pembuatan, penyimpanan, peninjauan, dan tindak lanjut log.",
+   "kriteria": "Logging and Monitoring Procedure; Annex A.8.15, A.8.16",
+   "dokumen": [
+    {
+     "kode": "LM-01",
+     "judul": "Logging and Monitoring Procedure",
+     "identitas": {
+      "Organisasi": "Universitas Cendekia Digital (UCD), fiktif",
+      "Pemilik dokumen": "Koordinator Keamanan",
+      "Versi/tanggal": "1.0 / 1 Oktober 2026",
+      "Status": "Salinan simulasi"
+     },
+     "isi": [
+      "1) Sistem kritis menghasilkan log relevan. 2) Log ditinjau setiap minggu. 3) Hasil review, anomali, dan eskalasi dicatat. 4) Gangguan sumber log dilaporkan dan ditindaklanjuti."
+     ]
+    },
+    {
+     "kode": "LM-02",
+     "judul": "Log Review Checklist Register",
+     "identitas": {
+      "Organisasi": "Universitas Cendekia Digital (UCD), fiktif",
+      "Pemilik dokumen": "Petugas Monitoring",
+      "Versi/tanggal": "1.0 / 1 Oktober 2026",
+      "Status": "Salinan simulasi"
+     },
+     "isi": [
+      [
+       "Periode",
+       "Checklist tersedia",
+       "Reviewer",
+       "Catatan"
+      ],
+      [
+       "Minggu 1 Jan",
+       "Ya",
+       "Analis A",
+       "Lengkap"
+      ],
+      [
+       "Minggu 2 Jan",
+       "Ya",
+       "Analis A",
+       "Lengkap"
+      ],
+      [
+       "Minggu 3 Jan",
+       "Ya",
+       "Analis B",
+       "Lengkap"
+      ],
+      [
+       "Minggu 4 Jan",
+       "Ya",
+       "Analis B",
+       "Lengkap"
+      ],
+      [
+       "Februari",
+       "Tidak tercantum",
+       "—",
+       "—"
+      ],
+      [
+       "Maret",
+       "Tidak tercantum",
+       "—",
+       "—"
+      ]
+     ]
+    },
+    {
+     "kode": "LM-03",
+     "judul": "SIEM Source Status",
+     "identitas": {
+      "Organisasi": "Universitas Cendekia Digital (UCD), fiktif",
+      "Pemilik dokumen": "Administrator SIEM",
+      "Versi/tanggal": "1.0 / 1 Oktober 2026",
+      "Status": "Salinan simulasi"
+     },
+     "isi": [
+      [
+       "Sumber",
+       "Status ringkasan",
+       "Catatan"
+      ],
+      [
+       "SIAKAD",
+       "Terhubung",
+       "Log diterima"
+      ],
+      [
+       "Firewall",
+       "Terhubung",
+       "Log diterima"
+      ],
+      [
+       "LMS",
+       "Terputus",
+       "Gangguan tercatat 18 hari"
+      ],
+      [
+       "Database",
+       "Terhubung",
+       "Log diterima"
+      ]
+     ]
+    },
+    {
+     "kode": "LM-04",
+     "judul": "Security Event Ticket Summary",
+     "identitas": {
+      "Organisasi": "Universitas Cendekia Digital (UCD), fiktif",
+      "Pemilik dokumen": "Koordinator Keamanan",
+      "Versi/tanggal": "1.0 / 1 Oktober 2026",
+      "Status": "Salinan simulasi"
+     },
+     "isi": [
+      [
+       "Ticket",
+       "Kejadian",
+       "Tanggal",
+       "Status"
+      ],
+      [
+       "SEC-101",
+       "Anomali login berulang",
+       "8 Okt 2026",
+       "Ditutup setelah verifikasi"
+      ],
+      [
+       "SEC-104",
+       "Login dari lokasi tidak biasa",
+       "10 Okt 2026",
+       "Ditutup setelah verifikasi"
+      ]
+     ]
+    }
+   ],
+   "catatan": "Paket awal ini tidak memuat seluruh bukti operasional. Tentukan bukti tambahan yang diperlukan, alasan permintaan, dan kriteria yang ingin diverifikasi.",
+   "wawancara": [
+    {
+     "pihak": "Auditor",
+     "teks": "Bagaimana log sistem kritis ditinjau?"
+    },
+    {
+     "pihak": "IT Manager",
+     "teks": "Log dikumpulkan melalui sistem monitoring. Tim melakukan pemeriksaan berkala dan menindaklanjuti aktivitas yang dianggap tidak biasa."
+    },
+    {
+     "pihak": "Auditor",
+     "teks": "Bagaimana hasil pemeriksaan didokumentasikan?"
+    },
+    {
+     "pihak": "IT Staff",
+     "teks": "Hasil review dicatat menggunakan checklist atau tiket jika ditemukan kejadian yang perlu ditindaklanjuti."
+    },
+    {
+     "pihak": "Auditor",
+     "teks": "Apa yang dilakukan jika salah satu sumber log tidak mengirimkan data?"
+    },
+    {
+     "pihak": "IT Manager",
+     "teks": "Tim perlu memeriksa koneksi sumber log dan melakukan tindak lanjut kepada pengelola sistem terkait."
+    }
+   ],
+   "catatan_auditor": "Pernyataan bahwa review dilakukan berkala perlu diverifikasi dengan checklist, jadwal dan penugasan reviewer, tiket gangguan sumber log, serta bukti tindak lanjut."
+  },
+  {
+   "no": 7,
+   "area": "Backup & Business Continuity",
+   "lingkup": "Backup, pengamanan salinan, uji pemulihan, dan kesinambungan layanan.",
+   "kriteria": "Backup Procedure dan BCP; Annex A.8.13, A.5.30",
+   "dokumen": [
+    {
+     "kode": "BC-01",
+     "judul": "Backup and Restore Policy",
+     "identitas": {
+      "Organisasi": "Universitas Cendekia Digital (UCD), fiktif",
+      "Pemilik dokumen": "Manajer Infrastruktur",
+      "Versi/tanggal": "1.0 / 1 Oktober 2026",
+      "Status": "Salinan simulasi"
+     },
+     "isi": [
+      "1) Database SIAKAD dibackup setiap hari. 2) Salinan mingguan disimpan di lokasi/media terpisah. 3) Restore test dilakukan minimal setiap enam bulan. 4) Kegagalan backup dicatat dan ditindaklanjuti."
+     ]
+    },
+    {
+     "kode": "BC-02",
+     "judul": "Backup Job Summary",
+     "identitas": {
+      "Organisasi": "Universitas Cendekia Digital (UCD), fiktif",
+      "Pemilik dokumen": "Administrator Sistem",
+      "Versi/tanggal": "1.0 / 1 Oktober 2026",
+      "Status": "Salinan simulasi"
+     },
+     "isi": [
+      [
+       "Periode",
+       "Jumlah job",
+       "Berhasil",
+       "Gagal",
+       "Catatan"
+      ],
+      [
+       "30 hari terakhir",
+       "30",
+       "29",
+       "1",
+       "Ada nomor tiket; status retry tidak ditampilkan"
+      ]
+     ]
+    },
+    {
+     "kode": "BC-03",
+     "judul": "Restore Test Register",
+     "identitas": {
+      "Organisasi": "Universitas Cendekia Digital (UCD), fiktif",
+      "Pemilik dokumen": "Administrator Database",
+      "Versi/tanggal": "1.0 / 1 Oktober 2026",
+      "Status": "Salinan simulasi"
+     },
+     "isi": [
+      [
+       "Tanggal uji terakhir",
+       "Sistem",
+       "Hasil register",
+       "Catatan"
+      ],
+      [
+       "11 Nov 2025",
+       "Database SIAKAD",
+       "Berhasil",
+       "Laporan detail tidak dilampirkan"
+      ]
+     ]
+    },
+    {
+     "kode": "BC-04",
+     "judul": "Offsite Backup Register",
+     "identitas": {
+      "Organisasi": "Universitas Cendekia Digital (UCD), fiktif",
+      "Pemilik dokumen": "Petugas Pusat Data",
+      "Versi/tanggal": "1.0 / 1 Oktober 2026",
+      "Status": "Salinan simulasi"
+     },
+     "isi": [
+      [
+       "Minggu",
+       "Tanggal kirim",
+       "Lokasi",
+       "Bukti penerimaan"
+      ],
+      [
+       "1",
+       "4 Okt 2026",
+       "Lokasi terpisah",
+       "Ada"
+      ],
+      [
+       "2",
+       "11 Okt 2026",
+       "Lokasi terpisah",
+       "Ada"
+      ],
+      [
+       "3",
+       "18 Okt 2026",
+       "Lokasi terpisah",
+       "Ada"
+      ],
+      [
+       "4",
+       "25 Okt 2026",
+       "Lokasi terpisah",
+       "Ada"
+      ]
+     ]
+    }
+   ],
+   "catatan": "Paket awal ini tidak memuat seluruh bukti operasional. Tentukan bukti tambahan yang diperlukan, alasan permintaan, dan kriteria yang ingin diverifikasi.",
+   "wawancara": [
+    {
+     "pihak": "Auditor",
+     "teks": "Bagaimana backup sistem akademik dilaksanakan?"
+    },
+    {
+     "pihak": "IT Manager",
+     "teks": "Backup database dijalankan terjadwal. Tim memantau laporan job dan menindaklanjuti jika ada kegagalan."
+    },
+    {
+     "pihak": "Auditor",
+     "teks": "Bagaimana universitas memastikan backup dapat dipulihkan?"
+    },
+    {
+     "pihak": "IT Staff",
+     "teks": "Tim melakukan restore test sesuai jadwal. Hasilnya dicatat dan disimpan oleh administrator sistem."
+    },
+    {
+     "pihak": "Auditor",
+     "teks": "Apakah salinan backup disimpan terpisah?"
+    },
+    {
+     "pihak": "IT Manager",
+     "teks": "Salinan tertentu dikirim ke lokasi penyimpanan terpisah dan penerimaannya dicatat."
+    }
+   ],
+   "catatan_auditor": "Keberhasilan job backup belum membuktikan pemulihan dapat dilakukan. Perlu meminta detail job gagal/retry, laporan restore test terbaru, bukti penyimpanan terpisah, dan catatan latihan kesinambungan."
+  },
+  {
+   "no": 8,
+   "area": "Network Security & Data Protection",
+   "lingkup": "Keamanan jaringan, firewall, dokumentasi topologi, dan enkripsi.",
+   "kriteria": "Network Security Standard; Annex A.8.20, A.8.21, A.8.24",
+   "dokumen": [
+    {
+     "kode": "ND-01",
+     "judul": "Network Security Standard",
+     "identitas": {
+      "Organisasi": "Universitas Cendekia Digital (UCD), fiktif",
+      "Pemilik dokumen": "Manajer Jaringan",
+      "Versi/tanggal": "1.0 / 1 Oktober 2026",
+      "Status": "Salinan simulasi"
+     },
+     "isi": [
+      "1) Jaringan dikelola sesuai kebutuhan bisnis dan risiko. 2) Akses dibatasi sesuai kebutuhan. 3) Setiap aturan firewall memiliki pemilik, alasan bisnis, dan persetujuan. 4) Aturan ditinjau berkala. 5) Diagram diperbarui setelah perubahan signifikan."
+     ]
+    },
+    {
+     "kode": "ND-02",
+     "judul": "Firewall Rule Export",
+     "identitas": {
+      "Organisasi": "Universitas Cendekia Digital (UCD), fiktif",
+      "Pemilik dokumen": "Administrator Jaringan",
+      "Versi/tanggal": "1.0 / 1 Oktober 2026",
+      "Status": "Salinan simulasi"
+     },
+     "isi": [
+      [
+       "Rule",
+       "Sumber/tujuan",
+       "Tujuan bisnis",
+       "Pemilik",
+       "Review terakhir"
+      ],
+      [
+       "FW-001",
+       "Internet→Portal",
+       "Portal publik",
+       "Unit Aplikasi",
+       "1 Sep 2026"
+      ],
+      [
+       "FW-002",
+       "Admin→Server",
+       "Administrasi server",
+       "Unit TI",
+       "1 Sep 2026"
+      ],
+      [
+       "FW-003",
+       "Lab→Internet",
+       "Internet lab",
+       "Kosong",
+       "1 Sep 2026"
+      ],
+      [
+       "FW-004",
+       "Staff→SIAKAD",
+       "Aplikasi akademik",
+       "Biro Akademik",
+       "Kosong"
+      ],
+      [
+       "FW-005",
+       "Vendor VPN→Server",
+       "Pemeliharaan",
+       "Kosong",
+       "Kosong"
+      ],
+      [
+       "FW-006",
+       "Finance→Payment",
+       "Pembayaran",
+       "Biro Keuangan",
+       "1 Sep 2026"
+      ]
+     ]
+    },
+    {
+     "kode": "ND-03",
+     "judul": "Network Diagram Register",
+     "identitas": {
+      "Organisasi": "Universitas Cendekia Digital (UCD), fiktif",
+      "Pemilik dokumen": "Manajer Jaringan",
+      "Versi/tanggal": "1.0 / 1 Oktober 2026",
+      "Status": "Salinan simulasi"
+     },
+     "isi": [
+      [
+       "Dokumen",
+       "Tanggal revisi",
+       "Perubahan terakhir",
+       "Catatan"
+      ],
+      [
+       "Network Topology UCD",
+       "18 April 2025",
+       "Segmentasi lab Agustus 2026",
+       "Diagram belum menunjukkan segmentasi terbaru"
+      ]
+     ]
+    },
+    {
+     "kode": "ND-04",
+     "judul": "TLS Configuration Summary",
+     "identitas": {
+      "Organisasi": "Universitas Cendekia Digital (UCD), fiktif",
+      "Pemilik dokumen": "Administrator Aplikasi",
+      "Versi/tanggal": "1.0 / 1 Oktober 2026",
+      "Status": "Salinan simulasi"
+     },
+     "isi": [
+      "Ringkasan konfigurasi portal SIAKAD menyatakan penggunaan konfigurasi TLS sesuai baseline keamanan internal. Rincian teknis dan hasil pengujian tidak dilampirkan pada salinan awal."
+     ]
+    }
+   ],
+   "catatan": "Paket awal ini tidak memuat seluruh bukti operasional. Tentukan bukti tambahan yang diperlukan, alasan permintaan, dan kriteria yang ingin diverifikasi.",
+   "wawancara": [
+    {
+     "pihak": "Auditor",
+     "teks": "Bagaimana aturan firewall dibuat dan disetujui?"
+    },
+    {
+     "pihak": "Network Manager",
+     "teks": "Perubahan aturan diajukan melalui proses change management. Aturan seharusnya memiliki alasan bisnis dan persetujuan."
+    },
+    {
+     "pihak": "Auditor",
+     "teks": "Bagaimana aturan firewall ditinjau dan dipastikan masih diperlukan?"
+    },
+    {
+     "pihak": "Network Staff",
+     "teks": "Tim jaringan melakukan pemeriksaan aturan berdasarkan kebutuhan layanan dan perubahan yang terjadi."
+    },
+    {
+     "pihak": "Auditor",
+     "teks": "Bagaimana diagram jaringan diperbarui ketika ada perubahan topologi?"
+    },
+    {
+     "pihak": "Network Manager",
+     "teks": "Perubahan jaringan didokumentasikan oleh tim. Diagram digunakan sebagai referensi konfigurasi dan pemeliharaan."
+    }
+   ],
+   "catatan_auditor": "Perlu meminta daftar rule lengkap, pemilik dan alasan bisnis, bukti review, tiket perubahan, serta diagram terkini. Ringkasan konfigurasi TLS juga perlu didukung hasil pemeriksaan yang sesuai."
+  }
+ ]
+}

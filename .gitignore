@@ -1,0 +1,19 @@
+.DS_Store
+node_modules
+__pycache__/
+*.blend1
+# Working copies and test runs that are not part of the site
+backup-sebelum-*/
+motion1*/
+motion2*/
+qa/review/
+qa/cache/
+qa/alt/
+qa/*.html
+galeri/test_*/
+galeri/rilis_*/
+galeri/portalfilm.html
+galeri/*.png
+galeri/blender/review/
+galeri/blender/corridor_cache/
+galeri/blender/kamar/cache/

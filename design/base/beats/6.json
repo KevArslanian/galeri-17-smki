@@ -1,0 +1,26 @@
+{"desk": 6, "room": "B6",
+ "note": "lever and step are the proposed B62/B63 parameters (lever = levers held down 0..4, step = report rows fed 0..4). B65 has a proposed parameter follow (0..4, carriage station) that the runtime does not read yet, so no beat sets it; once wired, beat 3.0 can set follow 0 and beat 3.1 follow 4.",
+ "beats": [
+  [
+   {"cam": "CAM_B64_s01", "play": [], "why": "A finding is evidence evaluated against criteria: the card's top row shows conformity, nonconformity and opportunity for improvement with the slide 25 lines."},
+   {"cam": "CAM_B64_s02", "play": ["FoldMargin"], "why": "MFA example: the note sheet gives the criterion, 7 of 10 accounts with MFA and the auditor's evaluation; the folded margin asks to check approved exceptions first."},
+   {"cam": "CAM_B64_s03", "play": ["FoldMargin"], "why": "Major, minor and OFI: the bottom row with the slide 30 explanations and examples."}
+  ],
+  [
+   {"cam": "CAM_B62_s01", "play": [], "set": {"lever": 4, "step": 4}, "why": "Four elements of a defensible finding: all four levers held down, the TOUR[6] definitions on the legend plate behind them."},
+   {"cam": "CAM_B63_s01", "play": [], "set": {"lever": 4, "step": 4}, "why": "The lecturer's MFA case written as a finding: report sheet at step 4, criteria, condition, evidence and gap rows typed."}
+  ],
+  [
+   {"cam": "CAM_B61_s01", "play": [], "set": {"sample": 0}, "why": "Sampling techniques: the card lists random, judgmental, risk-based and stratified sampling."},
+   {"cam": "CAM_B61_s02", "play": [], "set": {"sample": 1}, "why": "Results hold for the sample only: three of the ten administrator cards slid forward, n = 10 and the boundary sentence stay in view."}
+  ],
+  [
+   {"cam": "CAM_B65_s01", "play": [], "why": "Audit conclusion: the area-by-area result table and the line that a conclusion is not a count of findings."},
+   {"cam": "CAM_B65_s02", "play": [], "why": "Follow-up belongs to the organisation: the rail reads correction, root cause analysis, corrective action and verification in order."}
+  ],
+  [
+   {"cam": "CAM_B65_s03", "play": [], "why": "Closing meeting: the seven agenda rows on the tent card."},
+   {"cam": "CAM_B65_s03", "play": [], "why": "Disagreement and factual errors: the four points to note on the right half of the same card."}
+  ]
+ ]
+}

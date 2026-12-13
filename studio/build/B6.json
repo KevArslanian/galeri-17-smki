@@ -1,0 +1,675 @@
+{
+ "room": "B6",
+ "unitsPerMm": 0.002,
+ "glb": "models/B6.glb",
+ "blend": "studio/B6.blend",
+ "clips": {
+  "PressLever": 800,
+  "FoldMargin": 460
+ },
+ "ids": {
+  "B61": {
+   "engine": "RT",
+   "track": "isolateSample",
+   "durationMs": 620,
+   "nodes": {
+    "B61": {
+     "pivot": [
+      -0.88,
+      0.0,
+      -0.14
+     ]
+    },
+    "B61_Tray": {
+     "pivot": [
+      -0.88,
+      0.0,
+      -0.14
+     ]
+    },
+    "B61_Guide": {
+     "pivot": [
+      -1.04,
+      0.0,
+      0.24
+     ]
+    },
+    "B61_Sample0": {
+     "pivot": [
+      -1.195,
+      0.0116,
+      -0.216
+     ],
+     "axis": [
+      0,
+      0,
+      1
+     ]
+    },
+    "B61_Sample1": {
+     "pivot": [
+      -1.125,
+      0.0116,
+      -0.216
+     ],
+     "axis": [
+      0,
+      0,
+      1
+     ],
+     "motion": "translate +Z (toward the viewer) by 0.152 x sample"
+    },
+    "B61_Sample2": {
+     "pivot": [
+      -1.055,
+      0.0116,
+      -0.216
+     ],
+     "axis": [
+      0,
+      0,
+      1
+     ]
+    },
+    "B61_Sample3": {
+     "pivot": [
+      -0.985,
+      0.0116,
+      -0.216
+     ],
+     "axis": [
+      0,
+      0,
+      1
+     ]
+    },
+    "B61_Sample4": {
+     "pivot": [
+      -0.915,
+      0.0116,
+      -0.216
+     ],
+     "axis": [
+      0,
+      0,
+      1
+     ]
+    },
+    "B61_Sample5": {
+     "pivot": [
+      -0.845,
+      0.0116,
+      -0.216
+     ],
+     "axis": [
+      0,
+      0,
+      1
+     ],
+     "motion": "translate +Z (toward the viewer) by 0.152 x sample"
+    },
+    "B61_Sample6": {
+     "pivot": [
+      -0.775,
+      0.0116,
+      -0.216
+     ],
+     "axis": [
+      0,
+      0,
+      1
+     ]
+    },
+    "B61_Sample7": {
+     "pivot": [
+      -0.705,
+      0.0116,
+      -0.216
+     ],
+     "axis": [
+      0,
+      0,
+      1
+     ]
+    },
+    "B61_Sample8": {
+     "pivot": [
+      -0.635,
+      0.0116,
+      -0.216
+     ],
+     "axis": [
+      0,
+      0,
+      1
+     ],
+     "motion": "translate +Z (toward the viewer) by 0.152 x sample"
+    },
+    "B61_Sample9": {
+     "pivot": [
+      -0.565,
+      0.0116,
+      -0.216
+     ],
+     "axis": [
+      0,
+      0,
+      1
+     ]
+    }
+   },
+   "param": {
+    "name": "sample",
+    "range": [
+     0,
+     1
+    ],
+    "absolute": true,
+    "moves": [
+     "B61_Sample1",
+     "B61_Sample5",
+     "B61_Sample8"
+    ],
+    "translate": [
+     0,
+     0,
+     0.152
+    ],
+    "easing": "smootherstep",
+    "durationMs": 620
+   },
+   "note": "Origin of every card is the centre of its underside, on the liner. Sample1, 5 and 8 (cards 02, 06, 09) are the three accounts without MFA; the other seven, n = 10 and the red boundary never move. js/rig.js still builds its own sample0..9 boxes for desk 6; remove them when these nodes are wired."
+  },
+  "B62": {
+   "engine": "GLB",
+   "clip": "PressLever",
+   "durationMs": 800,
+   "targetNode": "B62_Press0",
+   "nodes": {
+    "B62": {
+     "pivot": [
+      0.0,
+      0.0,
+      -0.0
+     ]
+    },
+    "B62_Body": {
+     "pivot": [
+      0.0,
+      0.0,
+      -0.0
+     ]
+    },
+    "B62_Lever0": {
+     "pivot": [
+      -0.198,
+      0.08,
+      -0.04
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "rt": "rotation.x = 0.0911 x clamp(lever - 0, 0, 1) rad (cap down 8 mm)"
+    },
+    "B62_Lever1": {
+     "pivot": [
+      -0.066,
+      0.08,
+      -0.04
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "rt": "rotation.x = 0.0911 x clamp(lever - 1, 0, 1) rad (cap down 8 mm)"
+    },
+    "B62_Lever2": {
+     "pivot": [
+      0.066,
+      0.08,
+      -0.04
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "rt": "rotation.x = 0.0911 x clamp(lever - 2, 0, 1) rad (cap down 8 mm)"
+    },
+    "B62_Lever3": {
+     "pivot": [
+      0.198,
+      0.08,
+      -0.04
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "rt": "rotation.x = 0.0911 x clamp(lever - 3, 0, 1) rad (cap down 8 mm)"
+    },
+    "B62_Press0": {
+     "pivot": [
+      -0.198,
+      0.08,
+      -0.04
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "motion": "clip only: down 0.0911 rad 0-140 ms, damped return by 350 ms"
+    },
+    "B62_Press1": {
+     "pivot": [
+      -0.066,
+      0.08,
+      -0.04
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "motion": "clip only: down 0.0911 rad 150-290 ms, damped return by 500 ms"
+    },
+    "B62_Press2": {
+     "pivot": [
+      0.066,
+      0.08,
+      -0.04
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "motion": "clip only: down 0.0911 rad 300-440 ms, damped return by 650 ms"
+    },
+    "B62_Press3": {
+     "pivot": [
+      0.198,
+      0.08,
+      -0.04
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "motion": "clip only: down 0.0911 rad 450-590 ms, damped return by 800 ms"
+    },
+    "B62_Key0": {
+     "pivot": [
+      -0.198,
+      0.08,
+      -0.04
+     ]
+    },
+    "B62_Key1": {
+     "pivot": [
+      -0.066,
+      0.08,
+      -0.04
+     ]
+    },
+    "B62_Key2": {
+     "pivot": [
+      0.066,
+      0.08,
+      -0.04
+     ]
+    },
+    "B62_Key3": {
+     "pivot": [
+      0.198,
+      0.08,
+      -0.04
+     ]
+    }
+   },
+   "param": {
+    "name": "lever",
+    "range": [
+     0,
+     4
+    ],
+    "absolute": true,
+    "node": "B62_Lever{i}",
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "radPerLever": 0.0911,
+    "easing": "easeIn 140 ms down",
+    "proposal": "lever = number of matched elements"
+   },
+   "note": "PressLever presses all four levers in turn (0, 150, 300, 450 ms) and ends at rest, so holding it at its end is harmless. The held state is RT only: B62_Lever{i}. B62_Press{i} is a child at the same pivot, so clip and RT add up: played while lever > 0, the held caps drop 16 mm. Play the clip only with lever = 0, or skip it in the tour and let lever carry the state."
+  },
+  "B63": {
+   "engine": "RT",
+   "track": "feedFinding",
+   "nodes": {
+    "B63": {
+     "pivot": [
+      0.0,
+      0.0,
+      -0.0
+     ]
+    },
+    "B63_Frame": {
+     "pivot": [
+      0.0,
+      0.0,
+      -0.0
+     ]
+    },
+    "B63_Ribbon": {
+     "pivot": [
+      0.0,
+      0.267,
+      -0.08
+     ]
+    },
+    "B63_SpoolL": {
+     "pivot": [
+      -0.236,
+      0.267,
+      -0.03
+     ]
+    },
+    "B63_SpoolR": {
+     "pivot": [
+      0.236,
+      0.267,
+      -0.03
+     ]
+    },
+    "B63_Roller": {
+     "pivot": [
+      0.0,
+      0.256,
+      -0.1297
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "rt": "rotation.x = -1.200 x step rad"
+    },
+    "B63_Path": {
+     "pivot": [
+      0.0,
+      0.208,
+      -0.0752
+     ],
+     "note": "paper plane, leans 12 deg back"
+    },
+    "B63_Sheet": {
+     "pivot": [
+      0.0,
+      0.06481,
+      -0.04476
+     ],
+     "axis": "local +Y of B63_Path (room direction [0, 0.978, -0.208])",
+     "rt": "position.y = -0.14639 + 0.048 x step (parent-local units)"
+    }
+   },
+   "param": {
+    "name": "step",
+    "range": [
+     0,
+     4
+    ],
+    "absolute": true,
+    "sheetPerStep": 0.048,
+    "rollerPerStep": -1.2,
+    "durationMsPerStep": 420,
+    "easing": "smootherstep",
+    "proposal": "step = number of unique elements matched"
+   },
+   "note": "Step 0 shows only the form header above the ribbon; step k shows rows 1..k. Revision may lower step."
+  },
+  "B64": {
+   "engine": "GLB",
+   "clip": "FoldMargin",
+   "durationMs": 460,
+   "targetNode": "B64_Cursor",
+   "nodes": {
+    "B64": {
+     "pivot": [
+      0.8,
+      0.0,
+      -0.19
+     ]
+    },
+    "B64_Stand": {
+     "pivot": [
+      0.8,
+      0.0,
+      -0.19
+     ]
+    },
+    "B64_Card": {
+     "pivot": [
+      0.8,
+      0.0,
+      -0.19
+     ]
+    },
+    "B64_Cursor": {
+     "pivot": [
+      0.566,
+      0.3409,
+      -0.24181
+     ],
+     "motion": "+X 123 mm along the rod, ease-out, 0-240 ms"
+    },
+    "B64_Note": {
+     "pivot": [
+      0.72,
+      0.0,
+      0.21
+     ]
+    },
+    "B64_Margin_Rig": {
+     "pivot": [
+      0.72,
+      0.0,
+      0.21
+     ],
+     "bones": [
+      "B64_Margin_00",
+      "B64_Margin_01",
+      "B64_Margin_02",
+      "B64_Margin_03"
+     ],
+     "motion": "margin turns 180 deg about the fold line, 120-460 ms; bones 1-3 lag up to 22/16/10 deg"
+    }
+   },
+   "note": "End pose: cursor on Nonconformity, margin folded over the Klasifikasi column with the exception check upright. Skinned margin: set frustumCulled = false."
+  },
+  "B65": {
+   "engine": "RT",
+   "track": "followUp",
+   "nodes": {
+    "B65": {
+     "pivot": [
+      0.0,
+      0.0,
+      0.57
+     ]
+    },
+    "B65_Rail": {
+     "pivot": [
+      0.0,
+      0.0,
+      0.57
+     ]
+    },
+    "B65_Carriage": {
+     "pivot": [
+      -0.4,
+      0.048,
+      0.5532
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "rt": "position.x += 0.2 x follow"
+    },
+    "B65_Print0": {
+     "pivot": [
+      -0.4,
+      0.0,
+      0.444
+     ]
+    },
+    "B65_Print1": {
+     "pivot": [
+      0.4,
+      0.0,
+      0.444
+     ]
+    },
+    "B65_Agenda": {
+     "pivot": [
+      0.94,
+      0.0,
+      0.46
+     ]
+    }
+   },
+   "param": {
+    "name": "follow",
+    "range": [
+     0,
+     4
+    ],
+    "absolute": true,
+    "translate": [
+     0.2,
+     0,
+     0
+    ],
+    "durationMsPerStep": 420,
+    "easing": "smootherstep",
+    "stations": [
+     "Hasil audit",
+     "Koreksi",
+     "Analisis akar penyebab",
+     "Tindakan korektif",
+     "Verifikasi"
+    ]
+   },
+   "note": "Print1 (verification) stays blank at every position: the sources give no retest result."
+  }
+ },
+ "notes": {
+  "orientation": "glTF +Y up, front +Z. Desk at y = 0. Tray left (-X), machine centre, comparator and note sheet right, rail, prints and agenda in front.",
+  "scale": "Real millimetres x 0.002. Tray 400 x 220 mm, machine 300 x 242 x 104 mm (platen axle at 128 mm), comparator card 210 x 140 mm, rail 500 mm.",
+  "shots": {
+   "CAM_B61_s01": {
+    "parent": "B61",
+    "distance_mm": 68.9,
+    "frame_h_mm": 71.7,
+    "elevation_deg": 80,
+    "azimuth_deg": 5,
+    "serves": "2.0 sampling techniques card",
+    "target": "CAM_B61_s01_t"
+   },
+   "CAM_B61_s02": {
+    "parent": "B61",
+    "distance_mm": 290.5,
+    "frame_h_mm": 302.4,
+    "elevation_deg": 58,
+    "azimuth_deg": 0.0,
+    "serves": "2.1 tray at sample = 1: n = 10, three cards out, the boundary sentence",
+    "target": "CAM_B61_s02_t"
+   },
+   "CAM_B62_s01": {
+    "parent": "B62",
+    "distance_mm": 156.8,
+    "frame_h_mm": 163.3,
+    "elevation_deg": 78.69006752597979,
+    "azimuth_deg": 0.0,
+    "serves": "1.0 four levers and the legend plate, lever = 4",
+    "target": "CAM_B62_s01_t"
+   },
+   "CAM_B63_s01": {
+    "parent": "B63",
+    "distance_mm": 132.9,
+    "frame_h_mm": 138.3,
+    "elevation_deg": 12,
+    "azimuth_deg": 0.0,
+    "serves": "1.1 report sheet at step = 4, header and four rows",
+    "target": "CAM_B63_s01_t"
+   },
+   "CAM_B64_s01": {
+    "parent": "B64",
+    "distance_mm": 118.0,
+    "frame_h_mm": 122.8,
+    "elevation_deg": 22,
+    "azimuth_deg": 0.0,
+    "serves": "0.0 top row: conformity, nonconformity, OFI",
+    "target": "CAM_B64_s01_t"
+   },
+   "CAM_B64_s02": {
+    "parent": "B64",
+    "distance_mm": 83.9,
+    "frame_h_mm": 87.3,
+    "elevation_deg": 80,
+    "azimuth_deg": 0.0,
+    "serves": "0.1 note sheet after FoldMargin: MFA evaluation and the exception check",
+    "target": "CAM_B64_s02_t"
+   },
+   "CAM_B64_s03": {
+    "parent": "B64",
+    "distance_mm": 118.0,
+    "frame_h_mm": 122.9,
+    "elevation_deg": 22,
+    "azimuth_deg": 0.0,
+    "serves": "0.2 bottom row: major, minor, OFI with examples",
+    "target": "CAM_B64_s03_t"
+   },
+   "CAM_B65_s01": {
+    "parent": "B65",
+    "distance_mm": 78.9,
+    "frame_h_mm": 82.2,
+    "elevation_deg": 18,
+    "azimuth_deg": 0.0,
+    "serves": "3.0 audit conclusion print",
+    "target": "CAM_B65_s01_t"
+   },
+   "CAM_B65_s02": {
+    "parent": "B65",
+    "distance_mm": 318.0,
+    "frame_h_mm": 331.1,
+    "elevation_deg": 35,
+    "azimuth_deg": 0.0,
+    "serves": "3.1 rail at follow = 4",
+    "target": "CAM_B65_s02_t"
+   },
+   "CAM_B65_s03": {
+    "parent": "B65",
+    "distance_mm": 101.1,
+    "frame_h_mm": 105.3,
+    "elevation_deg": 20,
+    "azimuth_deg": -10.0,
+    "serves": "4.0 and 4.1 closing-meeting agenda and points to note",
+    "target": "CAM_B65_s03_t"
+   }
+  },
+  "shots_note": "Vertical FOV 55 deg, world up. CAM_B62_s01 assumes lever = 4; CAM_B63_s01 step = 4; CAM_B61_s02 sample = 1; CAM_B64_s02 FoldMargin at its end; CAM_B65_s02 frames the whole rail at any follow.",
+  "runtime": "Proposed mapping for the tour: lever = s + 1 and step = number of unique steps seen. The sheet step is the 24 mm row pitch (0.048 GLB units, about 0.073 after the 3.65 rescale), not the 0.245 of MOTION.md, which belonged to the old film scale and would lift the sheet off the platen."
+ }
+}

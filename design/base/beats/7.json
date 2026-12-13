@@ -1,0 +1,21 @@
+{"desk": 7, "room": "B7",
+ "beats": [
+  [
+   {"cam": "CAM_B71_s01", "play": ["UnfoldCampus"], "set": {"doc": -1}, "why": "UCD as a whole: the flat campus with all eight buildings standing on their plots."},
+   {"cam": "CAM_B73_s01", "play": ["UnfoldCampus"], "set": {"doc": -1}, "why": "Facilitation rules: the auditee answers turn by turn; the transcript shows the six turns and the ribbon that steps through them."}
+  ],
+  [
+   {"cam": "CAM_B72_s01", "part": 0, "play": ["UnfoldCampus"], "set": {"doc": -1}, "why": "A packet holds four initial documents: the rack shows AC-01 to AC-04 with code and title readable."}
+  ],
+  [
+   {"cam": "CAM_B72_s02", "play": ["UnfoldCampus"], "set": {"doc": 0}, "why": "Existence, adequacy, implementation: AC-01 Access Control Policy lifted, its five rules readable."},
+   {"cam": "CAM_B73_s02", "play": ["UnfoldCampus"], "set": {"doc": -1}, "why": "Interview statements are not sole evidence: first turns with speaker names and the printed auditor reminder."}
+  ],
+  [
+   {"cam": "CAM_B74_s01", "play": ["UnfoldCampus", "TurnWorkpaper"], "set": {"doc": -1}, "why": "Seven forms on the tabs, E4 fields and the template's NC writing guide on the page."}
+  ],
+  [
+   {"cam": "CAM_B74_s03", "part": 0, "play": ["UnfoldCampus", "TurnWorkpaper"], "set": {"doc": -1}, "why": "Order of use differs from the form numbers: the seven tabs E1 to E7 alone, codes and names readable."},
+   {"cam": "CAM_Z01_s01", "part": 0, "play": ["UnfoldCampus", "InspectAccess"], "set": {"doc": -1}, "why": "Pick a building to open its packet: building 01 with its access door open."}
+  ]
+ ]}

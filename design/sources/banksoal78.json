@@ -1,0 +1,1172 @@
+[
+ {
+  "no": 1,
+  "type": "Definisi dan istilah",
+  "q": "Seorang peretas mencoba menebak password admin server kampus, tetapi gagal dan akunnya terkunci. Menurut definisi ISO/IEC 27001:2022, kejadian ini ...",
+  "o": [
+   "Belum termasuk serangan karena tidak berhasil",
+   "Termasuk serangan (attack), karena attack mencakup upaya tidak sah yang berhasil maupun tidak",
+   "Termasuk pelanggaran keamanan informasi (breach)",
+   "Termasuk gangguan (disruption)"
+  ],
+  "a": 1,
+  "e": "Attack = upaya tidak sah, berhasil atau tidak, untuk merusak, mengubah, melumpuhkan, atau mengakses aset. Jadi gagal pun tetap serangan. Breach butuh kompromi yang benar-benar terjadi (data rusak, hilang, atau terbuka). Disruption adalah penyimpangan layanan yang tidak terencana.",
+  "r": "BB hlm 2 (Istilah: Attack, IS breach) · CS sisi 1 (Istilah)",
+  "dagger": false
+ },
+ {
+  "no": 2,
+  "type": "Definisi dan istilah",
+  "q": "Sistem mencatat lima kali login gagal ke satu akun dalam satu menit. Belum diketahui apakah ada penyusupan. Kejadian ini paling tepat disebut ...",
+  "o": [
+   "Information security incident",
+   "Information security breach",
+   "Nonconformity",
+   "Information security event"
+  ],
+  "a": 3,
+  "e": "Event = kejadian yang menandakan kemungkinan pelanggaran atau kegagalan kontrol. Event baru menjadi incident kalau setelah dinilai (kontrol 5.25) ternyata berpeluang signifikan mengganggu bisnis. Breach berarti kompromi sudah terjadi. Nonconformity adalah istilah audit untuk persyaratan yang tidak terpenuhi.",
+  "r": "BB hlm 2 (Istilah: IS event, IS incident) dan hlm 7 (Membedakan cepat) · CS sisi 1 (Istilah)",
+  "dagger": false
+ },
+ {
+  "no": 3,
+  "type": "Definisi dan istilah",
+  "q": "Setelah firewall dan antivirus dipasang, masih ada sedikit kemungkinan data bocor. Risiko yang tersisa ini disebut ...",
+  "o": [
+   "Residual risk",
+   "Vulnerability",
+   "Risk criteria",
+   "Threat"
+  ],
+  "a": 0,
+  "e": "Residual risk = risiko yang tersisa setelah perlakuan risiko. Risiko sisa ini harus diterima oleh pemilik risiko (6.1.3 f), bukan oleh manajemen puncak.",
+  "r": "BB hlm 2 (Istilah) dan hlm 1 (Kunci cepat: Risk owner) · CS sisi 1 (Istilah, Kunci cepat)",
+  "dagger": false
+ },
+ {
+  "no": 4,
+  "type": "Definisi dan istilah",
+  "q": "\"Orang atau organisasi yang dapat memengaruhi, dipengaruhi, atau merasa dipengaruhi oleh keputusan atau aktivitas organisasi.\" Ini definisi ...",
+  "o": [
+   "Top management",
+   "Risk owner",
+   "Interested party",
+   "Information system"
+  ],
+  "a": 2,
+  "e": "Interested party = pihak berkepentingan (stakeholder). Kuncinya frasa \"memengaruhi, dipengaruhi, atau merasa dipengaruhi\". Contohnya pelanggan, regulator, pemasok, karyawan.",
+  "r": "BB hlm 2 (Istilah) · CS sisi 1 (Istilah)",
+  "dagger": false
+ },
+ {
+  "no": 5,
+  "type": "Definisi dan istilah",
+  "q": "Informasi yang perlu dilindungi dari ketidaktersediaan, akses tidak sah, modifikasi, atau pembukaan ke publik karena bisa berdampak buruk pada individu, organisasi, keamanan nasional, atau keselamatan publik disebut ...",
+  "o": [
+   "Confidential information",
+   "Sensitive information",
+   "Documented information",
+   "Public information"
+  ],
+  "a": 1,
+  "e": "Dua istilah ini mirip. Confidential = tidak boleh dibuka ke pihak yang tidak berwenang, fokusnya kerahasiaan saja. Sensitive cakupannya lebih luas: ketersediaan, akses, modifikasi, pembukaan publik, plus dampaknya ke individu sampai keselamatan publik.",
+  "r": "BB hlm 2 (Istilah) · CS sisi 1 (Istilah)",
+  "dagger": false
+ },
+ {
+  "no": 6,
+  "type": "Definisi dan istilah",
+  "q": "Insiden, terduga atau tidak, yang menyebabkan penyimpangan negatif tak terencana dari layanan yang diharapkan disebut ...",
+  "o": [
+   "Disruption",
+   "Attack",
+   "Vulnerability",
+   "Nonconformity"
+  ],
+  "a": 0,
+  "e": "Disruption = gangguan layanan yang tidak terencana, misalnya banjir membuat layanan online mati. Kontrol Annex A untuk kondisi gangguan ada di 5.29 dan 5.30.",
+  "r": "BB hlm 2 (Istilah) · CS sisi 1 (Istilah)",
+  "dagger": false
+ },
+ {
+  "no": 7,
+  "type": "Aspek CIA yang terganggu",
+  "q": "Karyawan meminjamkan kartu akses (ID card) kepada temannya dari divisi lain supaya bisa masuk ruang arsip. Aspek yang paling terancam ...",
+  "o": [
+   "Integrity",
+   "Availability",
+   "Confidentiality",
+   "Accountability"
+  ],
+  "a": 2,
+  "e": "Orang yang tidak berwenang jadi bisa melihat isi arsip, jadi kerahasiaan yang terancam. Slide CBQA juga menyebut meminjamkan password atau ID card terutama mengganggu C.",
+  "r": "BB hlm 4 (Alur risiko: contoh CIA slide CBQA) · CS sisi 1 (Risiko: contoh CIA)",
+  "dagger": false
+ },
+ {
+  "no": 8,
+  "type": "Aspek CIA yang terganggu",
+  "q": "Ransomware mengenkripsi seluruh file di server keuangan. File tidak bisa dibuka sampai tebusan dibayar, dan tidak ada data yang dicuri keluar. Aspek yang terganggu ...",
+  "o": [
+   "Availability",
+   "Confidentiality",
+   "Integrity",
+   "Non-repudiation"
+  ],
+  "a": 0,
+  "e": "Datanya tidak bocor, jadi C aman. Yang terjadi, data tidak bisa dipakai saat dibutuhkan, itu availability. Hati-hati: kalau soal menyebut data juga dicuri atau disebar, C ikut terganggu.",
+  "r": "BB hlm 1 (Konsep: C, I, A) dan hlm 7 (CIA dalam soal)",
+  "dagger": false
+ },
+ {
+  "no": 9,
+  "type": "Aspek CIA yang terganggu",
+  "q": "Mahasiswa meretas sistem akademik dan mengubah nilainya dari C menjadi A. Aspek yang terganggu ...",
+  "o": [
+   "Availability",
+   "Integrity",
+   "Confidentiality",
+   "Authenticity"
+  ],
+  "a": 1,
+  "e": "Integritas = akurat dan lengkap. Nilai yang diubah tanpa hak membuat data tidak akurat lagi. Memang ada akses tidak sah, tapi inti kerugiannya data yang berubah.",
+  "r": "BB hlm 1 (Konsep: I) dan hlm 7 (CIA dalam soal)",
+  "dagger": false
+ },
+ {
+  "no": 10,
+  "type": "Aspek CIA yang terganggu",
+  "q": "Backup tidak pernah diuji. Saat hard disk server rusak, data tidak bisa dipulihkan dan layanan berhenti dua hari. Aspek yang paling terdampak ...",
+  "o": [
+   "Confidentiality",
+   "Integrity",
+   "Privacy",
+   "Availability"
+  ],
+  "a": 3,
+  "e": "Data dan layanan tidak bisa diakses saat dibutuhkan, jadi availability. Kontrol Annex A yang gagal di sini 8.13: backup wajib diuji restore.",
+  "r": "BB hlm 1 (Konsep) dan hlm 6 (8.13) · CS sisi 2 (8.13)",
+  "dagger": false
+ },
+ {
+  "no": 11,
+  "type": "Keluarga ISO dan regulasi",
+  "q": "Organisasi butuh panduan khusus manajemen risiko keamanan informasi. Standar yang paling tepat ...",
+  "o": [
+   "ISO/IEC 27004",
+   "ISO/IEC 27006",
+   "ISO/IEC 27005",
+   "ISO/IEC 27035"
+  ],
+  "a": 2,
+  "e": "27005 = manajemen risiko keamanan informasi. 27004 = metrik dan pengukuran. 27006 = syarat lembaga sertifikasi. 27035 = manajemen insiden. Kalau yang ditanya manajemen risiko umum (bukan khusus KI), jawabannya ISO 31000.",
+  "r": "BB hlm 2 (Keluarga ISO) · CS sisi 1 (Keluarga ISO)",
+  "dagger": false
+ },
+ {
+  "no": 12,
+  "type": "Keluarga ISO dan regulasi",
+  "q": "Standar yang berisi persyaratan bagi lembaga yang mengaudit dan menerbitkan sertifikat ISO 27001 adalah ...",
+  "o": [
+   "ISO/IEC 27006",
+   "ISO/IEC 27003",
+   "ISO/IEC 27000",
+   "ISO/IEC 27011"
+  ],
+  "a": 0,
+  "e": "27006 = requirements for certification bodies. 27003 = panduan implementasi ISMS. 27000 = istilah dan gambaran umum. 27011 = panduan untuk organisasi telekomunikasi.",
+  "r": "BB hlm 2 (Keluarga ISO) · CS sisi 1 (Keluarga ISO)",
+  "dagger": false
+ },
+ {
+  "no": 13,
+  "type": "Keluarga ISO dan regulasi",
+  "q": "Menurut slide Pertemuan 1, ISO/IEC 27002 dulunya dikenal sebagai ...",
+  "o": [
+   "ISO/IEC 27005:2008",
+   "ISO 9001:2015",
+   "ISO 31000:2018",
+   "ISO/IEC 17799:2005"
+  ],
+  "a": 3,
+  "e": "Slide menulis ISO/IEC 27002:2022 (code of practice) dengan nama lamanya, ISO/IEC 17799:2005. Isi 27002 adalah panduan rinci untuk kontrol Annex A.",
+  "r": "BB hlm 2 (Keluarga ISO) · CS sisi 1 (Keluarga ISO)",
+  "dagger": false
+ },
+ {
+  "no": 14,
+  "type": "Keluarga ISO dan regulasi",
+  "q": "Menurut Peraturan BSSN No. 8 Tahun 2020, penyelenggara sistem elektronik kategori RENDAH wajib menerapkan ...",
+  "o": [
+   "Pedoman Indeks KAMI saja",
+   "SNI ISO/IEC 27001 atau standar keamanan siber lain yang ditetapkan BSSN",
+   "SNI ISO/IEC 27001 dan ketentuan regulator sektor",
+   "Tidak wajib menerapkan standar apa pun"
+  ],
+  "a": 1,
+  "e": "Jebakan: aturan kategori rendah di dua peraturan ini berbeda. Permenkominfo 4/2016: pedoman Indeks KAMI. BSSN 8/2020: SNI ISO/IEC 27001 atau standar BSSN. Opsi c adalah aturan kategori strategis di Permenkominfo.",
+  "r": "BB hlm 2 (Regulasi Indonesia) · CS sisi 1 (Regulasi)",
+  "dagger": false
+ },
+ {
+  "no": 15,
+  "type": "Keluarga ISO dan regulasi",
+  "q": "Menurut PP 71/2019 Pasal 11(1), tata kelola sistem elektronik mencakup hal berikut, KECUALI ...",
+  "o": [
+   "Tersedianya perjanjian tingkat layanan (SLA)",
+   "Tersedianya perjanjian keamanan informasi untuk layanan TI",
+   "Tersedianya fasilitas keamanan informasi dan komunikasi internal",
+   "Kewajiban memiliki sertifikat ISO 27001 dari lembaga asing"
+  ],
+  "a": 3,
+  "e": "Pasal 11(1) hanya menyebut tiga: SLA, perjanjian keamanan informasi untuk layanan TI, serta fasilitas keamanan informasi dan komunikasi internal. Kewajiban sertifikat dari lembaga asing tidak ada.",
+  "r": "BB hlm 2 (Regulasi Indonesia) · CS sisi 1 (Regulasi)",
+  "dagger": false
+ },
+ {
+  "no": 16,
+  "type": "Struktur HLS dan PDCA",
+  "q": "Dalam pemetaan PDCA pada materi, klausul 7 (Support) termasuk tahap ...",
+  "o": [
+   "Do",
+   "Plan",
+   "Check",
+   "Act"
+  ],
+  "a": 1,
+  "e": "Jebakan yang sering muncul. Plan = klausul 4, 5, 6, 7. Do = 8. Check = 9. Act = 10. Banyak yang menebak Support masuk Do, padahal di materi masuk Plan.",
+  "r": "BB hlm 2 (HLS dan PDCA) · CS sisi 1 (HLS)",
+  "dagger": false
+ },
+ {
+  "no": 17,
+  "type": "Struktur HLS dan PDCA",
+  "q": "Audit internal dan tinjauan manajemen termasuk tahap PDCA ...",
+  "o": [
+   "Plan",
+   "Do",
+   "Act",
+   "Check"
+  ],
+  "a": 3,
+  "e": "Keduanya ada di klausul 9 (Performance evaluation) = Check. Materi: CHECK punya 3 langkah, yaitu pantau prosedur dan kontrol, audit internal, tinjauan manajemen.",
+  "r": "BB hlm 2 (HLS dan PDCA) · CS sisi 1 (HLS)",
+  "dagger": false
+ },
+ {
+  "no": 18,
+  "type": "Struktur HLS dan PDCA",
+  "q": "Manfaat utama High Level Structure (HLS) adalah ...",
+  "o": [
+   "Menggantikan semua kontrol Annex A",
+   "Struktur klausul sama di semua standar sistem manajemen ISO, jadi mudah diintegrasikan (misalnya dengan ISO 9001)",
+   "Menghapus kewajiban audit internal",
+   "Membuat organisasi otomatis tersertifikasi"
+  ],
+  "a": 1,
+  "e": "HLS = kerangka klausul yang seragam (4 sampai 10) di semua standar sistem manajemen ISO. Karena strukturnya sama, ISMS gampang digabung dengan sistem manajemen lain.",
+  "r": "BB hlm 2 (HLS) · CS sisi 1 (HLS)",
+  "dagger": false
+ },
+ {
+  "no": 19,
+  "type": "Struktur HLS dan PDCA",
+  "q": "Urutan klausul ISO 27001:2022 yang benar adalah ...",
+  "o": [
+   "Context → Leadership → Planning → Support → Operation → Performance evaluation → Improvement",
+   "Leadership → Context → Planning → Operation → Support → Improvement → Performance evaluation",
+   "Planning → Context → Leadership → Support → Operation → Improvement → Performance evaluation",
+   "Context → Planning → Leadership → Operation → Support → Performance evaluation → Improvement"
+  ],
+  "a": 0,
+  "e": "Hafalkan 4 sampai 10: Konteks, Kepemimpinan, Perencanaan, Dukungan, Operasi, Evaluasi kinerja, Peningkatan. Logikanya: kenali kondisi → pimpinan komit → rencanakan → siapkan → jalankan → ukur → perbaiki.",
+  "r": "BB hlm 2 (HLS) · CS sisi 1 (HLS)",
+  "dagger": false
+ },
+ {
+  "no": 20,
+  "type": "Klausul mana yang dilanggar",
+  "q": "Auditor menemukan direksi tidak pernah meninjau kinerja SMKI selama dua tahun. Klausul yang dilanggar ...",
+  "o": [
+   "9.2 Internal audit",
+   "9.3 Management review",
+   "5.3 Roles",
+   "10.1 Continual improvement"
+  ],
+  "a": 1,
+  "e": "Tinjauan berkala oleh manajemen puncak = 9.3. Klausul 9.2 adalah audit internal oleh auditor, bukan tinjauan oleh direksi.",
+  "r": "BB hlm 3 (9.3) dan hlm 7 (Kasus klausul) · CS sisi 1 (Klausul 9)",
+  "dagger": false
+ },
+ {
+  "no": 21,
+  "type": "Klausul mana yang dilanggar",
+  "q": "Prosedur keamanan beredar dalam beberapa versi, tanpa nomor versi dan tanpa tanda persetujuan. Klausul yang paling terkait ...",
+  "o": [
+   "7.4 Communication",
+   "7.2 Competence",
+   "7.5 Documented information",
+   "8.1 Operational planning"
+  ],
+  "a": 2,
+  "e": "7.5.2 mewajibkan review dan approval saat dokumen dibuat atau diperbarui. 7.5.3 mewajibkan kontrol perubahan (version control). Keduanya bagian dari 7.5.",
+  "r": "BB hlm 3 (7.5) dan hlm 7 (Kasus klausul) · CS sisi 1 (Klausul 7)",
+  "dagger": false
+ },
+ {
+  "no": 22,
+  "type": "Klausul mana yang dilanggar",
+  "q": "Saat wawancara audit, banyak karyawan tidak tahu konsekuensinya kalau melanggar kebijakan keamanan informasi. Klausul yang tidak terpenuhi ...",
+  "o": [
+   "7.3 Awareness",
+   "5.2 Policy",
+   "7.2 Competence",
+   "6.2 Objectives"
+  ],
+  "a": 0,
+  "e": "7.3 mensyaratkan orang sadar akan tiga hal: kebijakan KI, kontribusinya pada efektivitas ISMS, dan akibat kalau tidak patuh. Yang hilang di sini poin ketiga.",
+  "r": "BB hlm 3 (7.3) · CS sisi 1 (Klausul 7)",
+  "dagger": false
+ },
+ {
+  "no": 23,
+  "type": "Klausul mana yang dilanggar",
+  "q": "Perusahaan memindahkan seluruh sistemnya ke cloud, tetapi risk assessment terakhir dilakukan dua tahun lalu dan tidak diulang. Klausul yang dilanggar ...",
+  "o": [
+   "6.3 Planning of changes",
+   "8.2 Information security risk assessment",
+   "9.1 Monitoring",
+   "4.3 Scope"
+  ],
+  "a": 1,
+  "e": "8.2 mewajibkan RA pada interval terencana dan saat ada perubahan signifikan. Migrasi ke cloud jelas perubahan signifikan.",
+  "r": "BB hlm 3 (8.2) dan hlm 1 (Kunci cepat: Kapan RA) · CS sisi 1 (Kunci cepat)",
+  "dagger": false
+ },
+ {
+  "no": 24,
+  "type": "Klausul mana yang dilanggar",
+  "q": "Rencana perlakuan risiko sudah disusun dan disetujui, tetapi setahun kemudian tidak satu pun tindakannya dijalankan. Klausul yang dilanggar ...",
+  "o": [
+   "6.1.3 Risk treatment",
+   "10.2 Nonconformity",
+   "8.3 Information security risk treatment",
+   "5.1 Leadership"
+  ],
+  "a": 2,
+  "e": "Bedakan: 6.1.3 = merencanakan perlakuan risiko. 8.3 = menjalankan rencana itu. Rencananya sudah ada, yang gagal pelaksanaannya.",
+  "r": "BB hlm 3 (8.3) · CS sisi 1 (Klausul 8)",
+  "dagger": false
+ },
+ {
+  "no": 25,
+  "type": "Klausul mana yang dilanggar",
+  "q": "Organisasi tidak pernah menentukan apa yang dipantau, metode pengukurannya, kapan, dan siapa yang melakukannya. Klausul yang dilanggar ...",
+  "o": [
+   "9.1",
+   "9.2",
+   "7.1",
+   "8.1"
+  ],
+  "a": 0,
+  "e": "9.1 = monitoring, measurement, analysis, evaluation: apa, metode, kapan, siapa, kapan dianalisis, siapa menganalisis.",
+  "r": "BB hlm 3 (9.1) · CS sisi 1 (Klausul 9)",
+  "dagger": false
+ },
+ {
+  "no": 26,
+  "type": "Klausul mana yang dilanggar",
+  "q": "Organisasi memakai jasa pihak luar untuk mengelola pusat datanya, tetapi tidak ada pengendalian atas proses yang dikerjakan pihak luar itu. Klausul ISO 27001 yang paling terkait ...",
+  "o": [
+   "4.2",
+   "7.4",
+   "9.2",
+   "8.1"
+  ],
+  "a": 3,
+  "e": "8.1 mensyaratkan proses, produk, atau layanan dari pihak luar yang relevan dengan ISMS ikut dikendalikan. Di level kontrol Annex A, topik pemasok ada di 5.19 sampai 5.22.",
+  "r": "BB hlm 3 (8.1) dan hlm 7 (Kasus klausul) · CS sisi 1 (Klausul 8)",
+  "dagger": false
+ },
+ {
+  "no": 27,
+  "type": "Klausul mana yang dilanggar",
+  "q": "Temuan audit hanya diperbaiki langsung tanpa dicari penyebabnya, dan masalah yang sama muncul lagi bulan berikutnya. Klausul yang tidak terpenuhi ...",
+  "o": [
+   "10.1",
+   "9.3",
+   "10.2",
+   "6.1.1"
+  ],
+  "a": 2,
+  "e": "10.2 mensyaratkan evaluasi perlunya menghilangkan penyebab supaya tidak terulang (corrective action), bukan sekadar memperbaiki gejalanya (correction).",
+  "r": "BB hlm 3 (10.2) dan hlm 1 (Jebakan) · CS sisi 1 (Klausul 10, Jebakan)",
+  "dagger": false
+ },
+ {
+  "no": 28,
+  "type": "Klausul mana yang dilanggar",
+  "q": "Organisasi tidak punya dokumen yang menjelaskan batas dan cakupan SMKI-nya. Klausul yang dilanggar ...",
+  "o": [
+   "4.1",
+   "4.3",
+   "4.4",
+   "5.2"
+  ],
+  "a": 1,
+  "e": "4.3 = ruang lingkup ISMS, dan wajib terdokumentasi. 4.1 = isu internal dan eksternal (tidak wajib dokumen). 4.4 = membangun ISMS beserta prosesnya.",
+  "r": "BB hlm 2 sampai 3 (4.3) dan hlm 3 (Dokumen wajib) · CS sisi 1 (Klausul 4)",
+  "dagger": false
+ },
+ {
+  "no": 29,
+  "type": "Siapa, kapan, apa",
+  "q": "Siapa yang wajib menetapkan dan mengomunikasikan tanggung jawab serta wewenang terkait keamanan informasi?",
+  "o": [
+   "Auditor internal",
+   "Pemilik risiko",
+   "Konsultan ISO",
+   "Manajemen puncak"
+  ],
+  "a": 3,
+  "e": "Klausul 5.3: top management menetapkan dan mengomunikasikan peran, tanggung jawab, dan wewenang. Ingat empat tugas top management: 5.1 leadership, 5.2 kebijakan, 5.3 peran, 9.3 management review.",
+  "r": "BB hlm 1 (Kunci cepat: Top mgmt) dan hlm 3 (5.3) · CS sisi 1 (Kunci cepat)",
+  "dagger": false
+ },
+ {
+  "no": 30,
+  "type": "Siapa, kapan, apa",
+  "q": "Output tinjauan manajemen (9.3.3) adalah ...",
+  "o": [
+   "Daftar temuan audit internal",
+   "Hasil risk assessment terbaru",
+   "Keputusan terkait peluang peningkatan dan kebutuhan perubahan ISMS",
+   "Status tindakan dari tinjauan sebelumnya"
+  ],
+  "a": 2,
+  "e": "Opsi a, b, dan d adalah input tinjauan manajemen. Output-nya keputusan tentang peningkatan dan perubahan ISMS. Hafalkan: input = status, perubahan, feedback, hasil RA; output = keputusan.",
+  "r": "BB hlm 3 (9.3) dan hlm 1 (Jebakan) · CS sisi 1 (Klausul 9)",
+  "dagger": false
+ },
+ {
+  "no": 31,
+  "type": "Siapa, kapan, apa",
+  "q": "Kepala TI ditunjuk mengaudit proses manajemen akses yang ia rancang dan jalankan sendiri. Masalahnya ...",
+  "o": [
+   "Tidak ada masalah selama ia kompeten",
+   "Melanggar 9.2: auditor harus dipilih supaya audit objektif dan imparsial",
+   "Melanggar 7.4 tentang komunikasi",
+   "Melanggar 5.1 tentang kepemimpinan"
+  ],
+  "a": 1,
+  "e": "9.2.2 b: pilih auditor dan lakukan audit yang menjamin objektivitas dan imparsialitas. Mengaudit pekerjaan sendiri tidak imparsial, sekompeten apa pun orangnya.",
+  "r": "BB hlm 3 (9.2.2) dan hlm 7 (Kasus klausul) · CS sisi 1 (Klausul 9)",
+  "dagger": false
+ },
+ {
+  "no": 32,
+  "type": "Siapa, kapan, apa",
+  "q": "Saat menyusun program audit internal, hal yang harus dipertimbangkan menurut 9.2.2 adalah ...",
+  "o": [
+   "Pentingnya proses yang diaudit dan hasil audit sebelumnya",
+   "Jumlah karyawan yang sedang cuti",
+   "Anggaran pemasaran tahun berjalan",
+   "Komentar pelanggan di media sosial"
+  ],
+  "a": 0,
+  "e": "Program audit mencakup frekuensi, metode, tanggung jawab, perencanaan, dan pelaporan. Program itu harus mempertimbangkan pentingnya proses dan hasil audit sebelumnya.",
+  "r": "BB hlm 3 (9.2.2) · CS sisi 1 (Klausul 9)",
+  "dagger": false
+ },
+ {
+  "no": 33,
+  "type": "Siapa, kapan, apa",
+  "q": "Menurut 7.4, organisasi harus menentukan kebutuhan komunikasi internal dan eksternal, mencakup hal berikut, KECUALI ...",
+  "o": [
+   "Apa yang dikomunikasikan",
+   "Kapan dikomunikasikan",
+   "Berapa anggaran setiap komunikasi",
+   "Kepada siapa dan bagaimana caranya"
+  ],
+  "a": 2,
+  "e": "7.4 = what, when, with whom, how. Anggaran tidak termasuk.",
+  "r": "BB hlm 3 (7.4) · CS sisi 1 (Klausul 7)",
+  "dagger": false
+ },
+ {
+  "no": 34,
+  "type": "Siapa, kapan, apa",
+  "q": "Kebijakan keamanan informasi menurut 5.2 harus tersedia bagi pihak berkepentingan ...",
+  "o": [
+   "Dengan dipublikasikan di website untuk umum",
+   "Hanya untuk auditor eksternal",
+   "Tidak perlu tersedia, cukup disimpan manajemen",
+   "Sesuai kebutuhan (as appropriate)"
+  ],
+  "a": 3,
+  "e": "5.2 g: tersedia bagi interested parties \"as appropriate\", tidak wajib diumumkan ke publik. Di dalam organisasi, kebijakan wajib dikomunikasikan (5.2 f).",
+  "r": "BB hlm 1 (Jebakan) dan hlm 3 (5.2) · CS sisi 1 (Jebakan)",
+  "dagger": false
+ },
+ {
+  "no": 35,
+  "type": "Dokumen wajib",
+  "q": "Manakah yang WAJIB berupa informasi terdokumentasi?",
+  "o": [
+   "Hasil penentuan isu internal dan eksternal (4.1)",
+   "Rencana komunikasi (7.4)",
+   "Ruang lingkup ISMS (4.3)",
+   "Bukti kepemimpinan manajemen (5.1)"
+  ],
+  "a": 2,
+  "e": "Ruang lingkup (4.3) wajib didokumentasikan. 4.1, 5.1, dan 7.4 termasuk klausul yang tidak mewajibkan informasi terdokumentasi.",
+  "r": "BB hlm 3 sampai 4 (Dokumen wajib) · CS sisi 1 (Dokumen wajib)",
+  "dagger": false
+ },
+ {
+  "no": 36,
+  "type": "Dokumen wajib",
+  "q": "Klausul mana yang TIDAK mewajibkan informasi terdokumentasi?",
+  "o": [
+   "6.2 Sasaran keamanan informasi",
+   "9.2 Program dan hasil audit",
+   "10.2 Ketidaksesuaian dan tindakan korektif",
+   "7.3 Awareness"
+  ],
+  "a": 3,
+  "e": "7.3 ada di daftar klausul tanpa DI wajib. Opsi a, b, c semuanya wajib punya informasi terdokumentasi.",
+  "r": "BB hlm 3 sampai 4 (Dokumen wajib) · CS sisi 1 (Dokumen wajib)",
+  "dagger": false
+ },
+ {
+  "no": 37,
+  "type": "Dokumen wajib",
+  "q": "Sertifikat pelatihan dan CV personel yang menangani keamanan disimpan sebagai bukti untuk memenuhi klausul ...",
+  "o": [
+   "7.2 Competence",
+   "7.3 Awareness",
+   "7.1 Resources",
+   "9.1 Monitoring"
+  ],
+  "a": 0,
+  "e": "7.2 d: simpan informasi terdokumentasi sebagai bukti kompetensi (pendidikan, pelatihan, pengalaman).",
+  "r": "BB hlm 3 (7.2) · CS sisi 1 (Klausul 7)",
+  "dagger": false
+ },
+ {
+  "no": 38,
+  "type": "Risiko: istilah, hitungan, opsi perlakuan",
+  "q": "\"Malware masuk lewat komputer yang belum di-patch sehingga data pelanggan bocor.\" Dalam kalimat ini, \"komputer yang belum di-patch\" adalah ...",
+  "o": [
+   "Threat",
+   "Vulnerability",
+   "Impact",
+   "Control"
+  ],
+  "a": 1,
+  "e": "Malware = threat (sumber bahaya). Belum di-patch = vulnerability (kelemahan). Data bocor = impact (akibat).",
+  "r": "BB hlm 3 (Alur risiko: Rumus) · CS sisi 1 (Risiko)",
+  "dagger": false
+ },
+ {
+  "no": 39,
+  "type": "Risiko: istilah, hitungan, opsi perlakuan",
+  "q": "Berdasarkan contoh matriks di materi, risiko dengan likelihood Often (8) dan impact Medium (50) memiliki level ...",
+  "o": [
+   "Low",
+   "Medium",
+   "High",
+   "Very High"
+  ],
+  "a": 2,
+  "e": "Skor = 8 × 50 = 400. Kriteria: Low 1 sampai 50 · Medium >50 sampai 200 · High >200 sampai 500 · Very High >500 sampai 2000. Jadi 400 = High.",
+  "r": "BB hlm 4 (Matriks contoh, Kriteria) · CS sisi 1 (Risiko)",
+  "dagger": false
+ },
+ {
+  "no": 40,
+  "type": "Risiko: istilah, hitungan, opsi perlakuan",
+  "q": "Dengan matriks yang sama, risiko dengan likelihood Rare (2) dan impact Large (100) berlevel ...",
+  "o": [
+   "Medium",
+   "High",
+   "Low",
+   "Very High"
+  ],
+  "a": 0,
+  "e": "2 × 100 = 200. Medium = lebih dari 50 sampai 200, jadi 200 masih Medium. High baru mulai dari lebih dari 200. Soal di angka batas seperti ini sering menjebak.",
+  "r": "BB hlm 4 (Kriteria) · CS sisi 1 (Risiko)",
+  "dagger": false
+ },
+ {
+  "no": 41,
+  "type": "Risiko: istilah, hitungan, opsi perlakuan",
+  "q": "Menurut contoh status risiko di materi, risiko level High harus dikoreksi dalam waktu ...",
+  "o": [
+   "Paling lama 2 hari",
+   "3 sampai 14 hari",
+   "Lebih dari 14 hari",
+   "Boleh tidak dikoreksi"
+  ],
+  "a": 1,
+  "e": "Very High ≤ 2 hari · High 3 sampai 14 hari · Moderate > 14 hari · Low boleh diterima dengan kontrol yang ada.",
+  "r": "BB hlm 4 (Status) · CS sisi 1 (Risiko)",
+  "dagger": false
+ },
+ {
+  "no": 42,
+  "type": "Risiko: istilah, hitungan, opsi perlakuan",
+  "q": "Perusahaan memasang firewall dan enkripsi untuk menurunkan kemungkinan kebocoran data. Opsi perlakuan risiko ini disebut ...",
+  "o": [
+   "Avoid",
+   "Transfer",
+   "Accept",
+   "Reduce"
+  ],
+  "a": 3,
+  "e": "Reduce = pasang kontrol untuk menurunkan risiko (di ISO 27005 disebut modification). Avoid = hentikan aktivitasnya. Transfer = alihkan (asuransi, outsource). Accept = terima.",
+  "r": "BB hlm 3 (Avoid, Reduce, Transfer, Accept) · CS sisi 1 (Risiko)",
+  "dagger": false
+ },
+ {
+  "no": 43,
+  "type": "Risiko: istilah, hitungan, opsi perlakuan",
+  "q": "Risiko rusaknya printer di ruang tamu berlevel Low. Biaya kontrol tambahan jauh lebih mahal dari kerugiannya, jadi manajemen memutuskan tidak menambah kontrol. Opsi ini ...",
+  "o": [
+   "Accept",
+   "Avoid",
+   "Reduce",
+   "Transfer"
+  ],
+  "a": 0,
+  "e": "Menerima risiko karena kerugiannya kecil = accept (di ISO 27005: retention). Risiko di atas Low yang terpaksa diterima harus dinyatakan dan disetujui pimpinan.",
+  "r": "BB hlm 3 (opsi Accept) dan hlm 4 (Status) · CS sisi 1 (Risiko)",
+  "dagger": false
+ },
+ {
+  "no": 44,
+  "type": "Risiko: istilah, hitungan, opsi perlakuan",
+  "q": "Pernyataan yang BENAR tentang hubungan klausul 6.1.3 dan Annex A adalah ...",
+  "o": [
+   "Organisasi wajib menerapkan seluruh 93 kontrol Annex A",
+   "Kontrol hanya boleh diambil dari Annex A",
+   "Annex A hanya dipakai saat audit eksternal",
+   "Annex A tidak lengkap (not exhaustive); organisasi boleh menambah kontrol dari sumber lain, lalu membandingkannya dengan Annex A agar tidak ada yang terlewat"
+  ],
+  "a": 3,
+  "e": "6.1.3 b: tentukan semua kontrol yang perlu, dari sumber mana pun. 6.1.3 c: bandingkan dengan Annex A supaya tidak ada yang terlewat. Kontrol yang tidak relevan boleh dikecualikan dengan justifikasi di SoA.",
+  "r": "BB hlm 3 (6.1.3) dan hlm 1 (Jebakan) · CS sisi 1 (Klausul 6, Jebakan)",
+  "dagger": false
+ },
+ {
+  "no": 45,
+  "type": "Risiko: istilah, hitungan, opsi perlakuan",
+  "q": "Urutan perlakuan risiko (6.1.3) yang benar adalah ...",
+  "o": [
+   "Buat SoA → pilih opsi perlakuan → tentukan kontrol → bandingkan Annex A → persetujuan pemilik risiko",
+   "Pilih opsi perlakuan → tentukan kontrol → bandingkan dengan Annex A → buat SoA → susun rencana perlakuan → persetujuan pemilik risiko",
+   "Persetujuan pemilik risiko → buat SoA → pilih opsi → tentukan kontrol",
+   "Tentukan kontrol → persetujuan direksi → buat SoA → pilih opsi"
+  ],
+  "a": 1,
+  "e": "Alurnya: hasil RA → pilih cara perlakuan → tentukan kontrol → bandingkan Annex A → SoA → risk treatment plan → persetujuan risk owner plus penerimaan risiko sisa.",
+  "r": "BB hlm 3 (Alur risiko: Alur 6.1.3) · CS sisi 1 (Risiko)",
+  "dagger": false
+ },
+ {
+  "no": 46,
+  "type": "Statement of Applicability (SoA)",
+  "q": "Hal berikut menjadi dasar menentukan SoA, KECUALI ...",
+  "o": [
+   "Konteks organisasi (4.1) dan pihak berkepentingan (4.2)",
+   "Hasil risk assessment",
+   "Kontrol mana yang paling murah diterapkan",
+   "Kebutuhan bisnis dan kebutuhan hukum"
+  ],
+  "a": 2,
+  "e": "Slide SoA: pertimbangkan klausul 4.1, 4.2, hasil risk assessment, kebutuhan bisnis, kebutuhan hukum. Harga paling murah bukan dasar.",
+  "r": "BB hlm 4 (SoA) · CS sisi 1 (SoA)",
+  "dagger": false
+ },
+ {
+  "no": 47,
+  "type": "Statement of Applicability (SoA)",
+  "q": "Kontrol yang dinyatakan Not Applicable di SoA ...",
+  "o": [
+   "Tidak perlu ditulis sama sekali",
+   "Tetap dicantumkan beserta justifikasi pengecualiannya",
+   "Harus mendapat izin lembaga sertifikasi dulu",
+   "Otomatis menjadi temuan major"
+  ],
+  "a": 1,
+  "e": "SoA memuat semua 93 kontrol, yang diterapkan maupun yang dikecualikan, masing-masing dengan alasan.",
+  "r": "BB hlm 4 (SoA) dan hlm 1 (Jebakan) · CS sisi 1 (SoA)",
+  "dagger": false
+ },
+ {
+  "no": 48,
+  "type": "Statement of Applicability (SoA)",
+  "q": "Status implementasi kontrol di template SoA dosen berupa ...",
+  "o": [
+   "Penuh, sebagian, belum diterapkan",
+   "Low, medium, high",
+   "Major, minor, observation",
+   "Preventive, detective, corrective"
+  ],
+  "a": 0,
+  "e": "Kolom template SoA: No. kontrol, Tema, Nama, A/NA, Justifikasi, Status implementasi (penuh/sebagian/belum). Opsi lain adalah istilah level risiko, temuan audit, dan jenis kontrol.",
+  "r": "BB hlm 4 (SoA) · CS sisi 1 (SoA)",
+  "dagger": false
+ },
+ {
+  "no": 49,
+  "type": "Statement of Applicability (SoA)",
+  "q": "Di studi kasus FintechPintar, beberapa akun administratif (root) AWS tidak memakai MFA. Isian SoA yang paling tepat untuk kontrol 8.5 Secure authentication ...",
+  "o": [
+   "Not Applicable, karena sistemnya di cloud",
+   "Applicable, sudah diterapkan penuh",
+   "Not Applicable, karena keamanan akun tanggung jawab AWS",
+   "Applicable, sebagian diterapkan"
+  ],
+  "a": 3,
+  "e": "Risikonya nyata (akun paling berkuasa tanpa MFA), jadi Applicable. Karena belum semua akun memakai MFA, statusnya sebagian. Memakai cloud tidak memindahkan tanggung jawab atas akun milik sendiri.",
+  "r": "BB hlm 8 (FintechPintar) dan hlm 4 (SoA) · CS sisi 1 (SoA)",
+  "dagger": false
+ },
+ {
+  "no": 50,
+  "type": "Struktur Annex A dan atribut kontrol",
+  "q": "Tema Physical controls pada Annex A ISO 27001:2022 berisi ... kontrol.",
+  "o": [
+   "8",
+   "34",
+   "37",
+   "14"
+  ],
+  "a": 3,
+  "e": "37 Organisasi · 8 Orang · 14 Fisik · 34 Teknologi = 93. Urutannya O-O-F-T.",
+  "r": "BB hlm 4 (Peta Annex A) · CS sisi 2 (Peta Annex A)",
+  "dagger": false
+ },
+ {
+  "no": 51,
+  "type": "Struktur Annex A dan atribut kontrol",
+  "q": "Annex A ISO/IEC 27001 versi 2013 terdiri dari ...",
+  "o": [
+   "93 kontrol dalam 4 tema",
+   "114 kontrol dalam 14 domain",
+   "93 kontrol dalam 14 domain",
+   "114 kontrol dalam 4 tema"
+  ],
+  "a": 1,
+  "e": "2013: 114 kontrol dalam 14 domain (A.5 sampai A.18). 2022: 93 kontrol dalam 4 tema. Opsi c dan d mencampur keduanya.",
+  "r": "BB hlm 4 (Peta Annex A) dan hlm 9 (2013 → 2022) · CS sisi 2 (Peta Annex A)",
+  "dagger": false
+ },
+ {
+  "no": 52,
+  "type": "Struktur Annex A dan atribut kontrol",
+  "q": "Pada badge di cheatsheet (diambil dari slide dosen), huruf P, D, C di sisi kiri menunjukkan ...",
+  "o": [
+   "Properti yang dilindungi: Confidentiality, Integrity, Availability",
+   "Plan, Do, Check",
+   "Jenis kontrol: Preventive, Detective, Corrective",
+   "People, Data, Cloud"
+  ],
+  "a": 2,
+  "e": "Kiri = jenis kontrol (Preventive mencegah, Detective mendeteksi, Corrective memperbaiki). Kanan = properti yang dilindungi (C, I, A). Keduanya atribut kontrol dari ISO 27002.",
+  "r": "BB hlm 4 (Cara baca badge) · CS sisi 2 (Cara baca badge)",
+  "dagger": false
+ },
+ {
+  "no": 53,
+  "type": "Struktur Annex A dan atribut kontrol",
+  "q": "Atribut \"cybersecurity concepts\" pada ISO/IEC 27002:2022 terdiri dari ...",
+  "o": [
+   "Identify, Protect, Detect, Respond, Recover",
+   "Plan, Do, Check, Act",
+   "Confidentiality, Integrity, Availability",
+   "Governance and Ecosystem, Protection, Defence, Resilience"
+  ],
+  "a": 0,
+  "e": "27002 punya 5 atribut: control type, information security properties, cybersecurity concepts (Identify, Protect, Detect, Respond, Recover), operational capabilities, security domains. Opsi d adalah security domains. † Ini tambahan di luar slide dosen.",
+  "r": "BB hlm 9 (Tambahan: 5 atribut) · CS sisi 1 (Tambahan)",
+  "dagger": true
+ },
+ {
+  "no": 54,
+  "type": "Situasi → kontrol Annex A",
+  "q": "Para admin database memakai satu akun \"admin\" bersama, sehingga aktivitas masing-masing tidak bisa dibedakan. Kontrol yang paling tepat ...",
+  "o": [
+   "5.17 Authentication information",
+   "5.16 Identity management",
+   "6.3 Awareness, education and training",
+   "7.2 Physical entry"
+  ],
+  "a": 1,
+  "e": "Masalahnya identitas tidak unik, jadi aktivitas tidak bisa dilacak ke orangnya. 5.16 = siklus hidup identitas, user ID unik, minim shared ID. 8.2 (akses istimewa) juga terkait. 5.17 soal password, bukan akun yang dipakai bersama.",
+  "r": "BB hlm 5 (5.16) dan hlm 7 (Pembahasan no. 1) · CS sisi 2 (5.16, Situasi audit)",
+  "dagger": false
+ },
+ {
+  "no": 55,
+  "type": "Situasi → kontrol Annex A",
+  "q": "Laptop kantor hilang dan perusahaan tidak punya catatan siapa yang terakhir memakainya. Kontrol yang paling tepat ...",
+  "o": [
+   "5.9 Inventory of information and other associated assets",
+   "7.7 Clear desk and clear screen",
+   "5.13 Labelling of information",
+   "8.12 Data leakage prevention"
+  ],
+  "a": 0,
+  "e": "5.9 = inventaris aset beserta pemiliknya. Tanpa inventaris, tidak bisa dilacak siapa pemegang laptop. 8.1 (endpoint) juga terkait untuk perlindungan datanya.",
+  "r": "BB hlm 4 (5.9) dan hlm 7 (Pembahasan no. 27) · CS sisi 2 (5.9)",
+  "dagger": false
+ },
+ {
+  "no": 56,
+  "type": "Situasi → kontrol Annex A",
+  "q": "Server sering memakai CPU di atas 95% pada jam kerja, dan TI tidak pernah memantau atau merencanakan kapasitas. Kontrol ...",
+  "o": [
+   "8.14 Redundancy of information processing facilities",
+   "8.16 Monitoring activities",
+   "8.6 Capacity management",
+   "5.30 ICT readiness for business continuity"
+  ],
+  "a": 2,
+  "e": "8.6 = pantau dan sesuaikan pemakaian sumber daya sesuai kebutuhan kapasitas. 8.16 memantau perilaku anomali untuk mendeteksi insiden, bukan kapasitas.",
+  "r": "BB hlm 6 (8.6) dan hlm 7 (Pembahasan no. 26) · CS sisi 2 (8.6)",
+  "dagger": false
+ },
+ {
+  "no": 57,
+  "type": "Situasi → kontrol Annex A",
+  "q": "Di sistem akademik, mahasiswa bisa melihat nilai mahasiswa lain karena pengaturan role salah. Kontrol ...",
+  "o": [
+   "5.15 Access control",
+   "8.2 Privileged access rights",
+   "5.18 Access rights",
+   "8.3 Information access restriction"
+  ],
+  "a": 3,
+  "e": "Masalahnya pembatasan akses secara teknis di sistem (role, konfigurasi) = 8.3. 5.15 = aturan atau kebijakan akses. 5.18 = proses memberi, mereview, mencabut hak per orang. 8.2 = akun admin/root.",
+  "r": "BB hlm 6 (8.3) dan hlm 9 (Jangan tertukar: Akses) · CS sisi 2 (Jangan tertukar)",
+  "dagger": false
+ },
+ {
+  "no": 58,
+  "type": "Situasi → kontrol Annex A",
+  "q": "Ruang server berada tepat di bawah toilet lantai atas yang sering bocor, tanpa sensor air. Kontrol yang paling tepat ...",
+  "o": [
+   "7.11 Supporting utilities",
+   "7.5 Protecting against physical and environmental threats",
+   "7.12 Cabling security",
+   "7.6 Working in secure areas"
+  ],
+  "a": 1,
+  "e": "Kebocoran air, banjir, kebakaran = ancaman fisik dan lingkungan = 7.5. 7.8 (penempatan peralatan) juga relevan. 7.11 soal listrik dan utilitas pendukung seperti UPS.",
+  "r": "BB hlm 6 (7.5) dan hlm 7 (Pembahasan no. 19) · CS sisi 2 (7.5)",
+  "dagger": false
+ },
+ {
+  "no": 59,
+  "type": "Situasi → kontrol Annex A",
+  "q": "PC kantor lama dijual ke pembeli barang bekas tanpa dihapus datanya. Kontrol ...",
+  "o": [
+   "7.14 Secure disposal or re-use of equipment",
+   "5.11 Return of assets",
+   "8.13 Information backup",
+   "7.9 Security of assets off-premises"
+  ],
+  "a": 0,
+  "e": "Peralatan yang dibuang atau dipakai ulang harus dipastikan data sensitifnya sudah dihapus atau dihancurkan = 7.14. Untuk media penyimpanan lepas (USB, HDD eksternal) ada 7.10.",
+  "r": "BB hlm 6 (7.14) dan hlm 9 (Jangan tertukar: Hapus, buang) · CS sisi 2 (7.14)",
+  "dagger": false
+ },
+ {
+  "no": 60,
+  "type": "Situasi → kontrol Annex A",
+  "q": "Developer junior tidak sengaja mengunggah API key produksi ke repositori GitHub publik. Kontrol yang paling terkait dengan pengelolaan rahasia seperti key dan token ini ...",
+  "o": [
+   "5.12 Classification of information",
+   "5.17 Authentication information",
+   "6.6 Confidentiality agreements",
+   "7.10 Storage media"
+  ],
+  "a": 1,
+  "e": "5.17 = pengelolaan informasi autentikasi (password, token, key). Di studi kasus FintechPintar kasus ini dipasangkan juga dengan 8.4 (akses ke source code).",
+  "r": "BB hlm 5 (5.17) dan hlm 8 (FintechPintar) · CS sisi 2 (5.17)",
+  "dagger": false
+ },
+ {
+  "no": 61,
+  "type": "Situasi → kontrol Annex A",
+  "q": "Divisi pemasaran menyimpan data pelanggan di layanan cloud gratis pilihan sendiri, tanpa aturan keamanan dari perusahaan. Kontrol ...",
+  "o": [
+   "5.21 Managing information security in the ICT supply chain",
+   "8.20 Networks security",
+   "5.23 Information security for use of cloud services",
+   "5.14 Information transfer"
+  ],
+  "a": 2,
+  "e": "5.23 (kontrol baru 2022) = proses memilih, memakai, mengelola, dan keluar dari layanan cloud sesuai persyaratan keamanan.",
+  "r": "BB hlm 5 (5.23) · CS sisi 2 (5.23)",
+  "dagger": false
+ },
+ {
+  "no": 62,
+  "type": "Situasi → kontrol Annex A",
+  "q": "CCTV sudah terpasang di ruang server, tetapi tidak pernah dicek apakah kameranya berfungsi. Kontrol ...",
+  "o": [
+   "7.2 Physical entry",
+   "8.15 Logging",
+   "7.3 Securing offices, rooms and facilities",
+   "7.4 Physical security monitoring"
+  ],
+  "a": 3,
+  "e": "7.4 (kontrol baru 2022) = pemantauan fisik terus-menerus, termasuk diuji berkala. Punya CCTV tanpa dicek berarti belum efektif.",
+  "r": "BB hlm 6 (7.4) dan hlm 7 (Pembahasan no. 21) · CS sisi 2 (7.4)",
+  "dagger": false
+ },
+ {
+  "no": 63,
+  "type": "Situasi → kontrol Annex A",
+  "q": "Kabel jaringan di lorong kantor terbuka dan mudah disadap atau terpotong. Kontrol ...",
+  "o": [
+   "8.20 Networks security",
+   "7.11 Supporting utilities",
+   "7.12 Cabling security",
+   "8.22 Segregation of networks"
+  ],
+  "a": 2,
+  "e": "Pengamanan fisik kabel listrik dan data dari penyadapan, gangguan, dan kerusakan = 7.12. 8.20 dan 8.22 mengatur jaringan secara logis atau teknis.",
+  "r": "BB hlm 6 (7.12) · CS sisi 2 (7.12)",
+  "dagger": false
+ },
+ {
+  "no": 64,
+  "type": "Situasi → kontrol Annex A",
+  "q": "Jam di beberapa server selisih beberapa menit, sehingga urutan kejadian di log sulit direkonstruksi saat investigasi. Kontrol ...",
+  "o": [
+   "8.15 Logging",
+   "8.16 Monitoring activities",
+   "5.28 Collection of evidence",
+   "8.17 Clock synchronization"
+  ],
+  "a": 3,
+  "e": "8.17 = jam semua sistem disinkronkan ke sumber waktu yang sama (misalnya NTP server), supaya log dari banyak perangkat bisa dibandingkan.",
+  "r": "BB hlm 6 (8.17) · CS sisi 2 (8.17)",
+  "dagger": false
+ },
+ {
+  "no": 65,
+  "type": "Situasi → kontrol Annex A",
+  "q": "Karyawan bebas membuka situs phishing dan situs berbahaya dari komputer kantor karena tidak ada penyaringan. Kontrol ...",
+  "o": [
+   "8.23 Web filtering",
+   "8.7 Protection against malware",
+   "5.10 Acceptable use of information and other associated assets",
+   "8.12 Data leakage prevention"
+  ],
+  "a": 0,
+  "e": "8.23 (kontrol baru 2022) = kelola akses ke situs eksternal untuk mengurangi paparan konten berbahaya, misalnya proxy yang memblokir situs phishing.",
+  "r": "BB hlm 6 (8.23) · CS sisi 2 (8.23)",
+  "dagger": false
+ },
+ {
+  "no": 66,
+  "type": "Conformity atau nonconformity",
+  "q": "\"Semua laptop perusahaan sudah memakai screen lock otomatis setelah 5 menit tidak aktif.\" Penilaian auditor ...",
+  "o": [
+   "Nonconformity terhadap 7.7",
+   "Nonconformity terhadap 8.5",
+   "Conformity, sesuai 7.7 dan 8.1",
+   "Observation karena 5 menit terlalu lama"
+  ],
+  "a": 2,
+  "e": "Tidak ada celah: kontrolnya ada dan berlaku untuk semua laptop. Ini salah satu situasi C di latihan dosen.",
+  "r": "BB hlm 7 (Pembahasan no. 16) dan hlm 1 (Cara membaca soal kasus) · CS sisi 2 (Situasi audit, tanda C)",
+  "dagger": false
+ },
+ {
+  "no": 67,
+  "type": "Conformity atau nonconformity",
+  "q": "\"Training awareness diadakan tiap tahun dan daftar hadirnya disimpan. Namun 15 karyawan baru belum ikut.\" Penilaian auditor ...",
+  "o": [
+   "Conformity, karena program training sudah ada",
+   "Nonconformity terhadap 6.3",
+   "Conformity, karena daftar hadir disimpan",
+   "Nonconformity terhadap 7.2"
+  ],
+  "a": 1,
+  "e": "Programnya ada, tapi cakupannya bolong. 6.3 mensyaratkan awareness, pendidikan, dan pelatihan untuk personel yang relevan. Kata \"namun\" di soal biasanya tanda NC.",
+  "r": "BB hlm 7 (Pembahasan no. 2) · CS sisi 2 (Situasi audit)",
+  "dagger": false
+ },
+ {
+  "no": 68,
+  "type": "Conformity atau nonconformity",
+  "q": "\"Kontrak kerja karyawan memuat kewajiban menjaga kerahasiaan informasi perusahaan dan aturan pemakaian aset TI.\" Penilaian auditor ...",
+  "o": [
+   "Conformity, sesuai 6.2 (dan 6.6)",
+   "Nonconformity terhadap 6.2",
+   "Nonconformity terhadap 5.10",
+   "Tidak bisa dinilai"
+  ],
+  "a": 0,
+  "e": "6.2 mensyaratkan kontrak kerja menyatakan tanggung jawab keamanan informasi karyawan dan organisasi. Isinya sudah ada, jadi C.",
+  "r": "BB hlm 7 (Pembahasan no. 9) · CS sisi 2 (Situasi audit, tanda C)",
+  "dagger": false
+ },
+ {
+  "no": 69,
+  "type": "Conformity atau nonconformity",
+  "q": "\"Antivirus terpasang di semua PC, tetapi 10 PC menunjukkan antivirus mati berbulan-bulan. IT tahu tapi belum bertindak.\" Penilaian auditor ...",
+  "o": [
+   "Conformity, karena antivirus sudah terpasang",
+   "Nonconformity terhadap 6.3 karena IT kurang sadar",
+   "Nonconformity terhadap 8.8",
+   "Nonconformity terhadap 8.7"
+  ],
+  "a": 3,
+  "e": "Kontrolnya ada tapi tidak efektif, jadi NC pada kontrol teknisnya: 8.7 (perlindungan malware). Ini bukan soal awareness. 8.8 untuk patch dan kerentanan teknis.",
+  "r": "BB hlm 7 (Pembahasan no. 30) dan hlm 1 (Cara membaca soal kasus) · CS sisi 1 (Cara membaca soal kasus)",
+  "dagger": false
+ },
+ {
+  "no": 70,
+  "type": "Pasangan kontrol yang mirip",
+  "q": "Perusahaan punya rencana kelangsungan bisnis (BCP), tetapi kesiapan sistem TIK untuk pulih tidak pernah diuji. Kontrol yang paling tepat ...",
+  "o": [
+   "5.29 Information security during disruption",
+   "5.30 ICT readiness for business continuity",
+   "8.14 Redundancy of information processing facilities",
+   "5.26 Response to information security incidents"
+  ],
+  "a": 1,
+  "e": "5.29 = menjaga keamanan informasi selama gangguan. 5.30 = kesiapan TIK direncanakan, dipelihara, dan diuji. Kata \"TIK tidak pernah diuji\" mengarah ke 5.30.",
+  "r": "BB hlm 5 (5.29, 5.30) dan hlm 9 (Jangan tertukar: Kelangsungan) · CS sisi 2 (Jangan tertukar)",
+  "dagger": false
+ },
+ {
+  "no": 71,
+  "type": "Pasangan kontrol yang mirip",
+  "q": "Karyawan yang resign belum mengembalikan laptop dan kartu akses kantornya. Kontrol yang paling tepat ...",
+  "o": [
+   "5.18 Access rights",
+   "6.5 Responsibilities after termination or change of employment",
+   "5.11 Return of assets",
+   "6.6 Confidentiality or non-disclosure agreements"
+  ],
+  "a": 2,
+  "e": "Mengembalikan barang fisik = 5.11. Kalau yang ditanya akun yang masih aktif, jawabannya 5.18 (cabut hak akses). 6.5 = kewajiban keamanan yang tetap berlaku setelah keluar.",
+  "r": "BB hlm 4 (5.11) dan hlm 9 (Jangan tertukar: Keluar, mutasi) · CS sisi 2 (Jangan tertukar)",
+  "dagger": false
+ },
+ {
+  "no": 72,
+  "type": "Pasangan kontrol yang mirip",
+  "q": "Konsultan eksternal diminta menandatangani perjanjian untuk tidak membocorkan data klien. Kontrol ...",
+  "o": [
+   "6.2 Terms and conditions of employment",
+   "5.20 Addressing information security within supplier agreements",
+   "6.1 Screening",
+   "6.6 Confidentiality or non-disclosure agreements"
+  ],
+  "a": 3,
+  "e": "NDA berlaku untuk karyawan maupun pihak luar = 6.6. 6.2 khusus kontrak kerja karyawan. 5.20 untuk syarat keamanan di kontrak pemasok secara umum.",
+  "r": "BB hlm 5 (6.6) dan hlm 9 (Jangan tertukar: Kontrak) · CS sisi 2 (Jangan tertukar)",
+  "dagger": false
+ },
+ {
+  "no": 73,
+  "type": "Pasangan kontrol yang mirip",
+  "q": "Log aktivitas sudah dicatat, tetapi tidak ada yang menganalisisnya untuk mendeteksi perilaku tidak normal. Kontrol yang masih kurang ...",
+  "o": [
+   "8.15 Logging",
+   "8.16 Monitoring activities",
+   "8.17 Clock synchronization",
+   "8.6 Capacity management"
+  ],
+  "a": 1,
+  "e": "8.15 = mencatat dan menyimpan log. 8.16 = memantau jaringan dan sistem untuk mendeteksi anomali (misalnya dengan SIEM). Mencatat sudah, memantau yang belum.",
+  "r": "BB hlm 6 (8.15, 8.16) dan hlm 9 (Jangan tertukar: Pantau) · CS sisi 2 (Jangan tertukar)",
+  "dagger": false
+ },
+ {
+  "no": 74,
+  "type": "Pasangan kontrol yang mirip",
+  "q": "Perusahaan belum punya aturan tertulis tentang siapa boleh mengakses informasi apa. Kontrol yang paling tepat ...",
+  "o": [
+   "5.15 Access control",
+   "8.3 Information access restriction",
+   "8.5 Secure authentication",
+   "5.16 Identity management"
+  ],
+  "a": 0,
+  "e": "Belum ada aturannya = 5.15 (aturan kontrol akses berdasarkan kebutuhan bisnis dan keamanan). 8.3 adalah penerapan teknisnya di sistem. 8.5 soal cara login yang aman.",
+  "r": "BB hlm 5 (5.15) dan hlm 9 (Jangan tertukar: Akses) · CS sisi 2 (Jangan tertukar)",
+  "dagger": false
+ },
+ {
+  "no": 75,
+  "type": "Tambahan: audit dan sertifikasi",
+  "q": "PT A, sebagai pelanggan, mengaudit keamanan informasi di PT B, pemasoknya. Jenis audit ini ...",
+  "o": [
+   "First-party audit",
+   "Second-party audit",
+   "Third-party audit",
+   "Internal audit"
+  ],
+  "a": 1,
+  "e": "1st party = audit internal (9.2). 2nd party = pelanggan mengaudit pemasoknya. 3rd party = lembaga sertifikasi independen yang terakreditasi (di Indonesia oleh KAN).",
+  "r": "BB hlm 9 (Tambahan: Jenis audit) · CS sisi 1 (Tambahan)",
+  "dagger": true
+ },
+ {
+  "no": 76,
+  "type": "Tambahan: audit dan sertifikasi",
+  "q": "Dalam siklus sertifikasi ISO 27001 tiga tahun, audit pada tahun pertama dan kedua setelah sertifikat terbit disebut ...",
+  "o": [
+   "Stage 1 audit",
+   "Recertification audit",
+   "Surveillance audit",
+   "Internal audit"
+  ],
+  "a": 2,
+  "e": "Stage 1 (cek dokumen dan kesiapan) → Stage 2 (cek implementasi) → sertifikat terbit → surveillance tahun 1 dan 2 → recertification di tahun ke-3.",
+  "r": "BB hlm 9 (Siklus sertifikasi) · CS sisi 1 (Tambahan)",
+  "dagger": true
+ },
+ {
+  "no": 77,
+  "type": "Tambahan: audit dan sertifikasi",
+  "q": "Auditor menemukan organisasi sama sekali belum pernah melakukan risk assessment. Temuan ini paling tepat dikategorikan ...",
+  "o": [
+   "Minor nonconformity",
+   "Observation",
+   "Opportunity for improvement",
+   "Major nonconformity"
+  ],
+  "a": 3,
+  "e": "Major NC = persyaratan tidak dijalankan sama sekali atau gagal total, sehingga efektivitas ISMS diragukan. Minor = penyimpangan sesekali, sistem masih berjalan. Observation/OFI bukan NC.",
+  "r": "BB hlm 9 (Temuan audit) · CS sisi 1 (Tambahan)",
+  "dagger": true
+ },
+ {
+  "no": 78,
+  "type": "Tambahan: audit dan sertifikasi",
+  "q": "Dalam teks standar ISO, kata \"shall\" berarti ...",
+  "o": [
+   "Persyaratan wajib",
+   "Saran",
+   "Izin (boleh)",
+   "Kemungkinan"
+  ],
+  "a": 0,
+  "e": "shall = wajib · should = disarankan · may = boleh · can = mungkin atau mampu. Klausul 4 sampai 10 memakai \"shall\", karena itu semuanya wajib.",
+  "r": "BB hlm 1 (Kunci cepat: Kata kerja) · CS sisi 1 (Kunci cepat)",
+  "dagger": true
+ }
+]

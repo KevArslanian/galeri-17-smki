@@ -1,0 +1,166 @@
+{
+ "id": 7,
+ "title": "Simulasi Audit Kampus UCD",
+ "inti": "Delapan kelompok mengaudit universitas fiktif UCD. Setiap kelompok menerima empat dokumen awal dan ringkasan wawancara, lalu mengumpulkan bukti dan mencatatnya pada kertas kerja E1 sampai E7.",
+ "bagian": [
+  {
+   "h": "Kasus UCD dan aturan simulasi",
+   "kind": "dosen",
+   "part": null,
+   "p": [
+    "Universitas Cendekia Digital (UCD) adalah universitas swasta fiktif dengan 5.000 mahasiswa, 300 dosen dan tenaga kependidikan, satu pusat data, lima laboratorium komputer, serta sistem akademik, pembelajaran, dan keuangan. UCD menyatakan telah menerapkan sistem manajemen keamanan informasi (ISMS) berdasarkan ISO/IEC 27001:2022 dan menjalankan audit internal untuk menilai apakah pengendalian yang relevan sudah berjalan sesuai kriteria. Dalam enam bulan terakhir tercatat beberapa keluhan tentang pengelolaan akun dan akses.",
+    "Simulasi berjalan dengan aturan fasilitasi. *Auditee*, yaitu pihak organisasi yang diaudit, menjawab secara bertahap, tidak boleh mengarang bukti, dan tidak boleh mengubah isi dokumen. Auditor hanya memakai bukti yang disediakan atau diperoleh melalui pertanyaan, tidak diberi tahu lebih dahulu apakah ada ketidaksesuaian, menjaga independensi dan objektivitas, serta tidak merancang solusi teknis bagi auditee. Fakta temuan dikonfirmasi kepada auditee sebelum *closing meeting*."
+   ],
+   "sumber": [
+    {
+     "k": "studiaudit",
+     "at": "bagian 1"
+    },
+    {
+     "k": "audit11",
+     "at": "slide 4"
+    }
+   ]
+  },
+  {
+   "h": "Delapan kelompok dan kriteria awalnya",
+   "kind": "dosen",
+   "part": 0,
+   "p": [
+    "Setiap kelompok menerima paket berisi empat dokumen awal dan ringkasan wawancara pendahuluan. Paket tidak memuat kartu rahasia auditee, bukti lanjutan, atau kunci dosen, dan seluruh organisasi, nama, serta tanggalnya fiktif. Nomor Annex A pada daftar berikut adalah rujukan kontrol yang mungkin relevan dan belum menjadi bukti pelanggaran. Tim menentukan sendiri kriteria yang tepat, termasuk kebijakan dan prosedur internal yang ada di paket."
+   ],
+   "poin": [
+    "Kelompok 1, akses pengguna: A.5.15, A.5.16, A.5.18",
+    "Kelompok 2, aset: A.5.9, A.5.10, A.5.11",
+    "Kelompok 3, sumber daya manusia: A.6.2, A.6.3, A.6.5",
+    "Kelompok 4, keamanan fisik: A.7.1, A.7.2, A.7.4",
+    "Kelompok 5, *endpoint* dan *malware*: A.8.1, A.8.7, A.8.8",
+    "Kelompok 6, pencatatan dan pemantauan: A.8.15, A.8.16",
+    "Kelompok 7, pencadangan (*backup*) dan kesinambungan bisnis: A.8.13, A.5.30",
+    "Kelompok 8, jaringan dan perlindungan data: A.8.20, A.8.21, A.8.24"
+   ],
+   "sumber": [
+    {
+     "k": "studiaudit",
+     "at": "bagian 1"
+    },
+    {
+     "k": "buktiaudit",
+     "at": "bagian 1"
+    }
+   ]
+  },
+  {
+   "h": "Dokumen dan wawancara sebagai bahan bukti",
+   "kind": "dosen",
+   "part": null,
+   "p": [
+    "Pada pemeriksaan dokumen, auditor menilai tiga hal: apakah dokumen tersedia (*existence*), apakah isinya memadai dan sesuai kriteria (*adequacy*), dan apakah dokumen itu dijalankan dalam praktik (*implementation*). Dosen juga membedakan tiga istilah: informasi adalah keterangan atau data apa pun yang diperoleh auditor, bukti audit adalah informasi yang berkaitan dengan kriteria dan dapat diverifikasi, dan temuan adalah hasil evaluasi bukti terhadap kriteria.",
+    "Paket wawancara mengingatkan agar pernyataan narasumber tidak menjadi bukti tunggal bila diperlukan konfirmasi tambahan. Ringkasan wawancara bersifat umum dan belum menggantikan verifikasi melalui bukti objektif, sehingga auditor diharapkan mengajukan pertanyaan lanjutan berdasarkan jawaban narasumber. Auditor juga mencatat siapa yang diwawancarai, kapan wawancara berlangsung, dan dalam konteks apa jawaban diberikan."
+   ],
+   "contoh": "Contoh dari slide dosen: auditee menyatakan bahwa basis data dicadangkan setiap hari. Pernyataan itu masih informasi awal. Log *backup* kemudian menunjukkan pencadangan berjalan setiap hari selama satu bulan terakhir, tetapi pengujian pemulihan data tidak pernah dilakukan. Log itu membuktikan aktivitas pencadangan dan belum membuktikan bahwa data dapat dipulihkan.",
+   "sumber": [
+    {
+     "k": "audit11",
+     "at": "slide 11"
+    },
+    {
+     "k": "audit11",
+     "at": "slide 15 sampai 16"
+    },
+    {
+     "k": "buktiaudit",
+     "at": "bagian 1"
+    }
+   ]
+  },
+  {
+   "h": "Kertas kerja E1 sampai E7",
+   "kind": "dosen",
+   "part": null,
+   "p": [
+    "Pekerjaan setiap kelompok dicatat pada kertas kerja audit yang terdiri atas tujuh formulir. Petunjuk pada paket dokumen meminta setiap bukti dicatat sebagai bukti yang diberikan, tidak tersedia, atau menunggu konfirmasi, disertai alasan permintaan dan kriteria yang diuji. Pada E4, pernyataan *nonconformity* harus menyebut kriteria yang berlaku, kondisi yang ditemukan, dan bukti objektif. Praktik yang hanya dianggap kurang ideal belum cukup untuk dinyatakan sebagai ketidaksesuaian."
+   ],
+   "poin": [
+    "E1 Audit Plan: tujuan, ruang lingkup, kriteria, metode, sampel, pembagian tugas, batasan",
+    "E2 Audit Checklist: pertanyaan audit dan bukti yang diharapkan",
+    "E3 Audit Evidence Log: ID bukti, sumber, metode, uraian bukti objektif, verifikasi",
+    "E4 Audit Finding Report: kategori, kriteria, bukti objektif, pernyataan temuan, konfirmasi auditee",
+    "E5 Audit Summary Report: ringkasan proses, batasan, kesimpulan, tindak lanjut",
+    "E6 dan E7: catatan *opening meeting* dan catatan closing meeting"
+   ],
+   "sumber": [
+    {
+     "k": "kertaskerja",
+     "at": "bagian 1"
+    },
+    {
+     "k": "buktiaudit",
+     "at": "bagian 1"
+    },
+    {
+     "k": "studiaudit",
+     "at": "bagian 1"
+    }
+   ]
+  },
+  {
+   "h": "Urutan kertas kerja dan latihan di model kampus",
+   "kind": "penalaran",
+   "part": 0,
+   "p": [
+    "Nomor formulir tidak sama dengan urutan pemakaiannya. Alur on-site audit pada slide dosen berjalan dari pembukaan sampai penutupan, dengan pemeriksaan dokumen, pengumpulan bukti, temuan, dan kesimpulan di antaranya. Dari alur itu dan tahapan audit lainnya, buku ini menyusun urutan berikut: E1 dan E2 sebelum audit lapangan, E6 saat pembukaan, E3 selama pemeriksaan, E4 setelah bukti dievaluasi, E7 saat penutupan, lalu E5 sebagai ringkasan. Urutan ini tidak tercantum di formulir.",
+    "Di model kampus, pilih satu dari delapan gedung untuk membuka paket kelompoknya, baca keempat dokumen, lalu buka wawancara awal dan bandingkan keterangan narasumber dengan isi dokumen. Catat hal yang masih perlu diverifikasi sebagai permintaan bukti tambahan, kemudian isi baris E3 dengan sumber, metode, dan uraian bukti."
+   ],
+   "sumber": [
+    {
+     "k": "audit11",
+     "at": "slide 2 sampai 3"
+    },
+    {
+     "k": "audit9",
+     "at": "slide 16 sampai 39"
+    }
+   ]
+  }
+ ],
+ "istilah": [
+  {
+   "t": "Auditee",
+   "d": "Pihak yang diaudit. Dalam simulasi, auditee menjawab secara bertahap dan tidak boleh mengarang bukti.",
+   "k": "studiaudit",
+   "at": "bagian 1"
+  },
+  {
+   "t": "Bukti audit (audit evidence)",
+   "d": "Informasi yang relevan dengan kriteria audit dan dapat diverifikasi.",
+   "k": "audit11",
+   "at": "slide 15"
+  },
+  {
+   "t": "Kesesuaian (conformity)",
+   "d": "Bukti menunjukkan bahwa kriteria yang diperiksa telah dipenuhi.",
+   "k": "studiaudit",
+   "at": "bagian 1"
+  },
+  {
+   "t": "Ketidaksesuaian (nonconformity, NC)",
+   "d": "Bukti objektif menunjukkan bahwa persyaratan atau kriteria audit tidak dipenuhi.",
+   "k": "studiaudit",
+   "at": "bagian 1"
+  },
+  {
+   "t": "Peluang peningkatan (Opportunity for Improvement, OFI)",
+   "d": "Peluang peningkatan yang tidak dinyatakan sebagai pelanggaran persyaratan.",
+   "k": "studiaudit",
+   "at": "bagian 1"
+  },
+  {
+   "t": "Kertas kerja audit (workpaper)",
+   "d": "Kumpulan formulir E1 sampai E7 tempat tim mencatat rencana, bukti, temuan, dan ringkasan audit.",
+   "k": "kertaskerja",
+   "at": "bagian 1"
+  }
+ ],
+ "lanjut": "Setelah delapan paket diperiksa, buka meja penutup untuk kembali ke kasus P–17 dan membandingkan keputusan dengan catatan di sistem."
+}

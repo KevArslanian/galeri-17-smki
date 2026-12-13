@@ -1,0 +1,1032 @@
+{
+ "desk": 3,
+ "insert": [
+  {
+   "after": "Tema Fisik dan tema Teknologi",
+   "desk": 3,
+   "bagian": [
+    {
+     "h": "A.5.19 sampai A.5.23 · Pemasok dan layanan cloud",
+     "kind": "dosen",
+     "part": 0,
+     "p": [
+      "Kelima kontrol pada bagian ini mengatur pihak luar yang menyediakan produk atau layanan bagi organisasi, mulai dari proses umum untuk pemasok, isi perjanjian, rantai pasok TIK, dan pemantauan layanan, sampai pemakaian layanan *cloud*. Slide dosen memberi tujuan yang sama untuk A.5.19, A.5.20, dan A.5.21, yaitu menjaga tingkat keamanan informasi yang telah disepakati dalam hubungan dengan pemasok.",
+      "**A.5.19 Keamanan informasi dalam hubungan dengan pemasok** (*Information security in supplier relationships*). Organisasi wajib menetapkan dan menjalankan proses serta prosedur untuk mengelola risiko keamanan informasi yang muncul dari pemakaian produk atau layanan pemasok. Slide dosen menjabarkan isinya, yaitu kebijakan keamanan informasi untuk hubungan dengan pemasok, pembatasan akses pemasok sesuai jenis informasi dan jenis pemasoknya, evaluasi latar belakang pemasok, mekanisme pemeriksaan integritas informasi yang diterima dari pemasok, aturan penanganan insiden dan kontingensi, program *awareness*, perjanjian yang terdokumentasi, serta mekanisme pertukaran informasi. Kontrol ini mengatur proses untuk semua pemasok secara umum, sementara isi kontrak dengan tiap pemasok dirinci oleh A.5.20.",
+      "**A.5.20 Penanganan keamanan informasi dalam perjanjian dengan pemasok** (*Addressing information security within supplier agreements*). Persyaratan keamanan informasi yang relevan harus ditetapkan dan disepakati dengan setiap pemasok sesuai jenis hubungannya. Menurut dosen, persyaratan ini berlaku bagi setiap pemasok yang mengakses, memproses, menyimpan, atau mengomunikasikan informasi organisasi, maupun yang menyediakan komponen infrastruktur TI. Dua contoh diberikan, yaitu NDA untuk organisasi pemasok atau setiap personelnya dan klausul kerahasiaan dalam kontrak. Contoh Pasal 14 Kerahasiaan menyatakan bahwa kewajiban merahasiakan tetap berlaku walaupun perjanjian berakhir atau diputus lebih awal, dan pemasok wajib mengganti kerugian akibat kelalaiannya. Buku ini mengikuti pembagian pada slide dosen. NDA yang ditandatangani organisasi pemasok atau personelnya, termasuk konsultan dari perusahaan konsultan yang dikontrak, dijawab dengan A.5.20, begitu pula pasal kerahasiaan dalam kontrak pemasok seperti Pasal 14 itu. NDA yang ditandatangani pegawai organisasi sendiri dan pertanyaan tentang isi sebuah NDA dijawab dengan A.6.6. Perlu diingat bahwa teks resmi ISO tidak menyebut NDA pada A.5.20 dan memberlakukan A.6.6 bagi personel maupun pihak luar, sehingga pembagian ini bersumber dari slide dosen.",
+      "**A.5.21 Pengelolaan keamanan informasi dalam rantai pasok teknologi informasi dan komunikasi (TIK)** (*Managing information security in the information and communication technology (ICT) supply chain*). Kontrol ini meminta proses dan prosedur yang mengendalikan risiko keamanan informasi pada rantai pasok produk dan layanan TIK. Pada slide, perjanjian dengan pemasok perlu memuat persyaratan yang memperhitungkan risiko itu, lalu dijabarkan menjadi kebutuhan keamanan untuk produk TIK yang dipakai dalam kerja sama, perhatian pada produk dari subkontraktor, proses pemantauan dan metode validasi produk terhadap spesifikasi keamanannya, kepastian kualitas fungsi produk, dan proses yang menjamin siklus hidup produk. A.5.19 melihat pemasok langsung, sedangkan A.5.21 menelusuri juga komponen TIK yang berasal dari pihak di belakang pemasok itu, misalnya perangkat jaringan yang dirakit subkontraktor.",
+      "**A.5.22 Pemantauan, peninjauan, dan pengelolaan perubahan layanan pemasok** (*Monitoring, review and change management of supplier services*). Organisasi harus secara rutin memantau, meninjau, mengevaluasi, dan mengelola perubahan pada praktik keamanan informasi serta penyampaian layanan pemasok, agar layanan tetap sesuai perjanjian. Hal yang dipantau menurut slide adalah SLA, produk, kapabilitas atau performa, dan jadwal, ditambah audit pemasok oleh individu atau tim yang ditunjuk. Perubahan bisa berasal dari perjanjian, dari organisasi sendiri (pengembangan aplikasi, pembaruan kebijakan, atau perubahan kontrol sebagai tindak lanjut insiden), maupun dari pemasok (teknologi baru, versi produk baru, lokasi layanan baru, penggantian pemasok, atau subkontraktor lain). Setiap perubahan itu dikelola melalui penilaian ulang risiko yang memperhitungkan kritikalitas informasi dan sistem bisnis.",
+      "**A.5.23 Keamanan informasi untuk penggunaan layanan cloud** (*Information security for use of cloud services*). Proses untuk memperoleh, memakai, mengelola, dan keluar dari layanan *cloud* harus ditetapkan sesuai persyaratan keamanan informasi organisasi. Slide kontrol ini ditulis dalam bahasa Inggris dan memuat empat langkah: menetapkan serta mengomunikasikan kebijakan khusus penggunaan *cloud*, menentukan cara mengelola risiko keamanan informasinya, mengidentifikasi pembagian tanggung jawab keamanan antara pelanggan dan penyedia layanan, serta membuat perjanjian antara pelanggan layanan *cloud* (CSC) dan penyedia layanan *cloud* (CSP). Kalimat kontrol di slide berhenti pada kata *established*, sedangkan bacaan ini mengikuti teks resmi yang menambahkan syarat kesesuaian dengan persyaratan keamanan informasi organisasi. Tahap keluar juga perlu direncanakan, misalnya cara kampus mengambil kembali data Moodle ketika kontrak dengan penyedia berakhir."
+     ],
+     "sumber": [
+      {
+       "k": "annexa",
+       "at": "hlm. 2"
+      },
+      {
+       "k": "annexa",
+       "at": "hlm. 4"
+      },
+      {
+       "k": "annex5",
+       "at": "slide 31 sampai 36"
+      }
+     ]
+    },
+    {
+     "h": "A.5.24 sampai A.5.30 · Insiden dan keberlangsungan",
+     "kind": "dosen",
+     "part": 0,
+     "p": [
+      "Kontrol A.5.24 sampai A.5.28 mengikuti urutan penanganan insiden, yaitu persiapan sebelum insiden, penilaian peristiwa, respons, pembelajaran sesudahnya, dan pengumpulan bukti yang menyertai penanganan. A.5.29 dan A.5.30 membahas gangguan yang lebih luas, seperti krisis atau bencana, ketika organisasi tetap harus menjaga keamanan informasi dan ketersediaan layanan TIK.",
+      "**A.5.24 Perencanaan dan persiapan manajemen insiden keamanan informasi** (*Information security incident management planning and preparation*). Organisasi harus merencanakan dan mempersiapkan pengelolaan insiden dengan mendefinisikan, menetapkan, dan mengomunikasikan proses, peran, serta tanggung jawab manajemen insiden, agar respons berjalan cepat, efektif, konsisten, dan tertata. Peran yang tercantum pada slide dosen adalah Manajemen Puncak, Koordinator Manajemen Insiden, dan pelaksana penanganan insiden. Prosedur terkaitnya meliputi penilaian dan keputusan atas kejadian keamanan, perencanaan dan persiapan respons, pemantauan, deteksi, analisis, dan pelaporan, pencatatan aktivitas manajemen, penanganan bukti forensik, serta respons yang mencakup eskalasi, pemulihan, dan komunikasi ke pihak internal maupun eksternal. Seluruhnya disiapkan sebelum insiden terjadi, sedangkan A.5.26 dijalankan ketika insiden sedang ditangani.",
+      "**A.5.25 Penilaian dan keputusan atas peristiwa keamanan informasi** (*Assessment and decision on information security events*). Setiap peristiwa keamanan informasi harus dinilai, lalu diputuskan apakah peristiwa itu tergolong insiden, sehingga kategori dan prioritasnya tepat. Slide dosen memakai matriks dampak dan urgensi yang menghasilkan lima tingkat prioritas. Prioritas 1 (*Major Incident*) diberi target respons 10 menit dan target penyelesaian 4 jam, sedangkan prioritas 5 (*Planning*) diberi 2 hari untuk respons dan 10 hari untuk penyelesaian. Slide yang sama memuat contoh jalur keputusan bila organisasi memiliki ISIRT, yang terhubung dengan Gov-CSIRT, ID-SIRTII/CC, ID-CERT, dan Academic-CERT. Puluhan percobaan *login* gagal ke satu akun SIA, misalnya, dinilai dahulu sebelum ditetapkan sebagai insiden.",
+      "**A.5.26 Respons terhadap insiden keamanan informasi** (*Response to information security incidents*). Insiden keamanan informasi harus ditanggapi sesuai prosedur yang terdokumentasi, agar responsnya efisien dan efektif. Diagram *Incident Response* pada slide menunjukkan langkahnya, yaitu mengumpulkan bukti segera setelah insiden terjadi, menganalisis insiden untuk menemukan sumbernya dengan analisis forensik bila diperlukan, menjalankan eskalasi, berkomunikasi dengan pihak terkait, menangani kelemahan yang memungkinkan insiden, lalu menutup dan mencatat insiden. Ketika server Moodle terkena *ransomware* dan tim UPT TI mengisolasi server sesuai SOP, lalu melapor kepada koordinator, tindakan itu merupakan penerapan A.5.26.",
+      "**A.5.27 Pembelajaran dari insiden keamanan informasi** (*Learning from information security incidents*). Pengetahuan yang diperoleh dari insiden harus dipakai untuk memperkuat dan memperbaiki kontrol keamanan informasi, sehingga kemungkinan atau akibat insiden berikutnya berkurang. Slide dosen merinci tiga hal yang dievaluasi, yaitu frekuensi kejadian, dampak kerusakan yang ditimbulkan, dan biaya yang dikeluarkan, baik berupa kerugian maupun biaya penanganan insiden. Kontrol ini bekerja setelah insiden ditutup. Rapat evaluasi yang menghasilkan kewajiban MFA bagi semua akun admin setelah sebuah pembobolan kata sandi merupakan contoh penerapannya.",
+      "**A.5.28 Pengumpulan bukti** (*Collection of evidence*). Organisasi harus menetapkan dan menjalankan prosedur untuk mengidentifikasi, mengumpulkan, memperoleh, dan menjaga bukti yang berkaitan dengan peristiwa keamanan informasi. Tujuannya agar bukti dikelola secara konsisten dan efektif untuk keperluan tindakan disipliner maupun tindakan hukum. Menurut slide, prosedur itu menyediakan proses identifikasi bukti, mekanisme pengumpulan, serta akuisisi dan penjagaan bukti. Bukti dilihat dari media, alat, dan status alat, yaitu menyala atau mati. Laptop staf yang diduga menyalin data nilai, misalnya, dicatat kondisinya dan disegel lebih dahulu sebelum diperiksa, agar hasil pemeriksaannya dapat dipakai dalam sidang disiplin.",
+      "**A.5.29 Keamanan informasi selama gangguan** (*Information security during disruption*). Organisasi harus merencanakan cara mempertahankan keamanan informasi pada tingkat yang sesuai selama gangguan, dengan tujuan melindungi informasi dan aset terkait. Slide dosen menyebut krisis atau bencana sebagai contoh gangguan dan menampilkan alur penyusunan BCP: *Risk Assessment*, *Business Impact Analysis* (BIA), *Recovery Strategy Development*, *DRP Development*, *Implementation*, *Testing & Training*, dan *Plan Maintenance*. Tahap yang disebut kritikal dalam pengembangan BCMS adalah BIA, karena di sana ditentukan proses bisnis kritikal yang perlu dipulihkan dalam kondisi darurat. Contoh penerapannya, aturan hak akses dan penyimpanan dokumen tetap berlaku ketika layanan administrasi dipindahkan ke gedung sementara.",
+      "**A.5.30 Kesiapan TIK untuk kelangsungan bisnis** (*ICT readiness for business continuity*). Kesiapan TIK harus direncanakan, diterapkan, dipelihara, dan diuji berdasarkan sasaran kelangsungan bisnis dan persyaratan kelangsungan TIK, agar informasi dan aset terkait tetap tersedia selama gangguan. Slide untuk A.5.30 hanya berbahasa Inggris, tanpa label *Control* dan tanpa teks Indonesia, dan kalimat kontrolnya sama dengan teks resmi. Langkah yang diminta adalah membuat BIA sebagai dasar persyaratan kelangsungan TIK, memakai besar dan lamanya dampak untuk menentukan aktivitas prioritas yang masing-masing diberi *recovery time objective* (RTO), menentukan sumber daya yang dibutuhkan, lalu memilih strategi kelangsungan TIK untuk sebelum, selama, dan sesudah gangguan. BCP yang lengkap tetapi uji pemulihan servernya tidak pernah dilakukan belum memenuhi A.5.30."
+     ],
+     "sumber": [
+      {
+       "k": "annexa",
+       "at": "hlm. 2 sampai 3"
+      },
+      {
+       "k": "annex5",
+       "at": "slide 37 sampai 44"
+      }
+     ]
+    },
+    {
+     "h": "A.5.31 sampai A.5.37 · Kepatuhan dan prosedur",
+     "kind": "dosen",
+     "part": 0,
+     "p": [
+      "Kontrol A.5.31 sampai A.5.34 menyangkut kewajiban yang datang dari luar organisasi. Slide dosen memberi keempatnya tujuan yang serupa, yaitu memastikan kepatuhan terhadap ketentuan hukum, peraturan perundang-undangan, regulasi, dan kontrak, dengan objek yang berbeda-beda, yakni keamanan informasi secara umum, hak kekayaan intelektual dan produk berlisensi, rekaman, serta perlindungan data pribadi. Tiga kontrol terakhir memeriksa dan mendokumentasikan cara organisasi menjalankan keamanan informasinya sendiri.",
+      "**A.5.31 Persyaratan hukum, peraturan, regulasi, dan kontrak** (*Legal, statutory, regulatory and contractual requirements*). Persyaratan hukum, perundang-undangan, regulasi, dan kontrak yang relevan dengan keamanan informasi, beserta pendekatan organisasi untuk memenuhinya, harus diidentifikasi, didokumentasikan, dan selalu diperbarui. Penjelasan dosen menambahkan bahwa identifikasi itu dilakukan secara eksplisit untuk setiap sistem informasi dan untuk organisasi. Hasil kontrol ini dapat berupa daftar regulasi dan kewajiban kontrak, cara memenuhi tiap butir, dan tanggal pembaruan terakhirnya. Organisasi yang tidak mengetahui regulasi apa yang harus dipatuhinya, atau memakai daftar lama yang tidak pernah diperbarui, belum memenuhi A.5.31.",
+      "**A.5.32 Hak kekayaan intelektual** (*Intellectual property rights*). Organisasi harus menerapkan prosedur yang sesuai untuk melindungi hak kekayaan intelektual. Slide dosen mengaitkan prosedur ini dengan kepatuhan pada persyaratan hukum, peraturan, dan kontrak yang menyangkut hak kekayaan intelektual serta penggunaan produk perangkat lunak. Pokok bahasannya adalah kesesuaian produk berlisensi, meliputi kontrol agar jumlah pengguna tidak melebihi batas lisensi, mekanisme penyimpanan sertifikat lisensi, identifikasi perangkat yang membutuhkan lisensi, serta pemusnahan dan pengalihan lisensi. Laboratorium komputer yang memasang perangkat lunak berbayar di lebih banyak komputer daripada jumlah lisensinya melanggar kontrol ini.",
+      "**A.5.33 Perlindungan rekaman atau arsip** (*Protection of records*). Rekaman harus dilindungi dari kehilangan, perusakan, pemalsuan, akses tanpa izin, dan pengungkapan tanpa izin. Slide dosen membedakan penanganan arsip *hardcopy* dan *softcopy*. Arsip *hardcopy* memerlukan mekanisme penyimpanan (tata ruang, kardus, dan indeks arsip), identifikasi masa retensi, mekanisme pemusnahan, pemeriksaan suhu dan kelembapan, serta fumigasi berkala. Arsip *softcopy* memerlukan penyimpanan dengan folder dan aturan penamaan (*naming convention*), penentuan masa retensi, pemusnahan, *backup*, dan pemeliharaan media penyimpanan. Berita acara nilai dan log transaksi SIA adalah contoh rekaman di kampus. Kontrol ini melindungi rekaman apa pun isinya, sedangkan A.5.34 khusus mengatur data pribadi.",
+      "**A.5.34 Privasi dan perlindungan informasi pribadi** (*Privacy and protection of personal identifiable information (PII)*). Organisasi harus mengidentifikasi dan memenuhi persyaratan tentang privasi dan perlindungan PII menurut hukum, peraturan, dan ketentuan kontrak yang berlaku. Slide dosen menambahkan tiga hal, yaitu prosedur untuk menjaga privasi dan perlindungan PII, peran dan tanggung jawab yang sesuai, serta penanganan PII yang mempertimbangkan undang-undang terkait. Dua slide pendukung memperkenalkan ISO/IEC 27701, standar *Privacy Information Management System* (PIMS) yang memperluas ISO/IEC 27001 dan ISO/IEC 27002 dan dapat disertifikasi, serta contoh jenis PII seperti nama, alamat email, alamat IP, tanggal lahir, foto wajah, nomor paspor, rekam medis, dan data biometrik. Nama, NIM, dan foto pada kartu mahasiswa termasuk PII.",
+      "**A.5.35 Peninjauan independen terhadap keamanan informasi** (*Independent review of information security*). Pendekatan organisasi dalam mengelola keamanan informasi dan penerapannya, termasuk orang, proses, dan teknologi, harus ditinjau secara independen pada interval terencana atau ketika terjadi perubahan signifikan. Menurut slide, manajemen yang memulai tinjauan ini untuk memastikan kesesuaian, kecukupan, dan efektivitas pendekatan tersebut, termasuk menilai peluang perbaikan dan kebutuhan mengubah kebijakan serta sasaran keamanan. Contoh kajian independen yang disebut adalah audit internal, audit sertifikasi, dan audit TI oleh pihak kedua. Pemeriksanya tidak terlibat dalam pekerjaan yang diperiksa, sedangkan pada A.5.36 manajer meninjau area tanggung jawabnya sendiri.",
+      "**A.5.36 Kepatuhan terhadap kebijakan, aturan, dan standar keamanan informasi** (*Compliance with policies, rules and standards for information security*). Kepatuhan terhadap kebijakan keamanan informasi, kebijakan topik khusus, aturan, dan standar organisasi harus ditinjau secara rutin. Slide untuk kontrol ini tidak memuat kalimat *Control* dan *Purpose* berbahasa Inggris. Isinya menyebut bahwa manajer secara rutin meninjau kepatuhan pengolahan informasi dan prosedur di area tanggung jawabnya, sementara Manajemen Puncak meninjau apakah persyaratan keamanan dalam kebijakan, standar, dan peraturan lain telah terpenuhi. Pengukuran otomatis dan alat pelaporan perlu dipertimbangkan agar tinjauan rutin berjalan efisien. Kepala laboratorium yang setiap bulan memeriksa penerapan aturan kata sandi di komputer laboratorium sedang menjalankan kontrol ini.",
+      "**A.5.37 Prosedur operasional terdokumentasi** (*Documented operating procedures*). Prosedur operasional untuk fasilitas pengolahan informasi harus didokumentasikan dan tersedia bagi personel yang membutuhkannya. Slide dosen, yang juga tidak mencantumkan kedua kalimat itu, mencakup proses pembuatan, otorisasi, penyimpanan, dan distribusi dokumen serta proses peninjauan dan perubahannya. Prosedur yang perlu ditulis antara lain instalasi dan konfigurasi sistem, penanganan informasi dan media penyimpanan, *backup*, penjadwalan operasional sistem, penanganan *error* atau kejadian tidak normal, *restart*, *recovery*, *startup*, dan *shutdown* pada kondisi normal maupun darurat, penanganan log dan *audit trail*, serta pemantauan sistem. Langkah pemulihan server SIA yang hanya diingat oleh satu administrator menunjukkan kontrol ini belum berjalan."
+     ],
+     "sumber": [
+      {
+       "k": "annexa",
+       "at": "hlm. 3"
+      },
+      {
+       "k": "annex5",
+       "at": "slide 45 sampai 53"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "id": "w2-001",
+   "desk": 3,
+   "bagian": "A.5.19 sampai A.5.23 · Pemasok dan layanan cloud",
+   "type": "situasi",
+   "q": "Sebuah universitas memakai banyak pemasok, antara lain penyedia jaringan, vendor SIA, dan jasa kebersihan gedung. Tidak ada kebijakan maupun prosedur untuk menilai risiko keamanan informasi dari masing-masing pemasok sebelum mereka diberi akses ke aset kampus. Kontrol yang paling tepat untuk kekurangan ini adalah ...",
+   "o": [
+    "A.5.20 Penanganan keamanan informasi dalam perjanjian dengan pemasok",
+    "A.5.22 Pemantauan, peninjauan, dan pengelolaan perubahan layanan pemasok",
+    "A.5.19 Keamanan informasi dalam hubungan dengan pemasok",
+    "A.5.15 Pengendalian akses"
+   ],
+   "a": 2,
+   "e": "A.5.19 meminta proses dan prosedur untuk mengelola risiko keamanan informasi dari pemakaian produk atau layanan pemasok, termasuk kebijakan untuk hubungan dengan pemasok. A.5.20 hanya mengatur isi persyaratan di dalam perjanjian dengan tiap pemasok, padahal di sini proses umumnya yang belum ada.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 2"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 31"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w2-002",
+   "desk": 3,
+   "bagian": "A.5.19 sampai A.5.23 · Pemasok dan layanan cloud",
+   "type": "situasi",
+   "q": "Sebelum menandatangani kontrak dengan vendor pemindaian ijazah, kampus menambahkan pasal kewajiban keamanan informasi bagi vendor, termasuk kerahasiaan data alumni yang tetap berlaku setelah kontrak berakhir dan ganti rugi bila vendor lalai. Kontrol yang sedang diterapkan adalah ...",
+   "o": [
+    "A.5.20 Penanganan keamanan informasi dalam perjanjian dengan pemasok",
+    "A.5.22 Pemantauan, peninjauan, dan pengelolaan perubahan layanan pemasok",
+    "A.5.31 Persyaratan hukum, peraturan, regulasi, dan kontrak",
+    "A.5.23 Keamanan informasi untuk penggunaan layanan cloud"
+   ],
+   "a": 0,
+   "e": "A.5.20 meminta persyaratan keamanan informasi ditetapkan dan disepakati dengan setiap pemasok, dan slide dosen mencontohkan klausul kerahasiaan dalam kontrak. A.5.22 baru berlaku setelah kontrak berjalan, yaitu pemantauan dan peninjauan layanan pemasok.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 2"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 32"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w2-003",
+   "desk": 3,
+   "bagian": "A.5.19 sampai A.5.23 · Pemasok dan layanan cloud",
+   "type": "situasi",
+   "q": "UPT TI membeli perangkat jaringan dari distributor resmi. Belakangan diketahui sebagian komponennya dirakit oleh subkontraktor yang tidak pernah diperiksa, dan kampus tidak punya proses untuk memvalidasi spesifikasi keamanan produk TIK yang dibelinya. Kontrol yang paling tepat adalah ...",
+   "o": [
+    "A.5.22 Pemantauan, peninjauan, dan pengelolaan perubahan layanan pemasok",
+    "A.5.20 Penanganan keamanan informasi dalam perjanjian dengan pemasok",
+    "A.5.19 Keamanan informasi dalam hubungan dengan pemasok",
+    "A.5.21 Pengelolaan keamanan informasi dalam rantai pasok teknologi informasi dan komunikasi (TIK)"
+   ],
+   "a": 3,
+   "e": "A.5.21 mengatur risiko keamanan informasi pada rantai pasok produk dan layanan TIK, termasuk produk dari subkontraktor dan validasi spesifikasi keamanan produk. A.5.19 berlaku untuk hubungan dengan pemasok secara umum, sedangkan situasi ini khusus menyangkut komponen TIK di belakang pemasok langsung.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 2"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 33"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w2-004",
+   "desk": 3,
+   "bagian": "A.5.19 sampai A.5.23 · Pemasok dan layanan cloud",
+   "type": "situasi",
+   "q": "Penyedia jasa pemeliharaan jaringan kampus menyerahkan sebagian pekerjaannya kepada subkontraktor baru. UPT TI baru mengetahuinya beberapa bulan kemudian karena SLA dan kinerja penyedia itu tidak pernah ditinjau secara berkala. Kontrol yang tidak dipenuhi adalah ...",
+   "o": [
+    "A.5.19 Keamanan informasi dalam hubungan dengan pemasok",
+    "A.5.20 Penanganan keamanan informasi dalam perjanjian dengan pemasok",
+    "A.5.22 Pemantauan, peninjauan, dan pengelolaan perubahan layanan pemasok",
+    "A.5.21 Pengelolaan keamanan informasi dalam rantai pasok teknologi informasi dan komunikasi (TIK)"
+   ],
+   "a": 2,
+   "e": "A.5.22 meminta organisasi memantau, meninjau, dan mengelola perubahan layanan pemasok secara rutin, dan slide dosen menyebut SLA serta kapabilitas sebagai hal yang dipantau dan subkontraktor baru sebagai perubahan yang harus dikelola. A.5.21 memang menyebut subkontraktor, tetapi kontrol itu mengatur validasi produk TIK pada rantai pasok, sedangkan masalah di sini adalah ketiadaan peninjauan berkala.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 2"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 34 sampai 35"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w2-005",
+   "desk": 3,
+   "bagian": "A.5.19 sampai A.5.23 · Pemasok dan layanan cloud",
+   "type": "situasi",
+   "q": "Fakultas memindahkan arsip tugas akhir ke layanan penyimpanan *cloud*. Menjelang kontrak berakhir, tidak ada rencana untuk mengambil kembali data dan memastikan salinan di penyedia dihapus, karena proses pemakaian layanan itu tidak pernah ditetapkan. Kontrol yang paling tepat adalah ...",
+   "o": [
+    "A.5.20 Penanganan keamanan informasi dalam perjanjian dengan pemasok",
+    "A.5.23 Keamanan informasi untuk penggunaan layanan cloud",
+    "A.5.22 Pemantauan, peninjauan, dan pengelolaan perubahan layanan pemasok",
+    "A.5.21 Pengelolaan keamanan informasi dalam rantai pasok teknologi informasi dan komunikasi (TIK)"
+   ],
+   "a": 1,
+   "e": "A.5.23 meminta proses untuk memperoleh, memakai, mengelola, dan keluar dari layanan cloud sesuai persyaratan keamanan informasi organisasi, sehingga tahap keluar termasuk di dalamnya. A.5.22 mengatur pemantauan layanan pemasok yang sedang berjalan dan tidak membahas rencana keluar dari layanan cloud.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 2"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 36"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w2-006",
+   "desk": 3,
+   "bagian": "A.5.24 sampai A.5.30 · Insiden dan keberlangsungan",
+   "type": "situasi",
+   "q": "Sebelum ada insiden apa pun, tim UPT TI menyusun daftar peran (koordinator dan pelaksana penanganan insiden), menulis prosedur eskalasi dan komunikasi, lalu mengumumkannya ke seluruh unit kampus. Kontrol yang sedang diterapkan adalah ...",
+   "o": [
+    "A.5.24 Perencanaan dan persiapan manajemen insiden keamanan informasi",
+    "A.5.26 Respons terhadap insiden keamanan informasi",
+    "A.5.25 Penilaian dan keputusan atas peristiwa keamanan informasi",
+    "A.5.27 Pembelajaran dari insiden keamanan informasi"
+   ],
+   "a": 0,
+   "e": "A.5.24 meminta organisasi merencanakan dan bersiap dengan mendefinisikan, menetapkan, dan mengomunikasikan proses, peran, dan tanggung jawab manajemen insiden. A.5.26 baru dijalankan ketika insiden terjadi, yaitu respons sesuai prosedur yang sudah disiapkan.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 2"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 37"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w2-007",
+   "desk": 3,
+   "bagian": "A.5.24 sampai A.5.30 · Insiden dan keberlangsungan",
+   "type": "situasi",
+   "q": "Sistem pemantauan mencatat puluhan percobaan *login* gagal ke akun dosen di SIA dalam satu malam. Petugas jaga harus menentukan apakah kejadian itu cukup dicatat atau perlu ditangani sebagai insiden dengan prioritas tertentu. Kontrol yang mengatur keputusan petugas itu adalah ...",
+   "o": [
+    "A.5.26 Respons terhadap insiden keamanan informasi",
+    "A.5.25 Penilaian dan keputusan atas peristiwa keamanan informasi",
+    "A.5.24 Perencanaan dan persiapan manajemen insiden keamanan informasi",
+    "A.6.8 Pelaporan peristiwa keamanan informasi"
+   ],
+   "a": 1,
+   "e": "A.5.25 meminta organisasi menilai peristiwa keamanan informasi dan memutuskan apakah peristiwa itu dikategorikan sebagai insiden, dan slide dosen menambahkan penentuan prioritasnya. A.6.8 hanya menyediakan saluran bagi personel untuk melaporkan peristiwa, sedangkan A.5.26 baru berlaku setelah peristiwa diputuskan sebagai insiden.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 3"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 38 sampai 39"
+    },
+    {
+     "k": "annexa",
+     "at": "hlm. 4"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w2-008",
+   "desk": 3,
+   "bagian": "A.5.24 sampai A.5.30 · Insiden dan keberlangsungan",
+   "type": "situasi",
+   "q": "Server Moodle terkena *ransomware*. Tim UPT TI langsung mengikuti SOP penanganan insiden: mengisolasi server, mengeskalasi ke koordinator, memberi tahu pimpinan fakultas, lalu mencatat dan menutup insiden setelah layanan pulih. Kontrol yang sedang diterapkan adalah ...",
+   "o": [
+    "A.5.24 Perencanaan dan persiapan manajemen insiden keamanan informasi",
+    "A.5.27 Pembelajaran dari insiden keamanan informasi",
+    "A.5.29 Keamanan informasi selama gangguan",
+    "A.5.26 Respons terhadap insiden keamanan informasi"
+   ],
+   "a": 3,
+   "e": "A.5.26 meminta insiden ditanggapi sesuai prosedur terdokumentasi, dan slide dosen menyebut eskalasi, komunikasi, serta penutupan dan pencatatan insiden. A.5.24 adalah tahap menyiapkan prosedur dan peran itu sebelum insiden, sedangkan situasi ini sudah menjalankannya.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 3"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 40"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w2-009",
+   "desk": 3,
+   "bagian": "A.5.24 sampai A.5.30 · Insiden dan keberlangsungan",
+   "type": "situasi",
+   "q": "Dua bulan setelah kebocoran kata sandi akun admin ditangani, tim keamanan menghitung frekuensi kejadian serupa, dampak, dan biayanya, lalu mewajibkan MFA bagi semua akun admin agar kejadian itu tidak terulang. Kontrol yang sedang diterapkan adalah ...",
+   "o": [
+    "A.5.26 Respons terhadap insiden keamanan informasi",
+    "A.5.24 Perencanaan dan persiapan manajemen insiden keamanan informasi",
+    "A.5.27 Pembelajaran dari insiden keamanan informasi",
+    "A.5.28 Pengumpulan bukti"
+   ],
+   "a": 2,
+   "e": "A.5.27 meminta pengetahuan dari insiden dipakai untuk memperkuat kontrol, dan slide dosen menyebut evaluasi frekuensi, dampak, dan biaya insiden. A.5.26 mengatur respons saat insiden berlangsung, padahal kegiatan ini dilakukan setelah insiden selesai ditangani.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 3"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 41"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w2-010",
+   "desk": 3,
+   "bagian": "A.5.24 sampai A.5.30 · Insiden dan keberlangsungan",
+   "type": "situasi",
+   "q": "Seorang staf diduga menyalin data nilai ke *flashdisk* pribadi. Petugas langsung menyalakan ulang laptop staf itu dan membuka berkasnya tanpa mencatat kondisi awal perangkat, sehingga hasil pemeriksaannya ditolak dalam sidang disiplin. Kontrol yang paling tepat adalah ...",
+   "o": [
+    "A.5.28 Pengumpulan bukti",
+    "A.5.26 Respons terhadap insiden keamanan informasi",
+    "A.5.33 Perlindungan rekaman atau arsip",
+    "A.8.15 Pencatatan log (logging)"
+   ],
+   "a": 0,
+   "e": "A.5.28 meminta prosedur identifikasi, pengumpulan, akuisisi, dan penjagaan bukti agar bukti dapat dipakai untuk tindakan disipliner dan hukum, dan slide dosen menyebut status alat (menyala atau mati) sebagai hal yang dicatat dari bukti. Slide A.5.26 memang menyebut pengumpulan bukti sebagai salah satu langkah respons, tetapi tata cara menjaga bukti agar dapat diterima dalam sidang, yang gagal di sini, diatur oleh A.5.28.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 3"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 42"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 40"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w2-011",
+   "desk": 3,
+   "bagian": "A.5.24 sampai A.5.30 · Insiden dan keberlangsungan",
+   "type": "situasi",
+   "q": "Banjir membuat kampus memindahkan layanan administrasi ke gedung sementara. Di sana dokumen mahasiswa ditumpuk di ruang terbuka dan akun bersama dipakai bergantian, karena kampus tidak pernah menyiapkan aturan untuk keadaan seperti itu. Kontrol yang tidak dipenuhi adalah ...",
+   "o": [
+    "A.5.30 Kesiapan TIK untuk kelangsungan bisnis",
+    "A.5.24 Perencanaan dan persiapan manajemen insiden keamanan informasi",
+    "A.8.14 Redundansi fasilitas pemrosesan informasi",
+    "A.5.29 Keamanan informasi selama gangguan"
+   ],
+   "a": 3,
+   "e": "A.5.29 meminta organisasi merencanakan cara mempertahankan keamanan informasi pada tingkat yang sesuai selama gangguan. A.5.30 mengatur kesiapan dan pengujian TIK agar layanan tetap tersedia, sedangkan masalah di sini adalah perlindungan informasi yang melemah selama gangguan.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 3"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 43"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w2-012",
+   "desk": 3,
+   "bagian": "A.5.24 sampai A.5.30 · Insiden dan keberlangsungan",
+   "type": "situasi",
+   "q": "Kampus menetapkan bahwa SIA harus pulih dalam empat jam setelah gangguan. Namun sumber daya TIK dan strategi kelangsungan untuk mencapai target itu belum ditentukan, dan rencana pemulihannya belum pernah diuji. Kontrol yang paling tepat adalah ...",
+   "o": [
+    "A.5.30 Kesiapan TIK untuk kelangsungan bisnis",
+    "A.5.29 Keamanan informasi selama gangguan",
+    "A.8.13 Pencadangan informasi (information backup)",
+    "A.5.24 Perencanaan dan persiapan manajemen insiden keamanan informasi"
+   ],
+   "a": 0,
+   "e": "A.5.30 meminta kesiapan TIK direncanakan, diterapkan, dipelihara, dan diuji, dan slide dosen menyebut RTO, sumber daya yang dibutuhkan, serta strategi kelangsungan TIK. A.5.29 berfokus pada menjaga keamanan informasi selama gangguan, sedangkan situasi ini menyangkut kesiapan sistem TIK untuk pulih.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 3"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 44"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w2-013",
+   "desk": 3,
+   "bagian": "A.5.31 sampai A.5.37 · Kepatuhan dan prosedur",
+   "type": "situasi",
+   "q": "Bagian hukum kampus diminta menunjukkan daftar peraturan dan kewajiban kontrak yang berkaitan dengan keamanan informasi beserta cara kampus memenuhinya. Daftar yang ada dibuat lima tahun lalu dan belum memuat peraturan yang terbit sesudahnya. Kontrol yang tidak dipenuhi adalah ...",
+   "o": [
+    "A.5.36 Kepatuhan terhadap kebijakan, aturan, dan standar keamanan informasi",
+    "A.5.31 Persyaratan hukum, peraturan, regulasi, dan kontrak",
+    "A.5.35 Peninjauan independen terhadap keamanan informasi",
+    "A.5.34 Privasi dan perlindungan informasi pribadi"
+   ],
+   "a": 1,
+   "e": "A.5.31 meminta persyaratan hukum, regulasi, dan kontrak beserta cara memenuhinya diidentifikasi, didokumentasikan, dan terus diperbarui. A.5.36 meninjau kepatuhan terhadap kebijakan dan standar internal organisasi, sedangkan masalah di sini adalah daftar kewajiban dari luar yang tidak diperbarui.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 3"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 45"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w2-014",
+   "desk": 3,
+   "bagian": "A.5.31 sampai A.5.37 · Kepatuhan dan prosedur",
+   "type": "situasi",
+   "q": "Laboratorium komputer membeli 20 lisensi perangkat lunak desain, tetapi aplikasinya dipasang di 40 komputer tanpa pengecekan batas jumlah pengguna. Kontrol yang dilanggar adalah ...",
+   "o": [
+    "A.5.9 Inventarisasi informasi dan aset terkait lainnya",
+    "A.5.31 Persyaratan hukum, peraturan, regulasi, dan kontrak",
+    "A.5.32 Hak kekayaan intelektual",
+    "A.5.10 Penggunaan informasi dan aset terkait yang dapat diterima"
+   ],
+   "a": 2,
+   "e": "A.5.32 meminta prosedur untuk melindungi hak kekayaan intelektual, dan slide dosen menyebut kontrol jumlah maksimum pengguna lisensi. A.5.31 mengatur identifikasi persyaratan hukum dan kontrak secara umum, sedangkan pelanggaran batas lisensi perangkat lunak diatur khusus oleh A.5.32.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 3"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 46"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w2-015",
+   "desk": 3,
+   "bagian": "A.5.31 sampai A.5.37 · Kepatuhan dan prosedur",
+   "type": "situasi",
+   "q": "Berita acara nilai ujian tahun-tahun lalu disimpan dalam kardus di gudang lembap tanpa indeks. Sebagian lembar sudah rusak, dan tidak ada yang tahu sampai kapan berkas itu wajib disimpan. Kontrol yang paling tepat adalah ...",
+   "o": [
+    "A.5.33 Perlindungan rekaman atau arsip",
+    "A.5.34 Privasi dan perlindungan informasi pribadi",
+    "A.8.13 Pencadangan informasi (information backup)",
+    "A.5.9 Inventarisasi informasi dan aset terkait lainnya"
+   ],
+   "a": 0,
+   "e": "A.5.33 meminta rekaman dilindungi dari kehilangan dan kerusakan, dan slide dosen menyebut indeks arsip, masa retensi, serta pemeriksaan suhu dan kelembapan untuk arsip hardcopy. A.8.13 mengatur pencadangan informasi digital, sedangkan masalah di sini adalah penyimpanan arsip kertas.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 3"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 47"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w2-016",
+   "desk": 3,
+   "bagian": "A.5.31 sampai A.5.37 · Kepatuhan dan prosedur",
+   "type": "situasi",
+   "q": "Panitia penerimaan mahasiswa baru mengunggah daftar calon mahasiswa lengkap dengan NIK, alamat, dan tanggal lahir ke grup media sosial yang terbuka untuk umum. Kontrol yang paling tepat adalah ...",
+   "o": [
+    "A.5.32 Hak kekayaan intelektual",
+    "A.5.31 Persyaratan hukum, peraturan, regulasi, dan kontrak",
+    "A.5.13 Pelabelan informasi",
+    "A.5.34 Privasi dan perlindungan informasi pribadi"
+   ],
+   "a": 3,
+   "e": "A.5.34 meminta organisasi memenuhi persyaratan privasi dan perlindungan PII, dan slide pendukungnya memasukkan alamat dan tanggal lahir ke dalam jenis PII. A.5.31 mengatur identifikasi persyaratan hukum dan kontrak secara umum, sedangkan pengungkapan data pribadi diatur khusus oleh A.5.34.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 3"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 48"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 50"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w2-017",
+   "desk": 3,
+   "bagian": "A.5.31 sampai A.5.37 · Kepatuhan dan prosedur",
+   "type": "situasi",
+   "q": "Rektor menunjuk auditor dari luar UPT TI untuk menilai apakah pengelolaan keamanan informasi kampus masih sesuai, cukup, dan efektif setelah seluruh layanan dipindahkan ke *cloud*. Kontrol yang sedang diterapkan adalah ...",
+   "o": [
+    "A.5.35 Peninjauan independen terhadap keamanan informasi",
+    "A.5.36 Kepatuhan terhadap kebijakan, aturan, dan standar keamanan informasi",
+    "A.5.23 Keamanan informasi untuk penggunaan layanan cloud",
+    "A.5.22 Pemantauan, peninjauan, dan pengelolaan perubahan layanan pemasok"
+   ],
+   "a": 0,
+   "e": "A.5.35 meminta pendekatan keamanan informasi ditinjau secara independen pada interval terencana atau saat terjadi perubahan signifikan, seperti perpindahan layanan ke cloud. A.5.36 adalah tinjauan rutin kepatuhan oleh manajer atas area tanggung jawabnya sendiri, sehingga tidak independen.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 3"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 51"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w2-018",
+   "desk": 3,
+   "bagian": "A.5.31 sampai A.5.37 · Kepatuhan dan prosedur",
+   "type": "situasi",
+   "q": "Setiap bulan kepala bagian keuangan memeriksa apakah prosedur pengolahan data di bagiannya sesuai dengan kebijakan keamanan informasi dan standar internal kampus, dengan bantuan laporan otomatis dari sistem. Kontrol yang sedang diterapkan adalah ...",
+   "o": [
+    "A.5.35 Peninjauan independen terhadap keamanan informasi",
+    "A.5.36 Kepatuhan terhadap kebijakan, aturan, dan standar keamanan informasi",
+    "A.5.1 Kebijakan keamanan informasi",
+    "A.5.31 Persyaratan hukum, peraturan, regulasi, dan kontrak"
+   ],
+   "a": 1,
+   "e": "A.5.36 meminta kepatuhan terhadap kebijakan, aturan, dan standar keamanan informasi ditinjau secara rutin, dan slide dosen menyebut manajer meninjau area tanggung jawabnya dengan bantuan pengukuran otomatis. A.5.35 menuntut peninjau yang independen, sedangkan di sini kepala bagian memeriksa bagiannya sendiri.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 3"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 52"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w2-019",
+   "desk": 3,
+   "bagian": "A.5.31 sampai A.5.37 · Kepatuhan dan prosedur",
+   "type": "situasi",
+   "q": "Hanya satu administrator yang tahu langkah *restart* dan pemulihan server SIA. Ketika ia cuti dan server mati, staf lain tidak menemukan panduan tertulis apa pun. Kontrol yang tidak dipenuhi adalah ...",
+   "o": [
+    "A.5.30 Kesiapan TIK untuk kelangsungan bisnis",
+    "A.5.29 Keamanan informasi selama gangguan",
+    "A.5.37 Prosedur operasional terdokumentasi",
+    "A.8.13 Pencadangan informasi (information backup)"
+   ],
+   "a": 2,
+   "e": "A.5.37 meminta prosedur operasional didokumentasikan dan tersedia bagi personel yang membutuhkannya, dan slide dosen menyebut prosedur restart, recovery, startup, dan shutdown. A.5.30 mengatur perencanaan dan pengujian kesiapan TIK, sedangkan masalah di sini adalah prosedur yang tidak tertulis.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 3"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 53"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w2-022",
+   "desk": 3,
+   "bagian": "A.5.19 sampai A.5.23 · Pemasok dan layanan cloud",
+   "type": "situasi",
+   "q": "Situasi: perusahaan tidak pernah mengevaluasi keamanan layanan vendor. Kontrol Annex A yang tidak dipenuhi adalah ...",
+   "o": [
+    "A.5.22 Pemantauan, peninjauan, dan pengelolaan perubahan layanan pemasok",
+    "A.5.20 Penanganan keamanan informasi dalam perjanjian dengan pemasok",
+    "A.5.35 Peninjauan independen terhadap keamanan informasi",
+    "A.5.36 Kepatuhan terhadap kebijakan, aturan, dan standar keamanan informasi"
+   ],
+   "a": 0,
+   "e": "A.5.22 meminta organisasi secara rutin memantau, meninjau, dan mengevaluasi praktik keamanan informasi dan layanan pemasok. A.5.35 memang berupa peninjauan, tetapi yang ditinjau adalah pendekatan keamanan informasi organisasi sendiri.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 2"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 34 sampai 35"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Annex 5 no. 11"
+  },
+  {
+   "id": "w2-024",
+   "desk": 3,
+   "bagian": "A.5.24 sampai A.5.30 · Insiden dan keberlangsungan",
+   "type": "situasi",
+   "q": "Situasi: setelah insiden tidak dilakukan evaluasi. Kontrol Annex A yang tidak dipenuhi adalah ...",
+   "o": [
+    "A.5.26 Respons terhadap insiden keamanan informasi",
+    "A.5.25 Penilaian dan keputusan atas peristiwa keamanan informasi",
+    "A.5.24 Perencanaan dan persiapan manajemen insiden keamanan informasi",
+    "A.5.27 Pembelajaran dari insiden keamanan informasi"
+   ],
+   "a": 3,
+   "e": "A.5.27 meminta pengetahuan dari insiden dipakai untuk memperkuat kontrol, dan slide dosen menyebut evaluasi frekuensi, dampak, dan biaya insiden. A.5.26 berhenti pada respons, penutupan, dan pencatatan insiden, sedangkan evaluasi sesudahnya termasuk A.5.27.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 3"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 41"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Annex 5 no. 14"
+  },
+  {
+   "id": "w2-025",
+   "desk": 3,
+   "bagian": "A.5.24 sampai A.5.30 · Insiden dan keberlangsungan",
+   "type": "situasi",
+   "q": "Situasi: tidak ada prosedur mengumpulkan bukti insiden. Kontrol Annex A yang tidak dipenuhi adalah ...",
+   "o": [
+    "A.5.25 Penilaian dan keputusan atas peristiwa keamanan informasi",
+    "A.5.28 Pengumpulan bukti",
+    "A.5.27 Pembelajaran dari insiden keamanan informasi",
+    "A.8.15 Pencatatan log (logging)"
+   ],
+   "a": 1,
+   "e": "A.5.28 meminta prosedur untuk identifikasi, pengumpulan, akuisisi, dan penjagaan bukti terkait peristiwa keamanan informasi. A.8.15 mengatur pencatatan log, yang dapat menjadi salah satu sumber bukti tetapi tidak mengatur prosedur pengumpulan bukti.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 3"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 42"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Annex 5 no. 15"
+  },
+  {
+   "id": "w2-026",
+   "desk": 3,
+   "bagian": "A.5.24 sampai A.5.30 · Insiden dan keberlangsungan",
+   "type": "situasi",
+   "q": "Situasi: tidak ada rencana keamanan informasi ketika terjadi bencana. Kontrol Annex A yang tidak dipenuhi adalah ...",
+   "o": [
+    "A.5.29 Keamanan informasi selama gangguan",
+    "A.5.30 Kesiapan TIK untuk kelangsungan bisnis",
+    "A.5.24 Perencanaan dan persiapan manajemen insiden keamanan informasi",
+    "A.8.13 Pencadangan informasi (information backup)"
+   ],
+   "a": 0,
+   "e": "A.5.29 meminta organisasi merencanakan cara mempertahankan keamanan informasi selama gangguan, dan slide dosen mencontohkan krisis atau bencana. A.5.30 mengatur kesiapan dan pengujian TIK untuk kelangsungan bisnis, sedangkan yang hilang di sini adalah rencana keamanan informasinya.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 3"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 43"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Annex 5 no. 16"
+  },
+  {
+   "id": "w2-028",
+   "desk": 3,
+   "bagian": "A.5.31 sampai A.5.37 · Kepatuhan dan prosedur",
+   "type": "situasi",
+   "q": "Situasi: organisasi tidak mengetahui regulasi yang harus dipatuhi. Kontrol Annex A yang tidak dipenuhi adalah ...",
+   "o": [
+    "A.5.31 Persyaratan hukum, peraturan, regulasi, dan kontrak",
+    "A.5.36 Kepatuhan terhadap kebijakan, aturan, dan standar keamanan informasi",
+    "A.5.34 Privasi dan perlindungan informasi pribadi",
+    "A.5.1 Kebijakan keamanan informasi"
+   ],
+   "a": 0,
+   "e": "A.5.31 meminta persyaratan hukum, regulasi, dan kontrak yang relevan diidentifikasi, didokumentasikan, dan terus diperbarui. A.5.36 meninjau kepatuhan terhadap kebijakan dan standar internal, sehingga tidak menjawab ketidaktahuan tentang regulasi dari luar.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 3"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 45"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Annex 5 no. 20"
+  },
+  {
+   "id": "w2-029",
+   "desk": 3,
+   "bagian": "A.5.31 sampai A.5.37 · Kepatuhan dan prosedur",
+   "type": "situasi",
+   "q": "Situasi: *software* digunakan tanpa memeriksa hak cipta atau lisensinya. Kontrol Annex A yang tidak dipenuhi adalah ...",
+   "o": [
+    "A.5.31 Persyaratan hukum, peraturan, regulasi, dan kontrak",
+    "A.5.32 Hak kekayaan intelektual",
+    "A.5.10 Penggunaan informasi dan aset terkait yang dapat diterima",
+    "A.5.9 Inventarisasi informasi dan aset terkait lainnya"
+   ],
+   "a": 1,
+   "e": "A.5.32 meminta prosedur untuk melindungi hak kekayaan intelektual, dan slide dosen menyebut kesesuaian produk berlisensi. A.5.31 mengatur identifikasi persyaratan hukum dan kontrak secara umum, sedangkan hak cipta dan lisensi perangkat lunak diatur khusus oleh A.5.32.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 3"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 46"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Annex 5 no. 21"
+  },
+  {
+   "id": "w2-030",
+   "desk": 3,
+   "bagian": "A.5.31 sampai A.5.37 · Kepatuhan dan prosedur",
+   "type": "situasi",
+   "q": "Situasi: tidak ada perlindungan terhadap *intellectual property* milik perusahaan. Kontrol Annex A yang tidak dipenuhi adalah ...",
+   "o": [
+    "A.5.12 Klasifikasi informasi",
+    "A.5.33 Perlindungan rekaman atau arsip",
+    "A.5.31 Persyaratan hukum, peraturan, regulasi, dan kontrak",
+    "A.5.32 Hak kekayaan intelektual"
+   ],
+   "a": 3,
+   "e": "Judul dan teks A.5.32 langsung menyebut prosedur untuk melindungi hak kekayaan intelektual. A.5.12 mengatur klasifikasi informasi menurut kebutuhan keamanannya, tanpa menyebut perlindungan hak kekayaan intelektual.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 3"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 46"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Annex 5 no. 22"
+  },
+  {
+   "id": "w2-031",
+   "desk": 3,
+   "bagian": "A.5.31 sampai A.5.37 · Kepatuhan dan prosedur",
+   "type": "situasi",
+   "q": "Situasi: organisasi tidak pernah melakukan *review* kepatuhan terhadap kebijakan keamanan. Kontrol Annex A yang tidak dipenuhi adalah ...",
+   "o": [
+    "A.5.35 Peninjauan independen terhadap keamanan informasi",
+    "A.5.1 Kebijakan keamanan informasi",
+    "A.5.36 Kepatuhan terhadap kebijakan, aturan, dan standar keamanan informasi",
+    "A.5.31 Persyaratan hukum, peraturan, regulasi, dan kontrak"
+   ],
+   "a": 2,
+   "e": "A.5.36 meminta kepatuhan terhadap kebijakan, aturan, dan standar keamanan informasi ditinjau secara rutin. A.5.1 meminta kebijakannya sendiri ditinjau, sedangkan yang tidak dilakukan di sini adalah peninjauan kepatuhan terhadap kebijakan itu.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 3"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 52"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas Annex 5 no. 30"
+  },
+  {
+   "id": "w2-032",
+   "desk": 3,
+   "bagian": "A.5.19 sampai A.5.23 · Pemasok dan layanan cloud",
+   "type": "pg",
+   "q": "Menurut slide dosen untuk A.5.22, hal-hal berikut dipantau dari pemasok, KECUALI ...",
+   "o": [
+    "SLA yang disepakati",
+    "Kapabilitas atau performa",
+    "Laporan keuangan pemasok",
+    "Jadwal layanan"
+   ],
+   "a": 2,
+   "e": "Slide A.5.22 menyebut SLA, produk, kapabilitas atau performa, dan jadwal sebagai hal yang dipantau, ditambah audit pemasok oleh individu atau tim yang ditunjuk. Laporan keuangan pemasok tidak disebut.",
+   "src": [
+    {
+     "k": "annex5",
+     "at": "slide 34"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w2-033",
+   "desk": 3,
+   "bagian": "A.5.19 sampai A.5.23 · Pemasok dan layanan cloud",
+   "type": "bs",
+   "q": "Slide dosen untuk A.5.20 mencontohkan klausul kerahasiaan dalam kontrak pemasok yang tetap berlaku walaupun perjanjian sudah berakhir atau diputus lebih awal.",
+   "o": [
+    "Benar",
+    "Salah"
+   ],
+   "a": 0,
+   "e": "Benar. Contoh Pasal 14 Kerahasiaan pada slide A.5.20 menyatakan ketentuan kerahasiaan tetap berlaku walaupun perjanjian berakhir atau diputuskan lebih awal.",
+   "src": [
+    {
+     "k": "annex5",
+     "at": "slide 32"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w2-034",
+   "desk": 3,
+   "bagian": "A.5.19 sampai A.5.23 · Pemasok dan layanan cloud",
+   "type": "pg",
+   "q": "Menurut slide dosen, salah satu hal yang perlu dilakukan organisasi untuk A.5.23 Keamanan informasi untuk penggunaan layanan cloud adalah ...",
+   "o": [
+    "Menyerahkan seluruh tanggung jawab keamanan kepada penyedia cloud",
+    "Mengidentifikasi pembagian tanggung jawab keamanan dengan penyedia cloud",
+    "Memindahkan semua data ke cloud sebelum menyusun kebijakannya",
+    "Membatasi pemakaian cloud hanya untuk informasi yang bersifat publik"
+   ],
+   "a": 1,
+   "e": "Slide A.5.23 meminta organisasi mengidentifikasi pembagian tanggung jawab keamanan (shared responsibility) dan membuat perjanjian antara pelanggan dan penyedia layanan cloud. Karena tanggung jawabnya dibagi, menyerahkan seluruhnya kepada penyedia tidak sesuai slide.",
+   "src": [
+    {
+     "k": "annex5",
+     "at": "slide 36"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w2-035",
+   "desk": 3,
+   "bagian": "A.5.24 sampai A.5.30 · Insiden dan keberlangsungan",
+   "type": "pg",
+   "q": "Menurut tabel prioritas pada slide dosen untuk A.5.25, insiden prioritas 1 (*Major Incident*) memiliki target respons dan target penyelesaian ...",
+   "o": [
+    "30 menit dan 8 jam",
+    "1 jam dan 2 hari",
+    "4 jam dan 5 hari",
+    "10 menit dan 4 jam"
+   ],
+   "a": 3,
+   "e": "Tabel prioritas pada slide A.5.25 memberi prioritas 1 target respons 10 menit dan target penyelesaian 4 jam. Pasangan 30 menit dan 8 jam adalah target prioritas 2 (High).",
+   "src": [
+    {
+     "k": "annex5",
+     "at": "slide 39"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w2-036",
+   "desk": 3,
+   "bagian": "A.5.24 sampai A.5.30 · Insiden dan keberlangsungan",
+   "type": "pg",
+   "q": "Menurut slide dosen untuk A.5.29, tahap yang disebut kritikal dalam pengembangan BCMS adalah ...",
+   "o": [
+    "*Risk Assessment*",
+    "*Business Impact Analysis* (BIA)",
+    "*DRP Development*",
+    "*Testing & Training*"
+   ],
+   "a": 1,
+   "e": "Slide A.5.29 menyebut fase penentuan Business Impact Analysis (BIA) sebagai tahap kritikal, karena di sana ditentukan proses bisnis kritikal yang perlu dipulihkan dalam kondisi darurat. Risk Assessment memang tahap pertama pada alur, tetapi slide tidak menyebutnya sebagai tahap kritikal.",
+   "src": [
+    {
+     "k": "annex5",
+     "at": "slide 43"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w2-037",
+   "desk": 3,
+   "bagian": "A.5.24 sampai A.5.30 · Insiden dan keberlangsungan",
+   "type": "bs",
+   "q": "Menurut slide dosen untuk A.5.27, evaluasi insiden hanya menilai dampak kerusakan, sedangkan biaya penanganan insiden tidak ikut dievaluasi.",
+   "o": [
+    "Benar",
+    "Salah"
+   ],
+   "a": 1,
+   "e": "Salah. Slide A.5.27 menyebut tiga hal yang dievaluasi, yaitu frekuensi kejadian, dampak kerusakan, dan biaya yang dikeluarkan, termasuk kerugian maupun biaya akibat penanganan insiden.",
+   "src": [
+    {
+     "k": "annex5",
+     "at": "slide 41"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w2-038",
+   "desk": 3,
+   "bagian": "A.5.31 sampai A.5.37 · Kepatuhan dan prosedur",
+   "type": "pg",
+   "q": "Slide dosen memberi contoh kajian independen untuk A.5.35. Manakah yang termasuk contoh tersebut?",
+   "o": [
+    "Tinjauan rutin oleh manajer atas kepatuhan di area tanggung jawabnya",
+    "Pemantauan SLA dan jadwal layanan pemasok",
+    "Audit internal, audit sertifikasi, dan audit TI pihak kedua",
+    "Evaluasi frekuensi, dampak, dan biaya insiden"
+   ],
+   "a": 2,
+   "e": "Slide A.5.35 menyebut audit internal, audit sertifikasi, dan IT audit oleh pihak kedua sebagai contoh kajian independen. Tinjauan rutin manajer atas area tanggung jawabnya adalah isi slide A.5.36.",
+   "src": [
+    {
+     "k": "annex5",
+     "at": "slide 51"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w2-039",
+   "desk": 3,
+   "bagian": "A.5.31 sampai A.5.37 · Kepatuhan dan prosedur",
+   "type": "bs",
+   "q": "Menurut slide pendukung A.5.34, ISO/IEC 27701 adalah standar terpisah yang menggantikan ISO/IEC 27001 bagi organisasi yang mengolah data pribadi.",
+   "o": [
+    "Benar",
+    "Salah"
+   ],
+   "a": 1,
+   "e": "Salah. Slide menyebut ISO/IEC 27701 sebagai perluasan ISO/IEC 27001 dan ISO/IEC 27002 untuk manajemen informasi privasi, dan organisasi dapat memperoleh sertifikasi terhadap standar ini.",
+   "src": [
+    {
+     "k": "annex5",
+     "at": "slide 49"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w2-040",
+   "desk": 3,
+   "bagian": "A.5.31 sampai A.5.37 · Kepatuhan dan prosedur",
+   "type": "pg",
+   "q": "Menurut slide dosen untuk A.5.33, fumigasi berkala serta pemeriksaan suhu dan kelembapan termasuk penanganan untuk ...",
+   "o": [
+    "Arsip *softcopy*",
+    "Arsip *hardcopy*",
+    "Media cadangan di luar lokasi",
+    "Ruang server dan perangkat jaringan"
+   ],
+   "a": 1,
+   "e": "Slide A.5.33 menempatkan pemeriksaan suhu dan kelembapan serta fumigasi berkala pada penanganan arsip hardcopy. Untuk arsip softcopy, slide menyebut folder, aturan penamaan, backup, dan pemeliharaan media penyimpan.",
+   "src": [
+    {
+     "k": "annex5",
+     "at": "slide 47"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  }
+ ]
+}

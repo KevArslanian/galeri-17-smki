@@ -1,0 +1,17 @@
+{
+  "repository": "https://github.com/lusionltd/WebGL-Scroll-Sync",
+  "files": {
+    "src/js/main.js": "d9bc97e8be9289d524c3dc844f42ed702bab6c77",
+    "src/shaders/img.vert": "1e719cf09c44d7c467d669282d727f5de0f3cadb",
+    "src/shaders/img.frag": "458dfb00703ab0133387fadffb7452d90c945fd8",
+    "src/css/style.css": "4b02e7680351c4cbb38d18bf7fd711bb0590704b",
+    "src/css/reset.css": "b3d38874e57f3c4cee003ea01e7eb7b63e472fe1",
+    "src/index.html": "4e94744fcf8ae54a0c21323c147deb5f4dd700fa",
+    "README.md": "cb2481a059a857b59c4792b0e6d3c0c8fb3ed2db",
+    "LICENSE": "400b62bf3aea98c0141569f154c02d66a93cfd7b",
+    "package.json": "1106a2b06d5c0ebc79f302566a49de12f7848564",
+    "vite.config.js": "212b54820696cb8456b89e3b191f86dd5de48532",
+    ".prettierrc.json": "17e0dd3d3d8b53a63c0ea1beb58c0644452315ec",
+    ".gitignore": "ddff0d3e39a046e291b56c1e6db96c463a2dc10a"
+  }
+}

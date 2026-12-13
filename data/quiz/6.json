@@ -1,0 +1,432 @@
+[
+ {
+  "id": "w6-049",
+  "desk": 6,
+  "bagian": "Apa itu temuan audit dan klasifikasinya",
+  "type": "pg",
+  "q": "Dari 20 formulir persetujuan akses yang diperiksa, 2 formulir tidak memuat tanda tangan atasan, sedangkan proses persetujuan berjalan untuk formulir lainnya. Klasifikasi temuan yang paling sesuai dengan slide dosen adalah ...",
+  "o": [
+   "Major nonconformity",
+   "Opportunity for improvement",
+   "Minor nonconformity",
+   "Conformity"
+  ],
+  "a": 2,
+  "e": "Slide dosen mencontohkan minor nonconformity dengan beberapa formulir persetujuan akses yang tidak lengkap, yaitu ketidaksesuaian terbatas yang tidak menunjukkan kegagalan sistemik. Kategori mayor dipakai bila ketidaksesuaiannya signifikan atau sistemik, misalnya proses persetujuan tidak ada sama sekali.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 30"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru"
+ },
+ {
+  "id": "w6-050",
+  "desk": 6,
+  "bagian": "Apa itu temuan audit dan klasifikasinya",
+  "type": "bs",
+  "q": "Opportunity for improvement menyatakan adanya ketidaksesuaian ringan yang wajib ditindaklanjuti dengan tindakan korektif.",
+  "o": [
+   "Benar",
+   "Salah"
+  ],
+  "a": 1,
+  "e": "Salah. Menurut slide dosen, OFI bersifat opsional dan berisi saran peningkatan efektivitas pengendalian tanpa menyatakan adanya ketidaksesuaian, misalnya mengembangkan dashboard monitoring akses.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 30"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w6-051",
+  "desk": 6,
+  "bagian": "Apa itu temuan audit dan klasifikasinya",
+  "type": "cnc",
+  "q": "Auditor memeriksa 10 akun pegawai yang telah keluar. Pencocokan data HR, daftar akun sistem, dan pemeriksaan status akun menunjukkan 3 akun masih aktif, padahal prosedur mewajibkan penonaktifan paling lambat 1 × 24 jam setelah pegawai keluar. Penilaian auditor adalah ...",
+  "o": [
+   "Sesuai, A.5.18 Hak akses",
+   "Tidak sesuai, A.5.18 Hak akses",
+   "Sesuai, A.5.11 Pengembalian aset",
+   "Tidak sesuai, A.5.11 Pengembalian aset"
+  ],
+  "a": 1,
+  "e": "Slide dosen memakai akun pegawai keluar yang masih aktif sebagai contoh nonconformity, dan di sini kondisinya sudah dicocokkan dari beberapa sumber bukti. A.5.18 meminta hak akses dicabut sesuai aturan kendali akses organisasi, sedangkan A.5.11 menyangkut pengembalian aset seperti laptop atau kartu.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 26, 28"
+   },
+   {
+    "k": "annexa",
+    "at": "hlm. 1 sampai 2"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru"
+ },
+ {
+  "id": "w6-052",
+  "desk": 6,
+  "bagian": "Empat unsur agar temuan dapat dipertanggungjawabkan",
+  "type": "pg",
+  "q": "Bila contoh MFA pada slide dosen disusun dengan empat unsur temuan, pernyataan 'dari 10 akun administrator yang diperiksa, 7 akun telah menggunakan MFA dan 3 akun belum' termasuk unsur ...",
+  "o": [
+   "Criteria",
+   "Evidence",
+   "Gap",
+   "Condition"
+  ],
+  "a": 3,
+  "e": "Condition adalah fakta yang ditemukan auditor berdasarkan pemeriksaan, yaitu hasil 7 dan 3 akun tersebut. Pola ini sama dengan contoh slide 28, yang menulis '3 dari 10 akun' sebagai condition. Criteria adalah kewajiban setiap akun administrator memakai MFA, sedangkan evidence adalah hasil pemeriksaan kesepuluh akun administrator yang mendukung kondisi itu.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 23, 27 sampai 28"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru"
+ },
+ {
+  "id": "w6-053",
+  "desk": 6,
+  "bagian": "Empat unsur agar temuan dapat dipertanggungjawabkan",
+  "type": "temuan",
+  "q": "Paket Kelompok 8 UCD: standar ND-01 mewajibkan setiap aturan firewall memiliki pemilik, alasan bisnis, dan persetujuan. Pada ekspor ND-02, kolom pemilik untuk FW-003 (Lab ke Internet) dan FW-005 (Vendor VPN ke Server) kosong. Rumusan kesenjangan (gap) yang tepat adalah ...",
+  "o": [
+   "Setiap aturan firewall wajib memiliki pemilik, alasan bisnis, dan persetujuan",
+   "Ekspor aturan firewall dari administrator jaringan UCD per Oktober 2026",
+   "Dua aturan firewall belum tercatat memiliki pemilik sesuai ketentuan ND-01",
+   "Jaringan UCD sudah disusupi melalui akses VPN milik vendor pemeliharaan"
+  ],
+  "a": 2,
+  "e": "Gap adalah perbedaan antara kriteria dan kondisi aktual: ND-01 mewajibkan pemilik, sedangkan dua aturan belum tercatat memilikinya pada ekspor resmi. Pilihan tentang kewajiban setiap aturan adalah kriteria, ekspor aturan adalah bukti, dan dugaan penyusupan tidak didukung bukti.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 27"
+   },
+   {
+    "k": "buktiaudit",
+    "at": "bagian 1"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "tugas Simulasi Audit paket 8"
+ },
+ {
+  "id": "w6-054",
+  "desk": 6,
+  "bagian": "Empat unsur agar temuan dapat dipertanggungjawabkan",
+  "type": "temuan",
+  "q": "Paket Kelompok 6 UCD: prosedur LM-01 menyatakan log ditinjau setiap minggu, sedangkan register LM-02 hanya memuat checklist empat minggu Januari dan menulis Februari serta Maret 'Tidak tercantum'. Saat menyusun temuan, ketentuan 'log ditinjau setiap minggu' berperan sebagai ...",
+  "o": [
+   "Kondisi",
+   "Kriteria",
+   "Bukti",
+   "Kesenjangan"
+  ],
+  "a": 1,
+  "e": "Ketentuan prosedur internal adalah persyaratan yang seharusnya dipenuhi, sehingga berperan sebagai kriteria. Register LM-02 adalah bukti, dan ketiadaan checklist Februari serta Maret adalah kondisi yang masih perlu dikonfirmasi sebelum kesenjangannya ditulis.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 27"
+   },
+   {
+    "k": "buktiaudit",
+    "at": "bagian 1"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "tugas Simulasi Audit paket 6"
+ },
+ {
+  "id": "w6-055",
+  "desk": 6,
+  "bagian": "Empat unsur agar temuan dapat dipertanggungjawabkan",
+  "type": "bs",
+  "q": "Dalam penyusunan temuan, unsur kriteria berisi fakta yang ditemukan auditor saat pemeriksaan.",
+  "o": [
+   "Benar",
+   "Salah"
+  ],
+  "a": 1,
+  "e": "Salah. Fakta yang ditemukan auditor adalah unsur kondisi. Kriteria adalah persyaratan atau standar yang seharusnya dipenuhi organisasi.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 27"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w6-056",
+  "desk": 6,
+  "bagian": "Sampel tidak mewakili seluruh populasi begitu saja",
+  "type": "pg",
+  "q": "Auditor menemukan 3 dari 10 akun administrator yang diperiksa belum memakai MFA, padahal kebijakan mewajibkannya. Menurut slide dosen, sikap auditor yang tepat adalah ...",
+  "o": [
+   "Menyimpulkan seluruh pengendalian MFA organisasi gagal diterapkan",
+   "Mengabaikan hasil itu karena 7 dari 10 akun sudah memakai MFA",
+   "Menambah sampel sampai seluruh akun administrator terbukti sudah memakai MFA",
+   "Memeriksa pengecualian yang disahkan dan membatasi kesimpulan pada sampel"
+  ],
+  "a": 3,
+  "e": "Slide dosen meminta auditor memeriksa apakah ada pengecualian yang disahkan dan tidak langsung menyimpulkan seluruh pengendalian MFA gagal tanpa mempertimbangkan ruang lingkup, kriteria, dan hasil sampling. Tiga akun tanpa MFA tetap bukti objektif bahwa implementasi belum sepenuhnya sesuai, sehingga hasil itu tidak boleh diabaikan.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 23 sampai 24"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w6-057",
+  "desk": 6,
+  "bagian": "Sampel tidak mewakili seluruh populasi begitu saja",
+  "type": "temuan",
+  "q": "Paket Kelompok 5 UCD: dari sampel dashboard 50 laptop, 46 melaporkan status proteksi dalam 30 hari dan 4 tidak melapor lebih dari 30 hari. Standar EP-01 meminta perangkat yang tidak melaporkan status ditindaklanjuti. Kesimpulan yang dapat dipertanggungjawabkan adalah ...",
+  "o": [
+   "Seluruh laptop UCD terbukti tidak terlindungi dari malware",
+   "Empat laptop itu sudah pasti terinfeksi malware karena tidak melapor sebulan",
+   "Status empat perangkat itu dan bukti tindak lanjutnya perlu diverifikasi",
+   "Sampel 50 laptop membuktikan seluruh endpoint UCD sudah aman"
+  ],
+  "a": 2,
+  "e": "Hasil dashboard hanya berlaku untuk sampel 50 perangkat, dan empat perangkat diberi catatan perlu verifikasi. Auditor meminta status aktual dan bukti tindak lanjut sesuai EP-01 sebelum menilai A.8.1 dan A.8.7, karena kesimpulan tentang seluruh laptop atau infeksi malware tidak didukung bukti.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 24"
+   },
+   {
+    "k": "buktiaudit",
+    "at": "bagian 1"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "tugas Simulasi Audit paket 5"
+ },
+ {
+  "id": "w6-058",
+  "desk": 6,
+  "bagian": "Sampel tidak mewakili seluruh populasi begitu saja",
+  "type": "pg",
+  "q": "Auditor memilih memeriksa akun administrator berdasarkan pertimbangannya sendiri, tanpa pengacakan. Dalam contoh slide dosen, teknik ini disebut ...",
+  "o": [
+   "Random sampling",
+   "Judgmental sampling",
+   "Stratified sampling",
+   "Risk-based sampling"
+  ],
+  "a": 1,
+  "e": "Tabel teknik sampling pada slide dosen memberi contoh judgmental sampling berupa pemeriksaan akun administrator atas pertimbangan auditor. Risk-based sampling dicontohkan dengan pemeriksaan akun pegawai yang sudah tidak bekerja.",
+  "src": [
+   {
+    "k": "audit10",
+    "at": "slide 37"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w6-059",
+  "desk": 6,
+  "bagian": "Menyimpulkan audit dan menindaklanjuti temuan",
+  "type": "pg",
+  "q": "Setelah audit, tim TI segera menjalankan pengujian pemulihan backup yang belum pernah dilaksanakan. Dalam follow-up, langkah ini disebut ...",
+  "o": [
+   "Correction",
+   "Root cause analysis",
+   "Corrective action",
+   "Verification of corrective action"
+  ],
+  "a": 0,
+  "e": "Slide dosen memakai contoh ini untuk correction, yaitu memperbaiki kondisi ketidaksesuaian yang ditemukan. Corrective action menghilangkan penyebabnya agar tidak terulang, misalnya menetapkan penanggung jawab pengujian backup.",
+  "src": [
+   {
+    "k": "audit9",
+    "at": "slide 38 sampai 39"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w6-060",
+  "desk": 6,
+  "bagian": "Menyimpulkan audit dan menindaklanjuti temuan",
+  "type": "pg",
+  "q": "Analisis menunjukkan pengujian backup tidak pernah dilakukan karena belum ada penanggung jawab. Organisasi lalu menetapkan personel penanggung jawab dan menyusun pengingat jadwal pengujian. Tindakan ini termasuk ...",
+  "o": [
+   "Correction",
+   "Opportunity for improvement",
+   "Verification of corrective action",
+   "Corrective action"
+  ],
+  "a": 3,
+  "e": "Menetapkan penanggung jawab dan pengingat jadwal menghilangkan penyebab ketidaksesuaian agar tidak terulang, sehingga termasuk corrective action. Verifikasi dilakukan auditor kemudian dengan memeriksa bukti pengujian berikutnya.",
+  "src": [
+   {
+    "k": "audit9",
+    "at": "slide 38 sampai 39"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w6-061",
+  "desk": 6,
+  "bagian": "Menyimpulkan audit dan menindaklanjuti temuan",
+  "type": "bs",
+  "q": "Auditor bertanggung jawab memperbaiki ketidaksesuaian yang ia temukan agar audit dapat ditutup.",
+  "o": [
+   "Benar",
+   "Salah"
+  ],
+  "a": 1,
+  "e": "Salah. Slide dosen menegaskan auditor tidak bertanggung jawab memperbaiki ketidaksesuaian, karena tanggung jawab itu berada pada organisasi atau auditee. Auditor memverifikasi apakah tindakan korektif dilaksanakan dan efektif.",
+  "src": [
+   {
+    "k": "audit9",
+    "at": "slide 37, 39"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w6-062",
+  "desk": 6,
+  "bagian": "Menyimpulkan audit dan menindaklanjuti temuan",
+  "type": "pg",
+  "q": "Menurut slide dosen, kesimpulan audit harus ...",
+  "o": [
+   "Menyebut jumlah temuan sebagai ukuran utama keberhasilan audit",
+   "Menjawab apakah tujuan audit tercapai dan sejauh mana kriteria dipenuhi",
+   "Memuat solusi teknis yang wajib dijalankan auditee setelah audit",
+   "Menunggu persetujuan auditee atas setiap temuan sebelum kesimpulan ditulis"
+  ],
+  "a": 1,
+  "e": "Slide dosen menyatakan kesimpulan audit harus menjawab apakah tujuan audit tercapai dan sejauh mana kriteria audit dipenuhi, dan tidak boleh sekadar menghitung jumlah temuan. Auditor juga tidak merancang solusi teknis bagi auditee.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 31, 33"
+   },
+   {
+    "k": "studiaudit",
+    "at": "bagian 1"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w6-063",
+  "desk": 6,
+  "bagian": "Closing meeting: menyampaikan temuan kepada auditee",
+  "type": "pg",
+  "q": "Menurut slide dosen, pertemuan penutupan (closing meeting) untuk menyampaikan hasil audit dipimpin oleh ...",
+  "o": [
+   "Ketua tim auditor",
+   "Kepala unit yang diaudit",
+   "Pimpinan yang meminta audit",
+   "Pemilik sistem yang diperiksa"
+  ],
+  "a": 0,
+  "e": "Slide dosen menyebut closing meeting dipimpin oleh ketua tim auditor, sama seperti opening meeting. Kepala unit dan pemilik sistem hadir sebagai pihak auditee yang menerima hasil dan memberi klarifikasi.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 4, 34"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w6-064",
+  "desk": 6,
+  "bagian": "Closing meeting: menyampaikan temuan kepada auditee",
+  "type": "pg",
+  "q": "Saat closing meeting, Kepala Unit TI UCD menolak temuan tentang akun pegawai keluar yang masih aktif dan meminta temuan itu dihapus. Tindakan auditor yang tepat adalah ...",
+  "o": [
+   "Menghapus temuan itu agar hubungan kerja dengan auditee tetap terjaga",
+   "Menjanjikan temuan dihapus setelah auditee menyerahkan rencana perbaikan tertulis",
+   "Menolak semua klarifikasi auditee karena temuan sudah final sejak bukti dikumpulkan",
+   "Memeriksa ulang bukti dan kriteria, lalu memperbaiki temuan bila ada kesalahan fakta"
+  ],
+  "a": 3,
+  "e": "Slide dosen melarang auditor mengubah temuan hanya karena auditee tidak setuju; auditor memeriksa kembali bukti dan kriteria dan memperbaiki temuan bila ada kesalahan faktual. Auditor juga tidak seharusnya menjanjikan penghapusan temuan setelah auditee memberi rencana perbaikan.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 35, 37"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru"
+ },
+ {
+  "id": "w6-065",
+  "desk": 6,
+  "bagian": "Closing meeting: menyampaikan temuan kepada auditee",
+  "type": "bs",
+  "q": "Temuan yang belum dapat diselesaikan saat closing meeting tetap perlu didokumentasikan.",
+  "o": [
+   "Benar",
+   "Salah"
+  ],
+  "a": 0,
+  "e": "Benar. Slide dosen meminta temuan yang belum terselesaikan didokumentasikan, dan output closing meeting memuat catatan perbedaan pendapat bila ada.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 37 sampai 38"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "bank-77",
+  "desk": 6,
+  "bagian": "Apa itu temuan audit dan klasifikasinya",
+  "type": "pg",
+  "q": "Auditor menemukan organisasi sama sekali belum pernah melakukan risk assessment. Temuan ini paling tepat dikategorikan ...",
+  "o": [
+   "Minor nonconformity",
+   "Observation",
+   "Opportunity for improvement",
+   "Major nonconformity"
+  ],
+  "a": 3,
+  "e": "Slide klasifikasi temuan memberi contoh major nonconformity berupa tidak adanya proses pengelolaan akses pengguna sama sekali, yaitu ketidaksesuaian yang signifikan atau sistemik. Organisasi yang tidak pernah melakukan risk assessment berada pada kategori yang sama. Minor nonconformity terbatas dan tidak sistemik, sedangkan observation dan opportunity for improvement bukan nonconformity.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 30"
+   },
+   {
+    "k": "audit9",
+    "at": "slide 31"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "Bank Soal no. 77"
+ }
+]

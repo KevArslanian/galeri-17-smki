@@ -1,0 +1,838 @@
+{
+ "room": "B7",
+ "unitsPerMm": 0.003,
+ "glb": "models/B7.glb",
+ "blend": "studio/B7.blend",
+ "clips": {
+  "UnfoldCampus": 950,
+  "InspectAccess": 450,
+  "InspectAsset": 420,
+  "InspectHR": 470,
+  "InspectRoom": 530,
+  "InspectEndpoint": 460,
+  "InspectLog": 620,
+  "InspectBackup": 540,
+  "InspectNetwork": 580,
+  "TurnWorkpaper": 450
+ },
+ "ids": {
+  "Z01": {
+   "engine": "GLB",
+   "clip": "InspectAccess",
+   "durationMs": 450,
+   "targetNode": "Z01_Panel",
+   "nodes": {
+    "Z01_Panel": {
+     "pivot": [
+      -0.63,
+      0.05865,
+      -0.2592
+     ],
+     "motion": "door leaf slides 24 mm to -X (glTF X), 0-300 ms"
+    },
+    "Z01_Detail": {
+     "pivot": [
+      -0.63,
+      0.03165,
+      -0.2895
+     ],
+     "motion": "reader tray slides 10 mm toward the viewer, 150-450 ms"
+    },
+    "Z01": {
+     "pivot": [
+      -0.63,
+      0.02265,
+      -0.324
+     ],
+     "note": "building root on the printed plot; Z_Body scales in during UnfoldCampus"
+    }
+   },
+   "note": "Plays with UnfoldCampus held at its end (buildings standing). Z01_Detail is the interior item."
+  },
+  "Z02": {
+   "engine": "GLB",
+   "clip": "InspectAsset",
+   "durationMs": 420,
+   "targetNode": "Z02_Roof",
+   "nodes": {
+    "Z02_Roof": {
+     "pivot": [
+      -0.195,
+      0.09105,
+      -0.4074
+     ],
+     "motion": "lid hinges up 105 deg about X, 0-260 ms"
+    },
+    "Z02_Detail": {
+     "pivot": [
+      -0.198,
+      0.06165,
+      -0.369
+     ],
+     "motion": "rail slides 6 mm forward, 60-260 ms"
+    },
+    "Z02_Tags": {
+     "pivot": [
+      -0.225,
+      0.08445,
+      -0.369
+     ],
+     "motion": "inventory tags slide 22 mm along the rail toward the borrower log, 120-420 ms"
+    },
+    "Z02": {
+     "pivot": [
+      -0.195,
+      0.02265,
+      -0.354
+     ],
+     "note": "building root on the printed plot; Z_Body scales in during UnfoldCampus"
+    }
+   },
+   "note": "Plays with UnfoldCampus held at its end (buildings standing). Z02_Detail is the interior item."
+  },
+  "Z03": {
+   "engine": "GLB",
+   "clip": "InspectHR",
+   "durationMs": 470,
+   "targetNode": "Z03_Divider",
+   "nodes": {
+    "Z03_Roof": {
+     "pivot": [
+      0.18,
+      0.13905,
+      -0.4434
+     ],
+     "motion": "lid hinges up 105 deg, 0-300 ms"
+    },
+    "Z03_Detail": {
+     "pivot": [
+      0.18,
+      0.10665,
+      -0.384
+     ],
+     "motion": "binder lifts 4 mm, 200-400 ms"
+    },
+    "Z03_Divider": {
+     "pivot": [
+      0.147,
+      0.12099,
+      -0.384
+     ],
+     "motion": "attendance divider opens 100 deg about its spine edge, 230-470 ms"
+    },
+    "Z03": {
+     "pivot": [
+      0.18,
+      0.02265,
+      -0.384
+     ],
+     "note": "building root on the printed plot; Z_Body scales in during UnfoldCampus"
+    }
+   },
+   "note": "Plays with UnfoldCampus held at its end (buildings standing). Z03_Detail is the interior item."
+  },
+  "Z04": {
+   "engine": "GLB",
+   "clip": "InspectRoom",
+   "durationMs": 530,
+   "targetNode": "Z04_Panel",
+   "nodes": {
+    "Z04_Panel": {
+     "pivot": [
+      0.66,
+      0.05865,
+      -0.2757
+     ],
+     "motion": "door swings out 95 deg about its right hinge, 0-300 ms"
+    },
+    "Z04_Detail": {
+     "pivot": [
+      0.636,
+      0.03165,
+      -0.2985
+     ],
+     "motion": "visitor book tray slides 12 mm out, 160-420 ms"
+    },
+    "Z04_Cover": {
+     "pivot": [
+      0.636,
+      0.039,
+      -0.3189
+     ],
+     "motion": "book cover lifts 100 deg about its back edge, 330-530 ms"
+    },
+    "Z04": {
+     "pivot": [
+      0.636,
+      0.02265,
+      -0.33
+     ],
+     "note": "building root on the printed plot; Z_Body scales in during UnfoldCampus"
+    }
+   },
+   "note": "Plays with UnfoldCampus held at its end (buildings standing). Z04_Detail is the interior item."
+  },
+  "Z05": {
+   "engine": "GLB",
+   "clip": "InspectEndpoint",
+   "durationMs": 460,
+   "targetNode": "Z05_Detail",
+   "nodes": {
+    "Z05_Roof": {
+     "pivot": [
+      -0.645,
+      0.09705,
+      0.3066
+     ],
+     "motion": "lid hinges up 105 deg, 0-280 ms"
+    },
+    "Z05_Detail": {
+     "pivot": [
+      -0.645,
+      0.07215,
+      0.375
+     ],
+     "motion": "terminal tilts up 50 deg about its front edge, screen toward the viewer, 180-400 ms"
+    },
+    "Z05_Status": {
+     "pivot": [
+      -0.627,
+      0.0714,
+      0.345
+     ],
+     "motion": "status field panel slides 13 mm out from under the terminal, 300-460 ms"
+    },
+    "Z05": {
+     "pivot": [
+      -0.645,
+      0.02265,
+      0.36
+     ],
+     "note": "building root on the printed plot; Z_Body scales in during UnfoldCampus"
+    }
+   },
+   "note": "Plays with UnfoldCampus held at its end (buildings standing). Z05_Detail is the interior item."
+  },
+  "Z06": {
+   "engine": "GLB",
+   "clip": "InspectLog",
+   "durationMs": 620,
+   "targetNode": "Z06_Ribbon",
+   "nodes": {
+    "Z06_Roof": {
+     "pivot": [
+      -0.195,
+      0.12705,
+      0.3606
+     ],
+     "motion": "lid hinges up 105 deg, 0-300 ms"
+    },
+    "Z06_Detail": {
+     "pivot": [
+      -0.195,
+      0.10665,
+      0.408
+     ],
+     "motion": "chronology roll turns 1.5 revolutions, 120-560 ms"
+    },
+    "Z06_Ribbon": {
+     "pivot": [
+      -0.231,
+      0.09315,
+      0.447
+     ],
+     "motion": "ribbon slides 19.4 mm to the marked period, 260-620 ms"
+    },
+    "Z06": {
+     "pivot": [
+      -0.195,
+      0.02265,
+      0.42
+     ],
+     "note": "building root on the printed plot; Z_Body scales in during UnfoldCampus"
+    }
+   },
+   "note": "Plays with UnfoldCampus held at its end (buildings standing). Z06_Detail is the interior item."
+  },
+  "Z07": {
+   "engine": "GLB",
+   "clip": "InspectBackup",
+   "durationMs": 540,
+   "targetNode": "Z07_Sheet",
+   "nodes": {
+    "Z07_Roof": {
+     "pivot": [
+      0.195,
+      0.09705,
+      0.3186
+     ],
+     "motion": "lid hinges up 105 deg, 0-280 ms"
+    },
+    "Z07_Detail": {
+     "pivot": [
+      0.1656,
+      0.06465,
+      0.369
+     ],
+     "motion": "left container moves 7.2 mm to -X, 180-440 ms"
+    },
+    "Z07_DetailB": {
+     "pivot": [
+      0.2244,
+      0.06465,
+      0.369
+     ],
+     "motion": "right container moves 7.2 mm to +X, 180-440 ms"
+    },
+    "Z07_Sheet": {
+     "pivot": [
+      0.195,
+      0.04545,
+      0.414
+     ],
+     "motion": "recovery-test sheet rises 12 mm out of its slot, 320-540 ms"
+    },
+    "Z07": {
+     "pivot": [
+      0.195,
+      0.02265,
+      0.375
+     ],
+     "note": "building root on the printed plot; Z_Body scales in during UnfoldCampus"
+    }
+   },
+   "note": "Plays with UnfoldCampus held at its end (buildings standing). Z07_Detail is the interior item."
+  },
+  "Z08": {
+   "engine": "GLB",
+   "clip": "InspectNetwork",
+   "durationMs": 580,
+   "targetNode": "Z08_Slip",
+   "nodes": {
+    "Z08_Roof": {
+     "pivot": [
+      0.645,
+      0.15105,
+      0.3306
+     ],
+     "motion": "lid hinges up 105 deg, 0-300 ms"
+    },
+    "Z08_Detail": {
+     "pivot": [
+      0.639,
+      0.12015,
+      0.381
+     ],
+     "motion": "sheet v1 aligns to the cascade, 150-560 ms"
+    },
+    "Z08_DetailB": {
+     "pivot": [
+      0.654,
+      0.1218,
+      0.396
+     ],
+     "motion": "sheet v2 aligns, 150-560 ms"
+    },
+    "Z08_DetailC": {
+     "pivot": [
+      0.645,
+      0.12345,
+      0.387
+     ],
+     "motion": "sheet v3 aligns, 150-560 ms"
+    },
+    "Z08_Slip": {
+     "pivot": [
+      0.654,
+      0.11925,
+      0.411
+     ],
+     "motion": "approval slip slides 10 mm out, 300-580 ms"
+    },
+    "Z08": {
+     "pivot": [
+      0.645,
+      0.02265,
+      0.39
+     ],
+     "note": "building root on the printed plot; Z_Body scales in during UnfoldCampus"
+    }
+   },
+   "note": "Plays with UnfoldCampus held at its end (buildings standing). Z08_Detail is the interior item."
+  },
+  "B71": {
+   "engine": "GLB",
+   "clip": "UnfoldCampus",
+   "durationMs": 950,
+   "targetNode": "B71_FoldR_02",
+   "nodes": {
+    "B71_Fold_Rig": {
+     "bones": [
+      "B71_Fold_00",
+      "B71_FoldR_01",
+      "B71_FoldR_02",
+      "B71_FoldR_03",
+      "B71_FoldR_04",
+      "B71_FoldR_05",
+      "B71_FoldR_06",
+      "B71_FoldL_01",
+      "B71_FoldL_02",
+      "B71_FoldL_03",
+      "B71_FoldL_04",
+      "B71_FoldL_05",
+      "B71_FoldL_06"
+     ],
+     "motion": "panels flatten about the centre crease, 0-490 ms; outer panels lead"
+    },
+    "Z01_Body": {
+     "pivot": [
+      -0.63,
+      0.02265,
+      -0.324
+     ],
+     "motion": "scale 0.001 to 1 at the footprint, ease-out, 550-950 ms (x then 20 ms stagger per building)"
+    },
+    "Z02_Body": {
+     "pivot": [
+      -0.195,
+      0.02265,
+      -0.354
+     ],
+     "motion": "scale 0.001 to 1 at the footprint, ease-out, 550-950 ms (x then 20 ms stagger per building)"
+    },
+    "Z03_Body": {
+     "pivot": [
+      0.18,
+      0.02265,
+      -0.384
+     ],
+     "motion": "scale 0.001 to 1 at the footprint, ease-out, 550-950 ms (x then 20 ms stagger per building)"
+    },
+    "Z04_Body": {
+     "pivot": [
+      0.636,
+      0.02265,
+      -0.33
+     ],
+     "motion": "scale 0.001 to 1 at the footprint, ease-out, 550-950 ms (x then 20 ms stagger per building)"
+    },
+    "Z05_Body": {
+     "pivot": [
+      -0.645,
+      0.02265,
+      0.36
+     ],
+     "motion": "scale 0.001 to 1 at the footprint, ease-out, 550-950 ms (x then 20 ms stagger per building)"
+    },
+    "Z06_Body": {
+     "pivot": [
+      -0.195,
+      0.02265,
+      0.42
+     ],
+     "motion": "scale 0.001 to 1 at the footprint, ease-out, 550-950 ms (x then 20 ms stagger per building)"
+    },
+    "Z07_Body": {
+     "pivot": [
+      0.195,
+      0.02265,
+      0.375
+     ],
+     "motion": "scale 0.001 to 1 at the footprint, ease-out, 550-950 ms (x then 20 ms stagger per building)"
+    },
+    "Z08_Body": {
+     "pivot": [
+      0.645,
+      0.02265,
+      0.39
+     ],
+     "motion": "scale 0.001 to 1 at the footprint, ease-out, 550-950 ms (x then 20 ms stagger per building)"
+    }
+   },
+   "note": "Rest pose = folded concertina with hidden buildings; end pose = flat sheet with all eight buildings standing. Skinned sheet: set frustumCulled = false in the runtime."
+  },
+  "B72": {
+   "engine": "RT",
+   "track": "placeDocument",
+   "nodes": {
+    "B72_Rack": {
+     "pivot": [
+      -1.41,
+      0.0,
+      -0.12
+     ]
+    },
+    "B72_Slot0": {
+     "pivot": [
+      -1.68,
+      0.018,
+      0.018
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "note": "origin at bottom-front edge centre; rest = in rack; js/rig.js lifts it +0.05 glTF units in Y and tilts it +0.34 rad about X (back edge up)"
+    },
+    "B72_Slot1": {
+     "pivot": [
+      -1.5,
+      0.018,
+      0.018
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "note": "origin at bottom-front edge centre; rest = in rack; js/rig.js lifts it +0.05 glTF units in Y and tilts it +0.34 rad about X (back edge up)"
+    },
+    "B72_Slot2": {
+     "pivot": [
+      -1.32,
+      0.018,
+      0.018
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "note": "origin at bottom-front edge centre; rest = in rack; js/rig.js lifts it +0.05 glTF units in Y and tilts it +0.34 rad about X (back edge up)"
+    },
+    "B72_Slot3": {
+     "pivot": [
+      -1.14,
+      0.018,
+      0.018
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "note": "origin at bottom-front edge centre; rest = in rack; js/rig.js lifts it +0.05 glTF units in Y and tilts it +0.34 rad about X (back edge up)"
+    }
+   },
+   "note": "Four evidence slots per group."
+  },
+  "B73": {
+   "engine": "RT",
+   "track": "stepInterview",
+   "nodes": {
+    "B73_Transcript": {
+     "pivot": [
+      0.0,
+      0.0,
+      0.93
+     ]
+    },
+    "B73_Ribbon": {
+     "pivot": [
+      -0.285,
+      0.0072,
+      1.188
+     ],
+     "note": "origin at its left end; rest = left end of the rail; translate along +X by 0 to 0.495 glTF units (165 mm) to stay on the rail"
+    },
+    "B73_Tab0": {
+     "pivot": [
+      -0.3345,
+      0.0054,
+      0.795
+     ]
+    },
+    "B73_Tab1": {
+     "pivot": [
+      -0.3345,
+      0.0054,
+      0.879
+     ]
+    },
+    "B73_Tab2": {
+     "pivot": [
+      -0.3345,
+      0.0054,
+      0.963
+     ]
+    },
+    "B73_Tab3": {
+     "pivot": [
+      -0.3345,
+      0.0054,
+      1.047
+     ]
+    }
+   },
+   "note": "Ribbon steps along the rail, one step per interview answer."
+  },
+  "B74": {
+   "engine": "GLB",
+   "clip": "TurnWorkpaper",
+   "durationMs": 450,
+   "targetNode": "B74_Page_03",
+   "nodes": {
+    "B74_Paper": {
+     "pivot": [
+      1.44,
+      0.0,
+      -0.21
+     ]
+    },
+    "B74_Page_Rig": {
+     "bones": [
+      "B74_Page_00",
+      "B74_Page_01",
+      "B74_Page_02",
+      "B74_Page_03",
+      "B74_Page_04",
+      "B74_Page_05",
+      "B74_Page_06",
+      "B74_Page_07"
+     ],
+     "motion": "curl wave from the spine, bones staggered 18 ms, page settles flat at 450 ms"
+    },
+    "B74_Tab0": {
+     "pivot": [
+      1.2,
+      0.012,
+      0.2175
+     ]
+    },
+    "B74_Tab1": {
+     "pivot": [
+      1.2786,
+      0.0135,
+      0.2175
+     ]
+    },
+    "B74_Tab2": {
+     "pivot": [
+      1.3572,
+      0.015,
+      0.2175
+     ]
+    },
+    "B74_Tab3": {
+     "pivot": [
+      1.4358,
+      0.0165,
+      0.2175
+     ]
+    },
+    "B74_Tab4": {
+     "pivot": [
+      1.5144,
+      0.018,
+      0.2175
+     ]
+    },
+    "B74_Tab5": {
+     "pivot": [
+      1.593,
+      0.0195,
+      0.2175
+     ]
+    },
+    "B74_Tab6": {
+     "pivot": [
+      1.6716,
+      0.021,
+      0.2175
+     ]
+    }
+   },
+   "note": "Replayable: rest = end = flat. Tabs E1 to E7 are static nodes the runtime may nudge."
+  },
+  "B75": {
+   "engine": "RT",
+   "track": "linkEvidence",
+   "nodes": {
+    "B75_Anchor": {
+     "pivot": [
+      1.14,
+      0.0318,
+      0.45
+     ]
+    }
+   },
+   "note": "Runtime draws a short line from the anchor."
+  }
+ },
+ "notes": {
+  "shots": {
+   "CAM_B71_s01": {
+    "parent": "B71",
+    "distance_mm": 556.8,
+    "elevation_deg": 50,
+    "azimuth_deg": 0.0,
+    "serves": "0.0 whole campus, UnfoldCampus end",
+    "target": "CAM_B71_s01_t"
+   },
+   "CAM_B72_s01": {
+    "parent": "B72",
+    "distance_mm": 210.7,
+    "elevation_deg": 62,
+    "azimuth_deg": 0.0,
+    "serves": "1.0 the four documents of packet 1",
+    "target": "CAM_B72_s01_t"
+   },
+   "CAM_B72_s02": {
+    "parent": "B72",
+    "distance_mm": 70.1,
+    "elevation_deg": 64,
+    "azimuth_deg": 0.0,
+    "serves": "2.0 doc 0: AC-01 lifted",
+    "target": "CAM_B72_s02_t"
+   },
+   "CAM_B72_s03": {
+    "parent": "B72",
+    "distance_mm": 70.1,
+    "elevation_deg": 64,
+    "azimuth_deg": 0.0,
+    "serves": "doc 1: AC-02 lifted",
+    "target": "CAM_B72_s03_t"
+   },
+   "CAM_B72_s04": {
+    "parent": "B72",
+    "distance_mm": 70.1,
+    "elevation_deg": 64,
+    "azimuth_deg": 0.0,
+    "serves": "doc 2: AC-03 lifted",
+    "target": "CAM_B72_s04_t"
+   },
+   "CAM_B72_s05": {
+    "parent": "B72",
+    "distance_mm": 70.1,
+    "elevation_deg": 64,
+    "azimuth_deg": 0.0,
+    "serves": "doc 3: AC-04 lifted",
+    "target": "CAM_B72_s05_t"
+   },
+   "CAM_B73_s01": {
+    "parent": "B73",
+    "distance_mm": 192.6,
+    "elevation_deg": 60,
+    "azimuth_deg": 0.0,
+    "serves": "0.1 whole transcript with speaker tabs and ribbon",
+    "target": "CAM_B73_s01_t"
+   },
+   "CAM_B73_s02": {
+    "parent": "B73",
+    "distance_mm": 101.4,
+    "elevation_deg": 66,
+    "azimuth_deg": 0.0,
+    "serves": "2.1 first three turns and the auditor reminder",
+    "target": "CAM_B73_s02_t"
+   },
+   "CAM_B74_s01": {
+    "parent": "B74",
+    "distance_mm": 166.9,
+    "elevation_deg": 64,
+    "azimuth_deg": 0.0,
+    "serves": "3.0 E4 block, NC guidance and tabs E1 to E7",
+    "target": "CAM_B74_s01_t"
+   },
+   "CAM_B74_s02": {
+    "parent": "B74",
+    "distance_mm": 145.1,
+    "elevation_deg": 66,
+    "azimuth_deg": 0.0,
+    "serves": "E3 Audit Evidence Log (spare)",
+    "target": "CAM_B74_s02_t"
+   },
+   "CAM_B74_s03": {
+    "parent": "B74",
+    "distance_mm": 130.5,
+    "elevation_deg": 62,
+    "azimuth_deg": 0.0,
+    "serves": "4.0 the seven tabs alone (order of use)",
+    "target": "CAM_B74_s03_t"
+   },
+   "CAM_Z01_s01": {
+    "parent": "Z01",
+    "distance_mm": 68.4,
+    "elevation_deg": 36,
+    "azimuth_deg": -12,
+    "serves": "4.1, part 0: InspectAccess end",
+    "target": "CAM_Z01_s01_t"
+   },
+   "CAM_Z02_s01": {
+    "parent": "Z02",
+    "distance_mm": 64.8,
+    "elevation_deg": 55,
+    "azimuth_deg": -12,
+    "serves": "part 1: InspectAsset end",
+    "target": "CAM_Z02_s01_t"
+   },
+   "CAM_Z03_s01": {
+    "parent": "Z03",
+    "distance_mm": 70.4,
+    "elevation_deg": 58,
+    "azimuth_deg": -12,
+    "serves": "part 2: InspectHR end",
+    "target": "CAM_Z03_s01_t"
+   },
+   "CAM_Z04_s01": {
+    "parent": "Z04",
+    "distance_mm": 57.8,
+    "elevation_deg": 40,
+    "azimuth_deg": -12,
+    "serves": "part 3: InspectRoom end",
+    "target": "CAM_Z04_s01_t"
+   },
+   "CAM_Z05_s01": {
+    "parent": "Z05",
+    "distance_mm": 61.8,
+    "elevation_deg": 55,
+    "azimuth_deg": -12,
+    "serves": "part 4: InspectEndpoint end",
+    "target": "CAM_Z05_s01_t"
+   },
+   "CAM_Z06_s01": {
+    "parent": "Z06",
+    "distance_mm": 67.9,
+    "elevation_deg": 55,
+    "azimuth_deg": -12,
+    "serves": "part 5: InspectLog end",
+    "target": "CAM_Z06_s01_t"
+   },
+   "CAM_Z07_s01": {
+    "parent": "Z07",
+    "distance_mm": 63.7,
+    "elevation_deg": 55,
+    "azimuth_deg": -12,
+    "serves": "part 6: InspectBackup end",
+    "target": "CAM_Z07_s01_t"
+   },
+   "CAM_Z08_s01": {
+    "parent": "Z08",
+    "distance_mm": 71.7,
+    "elevation_deg": 52,
+    "azimuth_deg": -12,
+    "serves": "part 7: InspectNetwork end",
+    "target": "CAM_Z08_s01_t"
+   }
+  },
+  "orientation": "glTF +Y up, front +Z (viewer looks toward -Z). Desk at y = 0. Map centred on x = z = 0; rack to the left (-X), workpaper to the right (+X), transcript in front (+Z).",
+  "scale": "Real millimetres times 0.003. Mount board 640 x 440 x 7 mm, printed sheet 600 x 400 mm, buildings 40 to 62 mm wide and 22 to 42 mm high.",
+  "lights": "Raking key from the front left (-0.5, 0.8, 0.5) to bring out the relief and fold creases; soft fill from the right.",
+  "camera": {
+   "map": {
+    "target": [
+     0,
+     0.03,
+     0
+    ],
+    "dir_to_camera": [
+     0.0,
+     0.62,
+     0.78
+    ],
+    "lens_mm_equiv": 50,
+    "note": "above and in front of the map"
+   }
+  }
+ }
+}

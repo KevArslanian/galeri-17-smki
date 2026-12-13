@@ -1,0 +1,1934 @@
+{
+ "desk": 2,
+ "insert": [],
+ "quiz": [
+  {
+   "id": "sim-01",
+   "desk": 1,
+   "bagian": "Istilah dasar menurut ISO/IEC 27000",
+   "type": "pg",
+   "q": "Menurut ISO/IEC 27000, keamanan informasi adalah ...",
+   "o": [
+    "Perlindungan sistem TI dari serangan siber eksternal",
+    "Penerapan seluruh kontrol pada Annex A ISO 27001",
+    "Pemeliharaan kerahasiaan, integritas, dan ketersediaan informasi",
+    "Kepatuhan organisasi terhadap peraturan perundang-undangan"
+   ],
+   "a": 2,
+   "e": "Keamanan informasi didefinisikan sebagai preservation of confidentiality, integrity and availability (CIA) of information. Cakupannya semua bentuk informasi, tidak hanya sistem TI. Kontrol Annex A juga tidak wajib diterapkan semuanya.",
+   "src": [
+    {
+     "k": "week1",
+     "at": "hlm. 24 sampai 25"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Simulasi no. 1"
+  },
+  {
+   "id": "sim-02",
+   "desk": 1,
+   "bagian": "Menentukan aspek yang terganggu pada satu kejadian",
+   "type": "pg",
+   "q": "Laporan gaji karyawan tertinggal di printer lorong dan sempat dibaca beberapa tamu. Aspek keamanan informasi yang terganggu adalah ...",
+   "o": [
+    "Akuntabilitas (accountability)",
+    "Kerahasiaan (confidentiality)",
+    "Integritas (integrity)",
+    "Ketersediaan (availability)"
+   ],
+   "a": 1,
+   "e": "Informasi terbuka kepada pihak yang tidak berwenang, jadi yang hilang adalah kerahasiaan. Isinya tidak berubah (integritas aman) dan dokumennya tetap ada (ketersediaan aman).",
+   "src": [
+    {
+     "k": "week1",
+     "at": "hlm. 15"
+    },
+    {
+     "k": "week2",
+     "at": "hlm. 20"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Simulasi no. 2"
+  },
+  {
+   "id": "sim-03",
+   "desk": 1,
+   "bagian": "Menentukan aspek yang terganggu pada satu kejadian",
+   "type": "pg",
+   "q": "Staf keuangan salah mengetik nominal transfer di sistem sehingga data pembayaran tidak lagi akurat. Aspek yang terganggu adalah ...",
+   "o": [
+    "Kerahasiaan",
+    "Ketersediaan",
+    "Integritas",
+    "Autentisitas"
+   ],
+   "a": 2,
+   "e": "Data pembayaran yang berubah menjadi tidak akurat berarti integritasnya terganggu. Kerahasiaan tetap aman karena tidak ada pihak tidak berwenang yang membaca data, dan ketersediaan tetap aman karena data masih dapat dipakai.",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 20"
+    },
+    {
+     "k": "week1",
+     "at": "hlm. 15"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Simulasi no. 3"
+  },
+  {
+   "id": "sim-04",
+   "desk": 1,
+   "bagian": "Menentukan aspek yang terganggu pada satu kejadian",
+   "type": "pg",
+   "q": "Server e-learning kampus tidak dapat diakses selama ujian online karena serangan DDoS. Aspek yang terganggu adalah ...",
+   "o": [
+    "Ketersediaan",
+    "Integritas",
+    "Kerahasiaan",
+    "Non-repudiation"
+   ],
+   "a": 0,
+   "e": "DDoS membuat layanan tidak dapat dipakai saat dibutuhkan, dan slide kegagalan keamanan menulis dampak ketersediaan sebagai data yang tidak tersedia. Datanya tidak bocor dan tidak berubah, jadi kerahasiaan dan integritas tidak terganggu.",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 20"
+    },
+    {
+     "k": "week1",
+     "at": "hlm. 15"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Simulasi no. 4"
+  },
+  {
+   "id": "sim-06",
+   "desk": 1,
+   "bagian": "Istilah dasar menurut ISO/IEC 27000",
+   "type": "pg",
+   "q": "Manakah yang merupakan ancaman (threat)?",
+   "o": [
+    "Tidak adanya prosedur backup",
+    "Karyawan baru yang belum mengikuti pelatihan awareness",
+    "Firewall yang salah konfigurasi",
+    "Ransomware yang menyebar lewat email phishing"
+   ],
+   "a": 3,
+   "e": "Ancaman adalah potensi penyebab insiden yang tidak diinginkan. Tiga pilihan lain adalah kerentanan: kelemahan yang bisa dimanfaatkan oleh ancaman seperti ransomware.",
+   "src": [
+    {
+     "k": "week1",
+     "at": "hlm. 15 sampai 16"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Simulasi no. 6"
+  },
+  {
+   "id": "sim-07",
+   "desk": 1,
+   "bagian": "Informasi adalah aset yang punya siklus hidup",
+   "type": "pg",
+   "q": "Informasi yang disampaikan secara lisan dalam rapat direksi ...",
+   "o": [
+    "Tetap merupakan aset informasi yang harus dilindungi",
+    "Menjadi tanggung jawab bagian TI",
+    "Tidak termasuk lingkup SMKI karena tidak terekam",
+    "Hanya perlu dilindungi jika ditulis dalam notulen"
+   ],
+   "a": 0,
+   "e": "Materi menyebut bentuk informasi: tercetak, elektronik, dikirim, ditampilkan di media, dan lisan (verbal). Apa pun bentuknya, informasi harus dilindungi sepanjang siklus hidupnya.",
+   "src": [
+    {
+     "k": "week1",
+     "at": "hlm. 4"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Simulasi no. 7"
+  },
+  {
+   "id": "sim-08",
+   "desk": 1,
+   "bagian": "SMKI menjaga tiga aspek melalui pengelolaan risiko",
+   "type": "pg",
+   "q": "Konsep \"4P\" pengelolaan keamanan informasi pada materi terdiri dari ...",
+   "o": [
+    "People, Process, Products, Partners",
+    "Plan, Prepare, Protect, Prevent",
+    "Policy, Procedure, Practice, Performance",
+    "People, Process, Platform, Policy"
+   ],
+   "a": 0,
+   "e": "Materi membagi pengelolaan keamanan informasi menjadi People (budaya, kompetensi), Process, Products (teknologi), dan Partners (supplier, vendor, manufaktur).",
+   "src": [
+    {
+     "k": "week1",
+     "at": "hlm. 11"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Simulasi no. 8"
+  },
+  {
+   "id": "sim-09",
+   "desk": 1,
+   "bagian": "Keluarga ISO/IEC 27000 dan regulasi di Indonesia",
+   "type": "pg",
+   "q": "Standar keluarga ISO/IEC 27000 yang memuat persyaratan SMKI dan digunakan sebagai dasar sertifikasi organisasi adalah ...",
+   "o": [
+    "ISO/IEC 27001",
+    "ISO/IEC 27005",
+    "ISO/IEC 27000",
+    "ISO/IEC 27002"
+   ],
+   "a": 0,
+   "e": "ISO/IEC 27001 berisi requirements dan menjadi standar yang diaudit. 27000 berisi kosakata, 27002 panduan kontrol, 27005 pedoman manajemen risiko.",
+   "src": [
+    {
+     "k": "week1",
+     "at": "hlm. 23"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Simulasi no. 9"
+  },
+  {
+   "id": "sim-10",
+   "desk": 1,
+   "bagian": "Keluarga ISO/IEC 27000 dan regulasi di Indonesia",
+   "type": "pg",
+   "q": "ISO/IEC 27002:2022 berisi ...",
+   "o": [
+    "Persyaratan bagi lembaga sertifikasi SMKI",
+    "Kosakata dan definisi istilah SMKI",
+    "Persyaratan SMKI yang diaudit untuk sertifikasi",
+    "Panduan penerapan kontrol keamanan informasi"
+   ],
+   "a": 3,
+   "e": "27002 (judul 2022: Information security controls; di slide disebut code of practice) menjelaskan kontrol Annex A secara rinci. Persyaratan bagi lembaga sertifikasi ada di 27006, kosakata di 27000.",
+   "src": [
+    {
+     "k": "week1",
+     "at": "hlm. 23"
+    },
+    {
+     "k": "annexa",
+     "at": "hlm. 1"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Simulasi no. 10"
+  },
+  {
+   "id": "sim-11",
+   "desk": 1,
+   "bagian": "Keluarga ISO/IEC 27000 dan regulasi di Indonesia",
+   "type": "pg",
+   "q": "Menurut Permenkominfo No. 4 Tahun 2016, penyelenggara sistem elektronik kategori rendah wajib menerapkan ...",
+   "o": [
+    "ISO 31000",
+    "SNI ISO/IEC 27001",
+    "Pedoman Indeks KAMI",
+    "SNI ISO/IEC 27001 dan ketentuan regulator sektor"
+   ],
+   "a": 2,
+   "e": "Kategori strategis wajib SNI ISO/IEC 27001 plus ketentuan regulator sektor, kategori tinggi wajib SNI ISO/IEC 27001, kategori rendah menerapkan pedoman Indeks KAMI.",
+   "src": [
+    {
+     "k": "week1",
+     "at": "hlm. 21"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Simulasi no. 11"
+  },
+  {
+   "id": "sim-12",
+   "desk": 1,
+   "bagian": "Klausul 4 dan 5 dalam siklus PDCA",
+   "type": "pg",
+   "q": "Klausul ISO/IEC 27001:2022 yang berisi persyaratan dan tidak boleh dikecualikan bila organisasi mengklaim kesesuaian adalah ...",
+   "o": [
+    "Klausul 4 sampai 10 dan seluruh kontrol Annex A",
+    "Klausul 1 sampai 3",
+    "Klausul 0 sampai 10",
+    "Klausul 4 sampai 10"
+   ],
+   "a": 3,
+   "e": "Klausul 1 menyatakan bahwa pengecualian persyaratan klausul 4 sampai 10 tidak dapat diterima bila organisasi menyatakan sesuai standar. Klausul 1 sampai 3 memuat lingkup, rujukan normatif, dan istilah, sehingga tidak berisi persyaratan. Kontrol Annex A boleh dikecualikan dengan justifikasi di SoA.",
+   "src": [
+    {
+     "k": "iso27001",
+     "at": "hlm. 1"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Simulasi no. 12"
+  },
+  {
+   "id": "sim-13",
+   "desk": 1,
+   "bagian": "Klausul 4 dan 5 dalam siklus PDCA",
+   "type": "pg",
+   "q": "Menentukan isu eksternal dan internal yang relevan dan memengaruhi kemampuan SMKI mencapai hasil yang diharapkan adalah persyaratan klausul ...",
+   "o": [
+    "4.3 Menentukan ruang lingkup SMKI",
+    "4.2 Memahami kebutuhan dan harapan pihak berkepentingan",
+    "4.1 Memahami organisasi dan konteksnya",
+    "6.1.2 Penilaian risiko keamanan informasi"
+   ],
+   "a": 2,
+   "e": "4.1 meminta organisasi menentukan isu eksternal (hukum, teknologi, pasar) dan internal (budaya, nilai, kinerja). 4.2 membahas pihak berkepentingan, 4.3 ruang lingkup.",
+   "src": [
+    {
+     "k": "iso27001",
+     "at": "hlm. 1"
+    },
+    {
+     "k": "week1",
+     "at": "hlm. 49"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Simulasi no. 13"
+  },
+  {
+   "id": "sim-14",
+   "desk": 1,
+   "bagian": "Klausul 4 dan 5 dalam siklus PDCA",
+   "type": "pg",
+   "q": "Persyaratan baru pada klausul 4.2 ISO/IEC 27001:2022 adalah organisasi menentukan ...",
+   "o": [
+    "Persyaratan yang relevan dari pihak berkepentingan",
+    "Persyaratan pihak berkepentingan mana yang akan ditangani melalui SMKI",
+    "Pihak berkepentingan yang relevan dengan SMKI",
+    "Isu eksternal dan internal organisasi"
+   ],
+   "a": 1,
+   "e": "Poin c pada 4.2, yaitu persyaratan yang akan ditangani melalui SMKI, adalah tambahan versi 2022, sedangkan poin a dan b sudah ada di versi 2013. Perbandingan versi ini tidak tertulis di file mata kuliah, dan catatan Added pada slide Pertemuan 1 hlm. 50 menyebut tambahan lain, yaitu persyaratan pihak berkepentingan yang terkait perubahan iklim. Isu eksternal dan internal ada di 4.1.",
+   "src": [
+    {
+     "k": "iso27001",
+     "at": "hlm. 1"
+    },
+    {
+     "k": "week1",
+     "at": "hlm. 50"
+    }
+   ],
+   "kind": "penalaran",
+   "asal": "Simulasi no. 14"
+  },
+  {
+   "id": "sim-15",
+   "desk": 1,
+   "bagian": "Klausul 4 dan 5 dalam siklus PDCA",
+   "type": "pg",
+   "q": "Saat menentukan ruang lingkup SMKI (4.3), organisasi harus mempertimbangkan hal berikut, KECUALI ...",
+   "o": [
+    "Hasil audit internal tahun sebelumnya",
+    "Isu eksternal dan internal (4.1)",
+    "Persyaratan pihak berkepentingan (4.2)",
+    "Antarmuka dan ketergantungan antara aktivitas organisasi dan organisasi lain"
+   ],
+   "a": 0,
+   "e": "4.3 hanya menyebut tiga pertimbangan: isu pada 4.1, persyaratan pada 4.2, serta interfaces and dependencies. Hasil audit sebelumnya dipertimbangkan saat menyusun program audit (9.2.2).",
+   "src": [
+    {
+     "k": "iso27001",
+     "at": "hlm. 2"
+    },
+    {
+     "k": "week1",
+     "at": "hlm. 52"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Simulasi no. 15"
+  },
+  {
+   "id": "sim-16",
+   "desk": 1,
+   "bagian": "Klausul 4 dan 5 dalam siklus PDCA",
+   "type": "pg",
+   "q": "Pihak yang wajib menetapkan kebijakan keamanan informasi menurut ISO/IEC 27001 adalah ...",
+   "o": [
+    "Koordinator SMKI",
+    "Manajemen puncak",
+    "Auditor internal",
+    "Pemilik risiko"
+   ],
+   "a": 1,
+   "e": "Klausul 5.2 menyatakan top management shall establish an information security policy. Manajemen puncak juga menetapkan peran (5.3) dan melakukan tinjauan manajemen (9.3).",
+   "src": [
+    {
+     "k": "iso27001",
+     "at": "hlm. 3"
+    },
+    {
+     "k": "week1",
+     "at": "hlm. 57"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Simulasi no. 16"
+  },
+  {
+   "id": "sim-18",
+   "desk": 2,
+   "bagian": "Penilaian risiko menurut klausul 6.1.2",
+   "type": "pg",
+   "q": "Proses penilaian risiko (6.1.2) harus memastikan bahwa penilaian risiko yang diulang menghasilkan ...",
+   "o": [
+    "Nilai risiko yang selalu menurun dari penilaian sebelumnya",
+    "Hasil yang konsisten, valid, dan dapat dibandingkan",
+    "Persetujuan manajemen puncak atas setiap risiko",
+    "Jumlah risiko yang sama dengan tahun sebelumnya"
+   ],
+   "a": 1,
+   "e": "6.1.2 b: repeated information security risk assessments produce consistent, valid and comparable results. Nilai risiko bisa naik atau turun mengikuti kondisi.",
+   "src": [
+    {
+     "k": "iso27001",
+     "at": "hlm. 4"
+    },
+    {
+     "k": "week2",
+     "at": "hlm. 7"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Simulasi no. 18"
+  },
+  {
+   "id": "sim-19",
+   "desk": 2,
+   "bagian": "Penilaian risiko menurut klausul 6.1.2",
+   "type": "pg",
+   "q": "Urutan tahap penilaian risiko keamanan informasi pada klausul 6.1.2 yang benar adalah ...",
+   "o": [
+    "Analisis, identifikasi, evaluasi",
+    "Identifikasi, analisis, evaluasi",
+    "Identifikasi, evaluasi, perlakuan, analisis",
+    "Evaluasi, identifikasi, analisis"
+   ],
+   "a": 1,
+   "e": "6.1.2 c identifikasi risiko, d analisis (konsekuensi, kemungkinan, level risiko), e evaluasi (bandingkan dengan kriteria, prioritaskan). Perlakuan risiko ada di 6.1.3.",
+   "src": [
+    {
+     "k": "iso27001",
+     "at": "hlm. 4"
+    },
+    {
+     "k": "week2",
+     "at": "hlm. 7 sampai 8"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Simulasi no. 19"
+  },
+  {
+   "id": "sim-20",
+   "desk": 2,
+   "bagian": "Penilaian risiko menurut klausul 6.1.2",
+   "type": "pg",
+   "q": "Pada tahap identifikasi risiko (6.1.2 c), selain mengidentifikasi risiko hilangnya kerahasiaan, integritas, dan ketersediaan, organisasi juga harus ...",
+   "o": [
+    "Menyusun Pernyataan Keberlakuan (SoA)",
+    "Menghitung nilai aset dalam rupiah",
+    "Memilih kontrol dari Annex A",
+    "Mengidentifikasi pemilik risiko"
+   ],
+   "a": 3,
+   "e": "6.1.2 c 2 mewajibkan identify the risk owners. Pemilihan kontrol dan SoA termasuk perlakuan risiko (6.1.3).",
+   "src": [
+    {
+     "k": "iso27001",
+     "at": "hlm. 4"
+    },
+    {
+     "k": "week2",
+     "at": "hlm. 7"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Simulasi no. 20"
+  },
+  {
+   "id": "sim-21",
+   "desk": 2,
+   "bagian": "Sasaran keamanan informasi dan prinsip SMART",
+   "type": "pg",
+   "q": "Sasaran keamanan informasi (6.2) harus terukur ...",
+   "o": [
+    "Dalam bentuk persentase",
+    "Hanya untuk sasaran di tingkat direksi",
+    "Jika memungkinkan",
+    "Dalam setiap kondisi tanpa pengecualian"
+   ],
+   "a": 2,
+   "e": "6.2 b: be measurable (if practicable), artinya terukur jika memungkinkan. Sasaran juga harus konsisten dengan kebijakan, dipantau, dikomunikasikan, diperbarui, dan tersedia sebagai informasi terdokumentasi.",
+   "src": [
+    {
+     "k": "iso27001",
+     "at": "hlm. 5"
+    },
+    {
+     "k": "week2",
+     "at": "hlm. 21"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Simulasi no. 21"
+  },
+  {
+   "id": "sim-22",
+   "desk": 2,
+   "bagian": "Klausul 6.1.1 dan 6.3 · Tindakan umum dan perencanaan perubahan",
+   "type": "pg",
+   "q": "Klausul ISO/IEC 27001:2022 yang mensyaratkan perubahan pada SMKI dilakukan secara terencana adalah ...",
+   "o": [
+    "8.1 Perencanaan dan pengendalian operasional",
+    "10.1 Peningkatan berkelanjutan",
+    "6.3 Perencanaan perubahan",
+    "9.3 Tinjauan manajemen"
+   ],
+   "a": 2,
+   "e": "Klausul 6.3 Planning of changes meminta perubahan pada SMKI dilaksanakan secara terencana. 8.1 juga menyebut pengendalian perubahan, tetapi untuk perubahan terencana pada proses operasional dan dampak perubahan yang tidak disengaja.",
+   "src": [
+    {
+     "k": "iso27001",
+     "at": "hlm. 5"
+    },
+    {
+     "k": "week2",
+     "at": "hlm. 22"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Simulasi no. 22"
+  },
+  {
+   "id": "sim-23",
+   "desk": 2,
+   "bagian": "Klausul 7 · Dukungan",
+   "type": "pg",
+   "q": "Organisasi memberi pelatihan kepada admin jaringan yang belum kompeten, lalu menguji kemampuannya setelah pelatihan. Kegiatan menguji setelah pelatihan memenuhi persyaratan 7.2 tentang ...",
+   "o": [
+    "Menentukan kompetensi yang diperlukan",
+    "Menyimpan bukti kompetensi",
+    "Kepedulian (awareness)",
+    "Mengevaluasi efektivitas tindakan yang diambil"
+   ],
+   "a": 3,
+   "e": "7.2 c: ambil tindakan untuk memperoleh kompetensi dan evaluate the effectiveness of the actions taken. Bukti kompetensi (7.2 d) adalah catatan terdokumentasinya.",
+   "src": [
+    {
+     "k": "iso27001",
+     "at": "hlm. 6"
+    },
+    {
+     "k": "week2",
+     "at": "hlm. 38"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Simulasi no. 23"
+  },
+  {
+   "id": "sim-26",
+   "desk": 2,
+   "bagian": "Klausul 9 · Evaluasi kinerja",
+   "type": "pg",
+   "q": "Ketentuan bahwa metode yang dipilih sebaiknya menghasilkan hasil yang dapat dibandingkan dan direproduksi agar dianggap valid terdapat pada klausul ...",
+   "o": [
+    "9.1 Pemantauan, pengukuran, analisis, dan evaluasi",
+    "6.1.2 Penilaian risiko keamanan informasi",
+    "7.5 Informasi terdokumentasi",
+    "9.2 Audit internal"
+   ],
+   "a": 0,
+   "e": "9.1 b: methods selected should produce comparable and reproducible results. Jangan tertukar dengan 6.1.2 b yang meminta hasil penilaian risiko konsisten, valid, dan dapat dibandingkan.",
+   "src": [
+    {
+     "k": "iso27001",
+     "at": "hlm. 8"
+    },
+    {
+     "k": "week2",
+     "at": "hlm. 48"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Simulasi no. 26"
+  },
+  {
+   "id": "sim-27",
+   "desk": 2,
+   "bagian": "Klausul 9 · Evaluasi kinerja",
+   "type": "pg",
+   "q": "Audit internal (9.2) bertujuan memberi informasi apakah SMKI ...",
+   "o": [
+    "Sudah bebas dari seluruh risiko",
+    "Sesuai persyaratan organisasi sendiri dan standar, serta diterapkan dan dipelihara secara efektif",
+    "Menghasilkan keuntungan finansial",
+    "Sudah menerapkan seluruh kontrol Annex A dan siap diaudit lembaga sertifikasi"
+   ],
+   "a": 1,
+   "e": "9.2.1: audit internal menilai kesesuaian terhadap persyaratan organisasi sendiri dan persyaratan standar, serta apakah SMKI diterapkan dan dipelihara secara efektif.",
+   "src": [
+    {
+     "k": "iso27001",
+     "at": "hlm. 8 sampai 9"
+    },
+    {
+     "k": "week2",
+     "at": "hlm. 49"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Simulasi no. 27"
+  },
+  {
+   "id": "sim-30",
+   "desk": 2,
+   "bagian": "Klausul 10 · Peningkatan",
+   "type": "pg",
+   "q": "Ketika terjadi ketidaksesuaian, hal pertama yang disyaratkan klausul 10.2 adalah ...",
+   "o": [
+    "Mengganti kebijakan keamanan informasi",
+    "Bereaksi: mengendalikan dan mengoreksinya, serta menangani konsekuensinya",
+    "Menunggu audit internal berikutnya",
+    "Menganalisis akar penyebab terlebih dahulu sebelum mengambil tindakan apa pun"
+   ],
+   "a": 1,
+   "e": "10.2 a: react to the nonconformity, take action to control and correct it, deal with the consequences. Setelah itu evaluasi penyebab, laksanakan tindakan, tinjau efektivitasnya, dan ubah SMKI bila perlu.",
+   "src": [
+    {
+     "k": "iso27001",
+     "at": "hlm. 10"
+    },
+    {
+     "k": "week2",
+     "at": "hlm. 57"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Simulasi no. 30"
+  },
+  {
+   "id": "sim-31",
+   "desk": 2,
+   "bagian": "Penanganan risiko menurut klausul 6.1.3",
+   "type": "pg",
+   "q": "Pihak yang menyetujui rencana perlakuan risiko dan menerima risiko residual adalah ...",
+   "o": [
+    "Auditor internal (internal auditor)",
+    "Manajemen puncak (top management)",
+    "Koordinator SMKI (ISMS coordinator)",
+    "Pemilik risiko (risk owner)"
+   ],
+   "a": 3,
+   "e": "6.1.3 f meminta persetujuan pemilik risiko atas rencana perlakuan risiko dan penerimaan risiko sisa. Manajemen puncak adalah pilihan keliru yang umum: slide status risiko menyebut persetujuan pimpinan untuk risiko di atas Low yang tidak dapat ditangani tepat waktu, tetapi untuk rencana perlakuan, standar menunjuk pemilik risiko.",
+   "src": [
+    {
+     "k": "iso27001",
+     "at": "hlm. 5"
+    },
+    {
+     "k": "week2",
+     "at": "hlm. 12"
+    },
+    {
+     "k": "week2",
+     "at": "hlm. 11"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Simulasi no. 31"
+  },
+  {
+   "id": "sim-32",
+   "desk": 2,
+   "bagian": "Penanganan risiko menurut klausul 6.1.3",
+   "type": "pg",
+   "q": "Organisasi melarang penggunaan flashdisk di seluruh kantor untuk menghilangkan risiko penyebaran malware dari media lepas. Opsi perlakuan risiko ini adalah ...",
+   "o": [
+    "Mengalihkan risiko (transfer)",
+    "Menerima risiko (accept)",
+    "Mengurangi risiko (reduce)",
+    "Menghindari risiko (avoid)"
+   ],
+   "a": 3,
+   "e": "Menghentikan aktivitas yang menimbulkan risiko termasuk avoidance. Contoh di materi persis seperti ini: tidak menggunakan flash drive, menutup akses jaringan publik.",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 14"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Simulasi no. 32"
+  },
+  {
+   "id": "sim-33",
+   "desk": 2,
+   "bagian": "Penanganan risiko menurut klausul 6.1.3",
+   "type": "pg",
+   "q": "Perusahaan membeli asuransi siber untuk menanggung kerugian finansial akibat kebocoran data. Opsi perlakuan risiko ini adalah ...",
+   "o": [
+    "Menerima risiko (accept)",
+    "Mengalihkan risiko (transfer)",
+    "Mengurangi risiko (reduce)",
+    "Menghindari risiko (avoid)"
+   ],
+   "a": 1,
+   "e": "Mengasuransikan kerugian kepada pihak lain termasuk opsi transfer. Risikonya tetap ada, tetapi dampak finansialnya ditanggung pihak lain, sehingga ini berbeda dari mengurangi risiko dengan kontrol teknis.",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 14"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Simulasi no. 33"
+  },
+  {
+   "id": "sim-34",
+   "desk": 2,
+   "bagian": "Matriks 5 × 5 dan perhitungan skor",
+   "type": "pg",
+   "q": "Berdasarkan contoh matriks risiko pada materi (skor = kemungkinan × dampak), risiko dengan kemungkinan Moderate (4) dan dampak Large (100) masuk kategori ...",
+   "o": [
+    "Low",
+    "Medium",
+    "High",
+    "Very High"
+   ],
+   "a": 2,
+   "e": "4 × 100 = 400. Kriterianya: Low 1–50, Medium >50–200, High >200–500, Very High >500–2000. Jadi 400 masuk High.",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 10"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Simulasi no. 34"
+  },
+  {
+   "id": "sim-35",
+   "desk": 2,
+   "bagian": "Empat kategori skor dan batas waktu tindakan",
+   "type": "pg",
+   "q": "Menurut contoh status risiko pada materi, risiko berkategori Very High memerlukan tindakan korektif dalam waktu ...",
+   "o": [
+    "Paling lama 2 hari",
+    "3 sampai 14 hari",
+    "Lebih dari 14 hari",
+    "Tidak perlu tindakan, cukup dipantau"
+   ],
+   "a": 0,
+   "e": "Very High: very immediate corrective action (within 2 days). High: 3–14 hari. Moderate: jangka menengah (>14 hari). Low: dapat diterima dengan kontrol yang ada.",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 11"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Simulasi no. 35"
+  },
+  {
+   "id": "sim-36",
+   "desk": 3,
+   "bagian": "Isi dan dasar penyusunan SoA",
+   "type": "pg",
+   "q": "Isi Pernyataan Keberlakuan (Statement of Applicability) menurut 6.1.3 d mencakup hal berikut, KECUALI ...",
+   "o": [
+    "Status apakah kontrol sudah diterapkan atau belum",
+    "Nama vendor penyedia setiap kontrol",
+    "Justifikasi pencantuman kontrol",
+    "Kontrol yang diperlukan"
+   ],
+   "a": 1,
+   "e": "SoA memuat kontrol yang diperlukan, justifikasi pencantumannya, status diterapkan atau belum, dan justifikasi pengecualian kontrol Annex A. Nama vendor tidak termasuk.",
+   "src": [
+    {
+     "k": "iso27001",
+     "at": "hlm. 4 sampai 5"
+    },
+    {
+     "k": "soa",
+     "at": "hlm. 2"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Simulasi no. 36"
+  },
+  {
+   "id": "sim-38",
+   "desk": 2,
+   "bagian": "Penanganan risiko menurut klausul 6.1.3",
+   "type": "pg",
+   "q": "Setelah menentukan kontrol yang diperlukan, organisasi membandingkannya dengan Annex A (6.1.3 c). Tujuannya adalah ...",
+   "o": [
+    "Memastikan seluruh 93 kontrol diterapkan",
+    "Menghitung biaya penerapan kontrol",
+    "Mengganti kontrol buatan sendiri dengan kontrol Annex A",
+    "Memverifikasi tidak ada kontrol yang diperlukan yang terlewat"
+   ],
+   "a": 3,
+   "e": "6.1.3 c: compare the controls with those in Annex A and verify that no necessary controls have been omitted. Annex A tidak exhaustive, jadi kontrol tambahan di luar Annex A tetap boleh.",
+   "src": [
+    {
+     "k": "iso27001",
+     "at": "hlm. 4"
+    },
+    {
+     "k": "week2",
+     "at": "hlm. 13"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Simulasi no. 38"
+  },
+  {
+   "id": "sim-39",
+   "desk": 3,
+   "bagian": "Annex A sebagai daftar periksa klausul 6.1.3",
+   "type": "pg",
+   "q": "Jumlah kontrol dan tema pada Annex A ISO/IEC 27001:2022 adalah ...",
+   "o": [
+    "114 kontrol dalam 4 tema",
+    "93 kontrol dalam 14 domain",
+    "93 kontrol dalam 4 tema",
+    "114 kontrol dalam 14 domain"
+   ],
+   "a": 2,
+   "e": "Versi 2022 punya 93 kontrol dalam 4 tema: Organisasi 37, Orang 8, Fisik 14, Teknologi 34, yang dapat dihitung dari nomor kontrol pada tabel Annex A. Pilihan lain mencampur angka versi 2013, yaitu 114 kontrol dalam 14 domain (A.5 sampai A.18), yang tidak tertulis di file mata kuliah.",
+   "src": [
+    {
+     "k": "studisoa",
+     "at": "hlm. 2"
+    },
+    {
+     "k": "annexa",
+     "at": "hlm. 1 sampai 8"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Simulasi no. 39"
+  },
+  {
+   "id": "sim-40",
+   "desk": 3,
+   "bagian": "Annex A sebagai daftar periksa klausul 6.1.3",
+   "type": "pg",
+   "q": "Tema kontrol Annex A dengan jumlah kontrol paling banyak adalah ...",
+   "o": [
+    "Teknologi (technological)",
+    "Fisik (physical)",
+    "Orang (people)",
+    "Organisasi (organizational)"
+   ],
+   "a": 3,
+   "e": "Organisasi 37 kontrol (5.1–5.37), Teknologi 34 (8.1–8.34), Fisik 14 (7.1–7.14), Orang 8 (6.1–6.8).",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 1 sampai 8"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Simulasi no. 40"
+  },
+  {
+   "id": "sim-41",
+   "desk": 3,
+   "bagian": "A.5.1 sampai A.5.8 · Kebijakan, peran, dan pihak luar",
+   "type": "pg",
+   "q": "Berikut adalah kontrol baru di ISO/IEC 27001:2022, KECUALI ...",
+   "o": [
+    "5.23 Keamanan informasi untuk penggunaan layanan cloud",
+    "5.3 Pemisahan tugas (segregation of duties)",
+    "5.7 Intelijen ancaman (threat intelligence)",
+    "8.28 Pengodean aman (secure coding)"
+   ],
+   "a": 1,
+   "e": "Pemisahan tugas sudah ada di versi 2013. Kontrol baru 2022 ada 11: 5.7, 5.23, 5.30, 7.4, 8.9, 8.10, 8.11, 8.12, 8.16, 8.23, 8.28. File mata kuliah tidak menandai kontrol mana yang baru, sehingga daftar ini berasal dari ISO/IEC 27002:2022 dan soal ini bersifat penalaran.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 1 sampai 8"
+    }
+   ],
+   "kind": "penalaran",
+   "asal": "Simulasi no. 41"
+  },
+  {
+   "id": "sim-42",
+   "desk": 3,
+   "bagian": "A.5.15 sampai A.5.18 · Akses dan identitas",
+   "type": "situasi",
+   "q": "Seorang karyawan mengundurkan diri hari Jumat, tetapi akun VPN, email, dan ERP miliknya masih aktif pada hari Senin. Kontrol yang paling relevan adalah ...",
+   "o": [
+    "A.7.2 Pengendalian akses masuk fisik",
+    "A.5.12 Klasifikasi informasi",
+    "A.5.18 Hak akses",
+    "A.8.13 Pencadangan informasi (information backup)"
+   ],
+   "a": 2,
+   "e": "5.18 mengatur pemberian, peninjauan, perubahan, dan pencabutan hak akses, termasuk saat pegawai berhenti. Kontrol 7.2 hanya mengatur masuk ke area fisik, sehingga tidak mencabut akun VPN, email, dan ERP.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 2"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 29 sampai 30"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Simulasi no. 42"
+  },
+  {
+   "id": "sim-44",
+   "desk": 3,
+   "bagian": "A.7.1 sampai A.7.14 · Kontrol fisik",
+   "type": "situasi",
+   "q": "Dokumen berisi data pribadi pelanggan sering ditinggalkan di meja pegawai setelah jam kerja. Kontrol yang paling relevan adalah ...",
+   "o": [
+    "A.5.13 Pelabelan informasi",
+    "A.6.6 Perjanjian kerahasiaan atau nondisclosure agreement (NDA)",
+    "A.7.7 Meja bersih dan layar bersih (clear desk and clear screen)",
+    "A.7.10 Media penyimpanan"
+   ],
+   "a": 2,
+   "e": "7.7 mengatur agar dokumen dan media tidak ditinggalkan di meja dan layar dikunci saat ditinggal. Contoh yang sama ada di latihan Annex 6–8.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 5"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 20 sampai 21"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Simulasi no. 44"
+  },
+  {
+   "id": "sim-45",
+   "desk": 3,
+   "bagian": "A.8.25 sampai A.8.34 · Pengembangan dan pengujian",
+   "type": "situasi",
+   "q": "Programmer dapat mengubah kode aplikasi langsung di server produksi tanpa pengujian dan persetujuan. Kontrol yang paling relevan adalah ...",
+   "o": [
+    "A.8.32 Manajemen perubahan",
+    "A.6.3 Kesadaran, pendidikan, dan pelatihan keamanan informasi",
+    "A.8.7 Perlindungan terhadap malware",
+    "A.5.9 Inventarisasi informasi dan aset terkait lainnya"
+   ],
+   "a": 0,
+   "e": "8.32 mensyaratkan perubahan pada fasilitas pemrosesan informasi dan sistem informasi melalui prosedur manajemen perubahan, antara lain permintaan, penilaian, dan persetujuan. 8.31 tentang pemisahan lingkungan pengembangan, pengujian, dan produksi juga terkait, tetapi tidak ada di pilihan.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 7"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 73 sampai 75"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Simulasi no. 45"
+  },
+  {
+   "id": "sim-46",
+   "desk": 3,
+   "bagian": "A.6.1 sampai A.6.8 · Kontrol orang",
+   "type": "situasi",
+   "q": "Sebelum merekrut karyawan yang akan menangani data nasabah, perusahaan melakukan pemeriksaan latar belakang. Kontrol yang diterapkan adalah ...",
+   "o": [
+    "A.6.1 Penyaringan (screening)",
+    "A.6.2 Syarat dan ketentuan kerja",
+    "A.5.4 Tanggung jawab manajemen",
+    "A.6.4 Proses disipliner"
+   ],
+   "a": 0,
+   "e": "6.1 mengatur verifikasi latar belakang calon personel sebelum bergabung dan secara berkala, proporsional terhadap risiko dan klasifikasi informasi yang diakses.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 4"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 3"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Simulasi no. 46"
+  },
+  {
+   "id": "sim-47",
+   "desk": 3,
+   "bagian": "A.6.1 sampai A.6.8 · Kontrol orang",
+   "type": "situasi",
+   "q": "Karyawan yang menerima email phishing mencurigakan tidak tahu harus menghubungi siapa atau lewat saluran apa. Kontrol yang paling relevan adalah ...",
+   "o": [
+    "A.6.8 Pelaporan peristiwa keamanan informasi",
+    "A.5.28 Pengumpulan bukti",
+    "A.5.26 Respons terhadap insiden keamanan informasi",
+    "A.8.23 Penyaringan web (web filtering)"
+   ],
+   "a": 0,
+   "e": "6.8 mensyaratkan mekanisme bagi personel untuk melaporkan kejadian keamanan informasi yang diamati atau dicurigai melalui saluran yang tepat dan tepat waktu. 5.24 juga terkait karena menetapkan proses dan peran manajemen insiden.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 4"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 11"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Simulasi no. 47"
+  },
+  {
+   "id": "sim-48",
+   "desk": 3,
+   "bagian": "A.5.19 sampai A.5.23 · Pemasok dan layanan cloud",
+   "type": "situasi",
+   "q": "Kontrak dengan vendor payment gateway tidak memuat persyaratan keamanan informasi maupun hak audit keamanan. Kontrol yang paling relevan adalah ...",
+   "o": [
+    "A.5.22 Pemantauan, peninjauan, dan pengelolaan perubahan layanan pemasok",
+    "A.5.23 Keamanan informasi untuk penggunaan layanan cloud",
+    "A.5.20 Penanganan keamanan informasi dalam perjanjian dengan pemasok",
+    "A.6.6 Perjanjian kerahasiaan atau nondisclosure agreement (NDA)"
+   ],
+   "a": 2,
+   "e": "5.20 mensyaratkan persyaratan keamanan informasi yang relevan ditetapkan dan disepakati dalam perjanjian dengan setiap pemasok. 5.22 tentang pemantauan layanan pemasok setelah berjalan.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 2"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 32"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Simulasi no. 48"
+  },
+  {
+   "id": "sim-49",
+   "desk": 3,
+   "bagian": "A.5.24 sampai A.5.30 · Insiden dan keberlangsungan",
+   "type": "pg",
+   "q": "Kontrol 5.25 Penilaian dan keputusan atas kejadian keamanan informasi bertujuan ...",
+   "o": [
+    "Menanggapi insiden keamanan informasi sesuai prosedur yang terdokumentasi",
+    "Mengidentifikasi, mengumpulkan, dan menjaga bukti terkait kejadian keamanan",
+    "Memanfaatkan pengetahuan dari insiden untuk memperkuat kontrol keamanan",
+    "Menilai kejadian keamanan informasi dan memutuskan apakah termasuk insiden"
+   ],
+   "a": 3,
+   "e": "Tidak semua event adalah insiden. 5.25 meminta organisasi menilai event dan memutuskan apakah termasuk insiden. Respons insiden ada di 5.26, pembelajaran dari insiden di 5.27, pengumpulan bukti di 5.28.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 3"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 38 sampai 39"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Simulasi no. 49"
+  },
+  {
+   "id": "sim-50",
+   "desk": 3,
+   "bagian": "A.8.1 sampai A.8.8 · Perangkat, akses teknis, dan kerentanan",
+   "type": "situasi",
+   "q": "Sistem HR berisi data pribadi karyawan dapat diakses dari internet hanya dengan username dan password, padahal kebijakan mewajibkan MFA. Kontrol yang paling relevan adalah ...",
+   "o": [
+    "A.8.20 Keamanan jaringan",
+    "A.5.16 Manajemen identitas",
+    "A.8.5 Autentikasi yang aman",
+    "A.7.4 Pemantauan keamanan fisik"
+   ],
+   "a": 2,
+   "e": "8.5 mengatur teknologi dan prosedur autentikasi aman sesuai pembatasan akses dan kebijakan, termasuk MFA. 5.16 mengatur siklus hidup identitas (pembuatan sampai penghapusan akun).",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 6"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 37"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Simulasi no. 50"
+  },
+  {
+   "desk": 2,
+   "bagian": "Penilaian risiko menurut klausul 6.1.2",
+   "type": "pg",
+   "q": "Tim UPT TI sudah menghitung nilai setiap risiko pada sistem akademik. Langkah berikutnya pada tahap evaluasi risiko menurut 6.1.2 e adalah ...",
+   "o": [
+    "Menentukan pemilik risiko untuk setiap risiko yang sudah dihitung nilainya",
+    "Memilih kontrol dari Annex A untuk setiap risiko yang tercatat di daftar",
+    "Membandingkan nilai risiko dengan kriteria risiko dan menyusun prioritas",
+    "Mengidentifikasi ancaman baru terhadap aset yang berada dalam ruang lingkup"
+   ],
+   "a": 2,
+   "e": "Tahap evaluasi pada 6.1.2 e membandingkan hasil analisis dengan kriteria risiko, lalu memprioritaskan risiko untuk penanganan. Menentukan pemilik risiko termasuk tahap identifikasi (6.1.2 c), dan memilih kontrol termasuk penanganan risiko (6.1.3).",
+   "src": [
+    {
+     "k": "iso27001",
+     "at": "hlm. 4"
+    },
+    {
+     "k": "week2",
+     "at": "hlm. 8"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru",
+   "id": "w8-001"
+  },
+  {
+   "desk": 2,
+   "bagian": "Penilaian risiko menurut klausul 6.1.2",
+   "type": "pg",
+   "q": "Kriteria risiko yang harus ditetapkan dan dipelihara menurut 6.1.2 a memuat ...",
+   "o": [
+    "Daftar kontrol Annex A yang dipilih untuk setiap risiko",
+    "Kriteria penerimaan risiko",
+    "Jadwal audit internal tahunan",
+    "Sasaran keamanan informasi pada setiap fungsi"
+   ],
+   "a": 1,
+   "e": "Pada 6.1.2 a, kriteria risiko mencakup kriteria penerimaan risiko dan kriteria penilaian risiko (menurut slide: waktu atau kondisi pelaksanaan penilaian). Daftar kontrol dihasilkan oleh 6.1.3, sedangkan sasaran diatur di 6.2.",
+   "src": [
+    {
+     "k": "iso27001",
+     "at": "hlm. 4"
+    },
+    {
+     "k": "week2",
+     "at": "hlm. 7"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru",
+   "id": "w8-002"
+  },
+  {
+   "desk": 2,
+   "bagian": "Matriks 5 × 5 dan perhitungan skor",
+   "type": "pg",
+   "q": "Pada matriks contoh dosen, Laboratorium Komputer menilai risiko pencurian data praktikum dengan kemungkinan Often (8) dan dampak Minor (10). Nilai dan kategori risikonya adalah ...",
+   "o": [
+    "18, Low",
+    "80, Medium",
+    "80, High",
+    "800, Very High"
+   ],
+   "a": 1,
+   "e": "Skor adalah hasil kali kemungkinan dan dampak: 8 × 10 = 80. Rentang di atas 50 sampai 200 adalah Medium. Angka 18 muncul bila kedua nilai dijumlahkan, padahal matriks memakai perkalian.",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 10"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru",
+   "id": "w8-003"
+  },
+  {
+   "desk": 2,
+   "bagian": "Matriks 5 × 5 dan perhitungan skor",
+   "type": "pg",
+   "q": "Kemungkinan akun dosen lama tidak dinonaktifkan dinilai Very rare (1) dan dampaknya Medium (50) pada matriks contoh dosen. Skor dan kategorinya adalah ...",
+   "o": [
+    "50, Medium",
+    "51, Medium",
+    "50, Low",
+    "5, Low"
+   ],
+   "a": 2,
+   "e": "Skor 1 × 50 = 50. Kriteria Low adalah 1 sampai 50 dan batas atasnya termasuk dalam kategori itu, sehingga skor 50 masih Low. Medium baru dimulai di atas 50.",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 10"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru",
+   "id": "w8-004"
+  },
+  {
+   "desk": 2,
+   "bagian": "Matriks 5 × 5 dan perhitungan skor",
+   "type": "pg",
+   "q": "Selama ujian online, kemungkinan server e-learning tersendat dinilai Very often (10) dengan dampak Medium (50). Skor dan kategorinya menurut matriks contoh dosen adalah ...",
+   "o": [
+    "500, Very High",
+    "500, High",
+    "60, Medium",
+    "1000, Very High"
+   ],
+   "a": 1,
+   "e": "Skor 10 × 50 = 500. Kategori High mencakup di atas 200 sampai 500 dan batas atasnya termasuk, sehingga 500 masih High. Very High dimulai di atas 500.",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 10"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru",
+   "id": "w8-005"
+  },
+  {
+   "desk": 2,
+   "bagian": "Empat kategori skor dan batas waktu tindakan",
+   "type": "pg",
+   "q": "Risiko server SIAKAD tidak dapat diakses saat pengisian KRS dinilai Moderate (4) dengan dampak Very large (200). Menurut slide dosen, kategori dan batas waktu tindakan korektifnya adalah ...",
+   "o": [
+    "High, dalam 3 sampai 14 hari",
+    "Very High, lebih dari 14 hari",
+    "Very High, dalam 2 hari",
+    "High, dalam 2 hari"
+   ],
+   "a": 2,
+   "e": "Skor 4 × 200 = 800, yang berada di atas 500 sampai 2000 dan masuk Very High. Slide status risiko meminta tindakan korektif yang paling segera untuk kategori ini, yaitu dalam 2 hari. Batas 3 sampai 14 hari berlaku untuk High.",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 10 sampai 11"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru",
+   "id": "w8-006"
+  },
+  {
+   "desk": 2,
+   "bagian": "Empat kategori skor dan batas waktu tindakan",
+   "type": "pg",
+   "q": "Risiko akun dosen lama tidak dinonaktifkan dinilai Very rare (1) dengan dampak Large (100). Pada slide status risiko, kategori hasil perhitungannya disebut Moderate. Tindakan yang diperlukan adalah ...",
+   "o": [
+    "Tindakan korektif dalam 2 hari",
+    "Tindakan korektif segera dalam 3 sampai 14 hari",
+    "Tindakan korektif jangka menengah, lebih dari 14 hari",
+    "Diterima dengan menjalankan kontrol yang sudah ada"
+   ],
+   "a": 2,
+   "e": "Skor 1 × 100 = 100, yaitu Medium (di atas 50 sampai 200), yang pada slide status risiko disebut Moderate. Kategori ini memerlukan tindakan korektif jangka menengah, yaitu lebih dari 14 hari. Batas 3 sampai 14 hari berlaku untuk High.",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 10 sampai 11"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru",
+   "id": "w8-007"
+  },
+  {
+   "desk": 2,
+   "bagian": "Empat kategori skor dan batas waktu tindakan",
+   "type": "pg",
+   "q": "Risiko dengan kemungkinan Moderate (4) dan dampak Minor (10) diperiksa pada slide status risiko. Hasilnya, risiko ini ...",
+   "o": [
+    "Perlu tindakan korektif jangka menengah, lebih dari 14 hari",
+    "Perlu tindakan korektif segera dalam 3 sampai 14 hari",
+    "Dapat diterima dengan tetap menjalankan atau memperbaiki kontrol yang ada",
+    "Perlu tindakan korektif yang paling mendesak, dalam 2 hari"
+   ],
+   "a": 2,
+   "e": "Skor 4 × 10 = 40 dan termasuk Low (1 sampai 50). Slide status risiko menyatakan risiko Low dapat diterima dengan tetap menjalankan atau memperbaiki kontrol yang ada. Tindakan jangka menengah berlaku untuk Medium, yang disebut Moderate pada slide status.",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 10 sampai 11"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru",
+   "id": "w8-008"
+  },
+  {
+   "desk": 2,
+   "bagian": "Empat kategori skor dan batas waktu tindakan",
+   "type": "pg",
+   "q": "Risiko berkategori High belum dapat ditangani dalam 14 hari karena perangkat penggantinya masih dalam pengadaan. Menurut catatan pengecualian pada slide status risiko, hal yang harus dilakukan adalah ...",
+   "o": [
+    "Skor risiko diturunkan menjadi Low agar tidak melewati batas waktu",
+    "Risiko dikeluarkan dari daftar sampai perangkat penggantinya tiba",
+    "Kepala unit menerima risiko itu sendiri tanpa persetujuan siapa pun",
+    "Penerimaan risiko dinyatakan dan disetujui pimpinan beserta rencana perbaikan baru"
+   ],
+   "a": 3,
+   "e": "Catatan pengecualian menyatakan bahwa risiko di atas Low yang tidak dapat ditangani dalam batas waktunya harus dinyatakan diterima dan disetujui pimpinan, disertai rencana perbaikan yang baru. Menurunkan skor atau menghapus risiko dari daftar tidak mengubah kondisi risikonya.",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 11"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru",
+   "id": "w8-009"
+  },
+  {
+   "desk": 2,
+   "bagian": "Penanganan risiko menurut klausul 6.1.3",
+   "type": "pg",
+   "q": "Fakultas memasang antivirus, firewall, dan pemantauan log akses jaringan untuk menekan risiko malware pada komputer laboratorium. Opsi penanganan risiko ini adalah ...",
+   "o": [
+    "Menghindari risiko (avoid)",
+    "Mengurangi risiko (reduce)",
+    "Mengalihkan risiko (transfer)",
+    "Menerima risiko (accept)"
+   ],
+   "a": 1,
+   "e": "Memasang kontrol seperti antivirus, firewall, dan pemantauan log menurunkan kemungkinan atau dampak risiko, yaitu opsi mengurangi. Menghindari berarti menghentikan kegiatan penyebab risiko, misalnya melarang flash drive.",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 14"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru",
+   "id": "w8-010"
+  },
+  {
+   "desk": 2,
+   "bagian": "Penanganan risiko menurut klausul 6.1.3",
+   "type": "pg",
+   "q": "Perpustakaan kampus memutuskan membiarkan risiko salah cetak kartu anggota karena kerugiannya tidak signifikan, tanpa menambah kontrol apa pun. Opsi penanganan risiko ini adalah ...",
+   "o": [
+    "Mengurangi risiko (reduce)",
+    "Mengalihkan risiko (transfer)",
+    "Menghindari risiko (avoid)",
+    "Menerima risiko (accept)"
+   ],
+   "a": 3,
+   "e": "Membiarkan risiko terjadi karena kerugiannya kecil adalah opsi menerima risiko menurut contoh dosen. Mengurangi berarti menambah kontrol, dan mengalihkan berarti memindahkan kerugian ke pihak lain, misalnya lewat asuransi.",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 14"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru",
+   "id": "w8-011"
+  },
+  {
+   "desk": 2,
+   "bagian": "Penanganan risiko menurut klausul 6.1.3",
+   "type": "bs",
+   "q": "Risiko yang diputuskan untuk diterima tidak perlu disetujui siapa pun karena tidak ada kontrol tambahan yang dipasang.",
+   "o": [
+    "Benar",
+    "Salah"
+   ],
+   "a": 1,
+   "e": "6.1.3 f meminta pemilik risiko menyetujui rencana perlakuan risiko dan menerima risiko sisa. Slide status risiko juga menyatakan bahwa risiko di atas Low yang terpaksa diterima karena tidak dapat ditangani tepat waktu harus dinyatakan dan disetujui pimpinan. Memutuskan menerima risiko tetap memerlukan persetujuan.",
+   "src": [
+    {
+     "k": "iso27001",
+     "at": "hlm. 5"
+    },
+    {
+     "k": "week2",
+     "at": "hlm. 11 sampai 12"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru",
+   "id": "w8-012"
+  },
+  {
+   "desk": 2,
+   "bagian": "Sasaran keamanan informasi dan prinsip SMART",
+   "type": "pg",
+   "q": "Sasaran keamanan informasi berbunyi: \"Kepala UPT TI menurunkan jumlah akun dosen yang haknya belum ditinjau menjadi nol.\" Unsur SMART yang belum terpenuhi adalah ...",
+   "o": [
+    "Specific",
+    "Measurable",
+    "Assignable",
+    "Time"
+   ],
+   "a": 3,
+   "e": "Sasaran itu sudah menyebut apa yang dikerjakan (Specific), ukurannya yaitu nol akun (Measurable), dan penanggung jawabnya yaitu Kepala UPT TI (Assignable). Unsur Time belum ada karena tidak ada rentang waktu pencapaian.",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 23"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru",
+   "id": "w8-013"
+  },
+  {
+   "desk": 2,
+   "bagian": "Sasaran keamanan informasi dan prinsip SMART",
+   "type": "pg",
+   "q": "Sasaran keamanan informasi berbunyi: \"Pelatihan kewaspadaan phishing bagi seluruh staf administrasi fakultas selesai dilaksanakan sebelum akhir Desember 2026.\" Unsur SMART yang belum terpenuhi adalah ...",
+   "o": [
+    "Specific",
+    "Assignable",
+    "Measurable",
+    "Time"
+   ],
+   "a": 1,
+   "e": "Sasaran itu sudah jelas isinya (Specific), terukur karena mencakup seluruh staf (Measurable), dan punya batas waktu (Time). Tidak ada individu atau kelompok yang ditugaskan mengerjakannya, sehingga unsur Assignable belum terpenuhi.",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 23"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru",
+   "id": "w8-014"
+  },
+  {
+   "desk": 2,
+   "bagian": "Sasaran keamanan informasi dan prinsip SMART",
+   "type": "pg",
+   "q": "Saat merencanakan cara mencapai sasaran keamanan informasi menurut 6.2, organisasi harus menentukan hal berikut, KECUALI ...",
+   "o": [
+    "Sumber daya yang diperlukan",
+    "Siapa yang bertanggung jawab",
+    "Jumlah kontrol Annex A yang akan dikecualikan di SoA",
+    "Kapan sasaran itu selesai dicapai"
+   ],
+   "a": 2,
+   "e": "6.2 h sampai l meminta organisasi menentukan apa yang akan dilakukan, sumber daya, penanggung jawab, waktu penyelesaian, dan cara mengevaluasi hasil. Jumlah kontrol yang dikecualikan adalah isi SoA pada 6.1.3 d.",
+   "src": [
+    {
+     "k": "iso27001",
+     "at": "hlm. 5"
+    },
+    {
+     "k": "week2",
+     "at": "hlm. 22"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru",
+   "id": "w8-015"
+  },
+  {
+   "desk": 2,
+   "bagian": "Sasaran keamanan informasi dan prinsip SMART",
+   "type": "pg",
+   "q": "Sasaran keamanan informasi berbunyi: \"Satu staf paruh waktu menyelesaikan penilaian risiko seluruh unit kampus dalam dua hari kerja, dan Kepala UPT TI melaporkan hasilnya.\" Unsur SMART yang paling lemah adalah ...",
+   "o": [
+    "Specific",
+    "Measurable",
+    "Time",
+    "Realistic"
+   ],
+   "a": 3,
+   "e": "Isi, ukuran, penanggung jawab, dan waktu sudah disebut. Beban pekerjaan itu terlalu besar untuk satu staf paruh waktu dalam dua hari, sehingga unsur Realistic, yaitu layak menurut sumber daya yang ada, tidak terpenuhi.",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 23"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru",
+   "id": "w8-016"
+  },
+  {
+   "desk": 3,
+   "bagian": "Annex A sebagai daftar periksa klausul 6.1.3",
+   "type": "pg",
+   "q": "Tabel A.1 pada Annex A ISO/IEC 27001:2022 diturunkan dari dan selaras dengan standar ...",
+   "o": [
+    "ISO/IEC 27005:2018 tentang manajemen risiko keamanan informasi",
+    "ISO/IEC 27002:2022, klausul 5 sampai 8",
+    "ISO/IEC 27000:2018 tentang gambaran umum dan kosakata",
+    "ISO 31000:2018 tentang prinsip dan pedoman manajemen risiko"
+   ],
+   "a": 1,
+   "e": "Annex A menyatakan bahwa kontrol pada Tabel A.1 diturunkan langsung dari ISO/IEC 27002:2022 klausul 5 sampai 8 dan dipakai bersama 6.1.3. Standar lain pada pilihan adalah keluarga yang membahas risiko dan istilah.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 1"
+    },
+    {
+     "k": "week1",
+     "at": "hlm. 23"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru",
+   "id": "w8-017"
+  },
+  {
+   "desk": 3,
+   "bagian": "Annex A sebagai daftar periksa klausul 6.1.3",
+   "type": "bs",
+   "q": "Seluruh 93 kontrol Annex A wajib diterapkan oleh organisasi yang menyatakan sesuai dengan ISO/IEC 27001:2022.",
+   "o": [
+    "Benar",
+    "Salah"
+   ],
+   "a": 1,
+   "e": "Hanya persyaratan klausul 4 sampai 10 yang tidak boleh dikecualikan. Kontrol Annex A boleh tidak dipilih bila organisasi mencantumkan justifikasi pengecualiannya di SoA (6.1.3 d).",
+   "src": [
+    {
+     "k": "iso27001",
+     "at": "hlm. 1"
+    },
+    {
+     "k": "iso27001",
+     "at": "hlm. 4 sampai 5"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru",
+   "id": "w8-018"
+  },
+  {
+   "desk": 3,
+   "bagian": "Tema Organisasi dan tema Orang",
+   "type": "pg",
+   "q": "Kontrol 5.23 Keamanan informasi untuk penggunaan layanan cloud termasuk dalam tema ...",
+   "o": [
+    "Teknologi",
+    "Organisasi",
+    "Fisik",
+    "Orang"
+   ],
+   "a": 1,
+   "e": "Nomor 5 pada Annex A adalah tema Organisasi (5.1 sampai 5.37), dan 5.23 berada di dalamnya. Layanan cloud memang bersifat teknis, tetapi kontrol 5.23 mengatur proses perolehan, penggunaan, pengelolaan, dan keluar dari layanan, sehingga ditempatkan pada tema Organisasi.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 2"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru",
+   "id": "w8-019"
+  },
+  {
+   "desk": 3,
+   "bagian": "Tema Organisasi dan tema Orang",
+   "type": "pg",
+   "q": "Semua kontrol berikut termasuk tema Orang, KECUALI ...",
+   "o": [
+    "A.6.1 Penyaringan atau pemeriksaan latar belakang (screening)",
+    "A.6.3 Kesadaran, pendidikan, dan pelatihan keamanan informasi",
+    "A.6.6 Perjanjian kerahasiaan atau nondisclosure agreement (NDA)",
+    "A.5.4 Tanggung jawab manajemen"
+   ],
+   "a": 3,
+   "e": "Tema Orang mencakup 6.1 sampai 6.8. Kontrol 5.4 Tanggung jawab manajemen bernomor 5 sehingga termasuk tema Organisasi, walaupun isinya menyangkut perilaku personel.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 1"
+    },
+    {
+     "k": "annexa",
+     "at": "hlm. 4"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru",
+   "id": "w8-020"
+  },
+  {
+   "desk": 3,
+   "bagian": "Tema Organisasi dan tema Orang",
+   "type": "bs",
+   "q": "Kontrol 6.8 Pelaporan peristiwa keamanan informasi termasuk tema Organisasi karena berhubungan dengan penanganan insiden.",
+   "o": [
+    "Benar",
+    "Salah"
+   ],
+   "a": 1,
+   "e": "Kontrol 6.8 bernomor 6 sehingga berada pada tema Orang. Ia mengatur mekanisme bagi personel untuk melaporkan peristiwa yang diamati atau dicurigai, sedangkan penanganan insiden oleh organisasi diatur pada kontrol 5.24 sampai 5.28 di tema Organisasi.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 3 sampai 4"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru",
+   "id": "w8-021"
+  },
+  {
+   "desk": 3,
+   "bagian": "Tema Fisik dan tema Teknologi",
+   "type": "pg",
+   "q": "Kontrol 7.7 Meja bersih dan layar bersih (clear desk and clear screen) termasuk dalam tema ...",
+   "o": [
+    "Teknologi",
+    "Orang",
+    "Fisik",
+    "Organisasi"
+   ],
+   "a": 2,
+   "e": "Nomor 7 pada Annex A adalah tema Fisik (7.1 sampai 7.14). Kontrol 7.7 mengatur kertas dan media lepas di meja serta layar yang ditinggalkan, sehingga walaupun menyebut layar, ia tidak termasuk tema Teknologi.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 5"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru",
+   "id": "w8-022"
+  },
+  {
+   "desk": 3,
+   "bagian": "Tema Fisik dan tema Teknologi",
+   "type": "pg",
+   "q": "Kontrol 8.1 Perangkat endpoint pengguna, yang melindungi informasi pada laptop dan ponsel pegawai, termasuk dalam tema ...",
+   "o": [
+    "Teknologi",
+    "Fisik",
+    "Orang",
+    "Organisasi"
+   ],
+   "a": 0,
+   "e": "Nomor 8 pada Annex A adalah tema Teknologi (8.1 sampai 8.34), dan 8.1 berada di dalamnya. Laptop dan ponsel memang berwujud fisik, tetapi kontrol 8.1 melindungi informasi di perangkat itu dengan sarana teknis.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 5"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru",
+   "id": "w8-023"
+  },
+  {
+   "desk": 3,
+   "bagian": "Tema Fisik dan tema Teknologi",
+   "type": "bs",
+   "q": "Kontrol 7.12 Keamanan pengabelan termasuk tema Teknologi karena berkaitan dengan jaringan.",
+   "o": [
+    "Benar",
+    "Salah"
+   ],
+   "a": 1,
+   "e": "Kontrol 7.12 bernomor 7 sehingga termasuk tema Fisik. Isinya melindungi kabel daya dan kabel data dari penyadapan, gangguan, dan kerusakan, sedangkan keamanan jaringan sebagai sistem diatur pada 8.20 di tema Teknologi.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 5"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru",
+   "id": "w8-024"
+  },
+  {
+   "desk": 3,
+   "bagian": "Isi dan dasar penyusunan SoA",
+   "type": "pg",
+   "q": "Gambaran Statement of Applicability (SoA) yang sesuai dengan slide Pertemuan 7 adalah ...",
+   "o": [
+    "Dokumen yang mendaftar seluruh kontrol Annex A, menyatakan berlaku atau tidak, dan sejauh mana tiap kontrol diterapkan",
+    "Dokumen yang hanya mendaftar kontrol yang sudah diterapkan, lengkap dengan bukti pelaksanaannya",
+    "Dokumen yang memuat nilai risiko seluruh aset beserta pemilik dan batas waktu penanganannya",
+    "Dokumen yang memuat jadwal audit internal beserta daftar auditor yang ditunjuk setiap tahun"
+   ],
+   "a": 0,
+   "e": "Slide Pertemuan 7 menyebut SoA sebagai dokumen yang mendaftar seluruh kontrol Annex A, menyatakan apakah tiap kontrol berlaku dengan pembenaran, dan apakah sudah diterapkan penuh, sebagian, atau belum. Nilai risiko ada pada hasil penilaian risiko, bukan di SoA.",
+   "src": [
+    {
+     "k": "soa",
+     "at": "hlm. 2"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru",
+   "id": "w8-025"
+  },
+  {
+   "desk": 3,
+   "bagian": "Isi dan dasar penyusunan SoA",
+   "type": "soa",
+   "q": "Seluruh aplikasi kampus dikembangkan sendiri oleh tim UPT TI, dan tidak ada pihak ketiga yang mengembangkan perangkat lunak untuk kampus. Baris SoA untuk kontrol 8.30 Pengembangan yang dialihdayakan paling tepat diisi ...",
+   "o": [
+    "Applicable, Belum Diterapkan, karena kontrol Annex A pada dasarnya wajib diterapkan",
+    "Not Applicable, dengan justifikasi bahwa tidak ada pengembangan yang dialihdayakan",
+    "Applicable, Sudah Diterapkan Penuh, karena pengembangan internal sudah berjalan baik",
+    "Kontrol 8.30 dihapus dari SoA karena tidak diperlukan oleh kampus"
+   ],
+   "a": 1,
+   "e": "SoA mendaftar seluruh kontrol Annex A. Kontrol yang tidak diperlukan tetap dicantumkan sebagai Not Applicable beserta justifikasi pengecualiannya (6.1.3 d). Kontrol tidak dihapus dari daftar, dan keberlakuannya ditentukan oleh kebutuhan, bukan oleh baik atau buruknya pengembangan internal.",
+   "src": [
+    {
+     "k": "iso27001",
+     "at": "hlm. 4 sampai 5"
+    },
+    {
+     "k": "soa",
+     "at": "hlm. 2"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru",
+   "id": "w8-026"
+  },
+  {
+   "desk": 3,
+   "bagian": "Isi dan dasar penyusunan SoA",
+   "type": "soa",
+   "q": "UPT TI memiliki daftar inventaris seluruh aset informasi kampus, setiap aset sudah ditetapkan pemiliknya, dan daftar itu diperbarui setiap semester. Baris SoA untuk kontrol 5.9 Inventarisasi informasi dan aset terkait lainnya paling tepat diisi ...",
+   "o": [
+    "Applicable, Belum Diterapkan",
+    "Applicable, Sebagian Diterapkan",
+    "Applicable, Sudah Diterapkan Penuh",
+    "Not Applicable"
+   ],
+   "a": 2,
+   "e": "Kontrol 5.9 diperlukan oleh kampus, jadi barisnya Applicable. Kontrol itu meminta inventaris beserta pemilik yang dibuat dan dipelihara, dan kedua hal itu sudah berjalan, sehingga status implementasinya Sudah Diterapkan Penuh.",
+   "src": [
+    {
+     "k": "soa",
+     "at": "hlm. 2"
+    },
+    {
+     "k": "annexa",
+     "at": "hlm. 1"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru",
+   "id": "w8-027"
+  },
+  {
+   "desk": 3,
+   "bagian": "Templat SoA dan kasus FintechPintar",
+   "type": "soa",
+   "q": "Pada kasus FintechPintar, area server utama dikunci, tetapi pintu masuk ruang kerja di gedung bersama terbuka bebas untuk umum pada jam operasional. Misalkan perusahaan menetapkan ruang kerjanya sebagai area yang perlu pengendalian akses masuk. Baris SoA untuk kontrol 7.2 Pengendalian akses masuk fisik paling tepat diisi ...",
+   "o": [
+    "Applicable, Belum Diterapkan",
+    "Applicable, Sebagian Diterapkan",
+    "Applicable, Sudah Diterapkan Penuh",
+    "Not Applicable, karena gedung bersama dikelola pihak lain"
+   ],
+   "a": 1,
+   "e": "FintechPintar tetap perlu mengendalikan akses ke ruang kerjanya, jadi kontrol 7.2 Applicable. Pengendalian baru ada di area server dan belum di pintu ruang kerja, sehingga statusnya Sebagian Diterapkan. Gedung bersama tidak menghapus kewajiban mengamankan area yang disewa perusahaan.",
+   "src": [
+    {
+     "k": "studisoa",
+     "at": "hlm. 1 sampai 2"
+    },
+    {
+     "k": "annexa",
+     "at": "hlm. 4"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas SoA kasus 3",
+   "id": "w8-028"
+  },
+  {
+   "desk": 3,
+   "bagian": "Templat SoA dan kasus FintechPintar",
+   "type": "soa",
+   "q": "Kontrak FintechPintar dengan empat vendor tidak memuat SLA maupun klausul audit keamanan yang mengikat. Misalkan tidak ada pula persyaratan keamanan informasi lain dalam kontrak itu. Baris SoA untuk kontrol 5.20 Penanganan keamanan informasi dalam perjanjian dengan pemasok paling tepat diisi ...",
+   "o": [
+    "Applicable, Sebagian Diterapkan, karena kontrak kerja sama sudah ada",
+    "Applicable, Sudah Diterapkan Penuh, karena vendor sudah terintegrasi",
+    "Applicable, Belum Diterapkan",
+    "Not Applicable, karena vendor bukan karyawan perusahaan"
+   ],
+   "a": 2,
+   "e": "FintechPintar memakai pemasok yang memproses transaksi dan data, sehingga 5.20 Applicable. Kontrol itu meminta persyaratan keamanan informasi ditetapkan dan disepakati dengan setiap pemasok. Kontrak tanpa persyaratan semacam itu belum memenuhinya, jadi statusnya Belum Diterapkan walaupun kontrak kerja sama sudah ada.",
+   "src": [
+    {
+     "k": "studisoa",
+     "at": "hlm. 2"
+    },
+    {
+     "k": "annexa",
+     "at": "hlm. 2"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 32"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas SoA kasus 5",
+   "id": "w8-029"
+  },
+  {
+   "desk": 3,
+   "bagian": "Templat SoA dan kasus FintechPintar",
+   "type": "soa",
+   "q": "Kasus FintechPintar menyebut beberapa staf pemasaran membawa tablet pribadi berisi data kontak prospek tanpa enkripsi disk penuh. Misalkan laptop kantor sudah dienkripsi dan dikelola perusahaan, sedangkan tablet pribadi belum. Baris SoA untuk kontrol 8.1 Perangkat endpoint pengguna paling tepat diisi ...",
+   "o": [
+    "Applicable, Belum Diterapkan",
+    "Applicable, Sudah Diterapkan Penuh",
+    "Applicable, Sebagian Diterapkan",
+    "Not Applicable, karena tablet adalah milik pribadi staf"
+   ],
+   "a": 2,
+   "e": "Perangkat endpoint pengguna memuat data nasabah prospek, jadi 8.1 Applicable. Perlindungan sudah berjalan pada laptop kantor tetapi belum pada tablet pribadi, sehingga statusnya Sebagian Diterapkan. Kepemilikan pribadi tidak membuat kontrol menjadi Not Applicable, karena data perusahaan tetap tersimpan di perangkat itu.",
+   "src": [
+    {
+     "k": "studisoa",
+     "at": "hlm. 1"
+    },
+    {
+     "k": "annexa",
+     "at": "hlm. 5"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas SoA kasus 1",
+   "id": "w8-030"
+  },
+  {
+   "desk": 3,
+   "bagian": "Templat SoA dan kasus FintechPintar",
+   "type": "pg",
+   "q": "Pada sheet kedua templat SoA, baris kontrol A.6.7 Kerja jarak jauh (remote working) memiliki isi kolom Tema Kontrol ...",
+   "o": [
+    "Organizational",
+    "Physical",
+    "People",
+    "Technological"
+   ],
+   "a": 2,
+   "e": "Templat mencantumkan tema tiap kontrol dengan empat nama: Organizational, People, Physical, dan Technological. Kontrol 6.7 bernomor 6 sehingga temanya People.",
+   "src": [
+    {
+     "k": "templatesoa",
+     "at": "sheet 2"
+    },
+    {
+     "k": "annexa",
+     "at": "hlm. 4"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru",
+   "id": "w8-031"
+  },
+  {
+   "desk": 3,
+   "bagian": "Dari kondisi nyata ke baris SoA",
+   "type": "soa",
+   "q": "Kampus menyimpulkan dari penilaian risikonya bahwa data akademik perlu dicadangkan. Saat ini belum ada jadwal backup dan belum pernah ada pengujian pemulihan. Baris SoA untuk kontrol 8.13 Pencadangan informasi paling tepat diisi ...",
+   "o": [
+    "Not Applicable, karena backup belum dijalankan",
+    "Applicable, Sudah Diterapkan Penuh",
+    "Applicable, Sebagian Diterapkan",
+    "Applicable, Belum Diterapkan"
+   ],
+   "a": 3,
+   "e": "Keberlakuan ditentukan oleh kebutuhan, dan penilaian risiko sudah menunjukkan bahwa backup diperlukan, sehingga barisnya Applicable. Karena belum ada yang berjalan, status implementasinya Belum Diterapkan. Kontrol yang diperlukan tetapi belum dijalankan tidak berubah menjadi Not Applicable.",
+   "src": [
+    {
+     "k": "soa",
+     "at": "hlm. 2"
+    },
+    {
+     "k": "annexa",
+     "at": "hlm. 6"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru",
+   "id": "w8-032"
+  },
+  {
+   "desk": 3,
+   "bagian": "Dari kondisi nyata ke baris SoA",
+   "type": "soa",
+   "q": "Log aplikasi SIAKAD sudah dicatat, disimpan, dan dianalisis secara rutin, tetapi log perangkat jaringan kampus belum dikumpulkan sama sekali. Baris SoA untuk kontrol 8.15 Pencatatan log (logging) paling tepat diisi ...",
+   "o": [
+    "Applicable, Sudah Diterapkan Penuh",
+    "Applicable, Sebagian Diterapkan",
+    "Applicable, Belum Diterapkan",
+    "Not Applicable, karena log jaringan belum ada"
+   ],
+   "a": 1,
+   "e": "Kontrol 8.15 diperlukan, jadi barisnya Applicable. Pencatatan sudah berjalan pada aplikasi tetapi belum pada perangkat jaringan, sehingga statusnya Sebagian Diterapkan. Sudah Diterapkan Penuh baru tepat bila seluruh sumber log tercakup.",
+   "src": [
+    {
+     "k": "soa",
+     "at": "hlm. 2"
+    },
+    {
+     "k": "annexa",
+     "at": "hlm. 6"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru",
+   "id": "w8-033"
+  },
+  {
+   "desk": 3,
+   "bagian": "Dari kondisi nyata ke baris SoA",
+   "type": "soa",
+   "q": "Untuk baris A.6.7 Kerja jarak jauh pada SoA FintechPintar, justifikasi kelayakan yang paling tepat adalah ...",
+   "o": [
+    "Kontrol ini tercantum pada Annex A, sehingga perusahaan perlu memasukkannya ke dalam daftar SoA miliknya tanpa alasan lain",
+    "Seluruh kontrol keamanan penting bagi perusahaan fintech yang menangani data pribadi dan transaksi nasabah",
+    "Kontrol ini termasuk tema Orang dan bernomor 6, sehingga harus ditetapkan Applicable pada semua perusahaan",
+    "Karyawan sering bekerja dari kafe dengan Wi-Fi publik dan memakai tablet pribadi tanpa enkripsi, sehingga data di luar kantor perlu dilindungi"
+   ],
+   "a": 3,
+   "e": "Tugas meminta justifikasi yang dikaitkan langsung dengan kondisi perusahaan. Hanya pilihan terakhir menyebut kondisi nyata FintechPintar, yaitu Wi-Fi publik dan tablet pribadi tanpa enkripsi. Pilihan lain menyebut alasan umum yang berlaku untuk kontrol mana pun.",
+   "src": [
+    {
+     "k": "studisoa",
+     "at": "hlm. 1 sampai 2"
+    },
+    {
+     "k": "templatesoa",
+     "at": "sheet 1"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "tugas SoA kasus 1",
+   "id": "w8-034"
+  }
+ ]
+}

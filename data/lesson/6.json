@@ -1,0 +1,148 @@
+{
+ "id": 6,
+ "title": "Laporan Temuan Audit",
+ "inti": "Meja ini menunjukkan cara menyusun temuan audit yang dapat dipertanggungjawabkan, dari mengenali kriteria dan kondisi, mengevaluasi bukti dan kesenjangan, mengklasifikasikan hasil, sampai menindaklanjutinya.",
+ "bagian": [
+  {
+   "h": "Apa itu temuan audit dan klasifikasinya",
+   "kind": "dosen",
+   "part": null,
+   "p": [
+    "*Audit finding* atau temuan audit adalah hasil evaluasi bukti audit terhadap kriteria audit. Pada tahap ini auditor menentukan apakah kondisi yang diperiksa sesuai dengan kriteria (*conformity*), tidak sesuai dengan kriteria (*nonconformity*), atau menunjukkan peluang perbaikan (*opportunity for improvement*/*OFI*), bila kategori itu dipakai dalam prosedur audit organisasi.",
+    "Misalnya pada pemeriksaan penggunaan *MFA* di akun administrator: bila seluruh akun yang diperiksa sudah memakai *MFA* sesuai kebijakan, itu kesesuaian. Bila ditemukan akun yang belum memakai *MFA* padahal diwajibkan, itu ketidaksesuaian, dan harus didukung bukti objektif, bukan sekadar opini auditor.",
+    "Ketidaksesuaian sendiri masih dibedakan tingkatannya. *Major nonconformity* adalah ketidaksesuaian yang signifikan atau sistemik, misalnya tidak terdapat proses pengelolaan akses pengguna sama sekali. *Minor nonconformity* adalah ketidaksesuaian yang terbatas dan tidak menunjukkan kegagalan sistemik, misalnya beberapa formulir persetujuan akses tidak lengkap. *OFI* sifatnya opsional: saran peningkatan efektivitas pengendalian tanpa menyatakan adanya ketidaksesuaian."
+   ],
+   "sumber": [
+    {
+     "k": "audit11",
+     "at": "slide 15, 25 sampai 26, 30"
+    }
+   ]
+  },
+  {
+   "h": "Empat unsur agar temuan dapat dipertanggungjawabkan",
+   "kind": "dosen",
+   "part": 0,
+   "p": [
+    "Agar temuan dapat dipertanggungjawabkan, slide dosen meminta auditor menyusunnya dari empat unsur. Kriteria adalah persyaratan atau standar yang seharusnya dipenuhi organisasi. Kondisi adalah fakta yang ditemukan auditor berdasarkan pemeriksaan langsung. Bukti adalah dokumen, hasil wawancara, observasi, atau hasil pengujian yang mendukung kondisi tersebut. Kesenjangan adalah perbedaan antara kriteria yang seharusnya dipenuhi dan kondisi aktual yang ditemukan.",
+    "Contoh dosen pada pemeriksaan *MFA*: kriterianya adalah setiap akun administrator harus menggunakan *Multi-Factor Authentication*. Kondisinya, dari 10 akun administrator yang diperiksa, 7 akun telah menggunakan *MFA* dan 3 akun lainnya belum. Buktinya adalah dokumen kebijakan, pernyataan administrator, dan hasil pemeriksaan langsung terhadap akun tersebut. Kesenjangannya, implementasi *MFA* belum sepenuhnya sesuai dengan kebijakan organisasi."
+   ],
+   "poin": [
+    "Criteria: persyaratan atau standar yang seharusnya dipenuhi organisasi.",
+    "Condition: fakta yang ditemukan auditor berdasarkan pemeriksaan.",
+    "Evidence: dokumen, hasil wawancara, observasi, atau hasil pengujian yang mendukung kondisi.",
+    "Gap: perbedaan antara kriteria yang seharusnya dipenuhi dan kondisi aktual."
+   ],
+   "sumber": [
+    {
+     "k": "audit11",
+     "at": "slide 23 sampai 24, 27"
+    }
+   ]
+  },
+  {
+   "h": "Sampel tidak mewakili seluruh populasi begitu saja",
+   "kind": "dosen",
+   "part": 1,
+   "p": [
+    "Dalam audit, auditor sering tidak dapat memeriksa seluruh data atau transaksi, sehingga dipakai teknik *sampling* untuk memilih sebagian bukti yang akan diperiksa. Slide dosen menyebutkan beberapa teknik: *random sampling* memilih sampel secara acak, *judgmental sampling* memilih sampel berdasarkan pertimbangan auditor, *risk-based sampling* memilih sampel berdasarkan risiko, dan *stratified sampling* membagi populasi ke beberapa kelompok sebelum memilih sampel.",
+    "Hasil pemeriksaan sampel hanya berlaku untuk sampel yang diperiksa. Pada contoh pemeriksaan *MFA*, auditor menemukan 3 dari 10 akun administrator belum memakai *MFA*. Slide dosen mengingatkan bahwa auditor tidak boleh langsung menyimpulkan seluruh pengendalian gagal diterapkan hanya berdasarkan beberapa akun itu, tanpa mempertimbangkan ruang lingkup, kriteria, dan hasil *sampling* secara keseluruhan."
+   ],
+   "sumber": [
+    {
+     "k": "audit10",
+     "at": "slide 36 sampai 38"
+    },
+    {
+     "k": "audit11",
+     "at": "slide 23 sampai 24"
+    }
+   ]
+  },
+  {
+   "h": "Menyimpulkan audit dan menindaklanjuti temuan",
+   "kind": "dosen",
+   "part": 3,
+   "p": [
+    "Setelah seluruh temuan dikumpulkan dan dievaluasi, ketua tim auditor bersama anggota tim menyusun kesimpulan audit: hasil penilaian secara keseluruhan terhadap pencapaian tujuan audit. Hal yang dipertimbangkan antara lain tingkat kesesuaian terhadap kriteria, jumlah dan sifat ketidaksesuaian yang ditemukan, efektivitas pengendalian, risiko yang muncul, serta keterbatasan audit termasuk keterbatasan waktu dan *sampling*. Kesimpulan tidak boleh sekadar menghitung jumlah temuan.",
+    "Organisasi, bukan auditor, yang bertanggung jawab memperbaiki ketidaksesuaian yang ditemukan. Prosesnya dimulai dari koreksi, yaitu memperbaiki kondisi ketidaksesuaian itu sendiri, dilanjutkan analisis akar penyebab untuk mengidentifikasi mengapa ketidaksesuaian itu terjadi, lalu tindakan korektif untuk menghilangkan penyebabnya agar tidak terulang. Auditor kemudian memverifikasi apakah tindakan korektif itu sudah dilaksanakan dan efektif."
+   ],
+   "sumber": [
+    {
+     "k": "audit11",
+     "at": "slide 31 sampai 33"
+    },
+    {
+     "k": "audit9",
+     "at": "slide 37 sampai 39"
+    }
+   ]
+  },
+  {
+   "h": "Closing meeting: menyampaikan temuan kepada auditee",
+   "kind": "dosen",
+   "part": null,
+   "p": [
+    "Closing meeting adalah pertemuan antara tim auditor dan manajemen atau perwakilan organisasi untuk menyampaikan hasil pelaksanaan audit, dipimpin oleh ketua tim auditor. Agendanya mencakup ringkasan audit, penyampaian hasil kesesuaian dan ketidaksesuaian, kesempatan klarifikasi bagi auditee, kesimpulan akhir, serta penjelasan kebutuhan tindakan korektif dan batas waktunya.",
+    "Auditor tidak boleh mengubah temuan hanya karena auditee tidak setuju. Bila terdapat perbedaan pendapat, auditor harus memeriksa kembali bukti dan kriteria yang dipakai; bila ternyata ada kesalahan faktual, temuan itu harus diperbaiki. Temuan yang belum dapat diselesaikan saat closing meeting tetap perlu didokumentasikan untuk ditindaklanjuti."
+   ],
+   "sumber": [
+    {
+     "k": "audit11",
+     "at": "slide 34 sampai 37"
+    }
+   ]
+  }
+ ],
+ "istilah": [
+  {
+   "t": "Audit finding",
+   "d": "Simpulan auditor setelah membandingkan bukti yang diperoleh dengan kriteria audit yang berlaku.",
+   "k": "audit11",
+   "at": "slide 15"
+  },
+  {
+   "t": "Conformity",
+   "d": "Kondisi yang diperiksa memenuhi kriteria atau persyaratan audit.",
+   "k": "audit11",
+   "at": "slide 26"
+  },
+  {
+   "t": "Nonconformity",
+   "d": "Kondisi yang diperiksa tidak memenuhi kriteria, didukung bukti objektif.",
+   "k": "audit11",
+   "at": "slide 26"
+  },
+  {
+   "t": "Opportunity for improvement (OFI)",
+   "d": "Saran peningkatan efektivitas pengendalian tanpa menyatakan adanya ketidaksesuaian.",
+   "k": "audit11",
+   "at": "slide 30"
+  },
+  {
+   "t": "Gap (kesenjangan)",
+   "d": "Perbedaan antara kriteria yang seharusnya dipenuhi dan kondisi aktual yang ditemukan.",
+   "k": "audit11",
+   "at": "slide 27"
+  },
+  {
+   "t": "Correction",
+   "d": "Memperbaiki kondisi ketidaksesuaian yang ditemukan auditor.",
+   "k": "audit9",
+   "at": "slide 38"
+  },
+  {
+   "t": "Root cause analysis",
+   "d": "Mengidentifikasi penyebab utama terjadinya ketidaksesuaian.",
+   "k": "audit9",
+   "at": "slide 38"
+  },
+  {
+   "t": "Corrective action",
+   "d": "Tindakan menghilangkan penyebab ketidaksesuaian agar tidak terulang.",
+   "k": "audit9",
+   "at": "slide 39"
+  }
+ ],
+ "lanjut": "Meja berikutnya memindahkan seluruh tahapan ini ke simulasi audit penuh di kampus UCD, dari penyusunan rencana sampai laporan akhir."
+}

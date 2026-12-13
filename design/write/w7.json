@@ -1,0 +1,2262 @@
+{
+ "desk": 1,
+ "insert": [],
+ "quiz": [
+  {
+   "id": "bank-01",
+   "desk": 1,
+   "bagian": "Istilah dasar menurut ISO/IEC 27000",
+   "type": "pg",
+   "q": "Seorang peretas mencoba menebak password admin server kampus, tetapi gagal dan akunnya terkunci. Menurut definisi ISO/IEC 27001:2022, kejadian ini ...",
+   "o": [
+    "Belum termasuk serangan karena tidak berhasil",
+    "Termasuk serangan (attack), karena upaya yang gagal pun dihitung",
+    "Termasuk pelanggaran keamanan informasi (breach)",
+    "Termasuk gangguan (disruption)"
+   ],
+   "a": 1,
+   "e": "Attack adalah upaya tidak sah, berhasil atau tidak, untuk merusak, mengubah, melumpuhkan, atau mengakses aset (slide istilah), jadi percobaan yang gagal pun termasuk serangan. Breach mensyaratkan kompromi yang sungguh terjadi, yaitu kerusakan, kehilangan, perubahan, atau pembukaan informasi. Disruption adalah penyimpangan negatif yang tidak terencana dari layanan yang diharapkan.",
+   "src": [
+    {
+     "k": "week1",
+     "at": "hlm. 15"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 1"
+  },
+  {
+   "id": "bank-02",
+   "desk": 1,
+   "bagian": "Istilah dasar menurut ISO/IEC 27000",
+   "type": "pg",
+   "q": "Sistem mencatat lima kali login gagal ke satu akun dalam satu menit. Belum diketahui apakah ada penyusupan. Kejadian ini paling tepat disebut ...",
+   "o": [
+    "Information security incident",
+    "Information security breach",
+    "Nonconformity",
+    "Information security event"
+   ],
+   "a": 3,
+   "e": "Menurut A.5.25, organisasi menilai sebuah event lebih dulu, lalu memutuskan apakah ia dikategorikan sebagai incident. Lima kali login gagal yang belum diketahui penyebabnya masih berada pada tahap sebelum penilaian itu, jadi disebut event. Breach berarti kompromi sudah terjadi, dan nonconformity adalah istilah audit untuk persyaratan yang tidak terpenuhi.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 3"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 38 sampai 39"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 2"
+  },
+  {
+   "id": "bank-03",
+   "desk": 2,
+   "bagian": "Penanganan risiko menurut klausul 6.1.3",
+   "type": "pg",
+   "q": "Setelah firewall dan antivirus dipasang, masih ada sedikit kemungkinan data bocor. Risiko yang tersisa ini disebut ...",
+   "o": [
+    "Residual risk",
+    "Vulnerability",
+    "Risk criteria",
+    "Threat"
+   ],
+   "a": 0,
+   "e": "Residual risk adalah risiko yang masih tersisa setelah perlakuan risiko. Klausul 6.1.3 f meminta persetujuan pemilik risiko atas rencana perlakuan sekaligus penerimaan risiko sisa. Vulnerability adalah titik lemah, threat adalah penyebab potensial kejadian, dan risk criteria adalah ukuran penilaian. Definisi residual risk tidak tertulis di file mata kuliah, sehingga soal ini bersifat penalaran.",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 12"
+    },
+    {
+     "k": "iso27001",
+     "at": "hlm. 5"
+    }
+   ],
+   "kind": "penalaran",
+   "asal": "Bank Soal no. 3"
+  },
+  {
+   "id": "bank-04",
+   "desk": 1,
+   "bagian": "Istilah dasar menurut ISO/IEC 27000",
+   "type": "pg",
+   "q": "\"Orang atau organisasi yang dapat memengaruhi, dipengaruhi, atau merasa dipengaruhi oleh keputusan atau aktivitas organisasi.\" Ini definisi ...",
+   "o": [
+    "Top management",
+    "Risk owner",
+    "Interested party",
+    "Information system"
+   ],
+   "a": 2,
+   "e": "Interested party adalah pihak berkepentingan (stakeholder). Kunci pada definisi slide adalah frasa memengaruhi, dipengaruhi, atau merasa dipengaruhi oleh keputusan atau aktivitas organisasi. Contohnya pelanggan, regulator, pemasok, dan karyawan.",
+   "src": [
+    {
+     "k": "week1",
+     "at": "hlm. 15"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Bank Soal no. 4"
+  },
+  {
+   "id": "bank-05",
+   "desk": 1,
+   "bagian": "Istilah dasar menurut ISO/IEC 27000",
+   "type": "pg",
+   "q": "Informasi yang perlu dilindungi dari ketidaktersediaan, akses tidak sah, modifikasi, atau pembukaan ke publik karena bisa berdampak buruk pada individu, organisasi, keamanan nasional, atau keselamatan publik disebut ...",
+   "o": [
+    "Confidential information",
+    "Sensitive information",
+    "Documented information",
+    "Public information"
+   ],
+   "a": 1,
+   "e": "Dua istilah ini mirip. Confidential = tidak boleh dibuka ke pihak yang tidak berwenang, fokusnya kerahasiaan saja. Sensitive cakupannya lebih luas: ketersediaan, akses, modifikasi, pembukaan publik, plus dampaknya ke individu sampai keselamatan publik.",
+   "src": [
+    {
+     "k": "week1",
+     "at": "hlm. 15"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Bank Soal no. 5"
+  },
+  {
+   "id": "bank-06",
+   "desk": 1,
+   "bagian": "Istilah dasar menurut ISO/IEC 27000",
+   "type": "pg",
+   "q": "Insiden, terduga atau tidak, yang menyebabkan penyimpangan negatif tak terencana dari layanan yang diharapkan disebut ...",
+   "o": [
+    "Disruption",
+    "Attack",
+    "Vulnerability",
+    "Nonconformity"
+   ],
+   "a": 0,
+   "e": "Disruption adalah gangguan layanan yang tidak terencana, misalnya banjir yang mematikan layanan daring. Kontrol Annex A untuk kondisi gangguan ada di A.5.29 dan A.5.30.",
+   "src": [
+    {
+     "k": "week1",
+     "at": "hlm. 15"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Bank Soal no. 6"
+  },
+  {
+   "id": "bank-07",
+   "desk": 1,
+   "bagian": "Kerahasiaan menyangkut siapa yang boleh mengakses",
+   "type": "pg",
+   "q": "Karyawan meminjamkan kartu akses (ID card) kepada temannya dari divisi lain supaya bisa masuk ruang arsip. Aspek yang paling terancam ...",
+   "o": [
+    "Integrity",
+    "Availability",
+    "Confidentiality",
+    "Accountability"
+   ],
+   "a": 2,
+   "e": "Orang yang tidak berwenang memperoleh akses ke ruang arsip, sehingga yang terancam adalah kerahasiaan, yaitu informasi tidak boleh dibuka bagi pihak yang tidak berwenang (slide istilah). Isi arsip tetap utuh dan tetap tersedia, jadi integrity dan availability tidak berubah. Slide 19 Pertemuan 2 memuat situasi serupa sebagai latihan tanpa kunci, sehingga kunci ini diturunkan dari definisi.",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 19"
+    },
+    {
+     "k": "week1",
+     "at": "hlm. 15"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 7"
+  },
+  {
+   "id": "bank-08",
+   "desk": 1,
+   "bagian": "Menentukan aspek yang terganggu pada satu kejadian",
+   "type": "pg",
+   "q": "Ransomware mengenkripsi seluruh file di server keuangan. File tidak bisa dibuka sampai tebusan dibayar, dan tidak ada data yang dicuri keluar. Aspek yang terganggu ...",
+   "o": [
+    "Availability",
+    "Confidentiality",
+    "Integrity",
+    "Non-repudiation"
+   ],
+   "a": 0,
+   "e": "Tidak ada data yang keluar, jadi kerahasiaan tidak terganggu. Ransomware mengenkripsi data sehingga tidak dapat dipakai saat dibutuhkan, dan itu gangguan ketersediaan. Bila data juga dicuri atau disebar, kerahasiaan ikut terganggu.",
+   "src": [
+    {
+     "k": "week1",
+     "at": "hlm. 15 sampai 16"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 8"
+  },
+  {
+   "id": "bank-09",
+   "desk": 1,
+   "bagian": "Integritas dan pengubahan informasi",
+   "type": "pg",
+   "q": "Mahasiswa meretas sistem akademik dan mengubah nilainya dari C menjadi A. Aspek yang terganggu ...",
+   "o": [
+    "Availability",
+    "Integrity",
+    "Confidentiality",
+    "Authenticity"
+   ],
+   "a": 1,
+   "e": "Nilai diubah tanpa hak, sehingga isi data tidak lagi sama dengan yang sah. Slide istilah memasukkan pengubahan (alteration) informasi sebagai bentuk pelanggaran keamanan informasi, dan slide dosen mengaitkan integritas dengan turunnya kepercayaan mahasiswa. Memang ada akses tidak sah, tetapi akibat paling langsung adalah data yang berubah. Rumusan integritas sebagai isi yang tidak berubah tanpa hak adalah pembacaan buku ini.",
+   "src": [
+    {
+     "k": "week1",
+     "at": "hlm. 15"
+    },
+    {
+     "k": "week2",
+     "at": "hlm. 20"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 9"
+  },
+  {
+   "id": "bank-10",
+   "desk": 1,
+   "bagian": "Ketersediaan menyangkut informasi yang dapat dipakai",
+   "type": "pg",
+   "q": "Backup tidak pernah diuji. Saat hard disk server rusak, data tidak bisa dipulihkan dan layanan berhenti dua hari. Aspek yang paling terdampak ...",
+   "o": [
+    "Confidentiality",
+    "Integrity",
+    "Privacy",
+    "Availability"
+   ],
+   "a": 3,
+   "e": "Data dan layanan tidak dapat dipakai saat dibutuhkan, jadi aspek yang terdampak adalah ketersediaan. Kontrol A.8.13 meminta salinan cadangan dipelihara dan diuji secara berkala agar data dapat dipulihkan.",
+   "src": [
+    {
+     "k": "annex68",
+     "at": "hlm. 45"
+    },
+    {
+     "k": "week2",
+     "at": "hlm. 20"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 10"
+  },
+  {
+   "id": "bank-11",
+   "desk": 1,
+   "bagian": "Keluarga ISO/IEC 27000 dan regulasi di Indonesia",
+   "type": "pg",
+   "q": "Organisasi butuh panduan khusus manajemen risiko keamanan informasi. Standar yang paling tepat ...",
+   "o": [
+    "ISO/IEC 27004",
+    "ISO/IEC 27006",
+    "ISO/IEC 27005",
+    "ISO/IEC 27035"
+   ],
+   "a": 2,
+   "e": "ISO/IEC 27005 membahas manajemen risiko keamanan informasi. ISO/IEC 27004 membahas metrik dan pengukuran, 27006 persyaratan lembaga sertifikasi, dan 27035 manajemen insiden. Untuk manajemen risiko secara umum, slide menyebut ISO 31000.",
+   "src": [
+    {
+     "k": "week1",
+     "at": "hlm. 23"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Bank Soal no. 11"
+  },
+  {
+   "id": "bank-12",
+   "desk": 1,
+   "bagian": "Keluarga ISO/IEC 27000 dan regulasi di Indonesia",
+   "type": "pg",
+   "q": "Standar yang berisi persyaratan bagi lembaga yang mengaudit dan menerbitkan sertifikat ISO 27001 adalah ...",
+   "o": [
+    "ISO/IEC 27006",
+    "ISO/IEC 27003",
+    "ISO/IEC 27000",
+    "ISO/IEC 27011"
+   ],
+   "a": 0,
+   "e": "ISO/IEC 27006 memuat persyaratan bagi lembaga sertifikasi. ISO/IEC 27003 adalah panduan penerapan SMKI, 27000 memuat istilah dan gambaran umum, dan 27011 adalah panduan untuk organisasi telekomunikasi.",
+   "src": [
+    {
+     "k": "week1",
+     "at": "hlm. 23"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Bank Soal no. 12"
+  },
+  {
+   "id": "bank-13",
+   "desk": 1,
+   "bagian": "Keluarga ISO/IEC 27000 dan regulasi di Indonesia",
+   "type": "pg",
+   "q": "Menurut slide Pertemuan 1, ISO/IEC 27002 dulunya dikenal sebagai ...",
+   "o": [
+    "ISO/IEC 27005:2008",
+    "ISO 9001:2015",
+    "ISO 31000:2018",
+    "ISO/IEC 17799:2005"
+   ],
+   "a": 3,
+   "e": "Slide menulis ISO/IEC 27002:2022 (code of practice) dengan nama lamanya, ISO/IEC 17799:2005. Isi 27002 adalah panduan rinci untuk kontrol Annex A.",
+   "src": [
+    {
+     "k": "week1",
+     "at": "hlm. 23"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Bank Soal no. 13"
+  },
+  {
+   "id": "bank-14",
+   "desk": 1,
+   "bagian": "Keluarga ISO/IEC 27000 dan regulasi di Indonesia",
+   "type": "pg",
+   "q": "Menurut Peraturan BSSN No. 8 Tahun 2020, penyelenggara sistem elektronik kategori RENDAH wajib menerapkan ...",
+   "o": [
+    "Pedoman Indeks KAMI saja",
+    "SNI ISO/IEC 27001 atau standar keamanan siber lain yang ditetapkan BSSN",
+    "SNI ISO/IEC 27001 dan ketentuan regulator sektor",
+    "Tidak wajib menerapkan standar apa pun"
+   ],
+   "a": 1,
+   "e": "Aturan kategori rendah berbeda pada dua peraturan. Permenkominfo 4/2016 menyebut pedoman Indeks KAMI, sedangkan BSSN 8/2020 menyebut SNI ISO/IEC 27001 atau standar keamanan siber lain yang ditetapkan BSSN. Pilihan SNI ISO/IEC 27001 dan ketentuan regulator sektor adalah aturan kategori strategis di Permenkominfo.",
+   "src": [
+    {
+     "k": "week1",
+     "at": "hlm. 21"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Bank Soal no. 14"
+  },
+  {
+   "id": "bank-15",
+   "desk": 1,
+   "bagian": "Keluarga ISO/IEC 27000 dan regulasi di Indonesia",
+   "type": "pg",
+   "q": "Menurut PP 71/2019 Pasal 11(1), tata kelola sistem elektronik mencakup hal berikut, KECUALI ...",
+   "o": [
+    "Tersedianya perjanjian tingkat layanan (SLA)",
+    "Tersedianya perjanjian keamanan informasi untuk layanan TI",
+    "Tersedianya fasilitas keamanan informasi dan komunikasi internal",
+    "Kewajiban memiliki sertifikat ISO 27001 dari lembaga asing"
+   ],
+   "a": 3,
+   "e": "Pasal 11(1) hanya menyebut tiga: SLA, perjanjian keamanan informasi untuk layanan TI, serta fasilitas keamanan informasi dan komunikasi internal. Kewajiban sertifikat dari lembaga asing tidak ada.",
+   "src": [
+    {
+     "k": "week1",
+     "at": "hlm. 20"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Bank Soal no. 15"
+  },
+  {
+   "id": "bank-16",
+   "desk": 1,
+   "bagian": "Klausul 4 dan 5 dalam siklus PDCA",
+   "type": "pg",
+   "q": "Dalam pemetaan PDCA pada slide struktur HLS Pertemuan 1, klausul 7 (Support) termasuk tahap ...",
+   "o": [
+    "Do",
+    "Plan",
+    "Check",
+    "Act"
+   ],
+   "a": 1,
+   "e": "Slide struktur HLS menempatkan klausul 4, 5, 6, dan 7 pada tahap Plan, klausul 8 pada Do, klausul 9 pada Check, dan klausul 10 pada Act. Dukungan (klausul 7) karena itu masuk Plan, bukan Do.",
+   "src": [
+    {
+     "k": "week1",
+     "at": "hlm. 45"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Bank Soal no. 16"
+  },
+  {
+   "id": "bank-17",
+   "desk": 1,
+   "bagian": "Klausul 4 dan 5 dalam siklus PDCA",
+   "type": "pg",
+   "q": "Audit internal dan tinjauan manajemen termasuk tahap PDCA ...",
+   "o": [
+    "Plan",
+    "Do",
+    "Act",
+    "Check"
+   ],
+   "a": 3,
+   "e": "Audit internal (9.2) dan tinjauan manajemen (9.3) berada di klausul 9, Performance evaluation, yang pada slide struktur HLS masuk tahap Check bersama 9.1 pemantauan dan pengukuran.",
+   "src": [
+    {
+     "k": "week1",
+     "at": "hlm. 45"
+    },
+    {
+     "k": "week2",
+     "at": "hlm. 46"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Bank Soal no. 17"
+  },
+  {
+   "id": "bank-18",
+   "desk": 1,
+   "bagian": "SMKI menjaga tiga aspek melalui pengelolaan risiko",
+   "type": "pg",
+   "q": "Manfaat utama High Level Structure (HLS) adalah ...",
+   "o": [
+    "Menggantikan seluruh kontrol Annex A dengan daftar klausul",
+    "Kerangka klausul yang konsisten, jadi mudah diintegrasikan dengan sistem lain",
+    "Menghapus kewajiban audit internal bagi organisasi kecil",
+    "Membuat organisasi otomatis tersertifikasi tanpa audit"
+   ],
+   "a": 1,
+   "e": "Slide HLS menyebut bahwa struktur tingkat tinggi ini membuat penerapan lebih mudah dipahami dan diintegrasikan dengan sistem manajemen lain karena kerangkanya konsisten. HLS tidak menggantikan kontrol Annex A, tidak menghapus audit internal, dan tidak menjadikan organisasi tersertifikasi.",
+   "src": [
+    {
+     "k": "week1",
+     "at": "hlm. 44"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Bank Soal no. 18"
+  },
+  {
+   "id": "bank-19",
+   "desk": 1,
+   "bagian": "Klausul 4 dan 5 dalam siklus PDCA",
+   "type": "pg",
+   "q": "Urutan klausul ISO 27001:2022 yang benar adalah ...",
+   "o": [
+    "Context → Leadership → Planning → Support → Operation → Performance evaluation → Improvement",
+    "Leadership → Context → Planning → Operation → Support → Improvement → Performance evaluation",
+    "Planning → Context → Leadership → Support → Operation → Improvement → Performance evaluation",
+    "Context → Planning → Leadership → Operation → Support → Performance evaluation → Improvement"
+   ],
+   "a": 0,
+   "e": "Urutan klausul 4 sampai 10 adalah Konteks organisasi, Kepemimpinan, Perencanaan, Dukungan, Operasi, Evaluasi kinerja, lalu Peningkatan.",
+   "src": [
+    {
+     "k": "week1",
+     "at": "hlm. 44"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Bank Soal no. 19"
+  },
+  {
+   "id": "bank-20",
+   "desk": 2,
+   "bagian": "Klausul 9 · Evaluasi kinerja",
+   "type": "pg",
+   "q": "Auditor menemukan direksi tidak pernah meninjau kinerja SMKI selama dua tahun. Klausul yang dilanggar ...",
+   "o": [
+    "9.2 Internal audit",
+    "9.3 Management review",
+    "5.3 Roles",
+    "10.1 Continual improvement"
+   ],
+   "a": 1,
+   "e": "Tinjauan berkala atas SMKI oleh manajemen puncak diatur pada klausul 9.3. Klausul 9.2 mengatur audit internal yang dilakukan auditor, bukan tinjauan oleh direksi.",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 53"
+    },
+    {
+     "k": "iso27001",
+     "at": "hlm. 9"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 20"
+  },
+  {
+   "id": "bank-21",
+   "desk": 2,
+   "bagian": "Klausul 7 · Dukungan",
+   "type": "pg",
+   "q": "Prosedur keamanan beredar dalam beberapa versi, tanpa nomor versi dan tanpa tanda persetujuan. Klausul yang paling terkait ...",
+   "o": [
+    "7.4 Communication",
+    "7.2 Competence",
+    "7.5 Documented information",
+    "8.1 Operational planning"
+   ],
+   "a": 2,
+   "e": "Klausul 7.5.2 mewajibkan peninjauan dan persetujuan saat dokumen dibuat atau diperbarui, dan 7.5.3 mewajibkan kontrol perubahan seperti version control. Keduanya bagian dari 7.5 tentang informasi terdokumentasi.",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 42 sampai 43"
+    },
+    {
+     "k": "iso27001",
+     "at": "hlm. 7"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 21"
+  },
+  {
+   "id": "bank-22",
+   "desk": 2,
+   "bagian": "Klausul 7 · Dukungan",
+   "type": "pg",
+   "q": "Saat wawancara audit, banyak karyawan tidak tahu konsekuensinya kalau melanggar kebijakan keamanan informasi. Klausul yang tidak terpenuhi ...",
+   "o": [
+    "7.3 Awareness",
+    "5.2 Policy",
+    "7.2 Competence",
+    "6.2 Objectives"
+   ],
+   "a": 0,
+   "e": "7.3 mensyaratkan orang sadar akan tiga hal: kebijakan KI, kontribusinya pada efektivitas ISMS, dan akibat kalau tidak patuh. Yang hilang di sini poin ketiga.",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 39"
+    },
+    {
+     "k": "iso27001",
+     "at": "hlm. 6"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 22"
+  },
+  {
+   "id": "bank-23",
+   "desk": 2,
+   "bagian": "Klausul 8 · Operasi",
+   "type": "pg",
+   "q": "Perusahaan memindahkan seluruh sistemnya ke cloud, tetapi risk assessment terakhir dilakukan dua tahun lalu dan tidak diulang. Klausul yang dilanggar ...",
+   "o": [
+    "6.3 Planning of changes",
+    "8.2 Information security risk assessment",
+    "9.1 Monitoring",
+    "4.3 Scope"
+   ],
+   "a": 1,
+   "e": "8.2 mewajibkan RA pada interval terencana dan saat ada perubahan signifikan. Migrasi ke cloud jelas perubahan signifikan.",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 45"
+    },
+    {
+     "k": "iso27001",
+     "at": "hlm. 8"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 23"
+  },
+  {
+   "id": "bank-24",
+   "desk": 2,
+   "bagian": "Klausul 8 · Operasi",
+   "type": "pg",
+   "q": "Rencana perlakuan risiko sudah disusun dan disetujui, tetapi setahun kemudian tidak satu pun tindakannya dijalankan. Klausul yang dilanggar ...",
+   "o": [
+    "6.1.3 Risk treatment",
+    "10.2 Nonconformity",
+    "8.3 Information security risk treatment",
+    "5.1 Leadership"
+   ],
+   "a": 2,
+   "e": "Klausul 6.1.3 mengatur perencanaan perlakuan risiko, sedangkan 8.3 mengatur pelaksanaan rencana itu. Rencananya sudah ada, yang gagal adalah pelaksanaannya.",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 13"
+    },
+    {
+     "k": "week2",
+     "at": "hlm. 45"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 24"
+  },
+  {
+   "id": "bank-25",
+   "desk": 2,
+   "bagian": "Klausul 9 · Evaluasi kinerja",
+   "type": "pg",
+   "q": "Organisasi tidak pernah menentukan apa yang dipantau, metode pengukurannya, kapan, dan siapa yang melakukannya. Klausul yang dilanggar ...",
+   "o": [
+    "9.1",
+    "9.2",
+    "7.1",
+    "8.1"
+   ],
+   "a": 0,
+   "e": "Klausul 9.1 meminta organisasi menentukan apa yang dipantau dan diukur, metodenya, kapan dilakukan, siapa yang melakukan, kapan hasilnya dianalisis, dan siapa yang menganalisis.",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 48"
+    },
+    {
+     "k": "iso27001",
+     "at": "hlm. 8"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 25"
+  },
+  {
+   "id": "bank-26",
+   "desk": 2,
+   "bagian": "Klausul 8 · Operasi",
+   "type": "pg",
+   "q": "Organisasi memakai jasa pihak luar untuk mengelola pusat datanya, tetapi tidak ada pengendalian atas proses yang dikerjakan pihak luar itu. Klausul ISO 27001 yang paling terkait ...",
+   "o": [
+    "4.2",
+    "7.4",
+    "9.2",
+    "8.1"
+   ],
+   "a": 3,
+   "e": "8.1 mensyaratkan proses, produk, atau layanan dari pihak luar yang relevan dengan ISMS ikut dikendalikan. Di level kontrol Annex A, topik pemasok ada di 5.19 sampai 5.22.",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 44"
+    },
+    {
+     "k": "iso27001",
+     "at": "hlm. 8"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 26"
+  },
+  {
+   "id": "bank-27",
+   "desk": 2,
+   "bagian": "Klausul 10 · Peningkatan",
+   "type": "pg",
+   "q": "Temuan audit hanya diperbaiki langsung tanpa dicari penyebabnya, dan masalah yang sama muncul lagi bulan berikutnya. Klausul yang tidak terpenuhi ...",
+   "o": [
+    "10.1",
+    "9.3",
+    "10.2",
+    "6.1.1"
+   ],
+   "a": 2,
+   "e": "10.2 mensyaratkan evaluasi perlunya menghilangkan penyebab supaya tidak terulang (corrective action), bukan sekadar memperbaiki gejalanya (correction).",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 57"
+    },
+    {
+     "k": "iso27001",
+     "at": "hlm. 10"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 27"
+  },
+  {
+   "id": "bank-28",
+   "desk": 1,
+   "bagian": "Klausul 4 dan 5 dalam siklus PDCA",
+   "type": "pg",
+   "q": "Organisasi tidak punya dokumen yang menjelaskan batas dan cakupan SMKI-nya. Klausul yang dilanggar ...",
+   "o": [
+    "4.1",
+    "4.3",
+    "4.4",
+    "5.2"
+   ],
+   "a": 1,
+   "e": "Klausul 4.3 mengatur ruang lingkup SMKI dan mewajibkannya tersedia sebagai informasi terdokumentasi. Klausul 4.1 mengatur isu internal dan eksternal, dan 4.4 mengatur pembangunan SMKI beserta prosesnya.",
+   "src": [
+    {
+     "k": "week1",
+     "at": "hlm. 52"
+    },
+    {
+     "k": "iso27001",
+     "at": "hlm. 2"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 28"
+  },
+  {
+   "id": "bank-29",
+   "desk": 1,
+   "bagian": "Klausul 4 dan 5 dalam siklus PDCA",
+   "type": "pg",
+   "q": "Siapa yang wajib menetapkan dan mengomunikasikan tanggung jawab serta wewenang terkait keamanan informasi?",
+   "o": [
+    "Auditor internal",
+    "Pemilik risiko",
+    "Konsultan ISO",
+    "Manajemen puncak"
+   ],
+   "a": 3,
+   "e": "Klausul 5.3 meminta manajemen puncak memastikan tanggung jawab dan wewenang terkait keamanan informasi ditetapkan dan dikomunikasikan. Tugas lain manajemen puncak adalah kepemimpinan (5.1), kebijakan (5.2), dan tinjauan manajemen (9.3).",
+   "src": [
+    {
+     "k": "week1",
+     "at": "hlm. 59"
+    },
+    {
+     "k": "iso27001",
+     "at": "hlm. 3"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Bank Soal no. 29"
+  },
+  {
+   "id": "bank-30",
+   "desk": 2,
+   "bagian": "Klausul 9 · Evaluasi kinerja",
+   "type": "pg",
+   "q": "Output tinjauan manajemen (9.3.3) adalah ...",
+   "o": [
+    "Daftar temuan dari audit internal terakhir",
+    "Hasil risk assessment terbaru beserta status rencana perlakuan",
+    "Keputusan terkait peluang peningkatan dan kebutuhan perubahan ISMS",
+    "Status tindakan dari tinjauan manajemen sebelumnya"
+   ],
+   "a": 2,
+   "e": "Daftar temuan audit, hasil risk assessment, dan status tindakan dari tinjauan sebelumnya adalah masukan (input) tinjauan manajemen pada 9.3.2. Keluarannya (9.3.3) berupa keputusan tentang peluang peningkatan berkelanjutan dan kebutuhan perubahan SMKI.",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 53 sampai 54"
+    },
+    {
+     "k": "iso27001",
+     "at": "hlm. 9"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Bank Soal no. 30"
+  },
+  {
+   "id": "bank-31",
+   "desk": 2,
+   "bagian": "Klausul 9 · Evaluasi kinerja",
+   "type": "pg",
+   "q": "Kepala TI ditunjuk mengaudit proses manajemen akses yang ia rancang dan jalankan sendiri. Masalahnya ...",
+   "o": [
+    "Tidak ada masalah selama ia kompeten",
+    "Melanggar 9.2: auditor harus objektif dan imparsial",
+    "Melanggar 7.4 tentang komunikasi",
+    "Melanggar 5.1 tentang kepemimpinan"
+   ],
+   "a": 1,
+   "e": "9.2.2 b: pilih auditor dan lakukan audit yang menjamin objektivitas dan imparsialitas. Mengaudit pekerjaan sendiri tidak imparsial, sekompeten apa pun orangnya.",
+   "src": [
+    {
+     "k": "iso27001",
+     "at": "hlm. 9"
+    },
+    {
+     "k": "audit8",
+     "at": "slide 11"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 31"
+  },
+  {
+   "id": "bank-32",
+   "desk": 2,
+   "bagian": "Klausul 9 · Evaluasi kinerja",
+   "type": "pg",
+   "q": "Saat menyusun program audit internal, hal yang harus dipertimbangkan menurut 9.2.2 adalah ...",
+   "o": [
+    "Pentingnya proses yang diaudit dan hasil audit sebelumnya",
+    "Jumlah karyawan yang sedang cuti",
+    "Anggaran pemasaran tahun berjalan",
+    "Komentar pelanggan di media sosial"
+   ],
+   "a": 0,
+   "e": "Program audit mencakup frekuensi, metode, tanggung jawab, perencanaan, dan pelaporan. Program itu harus mempertimbangkan pentingnya proses dan hasil audit sebelumnya.",
+   "src": [
+    {
+     "k": "iso27001",
+     "at": "hlm. 9"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Bank Soal no. 32"
+  },
+  {
+   "id": "bank-33",
+   "desk": 2,
+   "bagian": "Klausul 7 · Dukungan",
+   "type": "pg",
+   "q": "Menurut 7.4, organisasi harus menentukan kebutuhan komunikasi internal dan eksternal, mencakup hal berikut, KECUALI ...",
+   "o": [
+    "Apa yang dikomunikasikan",
+    "Kapan dikomunikasikan",
+    "Berapa anggaran setiap komunikasi",
+    "Kepada siapa dan bagaimana caranya"
+   ],
+   "a": 2,
+   "e": "Klausul 7.4 meminta organisasi menentukan apa, kapan, dengan siapa, dan bagaimana berkomunikasi. Anggaran komunikasi tidak termasuk.",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 40"
+    },
+    {
+     "k": "iso27001",
+     "at": "hlm. 6"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Bank Soal no. 33"
+  },
+  {
+   "id": "bank-34",
+   "desk": 1,
+   "bagian": "Klausul 4 dan 5 dalam siklus PDCA",
+   "type": "pg",
+   "q": "Kebijakan keamanan informasi menurut 5.2 harus tersedia bagi pihak berkepentingan ...",
+   "o": [
+    "Dengan dipublikasikan di website untuk umum",
+    "Hanya untuk auditor eksternal",
+    "Tidak perlu tersedia, cukup disimpan manajemen",
+    "Sesuai kebutuhan (as appropriate)"
+   ],
+   "a": 3,
+   "e": "Klausul 5.2 g meminta kebijakan tersedia bagi pihak berkepentingan sesuai kebutuhan (as appropriate), jadi tidak wajib diumumkan ke publik. Di dalam organisasi, kebijakan wajib dikomunikasikan (5.2 f).",
+   "src": [
+    {
+     "k": "week1",
+     "at": "hlm. 57"
+    },
+    {
+     "k": "iso27001",
+     "at": "hlm. 3"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Bank Soal no. 34"
+  },
+  {
+   "id": "bank-35",
+   "desk": 2,
+   "bagian": "Klausul 7 · Dukungan",
+   "type": "pg",
+   "q": "Manakah yang WAJIB berupa informasi terdokumentasi?",
+   "o": [
+    "Hasil penentuan isu internal dan eksternal (4.1)",
+    "Rencana komunikasi (7.4)",
+    "Ruang lingkup ISMS (4.3)",
+    "Bukti kepemimpinan manajemen (5.1)"
+   ],
+   "a": 2,
+   "e": "Ruang lingkup (4.3) wajib didokumentasikan. 4.1, 5.1, dan 7.4 termasuk klausul yang tidak mewajibkan informasi terdokumentasi.",
+   "src": [
+    {
+     "k": "iso27001",
+     "at": "hlm. 2, 3, 6"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Bank Soal no. 35"
+  },
+  {
+   "id": "bank-36",
+   "desk": 2,
+   "bagian": "Klausul 7 · Dukungan",
+   "type": "pg",
+   "q": "Klausul mana yang TIDAK mewajibkan informasi terdokumentasi?",
+   "o": [
+    "6.2 Sasaran keamanan informasi",
+    "9.2 Program dan hasil audit",
+    "10.2 Ketidaksesuaian dan tindakan korektif",
+    "7.3 Awareness"
+   ],
+   "a": 3,
+   "e": "Sasaran (6.2), program dan hasil audit (9.2.2), serta ketidaksesuaian dan tindakan korektif (10.2) semuanya meminta informasi terdokumentasi. Klausul 7.3 tidak memuat kewajiban itu.",
+   "src": [
+    {
+     "k": "iso27001",
+     "at": "hlm. 5, 6, 9, 10"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Bank Soal no. 36"
+  },
+  {
+   "id": "bank-37",
+   "desk": 2,
+   "bagian": "Klausul 7 · Dukungan",
+   "type": "pg",
+   "q": "Sertifikat pelatihan dan CV personel yang menangani keamanan disimpan sebagai bukti untuk memenuhi klausul ...",
+   "o": [
+    "7.2 Competence",
+    "7.3 Awareness",
+    "7.1 Resources",
+    "9.1 Monitoring"
+   ],
+   "a": 0,
+   "e": "Klausul 7.2 d meminta organisasi menyimpan informasi terdokumentasi sebagai bukti kompetensi, seperti pendidikan, pelatihan, dan pengalaman.",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 38"
+    },
+    {
+     "k": "iso27001",
+     "at": "hlm. 6"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 37"
+  },
+  {
+   "id": "bank-38",
+   "desk": 2,
+   "bagian": "Penilaian risiko menurut klausul 6.1.2",
+   "type": "pg",
+   "q": "\"Malware masuk lewat komputer yang belum di-patch sehingga data pelanggan bocor.\" Dalam kalimat ini, \"komputer yang belum di-patch\" adalah ...",
+   "o": [
+    "Threat",
+    "Vulnerability",
+    "Impact",
+    "Control"
+   ],
+   "a": 1,
+   "e": "Malware adalah ancaman (threat), komputer yang belum di-patch adalah kelemahan (vulnerability), dan data pelanggan yang bocor adalah dampak (impact).",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 15 sampai 16"
+    },
+    {
+     "k": "week1",
+     "at": "hlm. 15"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 38"
+  },
+  {
+   "id": "bank-39",
+   "desk": 2,
+   "bagian": "Matriks 5 × 5 dan perhitungan skor",
+   "type": "pg",
+   "q": "Berdasarkan contoh matriks pada slide Pertemuan 2, risiko dengan likelihood Often (8) dan impact Medium (50) memiliki level ...",
+   "o": [
+    "Low",
+    "Medium",
+    "High",
+    "Very High"
+   ],
+   "a": 2,
+   "e": "Skor risiko adalah 8 × 50 = 400. Kriteria pada slide: Low 1 sampai 50, Medium lebih dari 50 sampai 200, High lebih dari 200 sampai 500, dan Very High lebih dari 500 sampai 2000. Jadi 400 termasuk High.",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 10"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 39"
+  },
+  {
+   "id": "bank-40",
+   "desk": 2,
+   "bagian": "Matriks 5 × 5 dan perhitungan skor",
+   "type": "pg",
+   "q": "Dengan matriks yang sama, risiko dengan likelihood Rare (2) dan impact Large (100) berlevel ...",
+   "o": [
+    "Medium",
+    "High",
+    "Low",
+    "Very High"
+   ],
+   "a": 0,
+   "e": "Skor 2 × 100 = 200. Medium mencakup nilai lebih dari 50 sampai 200, jadi 200 masih Medium. High baru mulai dari lebih dari 200.",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 10"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 40"
+  },
+  {
+   "id": "bank-41",
+   "desk": 2,
+   "bagian": "Empat kategori skor dan batas waktu tindakan",
+   "type": "pg",
+   "q": "Menurut contoh status risiko pada slide Pertemuan 2, risiko level High harus dikoreksi dalam waktu ...",
+   "o": [
+    "Paling lama 2 hari",
+    "3 sampai 14 hari",
+    "Lebih dari 14 hari",
+    "Boleh tidak dikoreksi"
+   ],
+   "a": 1,
+   "e": "Slide status risiko memberi batas Very High dalam 2 hari, High dalam 3 sampai 14 hari, Moderate di atas 14 hari, sedangkan Low dapat diterima dengan kontrol yang ada.",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 11"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Bank Soal no. 41"
+  },
+  {
+   "id": "bank-42",
+   "desk": 2,
+   "bagian": "Penanganan risiko menurut klausul 6.1.3",
+   "type": "pg",
+   "q": "Perusahaan memasang firewall dan enkripsi untuk menurunkan kemungkinan kebocoran data. Opsi perlakuan risiko ini disebut ...",
+   "o": [
+    "Avoid",
+    "Transfer",
+    "Accept",
+    "Reduce"
+   ],
+   "a": 3,
+   "e": "Reduce berarti memasang kontrol untuk menurunkan risiko, misalnya firewall dan enkripsi (slide 14). Avoid berarti menghentikan aktivitas yang berisiko, transfer berarti mengalihkan kerugian, misalnya lewat asuransi, dan accept berarti menerima risiko.",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 14"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 42"
+  },
+  {
+   "id": "bank-43",
+   "desk": 2,
+   "bagian": "Penanganan risiko menurut klausul 6.1.3",
+   "type": "pg",
+   "q": "Risiko rusaknya printer di ruang tamu berlevel Low. Biaya kontrol tambahan jauh lebih mahal dari kerugiannya, jadi manajemen memutuskan tidak menambah kontrol. Opsi ini ...",
+   "o": [
+    "Accept",
+    "Avoid",
+    "Reduce",
+    "Transfer"
+   ],
+   "a": 0,
+   "e": "Risiko dengan level Low boleh diterima dengan kontrol yang ada, dan slide opsi accept menyebut kerugian yang kecil sebagai alasannya. Risiko di atas Low yang terpaksa diterima harus dinyatakan dan disetujui pimpinan beserta rencana perbaikan baru.",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 11"
+    },
+    {
+     "k": "week2",
+     "at": "hlm. 14"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 43"
+  },
+  {
+   "id": "bank-44",
+   "desk": 3,
+   "bagian": "Annex A sebagai daftar periksa klausul 6.1.3",
+   "type": "pg",
+   "q": "Pernyataan yang BENAR tentang hubungan klausul 6.1.3 dan Annex A adalah ...",
+   "o": [
+    "Organisasi wajib menerapkan seluruh 93 kontrol Annex A",
+    "Kontrol hanya boleh diambil dari Annex A",
+    "Annex A hanya dipakai saat audit eksternal",
+    "Annex A tidak lengkap; organisasi boleh menambah kontrol dari sumber lain"
+   ],
+   "a": 3,
+   "e": "Klausul 6.1.3 b meminta organisasi menentukan semua kontrol yang diperlukan dari sumber mana pun, dan 6.1.3 c meminta membandingkannya dengan Annex A agar tidak ada yang terlewat. Annex A tidak lengkap, dan kontrolnya yang tidak relevan boleh dikecualikan dengan justifikasi di SoA.",
+   "src": [
+    {
+     "k": "iso27001",
+     "at": "hlm. 4"
+    },
+    {
+     "k": "week2",
+     "at": "hlm. 13"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Bank Soal no. 44"
+  },
+  {
+   "id": "bank-45",
+   "desk": 2,
+   "bagian": "Penanganan risiko menurut klausul 6.1.3",
+   "type": "pg",
+   "q": "Urutan perlakuan risiko (6.1.3) yang benar adalah ...",
+   "o": [
+    "Buat SoA → pilih opsi perlakuan → tentukan kontrol → bandingkan Annex A → persetujuan pemilik risiko",
+    "Pilih opsi perlakuan → tentukan kontrol → bandingkan dengan Annex A → buat SoA → susun rencana perlakuan → persetujuan pemilik risiko",
+    "Persetujuan pemilik risiko → buat SoA → pilih opsi → tentukan kontrol",
+    "Tentukan kontrol → persetujuan direksi → buat SoA → pilih opsi"
+   ],
+   "a": 1,
+   "e": "Urutan pada 6.1.3 adalah memilih opsi perlakuan, menentukan kontrol, membandingkan dengan Annex A, menyusun SoA, merumuskan rencana perlakuan risiko, lalu memperoleh persetujuan pemilik risiko beserta penerimaan risiko sisa.",
+   "src": [
+    {
+     "k": "iso27001",
+     "at": "hlm. 4 sampai 5"
+    },
+    {
+     "k": "week2",
+     "at": "hlm. 13"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Bank Soal no. 45"
+  },
+  {
+   "id": "bank-46",
+   "desk": 3,
+   "bagian": "Isi dan dasar penyusunan SoA",
+   "type": "pg",
+   "q": "Hal berikut menjadi dasar menentukan SoA, KECUALI ...",
+   "o": [
+    "Konteks organisasi (4.1) dan pihak berkepentingan (4.2)",
+    "Hasil risk assessment",
+    "Kontrol mana yang paling murah diterapkan",
+    "Kebutuhan bisnis dan kebutuhan hukum"
+   ],
+   "a": 2,
+   "e": "Slide SoA menyebut dasar penyusunannya: klausul 4.1, klausul 4.2, hasil risk assessment, kebutuhan bisnis, dan kebutuhan hukum. Biaya penerapan termurah bukan salah satunya.",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 27"
+    },
+    {
+     "k": "soa",
+     "at": "hlm. 4"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Bank Soal no. 46"
+  },
+  {
+   "id": "bank-47",
+   "desk": 3,
+   "bagian": "Isi dan dasar penyusunan SoA",
+   "type": "pg",
+   "q": "Kontrol yang dinyatakan Not Applicable di SoA ...",
+   "o": [
+    "Tidak perlu ditulis sama sekali",
+    "Tetap dicantumkan beserta justifikasi pengecualiannya",
+    "Harus mendapat izin lembaga sertifikasi dulu",
+    "Otomatis menjadi temuan major"
+   ],
+   "a": 1,
+   "e": "SoA memuat semua kontrol Annex A, baik yang diterapkan maupun yang dikecualikan, masing-masing dengan alasan. Klausul 6.1.3 d meminta justifikasi untuk pengecualian itu.",
+   "src": [
+    {
+     "k": "soa",
+     "at": "hlm. 2"
+    },
+    {
+     "k": "iso27001",
+     "at": "hlm. 5"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Bank Soal no. 47"
+  },
+  {
+   "id": "bank-48",
+   "desk": 3,
+   "bagian": "Templat SoA dan kasus FintechPintar",
+   "type": "pg",
+   "q": "Status implementasi kontrol di template SoA dosen berupa ...",
+   "o": [
+    "Penuh, sebagian, belum diterapkan",
+    "Low, medium, high",
+    "Major, minor, observation",
+    "Preventive, detective, corrective"
+   ],
+   "a": 0,
+   "e": "Studi kasus FintechPintar meminta status implementasi berupa Belum Diterapkan, Sebagian Diterapkan, atau Sudah Diterapkan Penuh. Pilihan lain adalah level risiko, klasifikasi temuan audit, dan jenis kontrol, yang bukan isi kolom itu.",
+   "src": [
+    {
+     "k": "soa",
+     "at": "hlm. 2"
+    },
+    {
+     "k": "studisoa",
+     "at": "hlm. 2"
+    },
+    {
+     "k": "templatesoa",
+     "at": "sheet 1"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Bank Soal no. 48"
+  },
+  {
+   "id": "bank-49",
+   "desk": 3,
+   "bagian": "Templat SoA dan kasus FintechPintar",
+   "type": "soa",
+   "q": "Di studi kasus FintechPintar, beberapa akun administratif (root) AWS tidak memakai MFA. Isian SoA yang paling tepat untuk kontrol 8.5 Secure authentication ...",
+   "o": [
+    "Not Applicable, karena sistemnya di cloud",
+    "Applicable, sudah diterapkan penuh",
+    "Not Applicable, karena keamanan akun tanggung jawab AWS",
+    "Applicable, sebagian diterapkan"
+   ],
+   "a": 3,
+   "e": "Risikonya nyata, yaitu akun paling berkuasa tanpa MFA, jadi statusnya Applicable. MFA baru aktif pada sebagian layanan, sehingga status implementasinya sebagian diterapkan. Baris contoh dosen pada template SoA FintechPintar mengisi A.8.5 dengan nilai ini. Memakai cloud tidak memindahkan tanggung jawab atas akun milik sendiri.",
+   "src": [
+    {
+     "k": "templatesoa",
+     "at": "sheet 1"
+    },
+    {
+     "k": "studisoa",
+     "at": "hlm. 1"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Bank Soal no. 49"
+  },
+  {
+   "id": "bank-50",
+   "desk": 3,
+   "bagian": "Tema Fisik dan tema Teknologi",
+   "type": "pg",
+   "q": "Tema Physical controls pada Annex A ISO 27001:2022 berisi ... kontrol.",
+   "o": [
+    "8",
+    "34",
+    "37",
+    "14"
+   ],
+   "a": 3,
+   "e": "Annex A versi 2022 punya empat tema: Organisasi 37 kontrol, Orang 8, Fisik 14, dan Teknologi 34, sehingga totalnya 93. Tema Fisik karena itu berisi 14 kontrol.",
+   "src": [
+    {
+     "k": "annex5",
+     "at": "slide 2"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Bank Soal no. 50"
+  },
+  {
+   "id": "bank-51",
+   "desk": 3,
+   "bagian": "Annex A sebagai daftar periksa klausul 6.1.3",
+   "type": "pg",
+   "q": "Annex A ISO/IEC 27001 versi 2013 terdiri dari ...",
+   "o": [
+    "93 kontrol dalam 4 tema",
+    "114 kontrol dalam 14 domain",
+    "93 kontrol dalam 14 domain",
+    "114 kontrol dalam 4 tema"
+   ],
+   "a": 1,
+   "e": "Soal ini membandingkan dua versi Annex A. Versi 2022 berisi 93 kontrol dalam empat tema (slide Annex 5 menyebut 37, 8, 14, dan 34 per tema). Versi 2013 berisi 114 kontrol dalam 14 domain, A.5 sampai A.18. Angka 2013 tidak tertulis di file mata kuliah, sehingga soal ini bersifat penalaran.",
+   "src": [
+    {
+     "k": "annex5",
+     "at": "slide 2"
+    }
+   ],
+   "kind": "penalaran",
+   "asal": "Bank Soal no. 51"
+  },
+  {
+   "id": "bank-52",
+   "desk": 3,
+   "bagian": "Annex A sebagai daftar periksa klausul 6.1.3",
+   "type": "pg",
+   "q": "Pada kotak atribut di pojok kiri atas slide Annex, huruf P, D, dan C pada baris atas menunjukkan ...",
+   "o": [
+    "Properti yang dilindungi: Confidentiality, Integrity, Availability",
+    "Plan, Do, Check",
+    "Jenis kontrol: Preventive, Detective, Corrective",
+    "People, Data, Cloud"
+   ],
+   "a": 2,
+   "e": "Menurut atribut kontrol ISO/IEC 27002, baris atas kotak berisi jenis kontrol (Preventive, Detective, Corrective) dan baris bawah berisi properti yang dilindungi (C, I, A). Slide Annex hanya mencetak huruf-hurufnya tanpa penjelasan, sehingga soal ini bersifat penalaran dari standar di luar file mata kuliah.",
+   "src": [
+    {
+     "k": "annex5",
+     "at": "slide 27"
+    }
+   ],
+   "kind": "penalaran",
+   "asal": "Bank Soal no. 52"
+  },
+  {
+   "id": "bank-53",
+   "desk": 3,
+   "bagian": "Annex A sebagai daftar periksa klausul 6.1.3",
+   "type": "pg",
+   "q": "Atribut \"cybersecurity concepts\" pada ISO/IEC 27002:2022 terdiri dari ...",
+   "o": [
+    "Identify, Protect, Detect, Respond, Recover",
+    "Plan, Do, Check, Act",
+    "Confidentiality, Integrity, Availability",
+    "Governance and Ecosystem, Protection, Defence, Resilience"
+   ],
+   "a": 0,
+   "e": "ISO/IEC 27002:2022 memiliki lima atribut: control type, information security properties, cybersecurity concepts (Identify, Protect, Detect, Respond, Recover), operational capabilities, dan security domains. Pilihan Governance and Ecosystem, Protection, Defence, Resilience adalah security domains. Materi ini berada di luar slide dosen, sehingga soal ini bersifat penalaran.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 1"
+    }
+   ],
+   "kind": "penalaran",
+   "asal": "Bank Soal no. 53"
+  },
+  {
+   "id": "bank-54",
+   "desk": 3,
+   "bagian": "A.5.15 sampai A.5.18 · Akses dan identitas",
+   "type": "situasi",
+   "q": "Para admin database memakai satu akun \"admin\" bersama, sehingga aktivitas masing-masing tidak bisa dibedakan. Kontrol yang paling tepat ...",
+   "o": [
+    "A.5.17 Informasi autentikasi",
+    "A.5.16 Manajemen identitas",
+    "A.6.3 Kesadaran, pendidikan, dan pelatihan keamanan informasi",
+    "A.7.2 Pengendalian akses masuk fisik"
+   ],
+   "a": 1,
+   "e": "Akun bersama membuat aktivitas tidak dapat ditelusuri ke satu orang. A.5.16 meminta userID yang unik dan shared user ID diminimalkan. A.5.17 mengatur informasi autentikasi seperti password, bukan identitas yang dipakai bersama.",
+   "src": [
+    {
+     "k": "annex5",
+     "at": "slide 27"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 54"
+  },
+  {
+   "id": "bank-55",
+   "desk": 3,
+   "bagian": "A.5.9 sampai A.5.14 · Aset dan pertukaran informasi",
+   "type": "situasi",
+   "q": "Laptop kantor hilang dan perusahaan tidak punya catatan siapa yang terakhir memakainya. Kontrol yang paling tepat ...",
+   "o": [
+    "A.5.9 Inventarisasi informasi dan aset terkait lainnya",
+    "A.7.7 Meja bersih dan layar bersih (clear desk and clear screen)",
+    "A.5.13 Pelabelan informasi",
+    "A.8.12 Pencegahan kebocoran data (data leakage prevention)"
+   ],
+   "a": 0,
+   "e": "A.5.9 meminta inventaris informasi dan aset terkait beserta pemiliknya. Tanpa inventaris, tidak diketahui siapa pemegang laptop. A.8.1 (perangkat endpoint) juga terkait untuk perlindungan datanya.",
+   "src": [
+    {
+     "k": "annex5",
+     "at": "slide 16 sampai 17"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 55"
+  },
+  {
+   "id": "bank-56",
+   "desk": 3,
+   "bagian": "A.8.1 sampai A.8.8 · Perangkat, akses teknis, dan kerentanan",
+   "type": "situasi",
+   "q": "Server sering memakai CPU di atas 95% pada jam kerja, dan TI tidak pernah meninjau tren pemakaian sumber daya server atau membuat proyeksi kebutuhannya untuk periode berikutnya. Kontrol ...",
+   "o": [
+    "A.8.14 Redundansi fasilitas pemrosesan informasi",
+    "A.8.9 Manajemen konfigurasi",
+    "A.8.6 Manajemen kapasitas",
+    "A.5.30 Kesiapan TIK untuk kelangsungan bisnis"
+   ],
+   "a": 2,
+   "e": "A.8.6 meminta pemakaian sumber daya dipantau dan disesuaikan dengan kebutuhan kapasitas saat ini dan yang diperkirakan, dan slide dosen menambahkan penyusunan proyeksi serta capacity planning. A.8.14 menyediakan redundansi agar layanan tetap tersedia, dan A.8.9 mengatur standar konfigurasi perangkat. Keduanya tidak menyesuaikan sumber daya dengan kebutuhan.",
+   "src": [
+    {
+     "k": "annex68",
+     "at": "hlm. 38"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 56"
+  },
+  {
+   "id": "bank-57",
+   "desk": 3,
+   "bagian": "A.8.1 sampai A.8.8 · Perangkat, akses teknis, dan kerentanan",
+   "type": "situasi",
+   "q": "Di sistem akademik, mahasiswa bisa melihat nilai mahasiswa lain karena pengaturan role salah. Kontrol ...",
+   "o": [
+    "A.5.15 Pengendalian akses",
+    "A.8.2 Hak akses istimewa (privileged access rights)",
+    "A.5.18 Hak akses",
+    "A.8.3 Pembatasan akses terhadap informasi"
+   ],
+   "a": 3,
+   "e": "Mahasiswa melihat nilai mahasiswa lain karena pembatasan akses di sistem salah diatur, dan itu bidang A.8.3. A.5.15 mengatur aturan akses, A.5.18 mengatur pemberian, peninjauan, dan pencabutan hak tiap orang, dan A.8.2 mengatur akun istimewa.",
+   "src": [
+    {
+     "k": "annex68",
+     "at": "hlm. 35"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 57"
+  },
+  {
+   "id": "bank-58",
+   "desk": 3,
+   "bagian": "A.7.1 sampai A.7.14 · Kontrol fisik",
+   "type": "situasi",
+   "q": "Ruang server berada tepat di bawah toilet lantai atas yang sering bocor, tanpa sensor air. Kontrol yang paling tepat ...",
+   "o": [
+    "A.7.11 Utilitas pendukung",
+    "A.7.5 Perlindungan terhadap ancaman fisik dan lingkungan",
+    "A.7.14 Pembuangan atau penggunaan kembali peralatan secara aman",
+    "A.7.6 Bekerja di area aman"
+   ],
+   "a": 1,
+   "e": "Kebocoran air, banjir, dan kebakaran adalah ancaman fisik dan lingkungan yang diatur A.7.5. A.7.8 (penempatan peralatan) juga relevan, sedangkan A.7.11 mengatur utilitas pendukung seperti listrik dan UPS.",
+   "src": [
+    {
+     "k": "annex68",
+     "at": "hlm. 18"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 58"
+  },
+  {
+   "id": "bank-59",
+   "desk": 3,
+   "bagian": "A.7.1 sampai A.7.14 · Kontrol fisik",
+   "type": "situasi",
+   "q": "PC kantor lama dijual ke pembeli barang bekas tanpa dihapus datanya. Kontrol ...",
+   "o": [
+    "A.7.14 Pembuangan atau penggunaan kembali peralatan secara aman",
+    "A.5.11 Pengembalian aset",
+    "A.8.13 Pencadangan informasi (information backup)",
+    "A.7.9 Keamanan aset di luar lokasi organisasi"
+   ],
+   "a": 0,
+   "e": "A.7.14 meminta peralatan yang berisi media penyimpanan diperiksa agar data sensitif dan perangkat lunak berlisensi sudah dihapus atau ditimpa sebelum dibuang atau dipakai ulang. Media penyimpanan lepas seperti USB diatur di A.7.10.",
+   "src": [
+    {
+     "k": "annex68",
+     "at": "hlm. 29"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 59"
+  },
+  {
+   "id": "bank-60",
+   "desk": 3,
+   "bagian": "A.5.15 sampai A.5.18 · Akses dan identitas",
+   "type": "situasi",
+   "q": "Developer junior tidak sengaja mengunggah API key produksi ke repositori GitHub publik. Kontrol yang paling terkait dengan pengelolaan rahasia seperti key dan token ini ...",
+   "o": [
+    "A.5.12 Klasifikasi informasi",
+    "A.5.17 Informasi autentikasi",
+    "A.6.6 Perjanjian kerahasiaan atau nondisclosure agreement (NDA)",
+    "A.7.10 Media penyimpanan"
+   ],
+   "a": 1,
+   "e": "A.5.17 mengatur alokasi dan pengelolaan informasi autentikasi, termasuk arahan kepada personel tentang cara menanganinya. API key produksi yang terunggah ke repositori publik termasuk kegagalan di sini. A.8.4 (akses ke kode sumber) juga terkait, tetapi tidak ada pada pilihan.",
+   "src": [
+    {
+     "k": "annex5",
+     "at": "slide 28"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 60"
+  },
+  {
+   "id": "bank-61",
+   "desk": 3,
+   "bagian": "A.5.19 sampai A.5.23 · Pemasok dan layanan cloud",
+   "type": "situasi",
+   "q": "Divisi pemasaran menyimpan data pelanggan di layanan cloud gratis pilihan sendiri, tanpa aturan keamanan dari perusahaan. Kontrol ...",
+   "o": [
+    "A.5.21 Pengelolaan keamanan informasi dalam rantai pasok teknologi informasi dan komunikasi (TIK)",
+    "A.8.20 Keamanan jaringan",
+    "A.5.23 Keamanan informasi untuk penggunaan layanan cloud",
+    "A.5.14 Transfer informasi"
+   ],
+   "a": 2,
+   "e": "A.5.23 meminta proses untuk memperoleh, memakai, mengelola, dan keluar dari layanan cloud yang ditetapkan sesuai persyaratan keamanan organisasi. Divisi yang memilih layanan cloud sendiri tanpa aturan melewati proses itu.",
+   "src": [
+    {
+     "k": "annex5",
+     "at": "slide 36"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 61"
+  },
+  {
+   "id": "bank-62",
+   "desk": 3,
+   "bagian": "A.7.1 sampai A.7.14 · Kontrol fisik",
+   "type": "situasi",
+   "q": "CCTV sudah terpasang di ruang server, tetapi tidak pernah dicek apakah kameranya berfungsi. Kontrol ...",
+   "o": [
+    "A.7.2 Pengendalian akses masuk fisik",
+    "A.8.15 Pencatatan log (logging)",
+    "A.7.3 Pengamanan kantor, ruangan, dan fasilitas",
+    "A.7.4 Pemantauan keamanan fisik"
+   ],
+   "a": 3,
+   "e": "A.7.4 meminta fasilitas dipantau terus-menerus terhadap akses fisik tanpa izin, dan slide menyebut sistem pemantauan harus diuji secara berkala. CCTV yang tidak pernah dicek berarti pemantauannya belum terjamin berjalan.",
+   "src": [
+    {
+     "k": "annex68",
+     "at": "hlm. 17"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 62"
+  },
+  {
+   "id": "bank-63",
+   "desk": 3,
+   "bagian": "A.7.1 sampai A.7.14 · Kontrol fisik",
+   "type": "situasi",
+   "q": "Kabel jaringan di lorong kantor terbuka dan mudah disadap atau terpotong. Kontrol ...",
+   "o": [
+    "A.8.20 Keamanan jaringan",
+    "A.7.11 Utilitas pendukung",
+    "A.7.12 Keamanan pengabelan",
+    "A.8.22 Pemisahan jaringan (network segregation)"
+   ],
+   "a": 2,
+   "e": "A.7.12 meminta kabel listrik dan data dilindungi dari intersepsi, interferensi, dan kerusakan. A.8.20 dan A.8.22 mengatur jaringan secara logis atau teknis, bukan kabelnya.",
+   "src": [
+    {
+     "k": "annex68",
+     "at": "hlm. 27"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 63"
+  },
+  {
+   "id": "bank-64",
+   "desk": 3,
+   "bagian": "A.8.9 sampai A.8.19 · Konfigurasi, data, log, dan pemantauan",
+   "type": "situasi",
+   "q": "Jam di beberapa server selisih beberapa menit, sehingga urutan kejadian di log sulit direkonstruksi saat investigasi. Kontrol ...",
+   "o": [
+    "A.8.15 Pencatatan log (logging)",
+    "A.8.16 Pemantauan aktivitas (monitoring activities)",
+    "A.5.28 Pengumpulan bukti",
+    "A.8.17 Sinkronisasi jam (clock synchronization)"
+   ],
+   "a": 3,
+   "e": "A.8.17 meminta jam sistem pengolah informasi disinkronkan ke sumber waktu yang disetujui, misalnya NTP, agar log dari banyak perangkat dapat dibandingkan.",
+   "src": [
+    {
+     "k": "annex68",
+     "at": "hlm. 52"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 64"
+  },
+  {
+   "id": "bank-65",
+   "desk": 3,
+   "bagian": "A.8.20 sampai A.8.24 · Jaringan dan kriptografi",
+   "type": "situasi",
+   "q": "Proxy kantor tidak memblokir domain apa pun, sehingga karyawan dapat membuka situs phishing dan situs yang diketahui memuat virus dari komputer kantor. Kontrol ...",
+   "o": [
+    "A.8.23 Penyaringan web (web filtering)",
+    "A.8.22 Pemisahan jaringan (network segregation)",
+    "A.5.10 Penggunaan informasi dan aset terkait yang dapat diterima",
+    "A.8.12 Pencegahan kebocoran data (data leakage prevention)"
+   ],
+   "a": 0,
+   "e": "A.8.23 meminta akses ke situs eksternal dikelola untuk mengurangi paparan konten berbahaya. Slide memberi contoh memblokir alamat IP atau domain yang diketahui memuat virus atau phishing. A.8.22 memisahkan kelompok layanan, pengguna, dan sistem di jaringan internal, sehingga tidak mengatur situs luar mana yang boleh dibuka.",
+   "src": [
+    {
+     "k": "annex68",
+     "at": "hlm. 60"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 65"
+  },
+  {
+   "id": "bank-66",
+   "desk": 3,
+   "bagian": "A.7.1 sampai A.7.14 · Kontrol fisik",
+   "type": "cnc",
+   "q": "\"Semua laptop perusahaan sudah memakai screen lock otomatis setelah 5 menit tidak aktif.\" Penilaian auditor ...",
+   "o": [
+    "Tidak sesuai, A.7.7",
+    "Tidak sesuai, A.8.5",
+    "Sesuai, A.7.7 dan A.8.1",
+    "Temuan observasi karena 5 menit terlalu lama"
+   ],
+   "a": 2,
+   "e": "Kontrolnya ada dan berlaku untuk semua laptop. Screen lock otomatis memenuhi aturan clear screen pada A.7.7 dan melindungi informasi pada perangkat pengguna menurut A.8.1, jadi tidak ada celah yang dapat dicatat sebagai ketidaksesuaian.",
+   "src": [
+    {
+     "k": "annex68",
+     "at": "hlm. 20 sampai 21"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 32 sampai 33"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 66"
+  },
+  {
+   "id": "bank-67",
+   "desk": 3,
+   "bagian": "A.6.1 sampai A.6.8 · Kontrol orang",
+   "type": "cnc",
+   "q": "\"Training awareness diadakan tiap tahun dan daftar hadirnya disimpan. Namun 15 karyawan baru belum ikut.\" Penilaian auditor ...",
+   "o": [
+    "Sesuai, karena program pelatihan sudah ada",
+    "Tidak sesuai, A.6.3 (kesadaran dan pelatihan)",
+    "Sesuai, karena daftar hadir disimpan",
+    "Tidak sesuai, klausul 7.2 (kompetensi)"
+   ],
+   "a": 1,
+   "e": "Programnya ada, tetapi cakupannya berlubang. A.6.3 meminta awareness, pendidikan, dan pelatihan bagi personel yang relevan, dan 15 karyawan baru belum mendapatkannya. Kata namun pada soal menandai adanya celah.",
+   "src": [
+    {
+     "k": "annex68",
+     "at": "hlm. 5 sampai 6"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 67"
+  },
+  {
+   "id": "bank-68",
+   "desk": 3,
+   "bagian": "A.6.1 sampai A.6.8 · Kontrol orang",
+   "type": "cnc",
+   "q": "\"Kontrak kerja karyawan memuat kewajiban menjaga kerahasiaan informasi perusahaan dan aturan pemakaian aset TI.\" Penilaian auditor ...",
+   "o": [
+    "Sesuai, A.6.2 (dan A.6.6)",
+    "Tidak sesuai, A.6.2",
+    "Tidak sesuai, A.5.10",
+    "Tidak dapat dinilai"
+   ],
+   "a": 0,
+   "e": "6.2 mensyaratkan kontrak kerja menyatakan tanggung jawab keamanan informasi karyawan dan organisasi. Isinya sudah ada, jadi Sesuai.",
+   "src": [
+    {
+     "k": "annex68",
+     "at": "hlm. 4"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 68"
+  },
+  {
+   "id": "bank-69",
+   "desk": 3,
+   "bagian": "A.8.1 sampai A.8.8 · Perangkat, akses teknis, dan kerentanan",
+   "type": "cnc",
+   "q": "\"Antivirus terpasang di semua PC, tetapi 10 PC menunjukkan antivirus mati berbulan-bulan. IT tahu tapi belum bertindak.\" Penilaian auditor ...",
+   "o": [
+    "Sesuai, karena antivirus sudah terpasang",
+    "Tidak sesuai, A.6.3 karena IT kurang sadar",
+    "Tidak sesuai, A.8.8",
+    "Tidak sesuai, A.8.7"
+   ],
+   "a": 3,
+   "e": "Antivirus ada tetapi tidak efektif karena mati berbulan-bulan dan sudah diketahui tanpa tindakan, jadi ketidaksesuaian ada pada kontrol teknis perlindungan malware, A.8.7. Bukan soal awareness, dan A.8.8 mengatur patch serta kerentanan teknis.",
+   "src": [
+    {
+     "k": "annex68",
+     "at": "hlm. 39"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 69"
+  },
+  {
+   "id": "bank-70",
+   "desk": 3,
+   "bagian": "A.5.24 sampai A.5.30 · Insiden dan keberlangsungan",
+   "type": "situasi",
+   "q": "Perusahaan punya rencana kelangsungan bisnis (BCP), tetapi belum pernah diuji apakah server dan aplikasi inti dapat dipulihkan dalam target waktu pemulihan (RTO) yang ditetapkan. Kontrol yang paling tepat ...",
+   "o": [
+    "A.5.29 Keamanan informasi selama gangguan",
+    "A.5.30 Kesiapan TIK untuk kelangsungan bisnis",
+    "A.8.14 Redundansi fasilitas pemrosesan informasi",
+    "A.5.26 Respons terhadap insiden keamanan informasi"
+   ],
+   "a": 1,
+   "e": "A.5.29 mengatur penjagaan keamanan informasi selama gangguan. A.5.30 meminta kesiapan TIK direncanakan, diterapkan, dipelihara, dan diuji berdasarkan tujuan kelangsungan bisnis, dan slide dosen mengaitkannya dengan penetapan RTO. Karena yang belum diuji adalah pemulihan sistem TIK dalam RTO, kontrol yang tepat adalah A.5.30.",
+   "src": [
+    {
+     "k": "annex5",
+     "at": "slide 43 sampai 44"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 70"
+  },
+  {
+   "id": "bank-71",
+   "desk": 3,
+   "bagian": "A.5.9 sampai A.5.14 · Aset dan pertukaran informasi",
+   "type": "situasi",
+   "q": "Karyawan yang resign pekan lalu masih membawa laptop dan kartu akses kantornya. Kontrol yang paling tepat ...",
+   "o": [
+    "A.5.18 Hak akses",
+    "A.6.5 Tanggung jawab keamanan setelah berakhirnya atau berubahnya hubungan kerja",
+    "A.5.11 Pengembalian aset",
+    "A.6.6 Perjanjian kerahasiaan atau nondisclosure agreement (NDA)"
+   ],
+   "a": 2,
+   "e": "A.5.11 meminta aset organisasi dikembalikan saat hubungan kerja berakhir, termasuk komputer dan kartu akses. Akun yang masih aktif adalah bidang A.5.18, dan A.6.5 mengatur kewajiban keamanan yang tetap berlaku setelah keluar.",
+   "src": [
+    {
+     "k": "annex5",
+     "at": "slide 21"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 71"
+  },
+  {
+   "id": "bank-72",
+   "desk": 3,
+   "bagian": "A.6.1 sampai A.6.8 · Kontrol orang",
+   "type": "situasi",
+   "q": "Konsultan eksternal dari perusahaan konsultan yang dikontrak diminta menandatangani perjanjian untuk tidak membocorkan data klien. Menurut pembagian pada slide dosen, kontrol yang terkait adalah ...",
+   "o": [
+    "A.6.2 Syarat dan ketentuan kerja",
+    "A.6.5 Tanggung jawab keamanan setelah berakhirnya atau berubahnya hubungan kerja",
+    "A.5.20 Penanganan keamanan informasi dalam perjanjian dengan pemasok",
+    "A.6.6 Perjanjian kerahasiaan atau nondisclosure agreement (NDA)"
+   ],
+   "a": 2,
+   "e": "Slide dosen untuk A.5.20 mencontohkan NDA organisasi pemasok atau setiap personelnya, sehingga NDA konsultan dari perusahaan yang dikontrak masuk A.5.20. Kunci asli Bank Soal no. 72 adalah A.6.6, yang sesuai dengan teks resmi ISO, tetapi buku ini mengikuti slide dosen dan memakai A.6.6 untuk NDA pegawai sendiri serta isi NDA. A.6.2 khusus kontrak kerja karyawan, dan A.6.5 mengatur kewajiban keamanan setelah hubungan kerja berakhir atau berubah.",
+   "src": [
+    {
+     "k": "annex5",
+     "at": "slide 32"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 9"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 72"
+  },
+  {
+   "id": "bank-73",
+   "desk": 3,
+   "bagian": "A.8.9 sampai A.8.19 · Konfigurasi, data, log, dan pemantauan",
+   "type": "situasi",
+   "q": "Log server dan aplikasi sudah dihasilkan, dilindungi, dan ditinjau setiap bulan. Namun tidak ada alat atau petugas yang memberi peringatan bila lalu lintas jaringan atau akses ke sistem penting menyimpang dari pola biasanya. Kontrol yang masih kurang ...",
+   "o": [
+    "A.8.15 Pencatatan log (logging)",
+    "A.8.16 Pemantauan aktivitas (monitoring activities)",
+    "A.8.17 Sinkronisasi jam (clock synchronization)",
+    "A.8.6 Manajemen kapasitas"
+   ],
+   "a": 1,
+   "e": "A.8.15 meminta log dihasilkan, disimpan, dilindungi, dan dianalisis, dan bagian itu sudah berjalan. A.8.16 meminta jaringan, sistem, dan aplikasi dipantau untuk mendeteksi perilaku anomali, dan slide dosen menyebut pemantauan lalu lintas jaringan serta akses ke sistem penting. Pemantauan inilah yang belum ada.",
+   "src": [
+    {
+     "k": "annex68",
+     "at": "hlm. 48 sampai 51"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 73"
+  },
+  {
+   "id": "bank-74",
+   "desk": 3,
+   "bagian": "A.5.15 sampai A.5.18 · Akses dan identitas",
+   "type": "situasi",
+   "q": "Perusahaan belum punya aturan tertulis tentang siapa boleh mengakses informasi apa. Kontrol yang paling tepat ...",
+   "o": [
+    "A.5.15 Pengendalian akses",
+    "A.8.3 Pembatasan akses terhadap informasi",
+    "A.8.5 Autentikasi yang aman",
+    "A.5.16 Manajemen identitas"
+   ],
+   "a": 0,
+   "e": "A.5.15 meminta aturan pengendalian akses fisik dan logis ditetapkan berdasarkan kebutuhan bisnis dan keamanan. Karena aturan tertulisnya belum ada, kontrol yang tepat adalah A.5.15; A.8.3 adalah penerapan teknisnya di sistem dan A.8.5 mengatur cara login yang aman.",
+   "src": [
+    {
+     "k": "annex5",
+     "at": "slide 26"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 74"
+  },
+  {
+   "id": "bank-75",
+   "desk": 4,
+   "bagian": "Apa itu audit keamanan informasi",
+   "type": "pg",
+   "q": "PT A, sebagai pelanggan, mengaudit keamanan informasi di PT B, pemasoknya. Jenis audit ini ...",
+   "o": [
+    "First-party audit",
+    "Second-party audit",
+    "Third-party audit",
+    "Internal audit"
+   ],
+   "a": 1,
+   "e": "Slide jenis audit menurut pihak pelaksana: first party audit adalah audit internal, second party audit dilakukan oleh supplier, customer, atau contractor di luar organisasi, dan third party audit dilakukan oleh lembaga sertifikasi. PT A adalah pelanggan yang memeriksa pemasoknya, jadi ini second party audit.",
+   "src": [
+    {
+     "k": "audit8",
+     "at": "slide 12"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "Bank Soal no. 75"
+  },
+  {
+   "id": "bank-76",
+   "desk": 4,
+   "bagian": "Apa itu audit keamanan informasi",
+   "type": "pg",
+   "q": "Dalam siklus sertifikasi ISO 27001 tiga tahun, audit pada tahun pertama dan kedua setelah sertifikat terbit disebut ...",
+   "o": [
+    "Stage 1 audit",
+    "Recertification audit",
+    "Surveillance audit",
+    "Internal audit"
+   ],
+   "a": 2,
+   "e": "Siklus sertifikasi tiga tahun terdiri atas audit sertifikasi awal (stage 1 untuk kesiapan dokumen dan stage 2 untuk penerapan), audit pengawasan (surveillance) pada tahun pertama dan kedua, lalu audit resertifikasi pada tahun ketiga. Slide dosen hanya menyebut audit pihak ketiga oleh lembaga sertifikasi, sehingga rincian siklus ini bersifat penalaran dari praktik sertifikasi.",
+   "src": [
+    {
+     "k": "audit8",
+     "at": "slide 12"
+    }
+   ],
+   "kind": "penalaran",
+   "asal": "Bank Soal no. 76"
+  },
+  {
+   "id": "bank-77",
+   "desk": 6,
+   "bagian": "Apa itu temuan audit dan klasifikasinya",
+   "type": "pg",
+   "q": "Auditor menemukan organisasi sama sekali belum pernah melakukan risk assessment. Temuan ini paling tepat dikategorikan ...",
+   "o": [
+    "Minor nonconformity",
+    "Observation",
+    "Opportunity for improvement",
+    "Major nonconformity"
+   ],
+   "a": 3,
+   "e": "Slide klasifikasi temuan memberi contoh major nonconformity berupa tidak adanya proses pengelolaan akses pengguna sama sekali, yaitu ketidaksesuaian yang signifikan atau sistemik. Organisasi yang tidak pernah melakukan risk assessment berada pada kategori yang sama. Minor nonconformity terbatas dan tidak sistemik, sedangkan observation dan opportunity for improvement bukan nonconformity.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 30"
+    },
+    {
+     "k": "audit9",
+     "at": "slide 31"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "Bank Soal no. 77"
+  },
+  {
+   "id": "bank-78",
+   "desk": 1,
+   "bagian": "Klausul 4 dan 5 dalam siklus PDCA",
+   "type": "pg",
+   "q": "Dalam teks standar ISO, kata \"shall\" berarti ...",
+   "o": [
+    "Persyaratan wajib",
+    "Saran",
+    "Izin (boleh)",
+    "Kemungkinan"
+   ],
+   "a": 0,
+   "e": "Dalam teks standar ISO, shall menyatakan persyaratan wajib, should saran, may izin, dan can kemungkinan atau kemampuan. ISO/IEC 27001 menyatakan klausul 4 sampai 10 tidak boleh dikecualikan bila organisasi mengklaim kesesuaian. Arti kata-kata modal ini berasal dari aturan penulisan ISO, bukan dari file mata kuliah, sehingga soal ini bersifat penalaran.",
+   "src": [
+    {
+     "k": "iso27001",
+     "at": "hlm. 1"
+    }
+   ],
+   "kind": "penalaran",
+   "asal": "Bank Soal no. 78"
+  },
+  {
+   "id": "w7-001",
+   "desk": 0,
+   "bagian": "Pegawai P–17 dan batas 24 jam",
+   "type": "pg",
+   "q": "Pegawai P–17 berhenti pukul 08.00 tanggal 3 Mei, dan kebijakan simulasi memberi waktu 24 jam untuk menonaktifkan akunnya. Kapan batas waktu penonaktifan akun itu?",
+   "o": [
+    "Pukul 08.00 tanggal 4 Mei",
+    "Pukul 10.00 tanggal 3 Mei",
+    "Pukul 10.00 tanggal 4 Mei",
+    "Pukul 08.00 tanggal 3 Mei"
+   ],
+   "a": 0,
+   "e": "Waktu 24 jam dihitung sejak hubungan kerja berakhir, yaitu pukul 08.00 tanggal 3 Mei, sehingga batasnya pukul 08.00 tanggal 4 Mei. Pukul 10.00 adalah waktu persetujuan atasan, bukan awal hitungan. Angka 24 jam berasal dari kebijakan simulasi, bukan dari ISO/IEC 27001.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 2"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w7-002",
+   "desk": 0,
+   "bagian": "Pegawai P–17 dan batas 24 jam",
+   "type": "bs",
+   "q": "Batas 24 jam untuk menonaktifkan akun pegawai yang berhenti tercantum di Annex A.5.18 ISO/IEC 27001.",
+   "o": [
+    "Benar",
+    "Salah"
+   ],
+   "a": 1,
+   "e": "A.5.18 meminta hak akses diberikan, ditinjau, diubah, dan dicabut sesuai kebijakan dan aturan kendali akses organisasi, tanpa menyebut batas jam. Angka 24 jam berasal dari kebijakan simulasi pada kasus ini.",
+   "src": [
+    {
+     "k": "annexa",
+     "at": "hlm. 2"
+    },
+    {
+     "k": "annex5",
+     "at": "slide 29 sampai 30"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w7-003",
+   "desk": 0,
+   "bagian": "Tiga catatan dan hal yang perlu diketahui",
+   "type": "pg",
+   "q": "Untuk menilai apakah akun P–17 dinonaktifkan dalam 24 jam, catatan mana yang menunjukkan kapan status akun berubah di sistem?",
+   "o": [
+    "Log perubahan akun",
+    "Surat keluar dari SDM",
+    "Persetujuan atasan pukul 10.00",
+    "Daftar hadir pelatihan awareness"
+   ],
+   "a": 0,
+   "e": "Pada triangulasi bukti pencabutan akses, data pegawai keluar dari SDM menunjukkan kapan hubungan kerja berakhir, formulir pencabutan menunjukkan persetujuannya, dan log sistem menunjukkan kapan akun dinonaktifkan. Surat SDM dan persetujuan atasan tidak membuktikan perubahan status di sistem.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 21"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w7-004",
+   "desk": 0,
+   "bagian": "Tiga catatan dan hal yang perlu diketahui",
+   "type": "pg",
+   "q": "Surat SDM menyatakan P–17 berhenti pukul 08.00 tanggal 3 Mei, dan atasan menyetujui pencabutan akses pukul 10.00 tanggal 3 Mei. Apa yang masih perlu dicari sebelum auditor menyimpulkan batas 24 jam terpenuhi?",
+   "o": [
+    "Waktu status akun berubah di sistem",
+    "Waktu hubungan kerja berakhir",
+    "Nama atasan yang menyetujui pencabutan",
+    "Isi kebijakan kendali akses organisasi"
+   ],
+   "a": 0,
+   "e": "Dua waktu pertama sudah diketahui dari surat SDM dan persetujuan atasan, tetapi waktu perubahan di sistem belum. Slide 12 menyebut dua pemeriksaan yang relevan: apakah catatan pencabutan akses tersedia dan apakah praktik aktual sesuai prosedur.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 12"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w7-005",
+   "desk": 0,
+   "bagian": "Pertanyaan yang dibawa ke tujuh meja berikutnya",
+   "type": "pg",
+   "q": "Kebijakan menyatakan akun karyawan yang keluar harus dinonaktifkan. Bukti implementasi yang paling tepat untuk menunjukkan kebijakan itu dijalankan adalah ...",
+   "o": [
+    "Formulir terminasi dan log penonaktifan akun",
+    "Salinan kebijakan akses yang sudah disahkan",
+    "Daftar hadir pelatihan awareness",
+    "Hasil uji restore backup"
+   ],
+   "a": 0,
+   "e": "Slide perbandingan menyandingkan kebijakan dengan bukti implementasinya: akun karyawan yang keluar harus dinonaktifkan, dibuktikan oleh formulir terminasi dan log penonaktifan akun. Salinan kebijakan hanya membuktikan aturan itu ada, bukan dijalankan.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 13"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w7-006",
+   "desk": 0,
+   "bagian": "Pertanyaan yang dibawa ke tujuh meja berikutnya",
+   "type": "bs",
+   "q": "Dokumen kebijakan yang mencantumkan batas 24 jam sudah cukup untuk membuktikan bahwa akun P–17 dinonaktifkan tepat waktu.",
+   "o": [
+    "Benar",
+    "Salah"
+   ],
+   "a": 1,
+   "e": "Pemeriksaan dokumen mencakup tiga hal: dokumen tersedia (existence), isinya memadai (adequacy), dan dijalankan (implementation). Kebijakan hanya membuktikan hal pertama dan kedua, sedangkan penerapannya perlu catatan seperti log perubahan akun.",
+   "src": [
+    {
+     "k": "audit11",
+     "at": "slide 11 sampai 13"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w7-007",
+   "desk": 1,
+   "bagian": "Informasi adalah aset yang punya siklus hidup",
+   "type": "pg",
+   "q": "Rekaman video sosialisasi kampus yang ditayangkan di layar lobi termasuk bentuk informasi yang ...",
+   "o": [
+    "Tampil dalam audio, video, atau gambar",
+    "Tercetak atau tertulis di atas kertas",
+    "Dikirim lewat pos atau sarana elektronik",
+    "Diucapkan dalam percakapan"
+   ],
+   "a": 0,
+   "e": "Slide Pertemuan 1 menyebut lima bentuk informasi: tercetak di kertas, tersimpan secara elektronik, dikirim lewat pos atau sarana elektronik, tampil dalam audio, video, atau gambar, dan diucapkan dalam percakapan. Rekaman video termasuk bentuk yang tampil sebagai media.",
+   "src": [
+    {
+     "k": "week1",
+     "at": "hlm. 4"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w7-008",
+   "desk": 1,
+   "bagian": "Informasi adalah aset yang punya siklus hidup",
+   "type": "pg",
+   "q": "Kampus menghancurkan arsip nilai lama dengan mesin penghancur kertas (*shredder*). Tahap siklus hidup informasi yang dijalankan adalah ...",
+   "o": [
+    "Penghapusan (*deleted*)",
+    "Pembuatan (*created*)",
+    "Penyalinan (*copied*)",
+    "Pengiriman (*transmitted*)"
+   ],
+   "a": 0,
+   "e": "Siklus hidup informasi pada slide berjalan dari pembuatan sampai pembuangan, dan tahap penghapusan memuat contoh *shredder*. Menghancurkan arsip mengakhiri siklus itu, bukan membuat, menyalin, atau mengirimnya.",
+   "src": [
+    {
+     "k": "week1",
+     "at": "hlm. 37"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w7-009",
+   "desk": 1,
+   "bagian": "SMKI menjaga tiga aspek melalui pengelolaan risiko",
+   "type": "pg",
+   "q": "Menurut slide Pertemuan 1, sistem manajemen keamanan informasi (SMKI) adalah ...",
+   "o": [
+    "Sistem yang menjaga kerahasiaan, integritas, dan ketersediaan lewat proses manajemen risiko serta memberi keyakinan kepada pihak berkepentingan",
+    "Sistem yang menjamin tidak akan ada serangan siber selama organisasi memasang antivirus dan firewall pada semua komputer",
+    "Sistem yang berisi seluruh kontrol Annex A dan wajib diterapkan tanpa pengecualian oleh setiap organisasi yang tersertifikasi",
+    "Sistem yang menggantikan audit internal dengan pemantauan otomatis atas seluruh aktivitas pegawai di jaringan"
+   ],
+   "a": 0,
+   "e": "Slide definisi menyebut SMKI menjaga kerahasiaan, integritas, dan ketersediaan informasi dengan menerapkan proses manajemen risiko, dan memberi keyakinan kepada pihak berkepentingan bahwa risiko dikelola secara memadai. SMKI tidak menjamin bebas serangan dan tidak menggantikan audit internal.",
+   "src": [
+    {
+     "k": "week1",
+     "at": "hlm. 10"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w7-010",
+   "desk": 1,
+   "bagian": "SMKI menjaga tiga aspek melalui pengelolaan risiko",
+   "type": "pg",
+   "q": "Slide Pertemuan 1 menyebut penerapan ISO/IEC 27001 bertujuan menghindari kegagalan keamanan yang merugikan organisasi. Bidang kerugian yang disebut adalah ...",
+   "o": [
+    "Operasional, keuangan, reputasi, dan hukum",
+    "Operasional, pemasaran, reputasi, dan politik",
+    "Teknis, keuangan, personalia, dan lingkungan",
+    "Keuangan, hukum, pendidikan, dan kesehatan"
+   ],
+   "a": 0,
+   "e": "Slide tujuan ISO/IEC 27001 menuliskan empat bidang: *operational*, *finance*, *reputation*, dan *law*. Pilihan lain mencampur bidang yang tidak disebut slide.",
+   "src": [
+    {
+     "k": "week1",
+     "at": "hlm. 27"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w7-011",
+   "desk": 1,
+   "bagian": "Kerahasiaan menyangkut siapa yang boleh mengakses",
+   "type": "pg",
+   "q": "Contoh dampak yang ditulis dosen untuk aspek kerahasiaan pada data mahasiswa adalah ...",
+   "o": [
+    "Data mahasiswa dapat diakses pihak yang tidak berwenang dan dipakai tanpa persetujuan",
+    "Data mahasiswa tidak diperbarui sehingga laporan akademik tertinggal",
+    "Kepercayaan mahasiswa menurun sampai reputasi institusi rusak",
+    "Data mahasiswa tidak tersedia ketika dosen memerlukannya"
+   ],
+   "a": 0,
+   "e": "Slide kegagalan keamanan menempatkan akses oleh pihak tidak berwenang dan pemakaian tanpa persetujuan pelanggan pada kolom kerahasiaan. Data yang tidak diperbarui dan tidak tersedia ada pada kolom ketersediaan, sedangkan turunnya kepercayaan ada pada kolom integritas.",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 20"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w7-012",
+   "desk": 1,
+   "bagian": "Integritas dan pengubahan informasi",
+   "type": "pg",
+   "q": "Pada slide kegagalan keamanan, dampak yang dituliskan dosen untuk aspek integritas data mahasiswa adalah ...",
+   "o": [
+    "Tingkat kepercayaan mahasiswa menurun dan reputasi institusi rusak",
+    "Data mahasiswa dapat dipakai tanpa persetujuan pemiliknya",
+    "Data mahasiswa tidak tersedia saat layanan dibutuhkan",
+    "Data mahasiswa diakses oleh pihak yang tidak berwenang"
+   ],
+   "a": 0,
+   "e": "Pada slide itu kolom integritas berisi turunnya kepercayaan mahasiswa yang berujung pada kerusakan reputasi. Akses pihak tidak berwenang dan pemakaian tanpa persetujuan adalah dampak kerahasiaan, sedangkan data yang tidak tersedia adalah dampak ketersediaan.",
+   "src": [
+    {
+     "k": "week2",
+     "at": "hlm. 20"
+    }
+   ],
+   "kind": "dosen",
+   "asal": "baru"
+  },
+  {
+   "id": "w7-013",
+   "desk": 1,
+   "bagian": "Ketersediaan menyangkut informasi yang dapat dipakai",
+   "type": "pg",
+   "q": "Portal kuliah daring kampus mati dua jam karena gangguan jaringan. Menurut definisi pada slide istilah, kejadian ini paling tepat disebut ...",
+   "o": [
+    "Disruption (gangguan)",
+    "Attack (serangan)",
+    "Vulnerability (kerentanan)",
+    "Information security breach"
+   ],
+   "a": 0,
+   "e": "Disruption adalah kejadian, terduga atau tidak, yang menyebabkan penyimpangan negatif tak terencana dari penyampaian layanan. Slide masalah keamanan yang umum juga memasukkan kegagalan sistem atau jaringan ke dalam daftarnya. Attack mensyaratkan upaya tidak sah dan breach mensyaratkan kompromi informasi, dan keduanya tidak disebut dalam soal.",
+   "src": [
+    {
+     "k": "week1",
+     "at": "hlm. 6"
+    },
+    {
+     "k": "week1",
+     "at": "hlm. 15"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  },
+  {
+   "id": "w7-014",
+   "desk": 1,
+   "bagian": "Menentukan aspek yang terganggu pada satu kejadian",
+   "type": "pg",
+   "q": "Folder bersama berisi rekam akademik terbuka bagi semua akun kampus. Isi berkasnya tetap benar dan layanan berjalan normal. Aspek utama yang terganggu adalah ...",
+   "o": [
+    "Kerahasiaan",
+    "Integritas",
+    "Ketersediaan",
+    "Akuntabilitas"
+   ],
+   "a": 0,
+   "e": "Yang berubah adalah siapa yang dapat membaca informasi: akun yang tidak berwenang dapat membukanya. Isi tidak berubah, jadi integritas aman, dan layanan tetap dapat dipakai, jadi ketersediaan aman.",
+   "src": [
+    {
+     "k": "week1",
+     "at": "hlm. 15"
+    },
+    {
+     "k": "week2",
+     "at": "hlm. 20"
+    }
+   ],
+   "kind": "latihan",
+   "asal": "baru"
+  }
+ ]
+}

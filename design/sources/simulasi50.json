@@ -1,0 +1,652 @@
+[
+ {
+  "t": "K",
+  "q": "Menurut ISO/IEC 27000, keamanan informasi adalah ...",
+  "o": [
+   "Perlindungan sistem TI dari serangan siber eksternal",
+   "Penerapan seluruh kontrol pada Lampiran A ISO 27001",
+   "Pemeliharaan kerahasiaan, integritas, dan ketersediaan informasi",
+   "Kepatuhan organisasi terhadap peraturan perundang-undangan"
+  ],
+  "a": 2,
+  "e": "Keamanan informasi didefinisikan sebagai preservation of confidentiality, integrity and availability (CIA) of information. Cakupannya semua bentuk informasi, tidak hanya sistem TI. Kontrol Lampiran A juga tidak wajib diterapkan semuanya.",
+  "r": "ISO/IEC 27000:2018, slide Pertemuan 1"
+ },
+ {
+  "t": "K",
+  "q": "Laporan gaji karyawan tertinggal di printer lorong dan sempat dibaca beberapa tamu. Aspek keamanan informasi yang terganggu adalah ...",
+  "o": [
+   "Akuntabilitas (accountability)",
+   "Kerahasiaan (confidentiality)",
+   "Integritas (integrity)",
+   "Ketersediaan (availability)"
+  ],
+  "a": 1,
+  "e": "Informasi terbuka kepada pihak yang tidak berwenang, jadi yang hilang adalah kerahasiaan. Isinya tidak berubah (integritas aman) dan dokumennya tetap ada (ketersediaan aman).",
+  "r": "Definisi CIA, ISO/IEC 27000"
+ },
+ {
+  "t": "K",
+  "q": "Staf keuangan salah mengetik nominal transfer di sistem sehingga data pembayaran tidak lagi akurat. Aspek yang terganggu adalah ...",
+  "o": [
+   "Kerahasiaan",
+   "Ketersediaan",
+   "Integritas",
+   "Autentisitas"
+  ],
+  "a": 2,
+  "e": "Integritas adalah sifat akurat dan lengkap (accuracy and completeness). Data yang berubah menjadi tidak akurat berarti integritasnya terganggu, walau tidak ada orang luar yang mengaksesnya.",
+  "r": "Definisi integritas, ISO/IEC 27000"
+ },
+ {
+  "t": "K",
+  "q": "Server e-learning kampus tidak dapat diakses selama ujian online karena serangan DDoS. Aspek yang terganggu adalah ...",
+  "o": [
+   "Ketersediaan",
+   "Integritas",
+   "Kerahasiaan",
+   "Non-repudiation"
+  ],
+  "a": 0,
+  "e": "Ketersediaan adalah sifat dapat diakses dan digunakan saat dibutuhkan oleh entitas yang berwenang. DDoS membuat layanan tidak bisa dipakai, sementara datanya tidak bocor dan tidak berubah.",
+  "r": "Definisi ketersediaan, ISO/IEC 27000"
+ },
+ {
+  "t": "K",
+  "q": "Dalam analisis risiko, \"password admin yang tidak pernah diganti sejak instalasi\" adalah contoh ...",
+  "o": [
+   "Kerentanan (vulnerability)",
+   "Dampak (impact)",
+   "Ancaman (threat)",
+   "Kontrol (control)"
+  ],
+  "a": 0,
+  "e": "Kerentanan adalah kelemahan aset atau kontrol yang bisa dieksploitasi ancaman. Password default adalah kelemahan; ancamannya adalah penyerang yang menebak atau memakai password itu.",
+  "r": "Slide Pertemuan 1 dan 2: threat, vulnerability, impact"
+ },
+ {
+  "t": "K",
+  "q": "Manakah yang merupakan ancaman (threat)?",
+  "o": [
+   "Tidak adanya prosedur backup",
+   "Karyawan baru yang belum mengikuti pelatihan awareness",
+   "Firewall yang salah konfigurasi",
+   "Ransomware yang menyebar lewat email phishing"
+  ],
+  "a": 3,
+  "e": "Ancaman adalah potensi penyebab insiden yang tidak diinginkan. Tiga pilihan lain adalah kerentanan: kelemahan yang bisa dimanfaatkan oleh ancaman seperti ransomware.",
+  "r": "Definisi threat, slide Pertemuan 1"
+ },
+ {
+  "t": "K",
+  "q": "Informasi yang disampaikan secara lisan dalam rapat direksi ...",
+  "o": [
+   "Tetap merupakan aset informasi yang harus dilindungi",
+   "Menjadi tanggung jawab bagian TI",
+   "Tidak termasuk lingkup SMKI karena tidak terekam",
+   "Hanya perlu dilindungi jika ditulis dalam notulen"
+  ],
+  "a": 0,
+  "e": "Materi menyebut bentuk informasi: tercetak, elektronik, dikirim, ditampilkan di media, dan lisan (verbal). Apa pun bentuknya, informasi harus dilindungi sepanjang siklus hidupnya.",
+  "r": "Slide Pertemuan 1: What is information, ISO 27002"
+ },
+ {
+  "t": "K",
+  "q": "Konsep \"4P\" pengelolaan keamanan informasi pada materi terdiri dari ...",
+  "o": [
+   "People, Process, Products, Partners",
+   "Plan, Prepare, Protect, Prevent",
+   "Policy, Procedure, Practice, Performance",
+   "People, Process, Platform, Policy"
+  ],
+  "a": 0,
+  "e": "Materi membagi pengelolaan keamanan informasi menjadi People (budaya, kompetensi), Process, Products (teknologi), dan Partners (supplier, vendor, manufaktur).",
+  "r": "Slide Pertemuan 1: How to manage information security"
+ },
+ {
+  "t": "S",
+  "q": "Standar keluarga ISO/IEC 27000 yang memuat persyaratan SMKI dan digunakan sebagai dasar sertifikasi organisasi adalah ...",
+  "o": [
+   "ISO/IEC 27001",
+   "ISO/IEC 27005",
+   "ISO/IEC 27000",
+   "ISO/IEC 27002"
+  ],
+  "a": 0,
+  "e": "ISO/IEC 27001 berisi requirements dan menjadi standar yang diaudit. 27000 berisi kosakata, 27002 panduan kontrol, 27005 pedoman manajemen risiko.",
+  "r": "Slide Pertemuan 1: ISO/IEC 27001 family"
+ },
+ {
+  "t": "S",
+  "q": "ISO/IEC 27002:2022 berisi ...",
+  "o": [
+   "Persyaratan bagi lembaga sertifikasi SMKI",
+   "Kosakata dan definisi istilah SMKI",
+   "Persyaratan SMKI yang diaudit untuk sertifikasi",
+   "Panduan penerapan kontrol keamanan informasi"
+  ],
+  "a": 3,
+  "e": "27002 (judul 2022: Information security controls; di slide disebut code of practice) menjelaskan kontrol Lampiran A secara rinci. Persyaratan bagi lembaga sertifikasi ada di 27006, kosakata di 27000.",
+  "r": "Slide Pertemuan 1: ISO/IEC 27001 family"
+ },
+ {
+  "t": "S",
+  "q": "Menurut Permenkominfo No. 4 Tahun 2016, penyelenggara sistem elektronik kategori rendah wajib menerapkan ...",
+  "o": [
+   "ISO 31000",
+   "SNI ISO/IEC 27001",
+   "Pedoman Indeks KAMI",
+   "SNI ISO/IEC 27001 dan ketentuan regulator sektor"
+  ],
+  "a": 2,
+  "e": "Kategori strategis wajib SNI ISO/IEC 27001 plus ketentuan regulator sektor, kategori tinggi wajib SNI ISO/IEC 27001, kategori rendah menerapkan pedoman Indeks KAMI.",
+  "r": "Permenkominfo 4/2016 Pasal 7, slide Pertemuan 1"
+ },
+ {
+  "t": "S",
+  "q": "Klausul ISO/IEC 27001:2022 yang berisi persyaratan dan tidak boleh dikecualikan bila organisasi mengklaim kesesuaian adalah ...",
+  "o": [
+   "Klausul 4 sampai 10 dan seluruh kontrol Lampiran A",
+   "Klausul 1 sampai 3",
+   "Klausul 0 sampai 10",
+   "Klausul 4 sampai 10"
+  ],
+  "a": 3,
+  "e": "Klausul 1 menyatakan pengecualian persyaratan klausul 4 sampai 10 tidak dapat diterima. Klausul 0 sampai 3 bukan persyaratan. Kontrol Lampiran A boleh dikecualikan dengan justifikasi di SoA.",
+  "r": "Klausul 1 Scope"
+ },
+ {
+  "t": "KL",
+  "q": "Menentukan isu eksternal dan internal yang relevan dan memengaruhi kemampuan SMKI mencapai hasil yang diharapkan adalah persyaratan klausul ...",
+  "o": [
+   "4.3 Menentukan ruang lingkup SMKI",
+   "4.2 Memahami kebutuhan dan harapan pihak berkepentingan",
+   "4.1 Memahami organisasi dan konteksnya",
+   "6.1.2 Penilaian risiko keamanan informasi"
+  ],
+  "a": 2,
+  "e": "4.1 meminta organisasi menentukan isu eksternal (hukum, teknologi, pasar) dan internal (budaya, nilai, kinerja). 4.2 membahas pihak berkepentingan, 4.3 ruang lingkup.",
+  "r": "Klausul 4.1"
+ },
+ {
+  "t": "KL",
+  "q": "Persyaratan baru pada klausul 4.2 ISO/IEC 27001:2022 adalah organisasi menentukan ...",
+  "o": [
+   "Persyaratan yang relevan dari pihak berkepentingan",
+   "Persyaratan pihak berkepentingan mana yang akan ditangani melalui SMKI",
+   "Pihak berkepentingan yang relevan dengan SMKI",
+   "Isu eksternal dan internal organisasi"
+  ],
+  "a": 1,
+  "e": "4.2 a dan b sudah ada di versi 2013. Poin c (requirements yang akan ditangani melalui SMKI) adalah tambahan versi 2022. Isu eksternal dan internal ada di 4.1.",
+  "r": "Klausul 4.2 c"
+ },
+ {
+  "t": "KL",
+  "q": "Saat menentukan ruang lingkup SMKI (4.3), organisasi harus mempertimbangkan hal berikut, KECUALI ...",
+  "o": [
+   "Hasil audit internal tahun sebelumnya",
+   "Isu eksternal dan internal (4.1)",
+   "Persyaratan pihak berkepentingan (4.2)",
+   "Antarmuka dan ketergantungan antara aktivitas organisasi dan organisasi lain"
+  ],
+  "a": 0,
+  "e": "4.3 hanya menyebut tiga pertimbangan: isu pada 4.1, persyaratan pada 4.2, serta interfaces and dependencies. Hasil audit sebelumnya dipertimbangkan saat menyusun program audit (9.2.2).",
+  "r": "Klausul 4.3"
+ },
+ {
+  "t": "KL",
+  "q": "Pihak yang wajib menetapkan kebijakan keamanan informasi menurut ISO/IEC 27001 adalah ...",
+  "o": [
+   "Koordinator SMKI",
+   "Manajemen puncak",
+   "Auditor internal",
+   "Pemilik risiko"
+  ],
+  "a": 1,
+  "e": "Klausul 5.2 menyatakan top management shall establish an information security policy. Manajemen puncak juga menetapkan peran (5.3) dan melakukan tinjauan manajemen (9.3).",
+  "r": "Klausul 5.2"
+ },
+ {
+  "t": "KL",
+  "q": "Menurut klausul 5.2, kebijakan keamanan informasi harus memenuhi hal berikut, KECUALI ...",
+  "o": [
+   "Tersedia sebagai informasi terdokumentasi",
+   "Memuat komitmen terhadap peningkatan berkelanjutan SMKI",
+   "Dipublikasikan di situs web untuk umum",
+   "Dikomunikasikan di dalam organisasi"
+  ],
+  "a": 2,
+  "e": "Kebijakan harus tersedia bagi pihak berkepentingan sesuai kebutuhan (as appropriate), bukan wajib dipublikasikan ke publik. Tiga pilihan lain adalah persyaratan 5.2 d, e, f.",
+  "r": "Klausul 5.2"
+ },
+ {
+  "t": "KL",
+  "q": "Proses penilaian risiko (6.1.2) harus memastikan bahwa penilaian risiko yang diulang menghasilkan ...",
+  "o": [
+   "Nilai risiko yang selalu menurun dari penilaian sebelumnya",
+   "Hasil yang konsisten, valid, dan dapat dibandingkan",
+   "Persetujuan manajemen puncak atas setiap risiko",
+   "Jumlah risiko yang sama dengan tahun sebelumnya"
+  ],
+  "a": 1,
+  "e": "6.1.2 b: repeated information security risk assessments produce consistent, valid and comparable results. Nilai risiko bisa naik atau turun mengikuti kondisi.",
+  "r": "Klausul 6.1.2 b"
+ },
+ {
+  "t": "KL",
+  "q": "Urutan tahap penilaian risiko keamanan informasi pada klausul 6.1.2 yang benar adalah ...",
+  "o": [
+   "Analisis, identifikasi, evaluasi",
+   "Identifikasi, analisis, evaluasi",
+   "Identifikasi, evaluasi, perlakuan, analisis",
+   "Evaluasi, identifikasi, analisis"
+  ],
+  "a": 1,
+  "e": "6.1.2 c identifikasi risiko, d analisis (konsekuensi, kemungkinan, level risiko), e evaluasi (bandingkan dengan kriteria, prioritaskan). Perlakuan risiko ada di 6.1.3.",
+  "r": "Klausul 6.1.2 c, d, e"
+ },
+ {
+  "t": "KL",
+  "q": "Pada tahap identifikasi risiko (6.1.2 c), selain mengidentifikasi risiko hilangnya kerahasiaan, integritas, dan ketersediaan, organisasi juga harus ...",
+  "o": [
+   "Menyusun Pernyataan Keberlakuan (SoA)",
+   "Menghitung nilai aset dalam rupiah",
+   "Memilih kontrol dari Lampiran A",
+   "Mengidentifikasi pemilik risiko"
+  ],
+  "a": 3,
+  "e": "6.1.2 c 2 mewajibkan identify the risk owners. Pemilihan kontrol dan SoA termasuk perlakuan risiko (6.1.3).",
+  "r": "Klausul 6.1.2 c"
+ },
+ {
+  "t": "KL",
+  "q": "Sasaran keamanan informasi (6.2) harus terukur ...",
+  "o": [
+   "Dalam bentuk persentase",
+   "Hanya untuk sasaran di tingkat direksi",
+   "Jika memungkinkan",
+   "Dalam setiap kondisi tanpa pengecualian"
+  ],
+  "a": 2,
+  "e": "6.2 b: be measurable (if practicable), artinya terukur jika memungkinkan. Sasaran juga harus konsisten dengan kebijakan, dipantau, dikomunikasikan, diperbarui, dan tersedia sebagai informasi terdokumentasi.",
+  "r": "Klausul 6.2 b"
+ },
+ {
+  "t": "KL",
+  "q": "Klausul yang baru ditambahkan di ISO/IEC 27001:2022 dan mensyaratkan perubahan SMKI dilakukan secara terencana adalah ...",
+  "o": [
+   "8.1 Perencanaan dan pengendalian operasional",
+   "10.1 Peningkatan berkelanjutan",
+   "6.3 Perencanaan perubahan",
+   "9.3 Tinjauan manajemen"
+  ],
+  "a": 2,
+  "e": "6.3 Planning of changes adalah klausul baru 2022. 8.1 juga menyebut pengendalian perubahan, tetapi untuk proses operasional dan dampak perubahan yang tidak disengaja.",
+  "r": "Klausul 6.3"
+ },
+ {
+  "t": "KL",
+  "q": "Organisasi memberi pelatihan kepada admin jaringan yang belum kompeten, lalu menguji kemampuannya setelah pelatihan. Kegiatan menguji setelah pelatihan memenuhi persyaratan 7.2 tentang ...",
+  "o": [
+   "Menentukan kompetensi yang diperlukan",
+   "Menyimpan bukti kompetensi",
+   "Kepedulian (awareness)",
+   "Mengevaluasi efektivitas tindakan yang diambil"
+  ],
+  "a": 3,
+  "e": "7.2 c: ambil tindakan untuk memperoleh kompetensi dan evaluate the effectiveness of the actions taken. Bukti kompetensi (7.2 d) adalah catatan terdokumentasinya.",
+  "r": "Klausul 7.2 c"
+ },
+ {
+  "t": "KL",
+  "q": "Dalam pengendalian informasi terdokumentasi (7.5.3), \"kontrol versi\" termasuk kegiatan ...",
+  "o": [
+   "Pengendalian perubahan",
+   "Retensi dan disposisi",
+   "Distribusi, akses, pengambilan, dan penggunaan",
+   "Penyimpanan dan pemeliharaan"
+  ],
+  "a": 0,
+  "e": "7.5.3 e: control of changes (e.g. version control). Penyimpanan termasuk menjaga dokumen tetap terbaca (legibility), retensi dan disposisi mengatur berapa lama dokumen disimpan dan cara memusnahkannya.",
+  "r": "Klausul 7.5.3 e"
+ },
+ {
+  "t": "KL",
+  "q": "Kapan penilaian risiko keamanan informasi harus dilakukan menurut klausul 8.2?",
+  "o": [
+   "Pada selang waktu terencana, atau saat perubahan signifikan diusulkan atau terjadi",
+   "Setiap kali manajemen puncak memintanya",
+   "Setiap kali terjadi insiden",
+   "Setahun sekali, tepat sebelum audit surveilans oleh lembaga sertifikasi"
+  ],
+  "a": 0,
+  "e": "8.2: at planned intervals or when significant changes are proposed or occur, memakai kriteria yang ditetapkan di 6.1.2 a. Hasilnya disimpan sebagai informasi terdokumentasi.",
+  "r": "Klausul 8.2"
+ },
+ {
+  "t": "KL",
+  "q": "Ketentuan bahwa metode yang dipilih sebaiknya menghasilkan hasil yang dapat dibandingkan dan direproduksi agar dianggap valid terdapat pada klausul ...",
+  "o": [
+   "9.1 Pemantauan, pengukuran, analisis, dan evaluasi",
+   "6.1.2 Penilaian risiko keamanan informasi",
+   "7.5 Informasi terdokumentasi",
+   "9.2 Audit internal"
+  ],
+  "a": 0,
+  "e": "9.1 b: methods selected should produce comparable and reproducible results. Jangan tertukar dengan 6.1.2 b yang meminta hasil penilaian risiko konsisten, valid, dan dapat dibandingkan.",
+  "r": "Klausul 9.1 b"
+ },
+ {
+  "t": "KL",
+  "q": "Audit internal (9.2) bertujuan memberi informasi apakah SMKI ...",
+  "o": [
+   "Sudah bebas dari seluruh risiko",
+   "Sesuai persyaratan organisasi sendiri dan standar, serta diterapkan dan dipelihara secara efektif",
+   "Menghasilkan keuntungan finansial",
+   "Sudah menerapkan seluruh kontrol Lampiran A dan siap diaudit lembaga sertifikasi"
+  ],
+  "a": 1,
+  "e": "9.2.1: audit internal menilai kesesuaian terhadap persyaratan organisasi sendiri dan persyaratan standar, serta apakah SMKI diterapkan dan dipelihara secara efektif.",
+  "r": "Klausul 9.2.1"
+ },
+ {
+  "t": "KL",
+  "q": "Berikut adalah masukan (input) tinjauan manajemen menurut 9.3.2, KECUALI ...",
+  "o": [
+   "Status tindakan dari tinjauan manajemen sebelumnya",
+   "Keputusan terkait peluang peningkatan berkelanjutan",
+   "Perubahan kebutuhan dan harapan pihak berkepentingan",
+   "Hasil penilaian risiko dan status rencana perlakuan risiko"
+  ],
+  "a": 1,
+  "e": "Keputusan tentang peluang peningkatan dan kebutuhan perubahan SMKI adalah keluaran (output) tinjauan manajemen menurut 9.3.3, bukan masukan. Peluang peningkatan berkelanjutan itu sendiri adalah masukan (9.3.2 g); yang menjadi keluaran adalah keputusan atasnya.",
+  "r": "Klausul 9.3.2 dan 9.3.3"
+ },
+ {
+  "t": "KL",
+  "q": "Auditor menemukan backup mingguan tidak dijalankan. Tim TI langsung menjalankan backup yang terlewat, lalu menganalisis penyebabnya dan memasang jadwal otomatis agar tidak terulang. Langkah memasang jadwal otomatis agar tidak terulang disebut ...",
+  "o": [
+   "Koreksi (correction)",
+   "Peningkatan berkelanjutan",
+   "Tindakan pencegahan (preventive action)",
+   "Tindakan korektif (corrective action)"
+  ],
+  "a": 3,
+  "e": "Koreksi menghilangkan ketidaksesuaian yang terdeteksi (menjalankan backup yang terlewat). Tindakan korektif menghilangkan penyebabnya agar tidak terulang. ISO 27001:2022 tidak punya klausul preventive action.",
+  "r": "Klausul 10.2, definisi ISO/IEC 27000"
+ },
+ {
+  "t": "KL",
+  "q": "Ketika terjadi ketidaksesuaian, hal pertama yang disyaratkan klausul 10.2 adalah ...",
+  "o": [
+   "Mengganti kebijakan keamanan informasi",
+   "Bereaksi: mengendalikan dan mengoreksinya, serta menangani konsekuensinya",
+   "Menunggu audit internal berikutnya",
+   "Menganalisis akar penyebab terlebih dahulu sebelum mengambil tindakan apa pun"
+  ],
+  "a": 1,
+  "e": "10.2 a: react to the nonconformity, take action to control and correct it, deal with the consequences. Setelah itu evaluasi penyebab, laksanakan tindakan, tinjau efektivitasnya, dan ubah SMKI bila perlu.",
+  "r": "Klausul 10.2 a"
+ },
+ {
+  "t": "R",
+  "q": "Pihak yang menyetujui rencana perlakuan risiko dan menerima risiko residual adalah ...",
+  "o": [
+   "Auditor internal (internal auditor)",
+   "Manajemen puncak (top management)",
+   "Koordinator SMKI (ISMS coordinator)",
+   "Pemilik risiko (risk owner)"
+  ],
+  "a": 3,
+  "e": "6.1.3 f: obtain risk owners' approval of the risk treatment plan and acceptance of the residual information security risks. Ini jebakan umum karena banyak yang memilih manajemen puncak. Slide contoh status risiko menyebut pimpinan menyetujui penerimaan risiko di atas Low, tetapi standar sendiri menunjuk pemilik risiko (6.1.3 f).",
+  "r": "Klausul 6.1.3 f"
+ },
+ {
+  "t": "R",
+  "q": "Organisasi melarang penggunaan flashdisk di seluruh kantor untuk menghilangkan risiko penyebaran malware dari media lepas. Opsi perlakuan risiko ini adalah ...",
+  "o": [
+   "Mengalihkan risiko (transfer)",
+   "Menerima risiko (accept)",
+   "Mengurangi risiko (reduce)",
+   "Menghindari risiko (avoid)"
+  ],
+  "a": 3,
+  "e": "Menghentikan aktivitas yang menimbulkan risiko termasuk avoidance. Contoh di materi persis seperti ini: tidak menggunakan flash drive, menutup akses jaringan publik.",
+  "r": "Slide Pertemuan 2: Example of risk handling"
+ },
+ {
+  "t": "R",
+  "q": "Perusahaan membeli asuransi siber untuk menanggung kerugian finansial akibat kebocoran data. Opsi perlakuan risiko ini adalah ...",
+  "o": [
+   "Menerima risiko (accept)",
+   "Mengalihkan risiko (transfer)",
+   "Mengurangi risiko (reduce)",
+   "Menghindari risiko (avoid)"
+  ],
+  "a": 1,
+  "e": "Mengasuransikan kerugian ke pihak lain termasuk transfer (dalam ISO 27005 disebut sharing). Risikonya tetap ada, tetapi dampak finansialnya ditanggung pihak lain.",
+  "r": "Slide Pertemuan 2: Example of risk handling"
+ },
+ {
+  "t": "R",
+  "q": "Berdasarkan contoh matriks risiko pada materi (skor = kemungkinan × dampak), risiko dengan kemungkinan Moderate (4) dan dampak Large (100) masuk kategori ...",
+  "o": [
+   "Low",
+   "Medium",
+   "High",
+   "Very High"
+  ],
+  "a": 2,
+  "e": "4 × 100 = 400. Kriterianya: Low 1–50, Medium >50–200, High >200–500, Very High >500–2000. Jadi 400 masuk High.",
+  "r": "Slide Pertemuan 2: Example of risk evaluation"
+ },
+ {
+  "t": "R",
+  "q": "Menurut contoh status risiko pada materi, risiko berkategori Very High memerlukan tindakan korektif dalam waktu ...",
+  "o": [
+   "Paling lama 2 hari",
+   "3 sampai 14 hari",
+   "Lebih dari 14 hari",
+   "Tidak perlu tindakan, cukup dipantau"
+  ],
+  "a": 0,
+  "e": "Very High: very immediate corrective action (within 2 days). High: 3–14 hari. Moderate: jangka menengah (>14 hari). Low: dapat diterima dengan kontrol yang ada.",
+  "r": "Slide Pertemuan 2: Example of risk status"
+ },
+ {
+  "t": "R",
+  "q": "Isi Pernyataan Keberlakuan (Statement of Applicability) menurut 6.1.3 d mencakup hal berikut, KECUALI ...",
+  "o": [
+   "Status apakah kontrol sudah diterapkan atau belum",
+   "Nama vendor penyedia setiap kontrol",
+   "Justifikasi pencantuman kontrol",
+   "Kontrol yang diperlukan"
+  ],
+  "a": 1,
+  "e": "SoA memuat kontrol yang diperlukan, justifikasi pencantumannya, status diterapkan atau belum, dan justifikasi pengecualian kontrol Lampiran A. Nama vendor tidak termasuk.",
+  "r": "Klausul 6.1.3 d"
+ },
+ {
+  "t": "R",
+  "q": "Sebuah perusahaan seluruh karyawannya bekerja di kantor dan tidak ada yang bekerja jarak jauh. Bagaimana kontrol 6.7 Bekerja jarak jauh (remote working) diperlakukan dalam SoA?",
+  "o": [
+   "Diganti kontrol buatan sendiri tanpa dicatat",
+   "Dicantumkan sebagai Not Applicable beserta justifikasinya",
+   "Wajib diterapkan karena semua kontrol Lampiran A wajib",
+   "Dihapus dari SoA karena tidak relevan"
+  ],
+  "a": 1,
+  "e": "SoA mencakup seluruh 93 kontrol. Kontrol yang tidak dipakai tetap dicantumkan sebagai Not Applicable dengan alasannya (justification for exclusion).",
+  "r": "Klausul 6.1.3 d, slide SoA"
+ },
+ {
+  "t": "R",
+  "q": "Setelah menentukan kontrol yang diperlukan, organisasi membandingkannya dengan Lampiran A (6.1.3 c). Tujuannya adalah ...",
+  "o": [
+   "Memastikan seluruh 93 kontrol diterapkan",
+   "Menghitung biaya penerapan kontrol",
+   "Mengganti kontrol buatan sendiri dengan kontrol Lampiran A",
+   "Memverifikasi tidak ada kontrol yang diperlukan yang terlewat"
+  ],
+  "a": 3,
+  "e": "6.1.3 c: compare the controls with those in Annex A and verify that no necessary controls have been omitted. Lampiran A tidak exhaustive, jadi kontrol tambahan di luar Lampiran A tetap boleh.",
+  "r": "Klausul 6.1.3 c dan Note 3"
+ },
+ {
+  "t": "A",
+  "q": "Jumlah kontrol dan tema pada Lampiran A ISO/IEC 27001:2022 adalah ...",
+  "o": [
+   "114 kontrol dalam 4 tema",
+   "93 kontrol dalam 14 domain",
+   "93 kontrol dalam 4 tema",
+   "114 kontrol dalam 14 domain"
+  ],
+  "a": 2,
+  "e": "Versi 2022 punya 93 kontrol dalam 4 tema: Organisasi 37, Orang 8, Fisik 14, Teknologi 34. Versi 2013 punya 114 kontrol dalam 14 domain (A.5 sampai A.18).",
+  "r": "Lampiran A, slide SoA"
+ },
+ {
+  "t": "A",
+  "q": "Tema kontrol Lampiran A dengan jumlah kontrol paling banyak adalah ...",
+  "o": [
+   "Teknologi (technological)",
+   "Fisik (physical)",
+   "Orang (people)",
+   "Organisasi (organizational)"
+  ],
+  "a": 3,
+  "e": "Organisasi 37 kontrol (5.1–5.37), Teknologi 34 (8.1–8.34), Fisik 14 (7.1–7.14), Orang 8 (6.1–6.8).",
+  "r": "Lampiran A"
+ },
+ {
+  "t": "A",
+  "q": "Berikut adalah kontrol baru di ISO/IEC 27001:2022, KECUALI ...",
+  "o": [
+   "5.23 Keamanan informasi untuk penggunaan layanan cloud",
+   "5.3 Pemisahan tugas (segregation of duties)",
+   "5.7 Intelijen ancaman (threat intelligence)",
+   "8.28 Pengodean aman (secure coding)"
+  ],
+  "a": 1,
+  "e": "Pemisahan tugas sudah ada di versi 2013. Kontrol baru 2022 ada 11: 5.7, 5.23, 5.30, 7.4, 8.9, 8.10, 8.11, 8.12, 8.16, 8.23, 8.28.",
+  "r": "Lampiran A, ISO/IEC 27002:2022"
+ },
+ {
+  "t": "A",
+  "q": "Seorang karyawan mengundurkan diri hari Jumat, tetapi akun VPN, email, dan ERP miliknya masih aktif pada hari Senin. Kontrol yang paling relevan adalah ...",
+  "o": [
+   "7.2 Entri fisik (physical entry)",
+   "5.12 Klasifikasi informasi (classification of information)",
+   "5.18 Hak akses (access rights)",
+   "8.13 Backup informasi (information backup)"
+  ],
+  "a": 2,
+  "e": "5.18 mengatur pemberian, peninjauan, perubahan, dan pencabutan hak akses, termasuk saat karyawan berhenti. 6.5 (tanggung jawab setelah berhenti) juga terkait, tetapi pencabutan akun adalah inti 5.18.",
+  "r": "Lampiran A 5.18, Latihan Annex 6–8 no. 5"
+ },
+ {
+  "t": "A",
+  "q": "Backup database dilakukan setiap malam, tetapi selama setahun tidak pernah diuji pemulihannya (restore). Kontrol yang paling relevan adalah ...",
+  "o": [
+   "8.15 Logging (logging)",
+   "8.14 Redundansi fasilitas pemrosesan informasi (redundancy of information processing facilities)",
+   "7.11 Utilitas pendukung (supporting utilities)",
+   "8.13 Backup informasi (information backup)"
+  ],
+  "a": 3,
+  "e": "8.13 mensyaratkan salinan backup dipelihara dan diuji secara berkala. Redundansi (8.14) adalah duplikasi fasilitas agar layanan tetap tersedia, bukan pengujian backup.",
+  "r": "Lampiran A 8.13, Latihan Annex 6–8 no. 14"
+ },
+ {
+  "t": "A",
+  "q": "Dokumen berisi data pribadi pelanggan sering ditinggalkan di meja pegawai setelah jam kerja. Kontrol yang paling relevan adalah ...",
+  "o": [
+   "5.13 Pelabelan informasi (labelling of information)",
+   "6.6 Perjanjian kerahasiaan (confidentiality agreements)",
+   "7.7 Meja bersih dan layar bersih (clear desk and clear screen)",
+   "7.10 Media penyimpanan (storage media)"
+  ],
+  "a": 2,
+  "e": "7.7 mengatur agar dokumen dan media tidak ditinggalkan di meja dan layar dikunci saat ditinggal. Contoh yang sama ada di latihan Annex 6–8.",
+  "r": "Lampiran A 7.7, Latihan Annex 6–8 no. 3"
+ },
+ {
+  "t": "A",
+  "q": "Programmer dapat mengubah kode aplikasi langsung di server produksi tanpa pengujian dan persetujuan. Kontrol yang paling relevan adalah ...",
+  "o": [
+   "8.32 Manajemen perubahan (change management)",
+   "6.3 Kepedulian, pendidikan, dan pelatihan keamanan informasi (information security awareness, education and training)",
+   "8.7 Perlindungan terhadap malware (protection against malware)",
+   "5.9 Inventaris informasi dan aset terkait (inventory of information and other associated assets)"
+  ],
+  "a": 0,
+  "e": "8.32 mensyaratkan perubahan pada fasilitas pemrosesan dan sistem informasi melalui prosedur manajemen perubahan (uji, persetujuan). 8.31 (pemisahan lingkungan dev, test, produksi) juga terkait.",
+  "r": "Lampiran A 8.32, Latihan Annex 6–8 no. 18"
+ },
+ {
+  "t": "A",
+  "q": "Sebelum merekrut karyawan yang akan menangani data nasabah, perusahaan melakukan pemeriksaan latar belakang. Kontrol yang diterapkan adalah ...",
+  "o": [
+   "6.1 Penyaringan (screening)",
+   "6.2 Syarat dan ketentuan kerja (terms and conditions of employment)",
+   "5.4 Tanggung jawab manajemen (management responsibilities)",
+   "6.4 Proses pendisiplinan (disciplinary process)"
+  ],
+  "a": 0,
+  "e": "6.1 mengatur verifikasi latar belakang calon personel sebelum bergabung dan secara berkala, proporsional terhadap risiko dan klasifikasi informasi yang diakses.",
+  "r": "Lampiran A 6.1, Latihan Annex 6–8 no. 12"
+ },
+ {
+  "t": "A",
+  "q": "Karyawan tidak tahu harus melapor ke siapa ketika menerima email phishing yang mencurigakan. Kontrol yang paling relevan adalah ...",
+  "o": [
+   "6.8 Pelaporan kejadian keamanan informasi (information security event reporting)",
+   "5.28 Pengumpulan bukti (collection of evidence)",
+   "5.26 Respons terhadap insiden keamanan informasi (response to information security incidents)",
+   "8.23 Penyaringan web (web filtering)"
+  ],
+  "a": 0,
+  "e": "6.8 mensyaratkan mekanisme bagi personel untuk melaporkan kejadian keamanan informasi yang diamati atau dicurigai melalui saluran yang tepat dan tepat waktu. 5.24 juga terkait karena menetapkan proses dan peran manajemen insiden.",
+  "r": "Lampiran A 6.8, Latihan Annex 5 no. 12"
+ },
+ {
+  "t": "A",
+  "q": "Kontrak dengan vendor payment gateway tidak memuat persyaratan keamanan informasi maupun hak audit keamanan. Kontrol yang paling relevan adalah ...",
+  "o": [
+   "5.22 Pemantauan, peninjauan, dan pengelolaan perubahan layanan pemasok",
+   "5.23 Keamanan informasi untuk penggunaan layanan cloud",
+   "5.20 Penanganan keamanan informasi dalam perjanjian dengan pemasok",
+   "6.6 Perjanjian kerahasiaan atau non-disclosure"
+  ],
+  "a": 2,
+  "e": "5.20 mensyaratkan persyaratan keamanan informasi yang relevan ditetapkan dan disepakati dalam perjanjian dengan setiap pemasok. 5.22 tentang pemantauan layanan pemasok setelah berjalan.",
+  "r": "Lampiran A 5.20, studi kasus SoA FintechPintar"
+ },
+ {
+  "t": "A",
+  "q": "Kontrol 5.25 Penilaian dan keputusan atas kejadian keamanan informasi bertujuan ...",
+  "o": [
+   "Menanggapi insiden keamanan informasi sesuai prosedur yang terdokumentasi",
+   "Mengidentifikasi, mengumpulkan, dan menjaga bukti terkait kejadian keamanan",
+   "Memanfaatkan pengetahuan dari insiden untuk memperkuat kontrol keamanan",
+   "Menilai kejadian keamanan informasi dan memutuskan apakah termasuk insiden"
+  ],
+  "a": 3,
+  "e": "Tidak semua event adalah insiden. 5.25 meminta organisasi menilai event dan memutuskan apakah termasuk insiden. Respons insiden ada di 5.26, pembelajaran dari insiden di 5.27, pengumpulan bukti di 5.28.",
+  "r": "Lampiran A 5.25"
+ },
+ {
+  "t": "A",
+  "q": "Sistem HR berisi data pribadi karyawan dapat diakses dari internet hanya dengan username dan password, padahal kebijakan mewajibkan MFA. Kontrol yang paling relevan adalah ...",
+  "o": [
+   "8.20 Keamanan jaringan (networks security)",
+   "5.16 Manajemen identitas (identity management)",
+   "8.5 Autentikasi aman (secure authentication)",
+   "7.4 Pemantauan keamanan fisik (physical security monitoring)"
+  ],
+  "a": 2,
+  "e": "8.5 mengatur teknologi dan prosedur autentikasi aman sesuai pembatasan akses dan kebijakan, termasuk MFA. 5.16 mengatur siklus hidup identitas (pembuatan sampai penghapusan akun).",
+  "r": "Lampiran A 8.5, Latihan Annex 6–8 no. 4 dan 7"
+ }
+]

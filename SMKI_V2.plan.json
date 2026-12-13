@@ -1,0 +1,2167 @@
+{
+  "status": "Rancangan V2. Bukan hasil implementasi.",
+  "assets": [
+    {
+      "id": "H01",
+      "name": "Kartu P-17, slot dan klip pegas",
+      "engine": "GLB",
+      "track": "ReleaseCard",
+      "behavior": "Periksa kartu → rahang terbuka 12°, kartu meluncur 16 mm dan berhenti di meja, klip menutup dalam 1.200 ms. Ulang mengembalikan tumpuan."
+    },
+    {
+      "id": "H02",
+      "name": "Laminasi depan, perekat dan tepi berlapis",
+      "engine": "GLB",
+      "track": "PeelCorner",
+      "behavior": "Masuk makro → deformasi sudut mengikuti garis rekat sejauh 6 mm selama 620 ms. Mundur merekatkan kembali."
+    },
+    {
+      "id": "H03",
+      "name": "Kontak logam dan substrat chip",
+      "engine": "GLB",
+      "track": "ExplodeContact",
+      "behavior": "Pilih kontak → tiga lapis terpisah bertahap 1, 3 dan 5 mm selama 720 ms. Tampilkan keterangan ilustrasi. Tutup merapatkan urutan terbalik."
+    },
+    {
+      "id": "H04",
+      "name": "Serat kartu, gores tipis, foil dan strip lampu",
+      "engine": "RT",
+      "track": "sweepFoil",
+      "behavior": "Sudut pandang → pantulan anisotropik bergerak sesuai normal permukaan. Seret dibatasi ±12° pada tampak depan. Lepas kembali selama 420 ms."
+    },
+    {
+      "id": "H05",
+      "name": "Judul, nomor P-17 dan garis cetak",
+      "engine": "RT",
+      "track": "cutTitle",
+      "behavior": "Gulir → lapisan huruf tertutup oleh siluet kartu lewat depth mask. Garis bertahan sebagai penghubung menuju waktu. Urutan baca dan teks penuh tetap di DOM."
+    },
+    {
+      "id": "H06",
+      "name": "Tiga penanda waktu dan penggaris 24 jam",
+      "engine": "RT",
+      "track": "reconcileClock",
+      "behavior": "Buka bukti → penanda bergerak ke posisi relatif 0, 2, 28 jam. Jarak setelah 24 diberi arsiran dan label 4 jam. Bandingkan tanpa membocorkan titik terakhir."
+    },
+    {
+      "id": "B11",
+      "name": "Rak arsip skala ruang dan baki rekam akademik",
+      "engine": "GLB",
+      "track": "ExtendTray",
+      "behavior": "Pilih aset → rel teleskopik maju 240 mm, baki berhenti setelah rel dalam. 560 ms. Kembali mengunci rel."
+    },
+    {
+      "id": "B12",
+      "name": "Kaca privasi, dua filter polarisasi",
+      "engine": "GLB",
+      "track": "RotateFilter",
+      "behavior": "Pilih kerahasiaan → bingkai filter berputar 90° sepanjang 480 ms sambil mengubah keterbacaan salinan menurut peran. Nama mahasiswa fiktif."
+    },
+    {
+      "id": "B13",
+      "name": "Lembar acuan, lapisan revisi dan tanda register",
+      "engine": "GLB",
+      "track": "AlignRecords",
+      "behavior": "Pilih integritas → lembar menggeser 45 mm ke penahan, sudut terkunci. Sorot satu nilai yang berbeda setelah kedua lembar sejajar. 580 ms."
+    },
+    {
+      "id": "B14",
+      "name": "Pembaca arsip, rel dan penahan antrean",
+      "engine": "GLB",
+      "track": "StallReader",
+      "behavior": "Pilih ketersediaan → rol bergerak lalu tersendat sebelum waktu layanan. Jalankan klip pemulihan terpisah saat pengguna menguji akses lagi."
+    },
+    {
+      "id": "B15",
+      "name": "Rol pemulihan dan baki keluar",
+      "engine": "GLB",
+      "track": "RestoreFeed",
+      "behavior": "Uji pemulihan → penahan naik lebih dahulu lalu rol meneruskan lembar sampai baki dalam 680 ms. Panel menanyakan apakah layanan kembali tepat waktu."
+    },
+    {
+      "id": "B16",
+      "name": "Empat segmen PDCA dan tab konteks organisasi",
+      "engine": "RT",
+      "track": "traceCycle",
+      "behavior": "Pilih klausul → segmen terbuka mengikuti urutan proses. Tampilkan hubungan konteks, kepemimpinan, dukungan, operasi, evaluasi dan perbaikan, termasuk umpan balik ke perencanaan."
+    },
+    {
+      "id": "B21",
+      "name": "Bentang topografi 25 bidang terukur",
+      "engine": "RT",
+      "track": "shapeRisk",
+      "behavior": "Pilih kemungkinan dan dampak → satu bidang naik sesuai skor, garis kontur tetap memuat nilai asli. Tampilkan proyeksi datar 5 × 5 sebagai pembanding. Interpolasi 380 ms."
+    },
+    {
+      "id": "B22",
+      "name": "Penggeser sumbu kemungkinan berlekuk",
+      "engine": "RT",
+      "track": "likelihoodRail",
+      "behavior": "Seret atau tekan panah → kepala geser berpindah satu dari lima takik 1, 2, 4, 8, 10 selama 170 ms, bunyi klik opsional. Perbarui baris aktif."
+    },
+    {
+      "id": "B23",
+      "name": "Penggeser dampak dan pembatas fisik",
+      "engine": "RT",
+      "track": "impactRail",
+      "behavior": "Gerakkan ke 1, 10, 50, 100 atau 200 → takik terpilih berubah dan kolom disorot selama 170 ms. Izinkan klik sel untuk mengubah kedua sumbu."
+    },
+    {
+      "id": "B24",
+      "name": "Jarum ukur, skala empat sektor dan garis batas",
+      "engine": "RT",
+      "track": "pointRisk",
+      "behavior": "Skor berubah → jarum lokal bergerak 520 ms ke sektor benar, tanpa putaran penuh. Tuliskan kategori. Skala sektor bersifat ordinal."
+    },
+    {
+      "id": "B25",
+      "name": "Penggaris perbandingan risiko awal dan sisa",
+      "engine": "GLB",
+      "track": "UnfoldScale",
+      "behavior": "Pilih penanganan → dua lengan terbuka sejajar selama 450 ms. Minta asumsi baru sebelum menampilkan skor kedua. Jangan mengklaim pengurangan otomatis."
+    },
+    {
+      "id": "B26",
+      "name": "Tujuh lapisan klausul 4–10 dan dudukan",
+      "engine": "RT",
+      "track": "separateClauses",
+      "behavior": "Pilih lapisan → renggangkan dua tetangga dan tarik satu lembar beserta contoh rujukan dalam 620 ms. Rapatkan sebelum ganti fokus. Hubungkan ke PDCA."
+    },
+    {
+      "id": "B31",
+      "name": "Empat rel arsip A.5 sampai A.8",
+      "engine": "GLB",
+      "track": "OpenRail",
+      "behavior": "Pilih tema → satu mekanisme rel meluncur, pengunci lain tetap tertutup. 500 ms. Gunakan ulang rig pada empat instans independen. Buka berikutnya setelah yang lama aman."
+    },
+    {
+      "id": "B32",
+      "name": "93 folio bernomor dan indeks tepi",
+      "engine": "RT",
+      "track": "fanControls",
+      "behavior": "Cari kode atau istilah → hitung indeks, geser tetangga, naikkan folio tepat satu ID. Seluruh hasil tetap di daftar. Uji awal, akhir, kosong dan pembatalan pencarian."
+    },
+    {
+      "id": "B33",
+      "name": "Penjepit halaman dan lembar pengendalian",
+      "engine": "GLB",
+      "track": "LiftFolio",
+      "behavior": "Buka kontrol → penjepit terangkat sebelum halaman melengkung pada punggungnya. 680 ms. Salinan DOM menyajikan istilah, maksud, contoh bukti dan halaman."
+    },
+    {
+      "id": "B34",
+      "name": "Pelat transparan keputusan SoA",
+      "engine": "GLB",
+      "track": "SlideDecision",
+      "behavior": "Pilih berlaku atau tidak → pelat bergeser 38 mm ke kolom keputusan. Alasan wajib diminta. 380 ms. Gerak tidak mengubah status implementasi."
+    },
+    {
+      "id": "B35",
+      "name": "Tiga posisi penanda implementasi",
+      "engine": "RT",
+      "track": "setImplementation",
+      "behavior": "Pilih status sesuai templat → satu tab berpindah sesuai pilihan dalam 280 ms. Status kosong tetap kosong. Tunjukkan dampak pada baris FintechPintar."
+    },
+    {
+      "id": "B36",
+      "name": "Folio latihan dan pembanding alasan",
+      "engine": "RT",
+      "track": "compareControl",
+      "behavior": "Tentukan kode dan alasan → renggangkan dua halaman agar situasi, bukti dan analisis bisa dibandingkan. Pisahkan penalaran dari kutipan sumber."
+    },
+    {
+      "id": "B41",
+      "name": "Gulungan rencana UDN, penggaris dan pemberat",
+      "engine": "GLB",
+      "track": "UnrollPlan",
+      "behavior": "Buka kasus → gulungan terbentang mengikuti radius kertas, pemberat mendarat terakhir. 900 ms. Kamera berakhir tegak lurus meja."
+    },
+    {
+      "id": "B42",
+      "name": "Tiga lembar tujuan, lingkup dan kriteria",
+      "engine": "RT",
+      "track": "separatePlan",
+      "behavior": "Pilih lembar → tarik keluar dari tumpukan, baru angkat dan miringkan. 760 ms. Lembar sebelumnya turun sebelum yang baru masuk. Teks aktif di HTML."
+    },
+    {
+      "id": "B43",
+      "name": "Jam dengan jarum jam dan menit terpisah",
+      "engine": "RT",
+      "track": "setSession",
+      "behavior": "Pilih sesi dari sumber → putar dua pivot sesuai waktu mulai termasuk fraksi jam dalam 560 ms. Buat ulang mesh lama yang masih menyatu. Tidak ada waktu rekaan."
+    },
+    {
+      "id": "B44",
+      "name": "Jalur hari audit dan penanda sesi",
+      "engine": "RT",
+      "track": "layoutAgenda",
+      "behavior": "Susun metode, sampel dan peran → panjang segmen mengikuti durasi, konflik terlihat melalui arsiran dan teks. 320 ms. Ubah jadwal tanpa menghapus input."
+    },
+    {
+      "id": "B45",
+      "name": "Tiga map program, prosedur dan rencana",
+      "engine": "GLB",
+      "track": "OpenFolder",
+      "behavior": "Klasifikasikan contoh → buka sampul aktif 105° dengan engsel punggung, keluarkan contoh, beri alasan ketika salah. 540 ms."
+    },
+    {
+      "id": "B51",
+      "name": "Map SDM, tab tanggal dan pita penahan",
+      "engine": "GLB",
+      "track": "DrawHR",
+      "behavior": "Buka sumber → pita terlepas, lembar keluar 110 mm, tanggal efektif masuk fokus. 650 ms. Tampilkan ID dan referensi yang tersedia."
+    },
+    {
+      "id": "B52",
+      "name": "Baki formulir dan lembar persetujuan",
+      "engine": "GLB",
+      "track": "RevealRequest",
+      "behavior": "Periksa permintaan → geser pembatas dan perlihatkan isi atau baki kosong sesuai data. 460 ms. Ketiadaan bukti ditandai menunggu konfirmasi."
+    },
+    {
+      "id": "B53",
+      "name": "Terminal, engsel layar dan panel kaca",
+      "engine": "GLB",
+      "track": "WakeTerminal",
+      "behavior": "Pilih sistem → buka layar 24° dari posisi istirahat, pantulan turun dan teks DOM mencocokkan sudut akhir. 540 ms. Bedakan daftar status dari log peristiwa."
+    },
+    {
+      "id": "B54",
+      "name": "Tiga strip identitas, waktu dan status",
+      "engine": "RT",
+      "track": "alignEvidence",
+      "behavior": "Dua sumber atau lebih terbuka → sejajarkan baris menurut ID, lalu waktu dan status. Gerakkan 520 ms. Kolom kosong tidak memperoleh nilai pengganti."
+    },
+    {
+      "id": "B55",
+      "name": "Lensa pembesar dan batas sampel",
+      "engine": "RT",
+      "track": "inspectEvidence",
+      "behavior": "Pilih satu baris → lensa mengikuti rekaman terpilih dan memfokuskan sumber. Tampilkan pasangan dokumen, label konsisten, bertentangan atau belum terbukti. Kembali ke tabel pada posisi semula."
+    },
+    {
+      "id": "B61",
+      "name": "Sepuluh jejak akun dan bidang sampel",
+      "engine": "RT",
+      "track": "isolateSample",
+      "behavior": "Masuk contoh dosen → pisahkan tiga jejak dari sepuluh sesuai fakta. 620 ms. Pertahankan penanda n=10 dan batas generalisasi."
+    },
+    {
+      "id": "B62",
+      "name": "Empat tuas kriteria, kondisi, bukti dan kesenjangan",
+      "engine": "GLB",
+      "track": "PressLever",
+      "behavior": "Cocokkan satu unsur → tuas turun 8 mm, berhenti lalu kembali dengan redaman dalam 210 ms. Setiap instans berdiri sendiri. Pengulangan tidak menggandakan progres."
+    },
+    {
+      "id": "B63",
+      "name": "Rol, pita tinta dan kertas laporan",
+      "engine": "RT",
+      "track": "feedFinding",
+      "behavior": "Setiap unsur benar yang unik → rol berputar sesuai panjang kertas, satu baris muncul di luar celah. 420 ms per langkah. Simpan posisi absolut 0–4 dan dukung revisi."
+    },
+    {
+      "id": "B64",
+      "name": "Pembanding klasifikasi dan lembar catatan",
+      "engine": "GLB",
+      "track": "FoldMargin",
+      "behavior": "Klasifikasikan → lipat margin dan munculkan alasan. 460 ms. Bila data kurang, sediakan permintaan bukti sebelum menetapkan jenis temuan."
+    },
+    {
+      "id": "B65",
+      "name": "Rel tindak lanjut dan dua cetakan periode",
+      "engine": "RT",
+      "track": "followUp",
+      "behavior": "Urutkan koreksi, sebab, tindakan korektif dan verifikasi → rel bergerak per tahap. Bandingkan hasil uji ulang hanya bila tersedia. Tunjukkan yang belum diuji."
+    },
+    {
+      "id": "B71",
+      "name": "Kontur kampus fiktif, jalan dan delapan lokasi",
+      "engine": "GLB",
+      "track": "UnfoldCampus",
+      "behavior": "Buka simulasi → lipatan peta diratakan melalui tulang berantai selama 950 ms. Bangunan masuk setelah tapak mendatar. Tersedia pemilih teks 1–8."
+    },
+    {
+      "id": "B72",
+      "name": "Empat slot bukti per kelompok, 32 ID",
+      "engine": "RT",
+      "track": "placeDocument",
+      "behavior": "Pilih paket → empat slot mempertahankan urutan sumber. Pilih dokumen dan majukan hanya slot itu. Kembali mempertahankan catatan paket lain."
+    },
+    {
+      "id": "B73",
+      "name": "Transkrip, tab narasumber dan pita wawancara",
+      "engine": "RT",
+      "track": "stepInterview",
+      "behavior": "Pilih pertanyaan → satu pita berpindah ke jawaban terkait. Tampilkan pembicara dan kutipan yang benar. Jangan membuat rekaman suara dosen atau jawaban tambahan."
+    },
+    {
+      "id": "B74",
+      "name": "Punggung kertas kerja E1–E7 dan tab",
+      "engine": "GLB",
+      "track": "TurnWorkpaper",
+      "behavior": "Ganti tab → tepi halaman melengkung mengikuti jilid selama 450 ms. Fokus ke judul setelah perpindahan. Pertahankan isian tiap kelompok."
+    },
+    {
+      "id": "B75",
+      "name": "Jalur silang ID bukti dan temuan",
+      "engine": "RT",
+      "track": "linkEvidence",
+      "behavior": "Hubungkan bukti ke klaim → gambar satu garis pendek 300 ms. Saat dihapus, tandai klaim yang kehilangan dasar. Daftar tautan tetap dapat dibaca tanpa kanvas."
+    },
+    {
+      "id": "Z01",
+      "name": "Pintu akses dan pembaca identitas",
+      "engine": "GLB",
+      "track": "InspectAccess",
+      "behavior": "Pilih AC → panel pembaca bergeser membuka urutan permintaan dan status. 450 ms. Tanyakan bukti waktu pencabutan."
+    },
+    {
+      "id": "Z02",
+      "name": "Rak peminjaman dan label inventaris",
+      "engine": "GLB",
+      "track": "InspectAsset",
+      "behavior": "Pilih AM → label keluar dari rel menuju catatan peminjam selama 420 ms. Bandingkan pemilik, lokasi dan status."
+    },
+    {
+      "id": "Z03",
+      "name": "Binder pelatihan dan pembatas daftar hadir",
+      "engine": "GLB",
+      "track": "InspectHR",
+      "behavior": "Pilih HR → pembatas membuka bagian catatan yang belum lengkap selama 470 ms. Tanyakan bukti pengganti."
+    },
+    {
+      "id": "Z04",
+      "name": "Pintu ruang server dan buku tamu",
+      "engine": "GLB",
+      "track": "InspectRoom",
+      "behavior": "Pilih PS → buku tamu terbuka pada satu kunjungan, kamera menahan jarak. 530 ms. Cocokkan otorisasi dan pendamping."
+    },
+    {
+      "id": "Z05",
+      "name": "Terminal inventaris perangkat dan indikator pelaporan",
+      "engine": "GLB",
+      "track": "InspectEndpoint",
+      "behavior": "Pilih EP → bidang status terbuka 460 ms. Bedakan status belum melapor dan bukti insiden."
+    },
+    {
+      "id": "Z06",
+      "name": "Gulungan kronologi review log",
+      "engine": "GLB",
+      "track": "InspectLog",
+      "behavior": "Pilih LM → pita bergeser ke periode yang perlu verifikasi dalam 620 ms. Tanyakan lokasi catatan lain."
+    },
+    {
+      "id": "Z07",
+      "name": "Dua wadah cadangan dan lembar uji pemulihan",
+      "engine": "GLB",
+      "track": "InspectBackup",
+      "behavior": "Pilih BC → pisahkan wadah dan tampilkan lembar pengujian 540 ms. Bedakan pekerjaan backup selesai dari pemulihan teruji."
+    },
+    {
+      "id": "Z08",
+      "name": "Tiga lembar diagram, daftar perubahan dan persetujuan",
+      "engine": "GLB",
+      "track": "InspectNetwork",
+      "behavior": "Pilih ND → lembar diagram sejajar berdasarkan versi selama 580 ms. Uji keterlacakan otorisasi dan peninjauan."
+    },
+    {
+      "id": "F01",
+      "name": "Kartu P-17 dan garis waktu penutup",
+      "engine": "GLB",
+      "track": "ReturnCard",
+      "behavior": "Kembali ke latihan P-17 → kartu berputar ke muka belakang dan diletakkan pada pembaca selama 850 ms. Tampilkan simpulan yang benar-benar didukung."
+    },
+    {
+      "id": "F02",
+      "name": "Indeks bukti, penanda dan sumber",
+      "engine": "RT",
+      "track": "closeCase",
+      "behavior": "Buka ringkasan → bentuk daftar keputusan, dasar, keraguan dan bagian belum selesai dari state pengguna. Tautan kembali memulihkan fokus. Jangan memberi kelulusan otomatis."
+    }
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "titleV1": "Brankas informasi",
+      "meeting": "Pertemuan 1",
+      "legacyNodes": [
+        "M01_Case",
+        "M01_Door",
+        "M01_Key_C",
+        "M01_Key_I",
+        "M01_Key_A"
+      ],
+      "steps": [
+        {
+          "id": "skenario-1",
+          "assets": [
+            "B11",
+            "B12"
+          ]
+        },
+        {
+          "id": "skenario-2",
+          "assets": [
+            "B11",
+            "B13"
+          ]
+        },
+        {
+          "id": "skenario-3",
+          "assets": [
+            "B14",
+            "B15"
+          ]
+        },
+        {
+          "id": "pdca",
+          "assets": [
+            "B16",
+            "B26"
+          ]
+        }
+      ],
+      "tour": [
+        "C · Kerahasiaan",
+        "I · Integritas",
+        "A · Ketersediaan"
+      ],
+      "question": "Salinan daftar nilai asli tersebar ke grup publik. Aspek mana yang langsung terdampak?",
+      "refs": [
+        [
+          "week1",
+          "hlm. 4, 8, 10"
+        ],
+        [
+          "week2",
+          "hlm. 19 sampai 20"
+        ],
+        [
+          "week1",
+          "hlm. 37"
+        ],
+        [
+          "week1",
+          "hlm. 45 sampai 59"
+        ]
+      ]
+    },
+    {
+      "id": 2,
+      "titleV1": "Panel penilaian risiko",
+      "meeting": "Pertemuan 2",
+      "legacyNodes": [
+        "M02_Case",
+        "M02_Dial_1",
+        "M02_Frame0",
+        "M02_Dial_2",
+        "M02_Needle"
+      ],
+      "steps": [
+        {
+          "id": "uji-200",
+          "assets": [
+            "B21",
+            "B22",
+            "B23",
+            "B24"
+          ]
+        },
+        {
+          "id": "uji-400",
+          "assets": [
+            "B21",
+            "B22",
+            "B23",
+            "B24"
+          ]
+        },
+        {
+          "id": "penanganan",
+          "assets": [
+            "B25",
+            "B26"
+          ]
+        }
+      ],
+      "tour": [
+        "1 × 10 = 10 · Rendah",
+        "2 × 50 = 100 · Sedang",
+        "8 × 50 = 400 · Tinggi",
+        "10 × 200 = 2.000 · Sangat tinggi"
+      ],
+      "question": "Risiko 8 × 50 = 400 harus diterima dulu karena kontrol baru baru siap tiga bulan lagi. Apa yang harus ada?",
+      "refs": [
+        [
+          "week2",
+          "hlm. 7 sampai 11"
+        ],
+        [
+          "week2",
+          "hlm. 12 sampai 14"
+        ],
+        [
+          "week2",
+          "hlm. 21 sampai 23"
+        ],
+        [
+          "week2",
+          "hlm. 37 sampai 58"
+        ]
+      ]
+    },
+    {
+      "id": 3,
+      "titleV1": "Lemari Annex A dan SoA",
+      "meeting": "Pertemuan 3 sampai 7",
+      "legacyNodes": [
+        "M03_Case",
+        "M03_Drawer_5",
+        "M03_Drawer_6",
+        "M03_Drawer_7",
+        "M03_Drawer_8",
+        "M03_SoA"
+      ],
+      "steps": [
+        {
+          "id": "laci-5",
+          "assets": [
+            "B31",
+            "B32",
+            "B33",
+            "B36"
+          ]
+        },
+        {
+          "id": "laci-6",
+          "assets": [
+            "B31",
+            "B32",
+            "B33",
+            "B36"
+          ]
+        },
+        {
+          "id": "laci-7",
+          "assets": [
+            "B31",
+            "B32",
+            "B33",
+            "B36"
+          ]
+        },
+        {
+          "id": "laci-8",
+          "assets": [
+            "B31",
+            "B32",
+            "B33",
+            "B36"
+          ]
+        },
+        {
+          "id": "soa",
+          "assets": [
+            "B34",
+            "B35"
+          ]
+        }
+      ],
+      "tour": [
+        "Laci A.5 · Organisasi · 37 kontrol",
+        "Laci A.6 · Orang · 8 kontrol",
+        "Laci A.7 · Fisik · 14 kontrol",
+        "Laci A.8 · Teknologi · 34 kontrol"
+      ],
+      "question": "Sebuah kontrol diperlukan, tetapi baru diterapkan pada sebagian layanan. Bagaimana mencatatnya di SoA?",
+      "refs": [
+        [
+          "annexa",
+          "hlm. 1 sampai 8"
+        ],
+        [
+          "templatesoa",
+          "sheet SoA dan Contoh"
+        ],
+        [
+          "studisoa",
+          "hlm. 1 sampai 2"
+        ],
+        [
+          "soa",
+          "hlm. 2 dan 4"
+        ],
+        [
+          "annex5",
+          "slide 1 sampai 53"
+        ],
+        [
+          "annex68",
+          "hlm. 1 sampai 77"
+        ]
+      ]
+    },
+    {
+      "id": 4,
+      "titleV1": "Meja perencanaan audit",
+      "meeting": "Pertemuan 8 sampai 10",
+      "legacyNodes": [
+        "M04_Case",
+        "M04_Plan_1",
+        "M04_Plan_2",
+        "M04_Plan_3",
+        "M04_Clock"
+      ],
+      "steps": [
+        {
+          "id": "tujuan",
+          "assets": [
+            "B41",
+            "B42"
+          ]
+        },
+        {
+          "id": "lingkup",
+          "assets": [
+            "B42"
+          ]
+        },
+        {
+          "id": "kriteria",
+          "assets": [
+            "B42"
+          ]
+        },
+        {
+          "id": "jenis",
+          "assets": [
+            "B45"
+          ]
+        },
+        {
+          "id": "rencana",
+          "assets": [
+            "B43",
+            "B44"
+          ]
+        }
+      ],
+      "tour": [
+        "Lembar 1 · Tujuan",
+        "Lembar 2 · Ruang lingkup",
+        "Lembar 3 · Kriteria"
+      ],
+      "question": "\"Pengelolaan akun dan hak akses SIA oleh UPT TI\" menjelaskan bagian mana dari rencana audit?",
+      "refs": [
+        [
+          "audit8",
+          "slide 2 sampai 18"
+        ],
+        [
+          "audit9",
+          "slide 2 sampai 8"
+        ],
+        [
+          "audit9",
+          "slide 16 sampai 26"
+        ],
+        [
+          "audit10",
+          "slide 4 sampai 42"
+        ]
+      ]
+    },
+    {
+      "id": 5,
+      "titleV1": "Meja verifikasi bukti",
+      "meeting": "Pertemuan 11",
+      "legacyNodes": [
+        "M05_Case",
+        "M05_Display",
+        "M05_Badge",
+        "M05_Record"
+      ],
+      "steps": [
+        {
+          "id": "record",
+          "assets": [
+            "B51"
+          ]
+        },
+        {
+          "id": "badge",
+          "assets": [
+            "B52"
+          ]
+        },
+        {
+          "id": "display",
+          "assets": [
+            "B53"
+          ]
+        },
+        {
+          "id": "banding",
+          "assets": [
+            "B54",
+            "B55"
+          ]
+        }
+      ],
+      "tour": [
+        "Bukti 1 · Data pegawai keluar dari SDM",
+        "Bukti 2 · Formulir pencabutan akses",
+        "Bukti 3 · Log sistem"
+      ],
+      "question": "Formulir pencabutan akses sudah disetujui sehari setelah pegawai keluar. Apakah itu membuktikan akunnya sudah nonaktif?",
+      "refs": [
+        [
+          "audit11",
+          "slide 14 sampai 24"
+        ],
+        [
+          "buktiaudit",
+          "Kelompok 1, AC-01 sampai AC-04"
+        ]
+      ]
+    },
+    {
+      "id": 6,
+      "titleV1": "Mesin laporan temuan",
+      "meeting": "Pertemuan 9 dan 11",
+      "legacyNodes": [
+        "M06_Case",
+        "M06_Step_1",
+        "M06_Rail_0",
+        "M06_Step_2",
+        "M06_Rail_1",
+        "M06_Step_3",
+        "M06_Rail_2",
+        "M06_Step_4",
+        "M06_Report"
+      ],
+      "steps": [
+        {
+          "id": "kriteria",
+          "assets": [
+            "B62",
+            "B63"
+          ]
+        },
+        {
+          "id": "kondisi",
+          "assets": [
+            "B61",
+            "B62",
+            "B63"
+          ]
+        },
+        {
+          "id": "bukti",
+          "assets": [
+            "B62",
+            "B63"
+          ]
+        },
+        {
+          "id": "kesenjangan",
+          "assets": [
+            "B62",
+            "B63"
+          ]
+        },
+        {
+          "id": "klasifikasi",
+          "assets": [
+            "B64"
+          ]
+        },
+        {
+          "id": "tindak-lanjut",
+          "assets": [
+            "B65"
+          ]
+        }
+      ],
+      "tour": [
+        "01 · Kriteria",
+        "02 · Kondisi",
+        "03 · Bukti",
+        "04 · Kesenjangan"
+      ],
+      "question": "Dari 10 akun pegawai keluar yang diperiksa, 3 masih aktif. Bolehkah auditor menyimpulkan 30% seluruh akun kampus melanggar prosedur?",
+      "refs": [
+        [
+          "audit11",
+          "slide 25 sampai 38"
+        ],
+        [
+          "audit9",
+          "slide 34 sampai 39"
+        ]
+      ]
+    },
+    {
+      "id": 7,
+      "titleV1": "Simulasi kampus UCD",
+      "meeting": "Pertemuan 12",
+      "legacyNodes": [
+        "M07_Case",
+        "M07_Zone_1",
+        "M07_Zone_2",
+        "M07_Zone_3",
+        "M07_Zone_4",
+        "M07_Zone_5",
+        "M07_Zone_6",
+        "M07_Zone_7",
+        "M07_Zone_8",
+        "M07_Nameplate"
+      ],
+      "steps": [
+        {
+          "id": "pilih",
+          "assets": [
+            "B71",
+            "Z01",
+            "Z02",
+            "Z03",
+            "Z04",
+            "Z05",
+            "Z06",
+            "Z07",
+            "Z08"
+          ]
+        },
+        {
+          "id": "dokumen",
+          "assets": [
+            "B72"
+          ]
+        },
+        {
+          "id": "wawancara",
+          "assets": [
+            "B73"
+          ]
+        },
+        {
+          "id": "kertas-kerja",
+          "assets": [
+            "B74",
+            "B75"
+          ]
+        }
+      ],
+      "tour": [
+        "Gedung 01",
+        "Gedung 02",
+        "Gedung 03",
+        "Gedung 04",
+        "Gedung 05",
+        "Gedung 06",
+        "Gedung 07",
+        "Gedung 08"
+      ],
+      "question": "Satu dokumen yang kamu minta belum diberikan auditee. Langkah apa yang paling tepat?",
+      "refs": [
+        [
+          "studiaudit",
+          "bagian 1 sampai 7"
+        ],
+        [
+          "buktiaudit",
+          "Kelompok 1 sampai 8 dan lampiran wawancara"
+        ],
+        [
+          "kertaskerja",
+          "E1 sampai E7"
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "silabus",
+      "file": "Silabus.pptx",
+      "chapters": "Semua",
+      "units": 8,
+      "unit": "slide",
+      "checkVisually": [
+        4,
+        5,
+        7,
+        8
+      ],
+      "registered": true
+    },
+    {
+      "id": "week1",
+      "file": "Week 1.pdf",
+      "chapters": "01",
+      "units": 60,
+      "unit": "halaman",
+      "checkVisually": [
+        12,
+        18,
+        28,
+        30,
+        35,
+        36,
+        39,
+        40,
+        54,
+        60
+      ],
+      "registered": true
+    },
+    {
+      "id": "week2",
+      "file": "week 2.pdf",
+      "chapters": "01, 02",
+      "units": 59,
+      "unit": "halaman",
+      "checkVisually": [
+        26,
+        28,
+        29,
+        30,
+        32,
+        33,
+        34,
+        35,
+        36,
+        47,
+        50,
+        52,
+        55,
+        56,
+        59
+      ],
+      "registered": true
+    },
+    {
+      "id": "annexa",
+      "file": "Annex ISO-IEC 27001-2022.pdf",
+      "chapters": "03, 07",
+      "units": 8,
+      "unit": "halaman",
+      "checkVisually": [],
+      "registered": true
+    },
+    {
+      "id": "annex5",
+      "file": "Materi - Annex 5.pptx",
+      "chapters": "03",
+      "units": 53,
+      "unit": "slide",
+      "checkVisually": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "registered": true
+    },
+    {
+      "id": "annex68",
+      "file": "Materi - Annex 6-8.pdf",
+      "chapters": "03",
+      "units": 77,
+      "unit": "halaman",
+      "checkVisually": [
+        1,
+        12,
+        30
+      ],
+      "registered": true
+    },
+    {
+      "id": "latihan68",
+      "file": "LATIHAN ANNEX 6.docx",
+      "chapters": "03",
+      "units": 1,
+      "unit": "bagian",
+      "checkVisually": [],
+      "registered": false
+    },
+    {
+      "id": "soa",
+      "file": "SOA.pdf",
+      "chapters": "03",
+      "units": 7,
+      "unit": "halaman",
+      "checkVisually": [
+        3,
+        5,
+        6,
+        7
+      ],
+      "registered": true
+    },
+    {
+      "id": "audit8",
+      "file": "8_Pengantar Audit Keamanan Informasi.pptx",
+      "chapters": "04",
+      "units": 18,
+      "unit": "slide",
+      "checkVisually": [
+        15
+      ],
+      "registered": true
+    },
+    {
+      "id": "audit9",
+      "file": "9_Tahapan Audit.pptx",
+      "chapters": "04, 06",
+      "units": 39,
+      "unit": "slide",
+      "checkVisually": [
+        15,
+        25,
+        36
+      ],
+      "registered": true
+    },
+    {
+      "id": "audit10",
+      "file": "10_Audit Planning dan Persiapan Audit.pptx",
+      "chapters": "04",
+      "units": 42,
+      "unit": "slide",
+      "checkVisually": [
+        3
+      ],
+      "registered": true
+    },
+    {
+      "id": "audit11",
+      "file": "11_Onsite Audit.pptx",
+      "chapters": "05, 06",
+      "units": 43,
+      "unit": "slide",
+      "checkVisually": [],
+      "registered": true
+    },
+    {
+      "id": "iso27001",
+      "file": "ISO-IEC 27001-2022_2.pdf",
+      "chapters": "02",
+      "units": 10,
+      "unit": "halaman",
+      "checkVisually": [],
+      "registered": true
+    },
+    {
+      "id": "tanyaklausul",
+      "file": "PERTANYAAN KLAUSUL 6-10.pdf",
+      "chapters": "02",
+      "units": 1,
+      "unit": "halaman",
+      "checkVisually": [],
+      "registered": false
+    },
+    {
+      "id": "tanyaannex5",
+      "file": "Pertanyaan Annex 5.docx",
+      "chapters": "03",
+      "units": 1,
+      "unit": "bagian",
+      "checkVisually": [],
+      "registered": false
+    },
+    {
+      "id": "studisoa",
+      "file": "Studi Kasus Perancangan Statement of Applicability.pdf",
+      "chapters": "03",
+      "units": 2,
+      "unit": "halaman",
+      "checkVisually": [],
+      "registered": true
+    },
+    {
+      "id": "templatesoa",
+      "file": "Template SoA.xlsx",
+      "chapters": "03",
+      "units": 2,
+      "unit": "bagian",
+      "checkVisually": [],
+      "registered": true
+    },
+    {
+      "id": "latihanplan",
+      "file": "Latihan Audit Plan.docx",
+      "chapters": "04",
+      "units": 1,
+      "unit": "bagian",
+      "checkVisually": [],
+      "registered": true
+    },
+    {
+      "id": "buktiaudit",
+      "file": "Dokumen_Awal_Bukti_Audit_8_Kelompok_dengan_Wawancara.docx",
+      "chapters": "05, 07",
+      "units": 1,
+      "unit": "bagian",
+      "checkVisually": [],
+      "registered": true
+    },
+    {
+      "id": "studiaudit",
+      "file": "Studi Kasus Simulasi Audit.docx",
+      "chapters": "07",
+      "units": 1,
+      "unit": "bagian",
+      "checkVisually": [],
+      "registered": true
+    },
+    {
+      "id": "kertaskerja",
+      "file": "TEMPLATE KERTAS KERJA AUDIT.docx",
+      "chapters": "07",
+      "units": 1,
+      "unit": "bagian",
+      "checkVisually": [],
+      "registered": true
+    }
+  ],
+  "controls": [
+    {
+      "id": "A.5.1",
+      "name": "Kebijakan keamanan informasi",
+      "slot": 1,
+      "asset": "B32",
+      "sourcePage": 1
+    },
+    {
+      "id": "A.5.2",
+      "name": "Peran dan tanggung jawab keamanan informasi",
+      "slot": 2,
+      "asset": "B32",
+      "sourcePage": 1
+    },
+    {
+      "id": "A.5.3",
+      "name": "Pemisahan tugas (segregation of duties)",
+      "slot": 3,
+      "asset": "B32",
+      "sourcePage": 1
+    },
+    {
+      "id": "A.5.4",
+      "name": "Tanggung jawab manajemen",
+      "slot": 4,
+      "asset": "B32",
+      "sourcePage": 1
+    },
+    {
+      "id": "A.5.5",
+      "name": "Hubungan atau komunikasi dengan otoritas terkait",
+      "slot": 5,
+      "asset": "B32",
+      "sourcePage": 1
+    },
+    {
+      "id": "A.5.6",
+      "name": "Hubungan dengan kelompok atau komunitas khusus yang relevan",
+      "slot": 6,
+      "asset": "B32",
+      "sourcePage": 1
+    },
+    {
+      "id": "A.5.7",
+      "name": "Intelijen ancaman (threat intelligence)",
+      "slot": 7,
+      "asset": "B32",
+      "sourcePage": 1
+    },
+    {
+      "id": "A.5.8",
+      "name": "Keamanan informasi dalam manajemen proyek",
+      "slot": 8,
+      "asset": "B32",
+      "sourcePage": 1
+    },
+    {
+      "id": "A.5.9",
+      "name": "Inventarisasi informasi dan aset terkait lainnya",
+      "slot": 9,
+      "asset": "B32",
+      "sourcePage": 1
+    },
+    {
+      "id": "A.5.10",
+      "name": "Penggunaan informasi dan aset terkait yang dapat diterima",
+      "slot": 10,
+      "asset": "B32",
+      "sourcePage": 1
+    },
+    {
+      "id": "A.5.11",
+      "name": "Pengembalian aset",
+      "slot": 11,
+      "asset": "B32",
+      "sourcePage": 1
+    },
+    {
+      "id": "A.5.12",
+      "name": "Klasifikasi informasi",
+      "slot": 12,
+      "asset": "B32",
+      "sourcePage": 2
+    },
+    {
+      "id": "A.5.13",
+      "name": "Pelabelan informasi",
+      "slot": 13,
+      "asset": "B32",
+      "sourcePage": 2
+    },
+    {
+      "id": "A.5.14",
+      "name": "Transfer informasi",
+      "slot": 14,
+      "asset": "B32",
+      "sourcePage": 2
+    },
+    {
+      "id": "A.5.15",
+      "name": "Pengendalian akses",
+      "slot": 15,
+      "asset": "B32",
+      "sourcePage": 2
+    },
+    {
+      "id": "A.5.16",
+      "name": "Manajemen identitas",
+      "slot": 16,
+      "asset": "B32",
+      "sourcePage": 2
+    },
+    {
+      "id": "A.5.17",
+      "name": "Informasi autentikasi",
+      "slot": 17,
+      "asset": "B32",
+      "sourcePage": 2
+    },
+    {
+      "id": "A.5.18",
+      "name": "Hak akses",
+      "slot": 18,
+      "asset": "B32",
+      "sourcePage": 2
+    },
+    {
+      "id": "A.5.19",
+      "name": "Keamanan informasi dalam hubungan dengan pemasok",
+      "slot": 19,
+      "asset": "B32",
+      "sourcePage": 2
+    },
+    {
+      "id": "A.5.20",
+      "name": "Penanganan keamanan informasi dalam perjanjian dengan pemasok",
+      "slot": 20,
+      "asset": "B32",
+      "sourcePage": 2
+    },
+    {
+      "id": "A.5.21",
+      "name": "Pengelolaan keamanan informasi dalam rantai pasok teknologi informasi dan komunikasi (TIK)",
+      "slot": 21,
+      "asset": "B32",
+      "sourcePage": 2
+    },
+    {
+      "id": "A.5.22",
+      "name": "Pemantauan, peninjauan, dan pengelolaan perubahan layanan pemasok",
+      "slot": 22,
+      "asset": "B32",
+      "sourcePage": 2
+    },
+    {
+      "id": "A.5.23",
+      "name": "Keamanan informasi untuk penggunaan layanan cloud",
+      "slot": 23,
+      "asset": "B32",
+      "sourcePage": 2
+    },
+    {
+      "id": "A.5.24",
+      "name": "Perencanaan dan persiapan manajemen insiden keamanan informasi",
+      "slot": 24,
+      "asset": "B32",
+      "sourcePage": 2
+    },
+    {
+      "id": "A.5.25",
+      "name": "Penilaian dan keputusan atas peristiwa keamanan informasi",
+      "slot": 25,
+      "asset": "B32",
+      "sourcePage": 3
+    },
+    {
+      "id": "A.5.26",
+      "name": "Respons terhadap insiden keamanan informasi",
+      "slot": 26,
+      "asset": "B32",
+      "sourcePage": 3
+    },
+    {
+      "id": "A.5.27",
+      "name": "Pembelajaran dari insiden keamanan informasi",
+      "slot": 27,
+      "asset": "B32",
+      "sourcePage": 3
+    },
+    {
+      "id": "A.5.28",
+      "name": "Pengumpulan bukti",
+      "slot": 28,
+      "asset": "B32",
+      "sourcePage": 3
+    },
+    {
+      "id": "A.5.29",
+      "name": "Keamanan informasi selama gangguan",
+      "slot": 29,
+      "asset": "B32",
+      "sourcePage": 3
+    },
+    {
+      "id": "A.5.30",
+      "name": "Kesiapan TIK untuk kelangsungan bisnis",
+      "slot": 30,
+      "asset": "B32",
+      "sourcePage": 3
+    },
+    {
+      "id": "A.5.31",
+      "name": "Persyaratan hukum, peraturan, regulasi, dan kontrak",
+      "slot": 31,
+      "asset": "B32",
+      "sourcePage": 3
+    },
+    {
+      "id": "A.5.32",
+      "name": "Hak kekayaan intelektual",
+      "slot": 32,
+      "asset": "B32",
+      "sourcePage": 3
+    },
+    {
+      "id": "A.5.33",
+      "name": "Perlindungan rekaman atau arsip",
+      "slot": 33,
+      "asset": "B32",
+      "sourcePage": 3
+    },
+    {
+      "id": "A.5.34",
+      "name": "Privasi dan perlindungan informasi pribadi",
+      "slot": 34,
+      "asset": "B32",
+      "sourcePage": 3
+    },
+    {
+      "id": "A.5.35",
+      "name": "Peninjauan independen terhadap keamanan informasi",
+      "slot": 35,
+      "asset": "B32",
+      "sourcePage": 3
+    },
+    {
+      "id": "A.5.36",
+      "name": "Kepatuhan terhadap kebijakan, aturan, dan standar keamanan informasi",
+      "slot": 36,
+      "asset": "B32",
+      "sourcePage": 3
+    },
+    {
+      "id": "A.5.37",
+      "name": "Prosedur operasional terdokumentasi",
+      "slot": 37,
+      "asset": "B32",
+      "sourcePage": 3
+    },
+    {
+      "id": "A.6.1",
+      "name": "Penyaringan atau pemeriksaan latar belakang (screening)",
+      "slot": 38,
+      "asset": "B32",
+      "sourcePage": 4
+    },
+    {
+      "id": "A.6.2",
+      "name": "Syarat dan ketentuan kerja",
+      "slot": 39,
+      "asset": "B32",
+      "sourcePage": 4
+    },
+    {
+      "id": "A.6.3",
+      "name": "Kesadaran, pendidikan, dan pelatihan keamanan informasi",
+      "slot": 40,
+      "asset": "B32",
+      "sourcePage": 4
+    },
+    {
+      "id": "A.6.4",
+      "name": "Proses disipliner",
+      "slot": 41,
+      "asset": "B32",
+      "sourcePage": 4
+    },
+    {
+      "id": "A.6.5",
+      "name": "Tanggung jawab keamanan setelah berakhirnya atau berubahnya hubungan kerja",
+      "slot": 42,
+      "asset": "B32",
+      "sourcePage": 4
+    },
+    {
+      "id": "A.6.6",
+      "name": "Perjanjian kerahasiaan atau nondisclosure agreement (NDA)",
+      "slot": 43,
+      "asset": "B32",
+      "sourcePage": 4
+    },
+    {
+      "id": "A.6.7",
+      "name": "Kerja jarak jauh (remote working)",
+      "slot": 44,
+      "asset": "B32",
+      "sourcePage": 4
+    },
+    {
+      "id": "A.6.8",
+      "name": "Pelaporan peristiwa keamanan informasi",
+      "slot": 45,
+      "asset": "B32",
+      "sourcePage": 4
+    },
+    {
+      "id": "A.7.1",
+      "name": "Batas keamanan fisik",
+      "slot": 46,
+      "asset": "B32",
+      "sourcePage": 4
+    },
+    {
+      "id": "A.7.2",
+      "name": "Pengendalian akses masuk fisik",
+      "slot": 47,
+      "asset": "B32",
+      "sourcePage": 4
+    },
+    {
+      "id": "A.7.3",
+      "name": "Pengamanan kantor, ruangan, dan fasilitas",
+      "slot": 48,
+      "asset": "B32",
+      "sourcePage": 4
+    },
+    {
+      "id": "A.7.4",
+      "name": "Pemantauan keamanan fisik",
+      "slot": 49,
+      "asset": "B32",
+      "sourcePage": 4
+    },
+    {
+      "id": "A.7.5",
+      "name": "Perlindungan terhadap ancaman fisik dan lingkungan",
+      "slot": 50,
+      "asset": "B32",
+      "sourcePage": 5
+    },
+    {
+      "id": "A.7.6",
+      "name": "Bekerja di area aman",
+      "slot": 51,
+      "asset": "B32",
+      "sourcePage": 5
+    },
+    {
+      "id": "A.7.7",
+      "name": "Meja bersih dan layar bersih (clear desk and clear screen)",
+      "slot": 52,
+      "asset": "B32",
+      "sourcePage": 5
+    },
+    {
+      "id": "A.7.8",
+      "name": "Penempatan dan perlindungan peralatan",
+      "slot": 53,
+      "asset": "B32",
+      "sourcePage": 5
+    },
+    {
+      "id": "A.7.9",
+      "name": "Keamanan aset di luar lokasi organisasi",
+      "slot": 54,
+      "asset": "B32",
+      "sourcePage": 5
+    },
+    {
+      "id": "A.7.10",
+      "name": "Media penyimpanan",
+      "slot": 55,
+      "asset": "B32",
+      "sourcePage": 5
+    },
+    {
+      "id": "A.7.11",
+      "name": "Utilitas pendukung",
+      "slot": 56,
+      "asset": "B32",
+      "sourcePage": 5
+    },
+    {
+      "id": "A.7.12",
+      "name": "Keamanan pengabelan",
+      "slot": 57,
+      "asset": "B32",
+      "sourcePage": 5
+    },
+    {
+      "id": "A.7.13",
+      "name": "Pemeliharaan peralatan",
+      "slot": 58,
+      "asset": "B32",
+      "sourcePage": 5
+    },
+    {
+      "id": "A.7.14",
+      "name": "Pembuangan atau penggunaan kembali peralatan secara aman",
+      "slot": 59,
+      "asset": "B32",
+      "sourcePage": 5
+    },
+    {
+      "id": "A.8.1",
+      "name": "Perangkat endpoint pengguna",
+      "slot": 60,
+      "asset": "B32",
+      "sourcePage": 5
+    },
+    {
+      "id": "A.8.2",
+      "name": "Hak akses istimewa (privileged access rights)",
+      "slot": 61,
+      "asset": "B32",
+      "sourcePage": 5
+    },
+    {
+      "id": "A.8.3",
+      "name": "Pembatasan akses terhadap informasi",
+      "slot": 62,
+      "asset": "B32",
+      "sourcePage": 5
+    },
+    {
+      "id": "A.8.4",
+      "name": "Akses ke kode sumber",
+      "slot": 63,
+      "asset": "B32",
+      "sourcePage": 5
+    },
+    {
+      "id": "A.8.5",
+      "name": "Autentikasi yang aman",
+      "slot": 64,
+      "asset": "B32",
+      "sourcePage": 6
+    },
+    {
+      "id": "A.8.6",
+      "name": "Manajemen kapasitas",
+      "slot": 65,
+      "asset": "B32",
+      "sourcePage": 6
+    },
+    {
+      "id": "A.8.7",
+      "name": "Perlindungan terhadap malware",
+      "slot": 66,
+      "asset": "B32",
+      "sourcePage": 6
+    },
+    {
+      "id": "A.8.8",
+      "name": "Manajemen kerentanan teknis",
+      "slot": 67,
+      "asset": "B32",
+      "sourcePage": 6
+    },
+    {
+      "id": "A.8.9",
+      "name": "Manajemen konfigurasi",
+      "slot": 68,
+      "asset": "B32",
+      "sourcePage": 6
+    },
+    {
+      "id": "A.8.10",
+      "name": "Penghapusan informasi",
+      "slot": 69,
+      "asset": "B32",
+      "sourcePage": 6
+    },
+    {
+      "id": "A.8.11",
+      "name": "Penyamaran data (data masking)",
+      "slot": 70,
+      "asset": "B32",
+      "sourcePage": 6
+    },
+    {
+      "id": "A.8.12",
+      "name": "Pencegahan kebocoran data (data leakage prevention)",
+      "slot": 71,
+      "asset": "B32",
+      "sourcePage": 6
+    },
+    {
+      "id": "A.8.13",
+      "name": "Pencadangan informasi (information backup)",
+      "slot": 72,
+      "asset": "B32",
+      "sourcePage": 6
+    },
+    {
+      "id": "A.8.14",
+      "name": "Redundansi fasilitas pemrosesan informasi",
+      "slot": 73,
+      "asset": "B32",
+      "sourcePage": 6
+    },
+    {
+      "id": "A.8.15",
+      "name": "Pencatatan log (logging)",
+      "slot": 74,
+      "asset": "B32",
+      "sourcePage": 6
+    },
+    {
+      "id": "A.8.16",
+      "name": "Pemantauan aktivitas (monitoring activities)",
+      "slot": 75,
+      "asset": "B32",
+      "sourcePage": 6
+    },
+    {
+      "id": "A.8.17",
+      "name": "Sinkronisasi jam (clock synchronization)",
+      "slot": 76,
+      "asset": "B32",
+      "sourcePage": 6
+    },
+    {
+      "id": "A.8.18",
+      "name": "Penggunaan program utilitas dengan hak istimewa",
+      "slot": 77,
+      "asset": "B32",
+      "sourcePage": 7
+    },
+    {
+      "id": "A.8.19",
+      "name": "Instalasi perangkat lunak pada sistem operasional",
+      "slot": 78,
+      "asset": "B32",
+      "sourcePage": 7
+    },
+    {
+      "id": "A.8.20",
+      "name": "Keamanan jaringan",
+      "slot": 79,
+      "asset": "B32",
+      "sourcePage": 7
+    },
+    {
+      "id": "A.8.21",
+      "name": "Keamanan layanan jaringan",
+      "slot": 80,
+      "asset": "B32",
+      "sourcePage": 7
+    },
+    {
+      "id": "A.8.22",
+      "name": "Pemisahan jaringan (network segregation)",
+      "slot": 81,
+      "asset": "B32",
+      "sourcePage": 7
+    },
+    {
+      "id": "A.8.23",
+      "name": "Penyaringan web (web filtering)",
+      "slot": 82,
+      "asset": "B32",
+      "sourcePage": 7
+    },
+    {
+      "id": "A.8.24",
+      "name": "Penggunaan kriptografi",
+      "slot": 83,
+      "asset": "B32",
+      "sourcePage": 7
+    },
+    {
+      "id": "A.8.25",
+      "name": "Siklus hidup pengembangan yang aman (secure development life cycle)",
+      "slot": 84,
+      "asset": "B32",
+      "sourcePage": 7
+    },
+    {
+      "id": "A.8.26",
+      "name": "Persyaratan keamanan aplikasi",
+      "slot": 85,
+      "asset": "B32",
+      "sourcePage": 7
+    },
+    {
+      "id": "A.8.27",
+      "name": "Prinsip arsitektur dan rekayasa sistem yang aman",
+      "slot": 86,
+      "asset": "B32",
+      "sourcePage": 7
+    },
+    {
+      "id": "A.8.28",
+      "name": "Pengodean yang aman (secure coding)",
+      "slot": 87,
+      "asset": "B32",
+      "sourcePage": 7
+    },
+    {
+      "id": "A.8.29",
+      "name": "Pengujian keamanan dalam pengembangan dan penerimaan",
+      "slot": 88,
+      "asset": "B32",
+      "sourcePage": 7
+    },
+    {
+      "id": "A.8.30",
+      "name": "Pengembangan yang dialihdayakan (outsourced development)",
+      "slot": 89,
+      "asset": "B32",
+      "sourcePage": 7
+    },
+    {
+      "id": "A.8.31",
+      "name": "Pemisahan lingkungan pengembangan, pengujian, dan produksi",
+      "slot": 90,
+      "asset": "B32",
+      "sourcePage": 7
+    },
+    {
+      "id": "A.8.32",
+      "name": "Manajemen perubahan",
+      "slot": 91,
+      "asset": "B32",
+      "sourcePage": 7
+    },
+    {
+      "id": "A.8.33",
+      "name": "Informasi untuk pengujian",
+      "slot": 92,
+      "asset": "B32",
+      "sourcePage": 7
+    },
+    {
+      "id": "A.8.34",
+      "name": "Perlindungan sistem informasi selama pengujian audit",
+      "slot": 93,
+      "asset": "B32",
+      "sourcePage": 8
+    }
+  ],
+  "zones": [
+    {
+      "asset": "Z01",
+      "title": "Access Control & User Management",
+      "criteria": "Access Control Policy, Annex A.5.15, A.5.16, A.5.18",
+      "documents": [
+        {
+          "id": "AC-01",
+          "title": "Access Control Policy"
+        },
+        {
+          "id": "AC-02",
+          "title": "User Account List"
+        },
+        {
+          "id": "AC-03",
+          "title": "HR Termination Summary"
+        },
+        {
+          "id": "AC-04",
+          "title": "Access Review Summary"
+        }
+      ],
+      "transcriptRows": 6
+    },
+    {
+      "asset": "Z02",
+      "title": "Asset Management",
+      "criteria": "Asset Management Procedure, Annex A.5.9, A.5.10, A.5.11",
+      "documents": [
+        {
+          "id": "AM-01",
+          "title": "Asset Management Procedure"
+        },
+        {
+          "id": "AM-02",
+          "title": "Asset Register Extract"
+        },
+        {
+          "id": "AM-03",
+          "title": "Loan Register Extract"
+        },
+        {
+          "id": "AM-04",
+          "title": "Employee Exit Checklist"
+        }
+      ],
+      "transcriptRows": 6
+    },
+    {
+      "asset": "Z03",
+      "title": "Human Resource Security",
+      "criteria": "HR Security Procedure, Annex A.6.2, A.6.3, A.6.5",
+      "documents": [
+        {
+          "id": "HR-01",
+          "title": "Security Awareness Procedure"
+        },
+        {
+          "id": "HR-02",
+          "title": "Annual Training Attendance"
+        },
+        {
+          "id": "HR-03",
+          "title": "New Employee Onboarding"
+        },
+        {
+          "id": "HR-04",
+          "title": "Employment Agreement Clause"
+        }
+      ],
+      "transcriptRows": 6
+    },
+    {
+      "asset": "Z04",
+      "title": "Physical Security",
+      "criteria": "Physical Security Policy, Annex A.7.1, A.7.2, A.7.4",
+      "documents": [
+        {
+          "id": "PS-01",
+          "title": "Data Center Access Procedure"
+        },
+        {
+          "id": "PS-02",
+          "title": "Authorized Access List"
+        },
+        {
+          "id": "PS-03",
+          "title": "Visitor Log Extract"
+        },
+        {
+          "id": "PS-04",
+          "title": "CCTV Maintenance Log"
+        }
+      ],
+      "transcriptRows": 6
+    },
+    {
+      "asset": "Z05",
+      "title": "Endpoint & Malware Protection",
+      "criteria": "Endpoint Security Standard, Annex A.8.1, A.8.7, A.8.8",
+      "documents": [
+        {
+          "id": "EP-01",
+          "title": "Endpoint Security Standard"
+        },
+        {
+          "id": "EP-02",
+          "title": "Endpoint Dashboard Summary"
+        },
+        {
+          "id": "EP-03",
+          "title": "Patch Report"
+        },
+        {
+          "id": "EP-04",
+          "title": "Vulnerability Scan Summary"
+        }
+      ],
+      "transcriptRows": 6
+    },
+    {
+      "asset": "Z06",
+      "title": "Logging & Monitoring",
+      "criteria": "Logging and Monitoring Procedure, Annex A.8.15, A.8.16",
+      "documents": [
+        {
+          "id": "LM-01",
+          "title": "Logging and Monitoring Procedure"
+        },
+        {
+          "id": "LM-02",
+          "title": "Log Review Checklist Register"
+        },
+        {
+          "id": "LM-03",
+          "title": "SIEM Source Status"
+        },
+        {
+          "id": "LM-04",
+          "title": "Security Event Ticket Summary"
+        }
+      ],
+      "transcriptRows": 6
+    },
+    {
+      "asset": "Z07",
+      "title": "Backup & Business Continuity",
+      "criteria": "Backup Procedure dan BCP, Annex A.8.13, A.5.30",
+      "documents": [
+        {
+          "id": "BC-01",
+          "title": "Backup and Restore Policy"
+        },
+        {
+          "id": "BC-02",
+          "title": "Backup Job Summary"
+        },
+        {
+          "id": "BC-03",
+          "title": "Restore Test Register"
+        },
+        {
+          "id": "BC-04",
+          "title": "Offsite Backup Register"
+        }
+      ],
+      "transcriptRows": 6
+    },
+    {
+      "asset": "Z08",
+      "title": "Network Security & Data Protection",
+      "criteria": "Network Security Standard, Annex A.8.20, A.8.21, A.8.24",
+      "documents": [
+        {
+          "id": "ND-01",
+          "title": "Network Security Standard"
+        },
+        {
+          "id": "ND-02",
+          "title": "Firewall Rule Export"
+        },
+        {
+          "id": "ND-03",
+          "title": "Network Diagram Register"
+        },
+        {
+          "id": "ND-04",
+          "title": "TLS Configuration Summary"
+        }
+      ],
+      "transcriptRows": 6
+    }
+  ],
+  "workpapers": [
+    {
+      "id": "E1",
+      "name": "Audit Plan"
+    },
+    {
+      "id": "E2",
+      "name": "Audit Checklist"
+    },
+    {
+      "id": "E3",
+      "name": "Audit Evidence Log"
+    },
+    {
+      "id": "E4",
+      "name": "Audit Finding Report"
+    },
+    {
+      "id": "E5",
+      "name": "Audit Summary Report"
+    },
+    {
+      "id": "E6",
+      "name": "Catatan opening meeting"
+    },
+    {
+      "id": "E7",
+      "name": "Catatan closing meeting"
+    }
+  ],
+  "meetings": [
+    {
+      "key": "p1",
+      "label": "Pertemuan 1",
+      "topic": "Konsep SMKI dan kerangka ISO 27001",
+      "chapters": [
+        1
+      ],
+      "phase": "pra"
+    },
+    {
+      "key": "p2",
+      "label": "Pertemuan 2",
+      "topic": "Klausul 6 sampai 10 dan penilaian risiko",
+      "chapters": [
+        2
+      ],
+      "phase": "pra"
+    },
+    {
+      "key": "p3",
+      "label": "Pertemuan 3",
+      "topic": "Annex A dan Annex 5",
+      "chapters": [
+        3
+      ],
+      "phase": "pra"
+    },
+    {
+      "key": "p4",
+      "label": "Pertemuan 4 sampai 6",
+      "topic": "Annex 6 sampai 8",
+      "chapters": [
+        3
+      ],
+      "phase": "pra"
+    },
+    {
+      "key": "p7",
+      "label": "Pertemuan 7",
+      "topic": "Statement of Applicability",
+      "chapters": [
+        3
+      ],
+      "phase": "pra"
+    },
+    {
+      "key": "p8",
+      "label": "Pertemuan 8",
+      "topic": "Pengantar audit keamanan informasi",
+      "chapters": [
+        4
+      ],
+      "phase": "pasca"
+    },
+    {
+      "key": "p9",
+      "label": "Pertemuan 9",
+      "topic": "Tahapan audit",
+      "chapters": [
+        4,
+        6
+      ],
+      "phase": "pasca"
+    },
+    {
+      "key": "p10",
+      "label": "Pertemuan 10",
+      "topic": "Audit planning dan persiapan audit",
+      "chapters": [
+        4
+      ],
+      "phase": "pasca"
+    },
+    {
+      "key": "p11",
+      "label": "Pertemuan 11",
+      "topic": "On-site audit",
+      "chapters": [
+        5,
+        6
+      ],
+      "phase": "pasca"
+    },
+    {
+      "key": "p12",
+      "label": "Pertemuan 12",
+      "topic": "Simulasi audit UCD",
+      "chapters": [
+        7
+      ],
+      "phase": "pasca"
+    }
+  ],
+  "tourOrder": [
+    5,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+  ],
+  "screenSequence": [
+    "H",
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "F"
+  ]
+}

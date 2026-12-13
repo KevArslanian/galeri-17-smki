@@ -1,0 +1,115 @@
+{
+ "desk": 3,
+ "room": "B3",
+ "note": "OpenRail and LiftFolio stay at their end state on this desk, so every beat lists them. sel = folio index (annex.json order, -1 none), impl = B35 status 0/1/2 (omit = parked), cmp = B36 folio 0 closed to 1 open.",
+ "beats": [
+  [
+   {
+    "cam": "CAM_B31_s01",
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": -1
+    },
+    "why": "four rail cards A.5 to A.8 with 37, 8, 14 and 34 controls; 93 controls in four themes"
+   }
+  ],
+  [
+   {
+    "cam": "CAM_B31_s02",
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 0
+    },
+    "why": "rails A.5 and A.6: spine codes 5.1 to 5.37 and 6.1 to 6.8; A.5.1 raised",
+    "part": 0
+   }
+  ],
+  [
+   {
+    "cam": "CAM_B31_s03",
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 59
+    },
+    "why": "rails A.7 and A.8: spine codes 7.1 to 7.14 and 8.1 to 8.34; A.8.1 raised",
+    "part": 3
+   }
+  ],
+  [
+   {
+    "cam": "CAM_B34_s01",
+    "play": [
+     "OpenRail",
+     "LiftFolio",
+     "SlideDecision"
+    ],
+    "set": {
+     "sel": -1
+    },
+    "why": "SoA sheet: six columns, decision column marked by the plate, status scale beside it"
+   }
+  ],
+  [
+   {
+    "cam": "CAM_B36_s01",
+    "play": [
+     "OpenRail",
+     "LiftFolio",
+     "SlideDecision"
+    ],
+    "set": {
+     "cmp": 1
+    },
+    "why": "practice folio open: FintechPintar profile and the five case conditions, quoted"
+   },
+   {
+    "cam": "CAM_B34_s02",
+    "play": [
+     "OpenRail",
+     "LiftFolio",
+     "SlideDecision"
+    ],
+    "set": {
+     "impl": 1
+    },
+    "why": "example row A.8.5: Applicable, three numbered justifications, marker on Sebagian Diterapkan"
+   }
+  ],
+  [
+   {
+    "cam": "CAM_B34_s02",
+    "play": [
+     "OpenRail",
+     "LiftFolio",
+     "SlideDecision"
+    ],
+    "set": {
+     "impl": 1
+    },
+    "why": "same view: two separate devices, the plate on Applicable (keberlakuan) and the marker on the quoted row's Sebagian Diterapkan (status implementasi)"
+   },
+   {
+    "cam": "CAM_B33_s01",
+    "play": [
+     "OpenRail",
+     "LiftFolio",
+     "SlideDecision"
+    ],
+    "set": {
+     "sel": 75
+    },
+    "why": "control sheet A.8.17 flat on the clipboard: control text, purpose and the Annex 8 slide note; sel 75 also raises folio A.8.17 in rail A.8, outside this frame",
+    "part": 3
+   }
+  ]
+ ]
+}

@@ -1,0 +1,1870 @@
+{
+  "deck": "Materi - Annex 5.pptx",
+  "slides": [
+    {
+      "slide": 2,
+      "kind": "other",
+      "codes": [],
+      "note": "Venn diagram of the four control themes: Organizational Controls CC-5 (37), People Controls CC-6 (8), Physical Controls CC-7 (14), Technology Controls CC-8 (34)."
+    },
+    {
+      "slide": 3,
+      "kind": "overview",
+      "codes": [
+        "5.1",
+        "5.2",
+        "5.3",
+        "5.4",
+        "5.5",
+        "5.6",
+        "5.7",
+        "5.8",
+        "5.9",
+        "5.10",
+        "5.11",
+        "5.12",
+        "5.13",
+        "5.14",
+        "5.15",
+        "5.16",
+        "5.17"
+      ],
+      "note": "ANNEX 5 - ORGANIZATIONAL CONTROL table listing A.5.1 to A.5.17 with English titles."
+    },
+    {
+      "slide": 4,
+      "kind": "overview",
+      "codes": [
+        "5.1",
+        "5.2",
+        "5.3",
+        "5.4",
+        "5.5",
+        "5.6",
+        "5.7",
+        "5.8",
+        "5.9",
+        "5.10",
+        "5.11",
+        "5.12",
+        "5.13",
+        "5.14",
+        "5.15",
+        "5.16",
+        "5.17"
+      ],
+      "note": "Repeat of slide 3: the same table of A.5.1 to A.5.17."
+    },
+    {
+      "slide": 5,
+      "kind": "overview",
+      "codes": [
+        "5.18",
+        "5.19",
+        "5.20",
+        "5.21",
+        "5.22",
+        "5.23",
+        "5.24",
+        "5.25",
+        "5.26",
+        "5.27",
+        "5.28",
+        "5.29",
+        "5.30",
+        "5.31",
+        "5.32",
+        "5.33",
+        "5.34",
+        "5.35",
+        "5.36",
+        "5.37"
+      ],
+      "note": "ANNEX 5 - ORGANIZATIONAL CONTROL table listing A.5.18 to A.5.37 with English titles (A.5.34 printed as 'Privacy and protection of PII')."
+    },
+    {
+      "slide": 6,
+      "kind": "control",
+      "codes": [
+        "5.1"
+      ],
+      "note": "A.5.1 title, grid, Control and Purpose, one Indonesian bullet."
+    },
+    {
+      "slide": 7,
+      "kind": "control",
+      "codes": [
+        "5.1"
+      ],
+      "note": "TYPES OF POLICIES: policy hierarchy diagram (English), continuation of A.5.1."
+    },
+    {
+      "slide": 8,
+      "kind": "control",
+      "codes": [
+        "5.2"
+      ],
+      "note": "A.5.2 organisation chart of SMKI coordinator roles, Control and Purpose."
+    },
+    {
+      "slide": 9,
+      "kind": "control",
+      "codes": [
+        "5.3"
+      ],
+      "note": "A.5.3 segregation of duties matrix by role."
+    },
+    {
+      "slide": 10,
+      "kind": "control",
+      "codes": [
+        "5.4"
+      ],
+      "note": "A.5.4 Metode box with four Indonesian bullets, Control (unlabelled) and Purpose."
+    },
+    {
+      "slide": 11,
+      "kind": "control",
+      "codes": [
+        "5.5"
+      ],
+      "note": "A.5.5 diagram of organisation and authorities (telco provider, fire brigade, police, regulator)."
+    },
+    {
+      "slide": 12,
+      "kind": "control",
+      "codes": [
+        "5.6"
+      ],
+      "note": "A.5.6 title but A.5.5 control sentence (see discrepancy); Indonesian bullet and Tujuan box."
+    },
+    {
+      "slide": 13,
+      "kind": "control",
+      "codes": [
+        "5.7"
+      ],
+      "note": "A.5.7 Control (unlabelled), Purpose, three layers of threat intelligence (English)."
+    },
+    {
+      "slide": 14,
+      "kind": "control",
+      "codes": [
+        "5.7"
+      ],
+      "note": "A.5.7 (2): circular diagram and Indonesian list a) to f)."
+    },
+    {
+      "slide": 15,
+      "kind": "control",
+      "codes": [
+        "5.8"
+      ],
+      "note": "A.5.8 network and server security diagram with labelled boxes."
+    },
+    {
+      "slide": 16,
+      "kind": "control",
+      "codes": [
+        "5.9"
+      ],
+      "note": "A.5.9 asset inventory table, Control and Purpose."
+    },
+    {
+      "slide": 17,
+      "kind": "control",
+      "codes": [
+        "5.9"
+      ],
+      "note": "A.5.9 asset ownership: Pemilik aset and Tanggung jawab boxes."
+    },
+    {
+      "slide": 18,
+      "kind": "control",
+      "codes": [
+        "5.10"
+      ],
+      "note": "A.5.10 Aturan penggunaan aset diagram, Control and Purpose."
+    },
+    {
+      "slide": 19,
+      "kind": "control",
+      "codes": [
+        "5.10"
+      ],
+      "note": "A.5.10 asset handling diagram (Penanganan / pengamanan aset)."
+    },
+    {
+      "slide": 20,
+      "kind": "control",
+      "codes": [
+        "5.10"
+      ],
+      "note": "A.5.10 Consideration list a) to f) in English."
+    },
+    {
+      "slide": 21,
+      "kind": "control",
+      "codes": [
+        "5.11"
+      ],
+      "note": "A.5.11 return of assets flow, Control and Purpose."
+    },
+    {
+      "slide": 22,
+      "kind": "control",
+      "codes": [
+        "5.12"
+      ],
+      "note": "A.5.12 classification flow, Control and Purpose."
+    },
+    {
+      "slide": 23,
+      "kind": "control",
+      "codes": [
+        "5.13"
+      ],
+      "note": "A.5.13 labelling table (Rahasia, Internal, Publik), Control and Purpose."
+    },
+    {
+      "slide": 24,
+      "kind": "control",
+      "codes": [
+        "5.14"
+      ],
+      "note": "A.5.14 policy and procedure boxes, Control and Purpose."
+    },
+    {
+      "slide": 25,
+      "kind": "control",
+      "codes": [
+        "5.14"
+      ],
+      "note": "A.5.14 (2) information transfer agreement boxes."
+    },
+    {
+      "slide": 26,
+      "kind": "control",
+      "codes": [
+        "5.15"
+      ],
+      "note": "A.5.15 network access diagram, Control and Purpose."
+    },
+    {
+      "slide": 27,
+      "kind": "control",
+      "codes": [
+        "5.16"
+      ],
+      "note": "A.5.16 user registration and de-registration boxes, Control and Purpose."
+    },
+    {
+      "slide": 28,
+      "kind": "control",
+      "codes": [
+        "5.17"
+      ],
+      "note": "A.5.17 authentication information box, Control and Purpose."
+    },
+    {
+      "slide": 29,
+      "kind": "control",
+      "codes": [
+        "5.18"
+      ],
+      "note": "A.5.18 user access allocation boxes, Control and Purpose."
+    },
+    {
+      "slide": 30,
+      "kind": "control",
+      "codes": [
+        "5.18"
+      ],
+      "note": "A.5.18 user access review boxes (misalnya 1 bulan sekali; mutasi, promosi, demosi)."
+    },
+    {
+      "slide": 31,
+      "kind": "control",
+      "codes": [
+        "5.19"
+      ],
+      "note": "A.5.19 supplier relationship boxes, Control and Purpose."
+    },
+    {
+      "slide": 32,
+      "kind": "control",
+      "codes": [
+        "5.20"
+      ],
+      "note": "A.5.20 NDA and confidentiality clause with contract image, Control and Purpose."
+    },
+    {
+      "slide": 33,
+      "kind": "control",
+      "codes": [
+        "5.21"
+      ],
+      "note": "A.5.21 ICT supply chain Penjabaran box, Control and Purpose."
+    },
+    {
+      "slide": 34,
+      "kind": "control",
+      "codes": [
+        "5.22"
+      ],
+      "note": "A.5.22 supplier monitoring diagram, Control and Purpose."
+    },
+    {
+      "slide": 35,
+      "kind": "control",
+      "codes": [
+        "5.22"
+      ],
+      "note": "A.5.22 (2) changes to supplier services diagram."
+    },
+    {
+      "slide": 36,
+      "kind": "control",
+      "codes": [
+        "5.23"
+      ],
+      "note": "5.23 English-only slide: cloud services list; no A. prefix in title."
+    },
+    {
+      "slide": 37,
+      "kind": "control",
+      "codes": [
+        "5.24"
+      ],
+      "note": "A.5.24 responsibility and related procedures, Control and Purpose."
+    },
+    {
+      "slide": 38,
+      "kind": "control",
+      "codes": [
+        "5.25"
+      ],
+      "note": "A.5.25 Control and Purpose only."
+    },
+    {
+      "slide": 39,
+      "kind": "control",
+      "codes": [
+        "5.25"
+      ],
+      "note": "A.5.25 (2) priority tables and ISIRT diagram."
+    },
+    {
+      "slide": 40,
+      "kind": "control",
+      "codes": [
+        "5.26"
+      ],
+      "note": "A.5.26 Incident Response diagram, Control and Purpose."
+    },
+    {
+      "slide": 41,
+      "kind": "control",
+      "codes": [
+        "5.27"
+      ],
+      "note": "A.5.27 incident evaluation diagram, Control and Purpose."
+    },
+    {
+      "slide": 42,
+      "kind": "control",
+      "codes": [
+        "5.28"
+      ],
+      "note": "A.5.28 evidence procedure box, Control and Purpose."
+    },
+    {
+      "slide": 43,
+      "kind": "control",
+      "codes": [
+        "5.29"
+      ],
+      "note": "A.5.29 BCP phases flow, Control and Purpose."
+    },
+    {
+      "slide": 44,
+      "kind": "control",
+      "codes": [
+        "5.30"
+      ],
+      "note": "5.30 English-only slide with list; grid shows only C and A."
+    },
+    {
+      "slide": 45,
+      "kind": "control",
+      "codes": [
+        "5.31"
+      ],
+      "note": "A.5.31 Indonesian bullet, Control and Purpose."
+    },
+    {
+      "slide": 46,
+      "kind": "control",
+      "codes": [
+        "5.32"
+      ],
+      "note": "A.5.32 IPR diagram, Control and Purpose."
+    },
+    {
+      "slide": 47,
+      "kind": "control",
+      "codes": [
+        "5.33"
+      ],
+      "note": "A.5.33 hardcopy and softcopy handling boxes, Control and Purpose."
+    },
+    {
+      "slide": 48,
+      "kind": "control",
+      "codes": [
+        "5.34"
+      ],
+      "note": "A.5.34 Control, Purpose, three Indonesian bullets, contract image."
+    },
+    {
+      "slide": 49,
+      "kind": "other",
+      "codes": [
+        "5.34"
+      ],
+      "note": "ISO/IEC 27701 Privacy Information Management slide (English), follows A.5.34."
+    },
+    {
+      "slide": 50,
+      "kind": "other",
+      "codes": [
+        "5.34"
+      ],
+      "note": "IDENTIFYING PII slide (English) with common types of PII infographic, follows A.5.34."
+    },
+    {
+      "slide": 51,
+      "kind": "control",
+      "codes": [
+        "5.35"
+      ],
+      "note": "A.5.35 Control, Purpose and Indonesian box with audit examples."
+    },
+    {
+      "slide": 52,
+      "kind": "control",
+      "codes": [
+        "5.36"
+      ],
+      "note": "A.5.36 Indonesian bullet and box; no English control or purpose."
+    },
+    {
+      "slide": 53,
+      "kind": "control",
+      "codes": [
+        "5.37"
+      ],
+      "note": "A.5.37 documented operating procedures diagram; no English control or purpose."
+    }
+  ],
+  "controls": {
+    "5.1": {
+      "slides": [
+        6,
+        7
+      ],
+      "attr_cells": {
+        "top": [
+          "P",
+          "",
+          ""
+        ],
+        "bottom": [
+          "C",
+          "I",
+          "A"
+        ]
+      },
+      "control_en": "Information security policy and topic-specific policies should be defined, approved by management, published, communicated to and acknowledged by relevant personnel and relevant interested parties, and reviewed at planned intervals and if significant changes occur.",
+      "purpose_en": "To ensure continuing suitability, adequacy, effectiveness of management direction and support for information security in accordance with business, legal, statutory, regulatory and contractual requirements.",
+      "id_text": [
+        "Kebijakan keamanan informasi serta kebijakan topik yang spesifik sebaiknya berangkat dari strategi bisnis, peraturan; undang-undang dan kontrak; proyeksi risiko dan ancaman keamanan informasi serta berisi pernyataan tentang keamanan informasi (tujuan, panduan, persyaratan, tanggung jawab peran peningkatan dan prosedur pembebasan dari pengecualian)"
+      ],
+      "examples": [
+        "Corporate Policy",
+        "IT Policy",
+        "ISMS Policy",
+        "Human Resources Policy",
+        "Asset Policy",
+        "Incident Policy",
+        "Supplier Policy"
+      ],
+      "other_text": [
+        "TYPES OF POLICIES (slide 7, English)",
+        "High Level General Policies",
+        "General guidelines for management of sector activities, such us: IT, operation, human resources, etc",
+        "High Level – Topic / Specific Policies",
+        "Specific guidance on a topic",
+        "Detailed Policies",
+        "Specific requirement of another policy",
+        "Usually cover very specific audience",
+        "Corporate Policy",
+        "IT Policy",
+        "ISMS Policy",
+        "Human Resources Policy",
+        "Asset Policy",
+        "Incident Policy",
+        "Supplier Policy"
+      ]
+    },
+    "5.2": {
+      "slides": [
+        8
+      ],
+      "attr_cells": {
+        "top": [
+          "P",
+          "",
+          ""
+        ],
+        "bottom": [
+          "C",
+          "I",
+          "A"
+        ]
+      },
+      "control_en": "Information security roles and responsibilities should be defined and allocated according to the organization needs.",
+      "purpose_en": "To establish a defined, approved and understood structure for the implementation, operation and management of information security within the organization.",
+      "id_text": [
+        "Top Management SMKI",
+        "Koordinator SMKI",
+        "Koordinator Audit SMKI",
+        "Koordinator unit kerja SMKI",
+        "Koordinator pengelolaan aset SMKI",
+        "Koordinator manajemen risiko SMKI",
+        "Koordinator pengelolaan keamanan fisik & lingkungan SMKI",
+        "Koordinator pengelolaan akses logical SMKI",
+        "Koordinator pengelolaan standard & kepatuhan SMKI",
+        "Koordinator pengelolaan keamanan operasional sistem informasi SMKI",
+        "Koordinator pengelolaan insiden keamanan informasi SMKI",
+        "Koordinator pengelolaan business continuity plan SMKI",
+        "Personil Organisasi",
+        "Tugas dan tanggung jawab keamanan informasi harus didefinisikan dan dialokasikan."
+      ],
+      "examples": [
+        "Top Management SMKI",
+        "Koordinator SMKI",
+        "Koordinator Audit SMKI",
+        "Koordinator unit kerja SMKI",
+        "Koordinator pengelolaan aset SMKI",
+        "Koordinator manajemen risiko SMKI",
+        "Koordinator pengelolaan keamanan fisik & lingkungan SMKI",
+        "Koordinator pengelolaan akses logical SMKI",
+        "Koordinator pengelolaan standard & kepatuhan SMKI",
+        "Koordinator pengelolaan keamanan operasional sistem informasi SMKI",
+        "Koordinator pengelolaan insiden keamanan informasi SMKI",
+        "Koordinator pengelolaan business continuity plan SMKI",
+        "Personil Organisasi"
+      ],
+      "note": "Image of slide 8 ends at the line 'harus didefinisikan dan dialokasikan.' at the bottom edge; further text below may be cropped."
+    },
+    "5.3": {
+      "slides": [
+        9
+      ],
+      "attr_cells": {
+        "top": [
+          "P",
+          "",
+          ""
+        ],
+        "bottom": [
+          "C",
+          "I",
+          "A"
+        ]
+      },
+      "control_en": "Conflicting duties and conflicting areas of responsibility should be segregated.",
+      "purpose_en": "To reduce the risk of fraud, error and bypassing of information security controls.",
+      "id_text": [
+        "Tabel kolom: Programmer | Administrator server production | DBA system production | Manager IT (kotak centang = ✓, silang = ✗)",
+        "Akses ke source code: Programmer ✓; Administrator server production ✗; DBA system production ✗; Manager IT ✗",
+        "Akses administrator ke OS server aplikasi - production: Programmer ✗; Administrator server production ✓; DBA system production ✗; Manager IT ✗",
+        "Akses administrator ke database - production: Programmer ✗; Administrator server production ✗; DBA system production ✓; Manager IT ✗",
+        "Mengajukan perubahan sistem: Programmer ✓; Administrator server production ✓; DBA system production ✓; Manager IT ✗",
+        "Mengotorisasi perubahan: Programmer ✗; Administrator server production ✗; DBA system production ✗; Manager IT ✓",
+        "Pemisahan tugas (segregation of duties)",
+        "Tugas & pekerjaan yang memiliki risiko konflik kepentingan sehingga dapat menyebabkan penyalahgunaan / kesalahan dalam penggunaan aset organisasi harus dipisahkan"
+      ],
+      "examples": [
+        "Programmer",
+        "Administrator server production",
+        "DBA system production",
+        "Manager IT",
+        "Akses ke source code",
+        "Akses administrator ke OS server aplikasi - production",
+        "Akses administrator ke database - production",
+        "Mengajukan perubahan sistem",
+        "Mengotorisasi perubahan"
+      ]
+    },
+    "5.4": {
+      "slides": [
+        10
+      ],
+      "attr_cells": {
+        "top": [
+          "P",
+          "",
+          ""
+        ],
+        "bottom": [
+          "C",
+          "I",
+          "A"
+        ]
+      },
+      "control_en": "Management should require all personnel to apply information security in accordance with the established information security policy, topic-specific policies and procedures of the organization.",
+      "purpose_en": "To ensure management understand their role in information security and undertake actions aiming to ensure all personnel are aware of and fulfill their information security responsibilities.",
+      "id_text": [
+        "Mewajibkan & memastikan kepatuhan keamanan informasi",
+        "Metode:",
+        "Mengkomunikasikan tugas & tanggung jawab keamanan informasi;",
+        "Mengkomunikasikan aturan, panduan pengamanan informasi;",
+        "Memastikan tingkat kesadaran (awareness), kompetensi dan skill terkait keamanan informasi;",
+        "Memastikan proses pemantauan, pengukuran dan evaluasi kinerja keamanan informasi;"
+      ],
+      "examples": [],
+      "note": "The control sentence has no 'Control:' label on the slide; the 'Purpose' label is printed."
+    },
+    "5.5": {
+      "slides": [
+        11
+      ],
+      "attr_cells": {
+        "top": [
+          "P",
+          "",
+          "C"
+        ],
+        "bottom": [
+          "C",
+          "I",
+          "A"
+        ]
+      },
+      "control_en": "The organization should establish and maintain contact with relevant authorities.",
+      "purpose_en": "To ensure appropriate flow of information takes place with respect to information security.",
+      "id_text": [
+        "Organisasi",
+        "Proses:",
+        "Kapan;",
+        "Siapa;",
+        "Bagaimana.",
+        "Penyedia jaringan telekomunikasi",
+        "Pemadam kebakaran",
+        "Kepolisian",
+        "Regulator / Pemerintah",
+        "Kontak dengan pihak berwenang yang relevan harus dipelihara"
+      ],
+      "examples": [
+        "Penyedia jaringan telekomunikasi",
+        "Pemadam kebakaran",
+        "Kepolisian",
+        "Regulator / Pemerintah"
+      ]
+    },
+    "5.6": {
+      "slides": [
+        12
+      ],
+      "attr_cells": {
+        "top": [
+          "P",
+          "",
+          "C"
+        ],
+        "bottom": [
+          "C",
+          "I",
+          "A"
+        ]
+      },
+      "control_en": "The organization should establish and maintain contact with relevant authorities.",
+      "purpose_en": "To ensure appropriate flow of information takes place with respect to information security between the organization and relevant legal, regulatory and supervisory authorities.",
+      "id_text": [
+        "Kontak dengan special interest group, forum, asosiasi profesional yang relevan harus dipelihara",
+        "Tujuan:",
+        "Mendapatkan informasi terkini terkait best practice, teknologi, ancaman, kelemahan di bidang keamanan informasi, sistem informasi;"
+      ],
+      "examples": [
+        "special interest group, forum, asosiasi profesional"
+      ],
+      "discrepancy": "Slide titled A.5.6 CONTACT WITH SPECIAL INTEREST GROUPS prints the control sentence of A.5.5 ('...contact with relevant authorities.'), not the annex.json 5.6 text about special interest groups. Its purpose line also speaks of 'relevant legal, regulatory and supervisory authorities'. Only the Indonesian bullet and the Tujuan box are about special interest groups."
+    },
+    "5.7": {
+      "slides": [
+        13,
+        14
+      ],
+      "attr_cells": {
+        "top": [
+          "P",
+          "D",
+          "C"
+        ],
+        "bottom": [
+          "C",
+          "I",
+          "A"
+        ]
+      },
+      "control_en": "Information about existing or emerging threats should be collected and analysed",
+      "purpose_en": "To provide awareness of the organization’s threat environment so that the appropriate mitigation actions can be taken",
+      "id_text": [
+        "Kegiatan ancaman intelihen harus mencakup:",
+        "a) menetapkan tujuan untuk produksi threat intelligence;",
+        "b) mengidentifikasi, memeriksa dan memilih sumber informasi internal dan eksternal yang diperlukan",
+        "c) mengumpulkan informasi dari sumber yang dipilih, yang dapat bersifat internal dan eksternal;",
+        "d) memproses informasi yang dikumpulkan untuk mempersiapkannya untuk dianalisis",
+        "e) menganalisis informasi untuk memahami bagaimana hal itu berhubungan dan berarti bagi organisasi;",
+        "f) mengkomunikasikan dan membagikannya kepada individu yang relevan dalam format yang dapat dipahami"
+      ],
+      "examples": [
+        "Strategic ( e.g. types of attackers or types of attacks",
+        "Tactical ( information about attacker methodologies, tools and technologies involved)",
+        "Operational (details about specific attacks, including technical indicators)"
+      ],
+      "other_text": [
+        "Threat intelligence (3 Layers)",
+        "Strategic ( e.g. types of attackers or types of attacks",
+        "Tactical ( information about attacker methodologies, tools and technologies involved)",
+        "Operational (details about specific attacks, including technical indicators)",
+        "A.5.7 THREAT INTELLIGENCE (2) diagram labels: Threat Intelligence; Establishing objectives; Identify; Collecting information; Processing information; Analyzing information; Communicating & sharing"
+      ],
+      "discrepancy": "Slide 13 has no 'Control:' label and prints 'Information about existing or emerging threats should be collected and analysed', which differs in wording from annex.json 5.7 ('Information relating to information security threats shall be collected and analysed to produce threat intelligence.'). Slide 14 (title '(2)') carries the Indonesian a) to f) list."
+    },
+    "5.8": {
+      "slides": [
+        15
+      ],
+      "attr_cells": {
+        "top": [
+          "P",
+          "",
+          ""
+        ],
+        "bottom": [
+          "C",
+          "I",
+          "A"
+        ]
+      },
+      "control_en": "Information security should be integrated into project management.",
+      "purpose_en": "To ensure information security risks related to projects and deliverables are effectively addressed in project management throughout the project life cycle.",
+      "id_text": [
+        "SECURE SOCKET LAYER: Certificate of Authority (CA); Certificate Signing Request (CSR)",
+        "SECURE APPLICATION SERVER: Apache Web Server; SSL Certificate; Modul SSL Pada Apache2",
+        "ENKRIPSI: Encrypted File System; Integrasi EncFS dengan sistem authentikasi",
+        "User Security: Strong password; Event logging; Pembatasan akses; Backup",
+        "SECURE DATABASE SERVER: Konfigurasi MySQL Database; SSL untuk koneksi client - server; Setting Firewall",
+        "FILE SERVER: Konfigurasi Samba File Server; Penggunaan File Server Pada Client",
+        "Label diagram: Client; Client; AUTHENTICATED USER; SECURE CONNECTION; FIREWALL PROTECTION; SERVER APLIKASI; SERVER DATABASE; USER AUTHENTICATION; SERVER ACCOUNT",
+        "Persyaratan terkait keamana informasi harus dimasukkan dalam kebutuhan sistem informasi baru atau pengembangan sistem informasi yang sudah ada."
+      ],
+      "examples": [
+        "Certificate of Authority (CA)",
+        "Certificate Signing Request (CSR)",
+        "Apache Web Server",
+        "SSL Certificate",
+        "Modul SSL Pada Apache2",
+        "Encrypted File System",
+        "EncFS",
+        "Strong password",
+        "Event logging",
+        "Pembatasan akses",
+        "Backup",
+        "MySQL Database",
+        "SSL untuk koneksi client - server",
+        "Setting Firewall",
+        "Samba File Server"
+      ],
+      "note": "Slide 15: the attribute grid sits at the top left, under the logo, not top right."
+    },
+    "5.9": {
+      "slides": [
+        16,
+        17
+      ],
+      "attr_cells": {
+        "top": [
+          "P",
+          "",
+          ""
+        ],
+        "bottom": [
+          "C",
+          "I",
+          "A"
+        ]
+      },
+      "control_en": "An inventory of information and other associated assets, including owners, should be developed and maintained.",
+      "purpose_en": "To identify the organization’s information and other associated assets in order to preserve their information security and assign appropriate ownership.",
+      "id_text": [
+        "Inventarisasi aset",
+        "Kolom tabel: Jenis Aset | Nama aset | Merk & model | Kode aset | Lokasi | Pemilik | Klasifikasi",
+        "Fisik | Server AA | IBM Power E850 | IBPW85001 | DC1SRK001 | IT - OPS | Kritikal 1",
+        "Fisik | Notebook AA | Thinkpad T440 | IBTP44001 | BA09 | IT - Head | Kritikal 3",
+        "Fisik | Storage AA | Hitachi HUS 100 | HTHU10001 | DC1SRK002 | IT - OPS | Kritikal 1",
+        "Perangkat lunak - OS | OS - Server | AIX 7.1 | IBAX71001 | Server AA | IT-OPS | Kritikal 1",
+        "Perangkat Jaringan | Core switch | Cisco Nexus 3164Q | CQNX31001 | DC1NRK001 | IT - NET | Kritikal 1",
+        "Utilities | UPS | Schneider GM5K | SCGM5K001 | DC1SR | IT - DC | Kritikal 1",
+        "Informasi | Net Topology | N/A | Net Top 001 | DC1LBR | IT - LIB | Kritikal 1",
+        "Aset terkait dengan informasi dan fasilitas pengolahan informasi harus diidentifikasi, diinvetarisasi dan dipelihara inventarisasinya.",
+        "Kepemilikan aset",
+        "Aset dalam inventarisasi harus dialokasikan kepemilikannya.",
+        "Pemilik aset: Individu atau entitas (unit bisnis) yang memiliki tanggung jawab dari manajemen terhadap aset tersebut sepanjang siklus hidupnya.",
+        "Tanggung jawab:",
+        "Memastikan inventarisasi;",
+        "Memastikan klasifikasi & perlindungan;",
+        "Pendefinisian dan peninjauan hak akses;",
+        "Memastikan penanganan aset pada saat penghapusan atau penghancuran aset.",
+        "Tugas rutin dapat didelegasikan namun tanggung jawab akhir tetap pada pemilik aset"
+      ],
+      "examples": [
+        "Server AA, IBM Power E850",
+        "Notebook AA, Thinkpad T440",
+        "Storage AA, Hitachi HUS 100",
+        "OS - Server AIX 7.1",
+        "Core switch Cisco Nexus 3164Q",
+        "UPS Schneider GM5K",
+        "Net Topology",
+        "Pemilik: IT - OPS, IT - Head, IT - NET, IT - DC, IT - LIB",
+        "Klasifikasi: Kritikal 1, Kritikal 3"
+      ],
+      "note": "Slide 16 table cells wrap the asset codes over two lines (e.g. 'IBPW8500' / '1'); here they are joined without a space."
+    },
+    "5.10": {
+      "slides": [
+        18,
+        19,
+        20
+      ],
+      "attr_cells": {
+        "top": [
+          "P",
+          "",
+          ""
+        ],
+        "bottom": [
+          "C",
+          "I",
+          "A"
+        ]
+      },
+      "control_en": "Rules for the acceptable use and procedures for handling information and other associated assets should be identified, documented and implemented.",
+      "purpose_en": "To ensure information and other associated assets are appropriately protected, used and handled.",
+      "id_text": [
+        "Aturan penggunaan aset",
+        "Penggunaan aset yang dapat diterima (acceptable use of asset)",
+        "Aturan penggunaan informasi dan aset yang terkait informasi dan fasilitas pemrosesan informasi harus diidentifikasi, didokumentasikan dan diimplementasikan.",
+        "Penanganan / pengamanan aset",
+        "Aset informasi",
+        "Pengaturan hak akses / penggunaan",
+        "Teknik kriptografi",
+        "Backup",
+        "Sepanjang siklus hidup informasi",
+        "Aset yang digunakan untuk: Penyimpanan; Pengolahan; Transfer. informasi",
+        "Pengaturan hak akses / penggunaan",
+        "Pengamanan media : Penyimpanan; Pengolahan; Transfer.",
+        "Penanganan aset",
+        "Prosedur untuk penanganan aset harus dikembangkan dan diimplementasikan sesuai dengan skema klasifikasi yang ditetapkan oleh organisasi."
+      ],
+      "examples": [
+        "Slide 18 icons (no text): laptop, USB flash drive, ID badge, www browser, social media apps, email"
+      ],
+      "other_text": [
+        "Consideration:",
+        "a) access restrictions supporting the protection requirements for each level of classification;",
+        "b) maintenance of a record of the authorized users of information and other associated assets;",
+        "c) protection of temporary or permanent copies of information to a level consistent with the protection of the original information;",
+        "d) storage of assets associated with information in accordance with manufacturers’ specifications (see 7.8);",
+        "e) clear marking of all copies of storage media (electronic or physical) for the attention of the authorized recipient (see 7.10);",
+        "f) authorization of disposal of information and other associated assets and supported deletion method(s) (see 8.10)."
+      ],
+      "note": "Slide 18 control text is cut at the right edge ('...handling information and' / 'other associated assets should be identified, documented and implemented.')."
+    },
+    "5.11": {
+      "slides": [
+        21
+      ],
+      "attr_cells": {
+        "top": [
+          "P",
+          "",
+          ""
+        ],
+        "bottom": [
+          "C",
+          "I",
+          "A"
+        ]
+      },
+      "control_en": "Personnel and other interested parties as appropriate should return all the organization’s assets in their possession upon change or termination of their employment, contract or agreement.",
+      "purpose_en": "To protect the organization’s assets as part of the process of changing or terminating employment, contract or agreement.",
+      "id_text": [
+        "Pengembalian aset",
+        "Seluruh karyawan dan pihak eksternal harus mengembalikan seluruh aset organisasi dalam penggunaan mereka setelah berakhirnya masa kerja, kontrak atau perjanjian",
+        "Karyawan / kontraktor",
+        "Berhenti",
+        "Pengembalian aset",
+        "Mencakup:",
+        "Informasi dalam berbagai format;",
+        "Komputer, notebook, storage media, access card;",
+        "Hak akses ke sistem & aplikasi organisasi.",
+        "Perlu didokumentasikan"
+      ],
+      "examples": [
+        "Komputer, notebook, storage media, access card",
+        "Hak akses ke sistem & aplikasi organisasi"
+      ]
+    },
+    "5.12": {
+      "slides": [
+        22
+      ],
+      "attr_cells": {
+        "top": [
+          "P",
+          "",
+          ""
+        ],
+        "bottom": [
+          "C",
+          "I",
+          "A"
+        ]
+      },
+      "control_en": "Information should be classified according to the information security needs of the organization based on confidentiality, integrity, availability and relevant interested party requirements.",
+      "purpose_en": "To ensure identification and understanding of protection needs of information in accordance with its importance to the organization.",
+      "id_text": [
+        "Klasifikasi informasi",
+        "Informasi harus diklasifikasikan sesuai dengan prasyarat hukum, nilai, kritikalitas dan sensitivitas untuk menghindari pengungkapan atau modifikasi tanpa izin.",
+        "Informasi",
+        "Klasifikasi",
+        "Menentukan kontrol penganganannya",
+        "Mencakup:",
+        "Pelabelan;",
+        "Penyimpanan;",
+        "Pengiriman;",
+        "Akses;",
+        "Pemusnahan."
+      ],
+      "examples": [
+        "Pelabelan; Penyimpanan; Pengiriman; Akses; Pemusnahan"
+      ]
+    },
+    "5.13": {
+      "slides": [
+        23
+      ],
+      "attr_cells": {
+        "top": [
+          "P",
+          "",
+          ""
+        ],
+        "bottom": [
+          "C",
+          "I",
+          "A"
+        ]
+      },
+      "control_en": "An appropriate set of procedures for information labelling should be developed and implemented in accordance with the information classification scheme adopted by the organization.",
+      "purpose_en": "To facilitate the communication of classification of information and support automation of information processing and management.",
+      "id_text": [
+        "Pelabelan informasi",
+        "Prosedur pelabelan yang memadai harus dikembangkan dan diimplementasikan sesuai dengan skema klasifikasi yang ditetapkan organisasi.",
+        "Kolom tabel: Klasifikasi | Hardcopy | Softcopy",
+        "Rahasia | Label tulisan “RAHASIA” | Label tulisan “RAHASIA” untuk dokumen on screen display; Identifikasi klasifikasi pada metadata",
+        "Internal | Label tulisan “Internal” | Label tulisan “Internal” untuk dokumen on screen display; Identifikasi klasifikasi pada metadata",
+        "Publik | Tidak perlu dilabel | Tidak perlu dilabel"
+      ],
+      "examples": [
+        "Label tulisan “RAHASIA”",
+        "Label tulisan “Internal”",
+        "Tidak perlu dilabel (Publik)",
+        "Identifikasi klasifikasi pada metadata"
+      ]
+    },
+    "5.14": {
+      "slides": [
+        24,
+        25
+      ],
+      "attr_cells": {
+        "top": [
+          "P",
+          "",
+          ""
+        ],
+        "bottom": [
+          "C",
+          "I",
+          "A"
+        ]
+      },
+      "control_en": "Information transfer rules, procedures, or agreements should be in place for all types of transfer facilities within the organization and between the organization and other parties.",
+      "purpose_en": "To maintain the security of information transferred within an organization and with any external interested party.",
+      "id_text": [
+        "Kebijakan dan prosedur pertukaran informasi;",
+        "Kebijakan pertukaran yang formal, prosedur dan kontrol harus tersedia untuk melindungi pertukaran informasi melalui penggunaan pada semua jenis fasilitas komunikasi.",
+        "Kebijakan dan Prosedur",
+        "Pastikan alamat email tujuan sudah benar",
+        "Tidak mencantumkan informasi rahasia di body text e-mail",
+        "Pengiriman e-mail harus menggunakan account e-mail institusi / standard email",
+        "Tidak meninggalkan konten informasi rahasia tanpa pengawasan (email, fax)",
+        "Selalu memindahkan informasi rahasia ke PC yang aman",
+        "Scanning malware, atau menggunakan free email yang mempunyai fitur antivirus",
+        "Memberi password / enkripsi dan password diinformasikan secara terpisah",
+        "Pengiriman informasi, termasuk forwarding hanya boleh dilakukan oleh pemilik informasi",
+        "Disclaimer : “Pesan ini mungkin berisi informasi rahasia dan hanya ditujukan kepada pihak yang dituju. Apabila anda bukanlah pihak yang dituju, anda dilarang untuk mengungkapkan, menyebarkan atau menyalin isi email ini. Apabila anda mendapatkan email ini tanpa sengaja mohon segera hubungi pengirim email dan hapus email ini segera”",
+        "Perjanjian pertukaran informasi;",
+        "Perjanjian harus dibuat untuk mengamankan pertukaran informasi bisnis antara organisasi dengan pihak eksternal.",
+        "Perjanjian pertukaran informasi",
+        "Proses untuk memastikan keberadaan informasi yang dikirim",
+        "Penggunaan email perusahaan atau resmi",
+        "Proses untuk memverifikasi penerima informasi",
+        "Tanggung jawab terkait kehilangan / kebocoran informasi",
+        "Kesepakatan penggunaan labeling",
+        "Perjanjian menggunakan kontrol tertentu seperti password / kriptografi"
+      ],
+      "examples": [
+        "e-mail, fax",
+        "account e-mail institusi / standard email",
+        "free email yang mempunyai fitur antivirus",
+        "password / enkripsi, password diinformasikan secara terpisah",
+        "Disclaimer e-mail (kutipan pada slide 24)",
+        "kontrol tertentu seperti password / kriptografi"
+      ],
+      "note": "Slide 24 title is 'A.5.14 INFORMATION TRANSFER'; slide 25 title is 'A.5.14 INFORMATION TRANSFER (2)'."
+    },
+    "5.15": {
+      "slides": [
+        26
+      ],
+      "attr_cells": {
+        "top": [
+          "P",
+          "",
+          ""
+        ],
+        "bottom": [
+          "C",
+          "I",
+          "A"
+        ]
+      },
+      "control_en": "Rules to control physical and logical access to information and other associated assets should be established and implemented based on business and information security requirements.",
+      "purpose_en": "To ensure authorized access and to prevent unauthorized access to information and other associated assets.",
+      "id_text": [
+        "Akses ke jaringan dan layanan jaringan",
+        "Pengguna harus diberikan akses hanya ke jaringan dan layanan jaringan yang diperbolehkan untuk mereka.",
+        "Label diagram: Akses ke jaringan; Akses ke layanan jaringan; Akses ke jaringan; Akses ke layanan jaringan"
+      ],
+      "examples": []
+    },
+    "5.16": {
+      "slides": [
+        27
+      ],
+      "attr_cells": {
+        "top": [
+          "P",
+          "",
+          ""
+        ],
+        "bottom": [
+          "C",
+          "I",
+          "A"
+        ]
+      },
+      "control_en": "The full life cycle of identities should be managed.",
+      "purpose_en": "To allow for the unique identification of individuals and systems accessing the organization’s information and other associated assets and to enable appropriate assignment of access rights.",
+      "id_text": [
+        "Registrasi dan de-registrasi pengguna",
+        "Mencakup:",
+        "Pengajuan;",
+        "Verifikasi;",
+        "Persetujuan;",
+        "Pembuatan;",
+        "Pencabutan userID;",
+        "Peninjauan.",
+        "Memperhatikan:",
+        "Penggunaan userID yang bersifat unik sehingga memungkinkan hubungan antara pengguna dan userID nya;",
+        "Meminimalisasikan shared user ID. Jika ada. maka perlu persetujuan dan dokumentasi;",
+        "Segera menonaktifkan atau menghapus userID bagi pengguna yang meninggalkan organisasi;",
+        "Meninjau secara berkala userID untuk mengidentifikasi userID yang redundant.",
+        "Registrasi dan de-registrasi pengguna",
+        "Proses formal untuk registrasi dan de-registrasi pengguna harus diimplementasikan untuk memungkinkan pengalokasian hak askes."
+      ],
+      "examples": [
+        "Meninjau secara berkala userID untuk mengidentifikasi userID yang redundant",
+        "Segera menonaktifkan atau menghapus userID bagi pengguna yang meninggalkan organisasi"
+      ]
+    },
+    "5.17": {
+      "slides": [
+        28
+      ],
+      "attr_cells": {
+        "top": [
+          "P",
+          "",
+          ""
+        ],
+        "bottom": [
+          "C",
+          "I",
+          "A"
+        ]
+      },
+      "control_en": "Allocation and management of authentication information should be controlled by a management process, including advising personnel on appropriate handling of authentication information.",
+      "purpose_en": "To ensure proper entity authentication and prevent failures of authentication processes.",
+      "id_text": [
+        "Manajemen informasi otentikasi rahasia milik pengguna",
+        "Alokasi informasi otentikasi rahasia harus dikendalikan melalui proses pengelolaan formal",
+        "Memperhatikan:",
+        "Informasi kepada dan pernyataan dari pengguna bahwa mereka akan bertanggung jawab akan informasi otentikasi tersebut;",
+        "Penggunaan password sementara yang bersifat unik untuk login pertama kali;",
+        "Prosedur untuk memastikan identitas pengguna sebelum pemberian informasi otentikasi untuk pertama kali atau pergantiannya;",
+        "Prosedur pemberian informasi otentikasi kepada pengguna secara aman;",
+        "Pergantian informasi otentikasi default dari perangkat dan/atau sistem sebelum penggunaannya."
+      ],
+      "examples": [
+        "Penggunaan password sementara yang bersifat unik untuk login pertama kali",
+        "Pergantian informasi otentikasi default dari perangkat dan/atau sistem sebelum penggunaannya"
+      ]
+    },
+    "5.18": {
+      "slides": [
+        29,
+        30
+      ],
+      "attr_cells": {
+        "top": [
+          "P",
+          "",
+          ""
+        ],
+        "bottom": [
+          "C",
+          "I",
+          "A"
+        ]
+      },
+      "control_en": "Access rights to information and other associated assets should be provisioned, reviewed, modified and removed in accordance with the organization’s topic-specific policy on and rules for access control.",
+      "purpose_en": "To ensure access to information and other associated assets is defined and authorized according to the business requirements.",
+      "id_text": [
+        "Pengalokasian hak akses pengguna",
+        "Proses formal untuk pengalokasian akses pengguna harus diimplementasikan untuk mengalokasikan dan mencabut hak askes pengguna pada setiap sistem dan layanan.",
+        "Pengalokasian hak akses pengguna.",
+        "Mencakup:",
+        "Pengajuan;",
+        "Verifikasi;",
+        "Persetujuan;",
+        "Pembuatan;",
+        "Pencabutan hak akses;",
+        "Peninjauan",
+        "Memperhatikan:",
+        "Persetujuan pemberian hak akses perlu diberikan oleh pemilik dari sistem atau layanan informasi atau dari pihak manajemen yang berwenang;",
+        "Verifikasi kesesuaian pengajuan hak akses dengan panduan (UAM, SAM);",
+        "Pendokumentasian hak akses pengguna;",
+        "Pengalokasian hak akses dengan waktu tertentu (tidak berlaku selamanya).",
+        "Peninjauan hak akses pengguna",
+        "Pemilik aset harus meninjau hak akses pengguna secara berkala.",
+        "Peninjauan hak akses pengguna.",
+        "Dilakukan secara berkala, misalnya 1 bulan sekali;",
+        "Frekuensi perlu mempertimbangkan kritikalitas dari sistem atau aplikasi yang diakses.",
+        "Dilakukan apabila ada perubahan status kepegawaian atau kontrak pekerjaan, misalnya pemberhentian, perubahan posisi (mutasi, promosi, demosi).",
+        "Hak akses harus disesuaikan apabila terjadi perubahan pada posisi atau tugas dan tanggung jawab personil",
+        "Proses perlu dilakukan secara terdokumentasi."
+      ],
+      "examples": [
+        "Dilakukan secara berkala, misalnya 1 bulan sekali",
+        "perubahan posisi (mutasi, promosi, demosi)",
+        "perubahan status kepegawaian atau kontrak pekerjaan, misalnya pemberhentian",
+        "panduan (UAM, SAM)",
+        "Pemilik aset meninjau hak akses pengguna",
+        "Pengalokasian hak akses dengan waktu tertentu (tidak berlaku selamanya)"
+      ],
+      "note": "Slide 29 shows a printed page number '37' next to the bottom box; it is not part of the content."
+    },
+    "5.19": {
+      "slides": [
+        31
+      ],
+      "attr_cells": {
+        "top": [
+          "P",
+          "",
+          ""
+        ],
+        "bottom": [
+          "C",
+          "I",
+          "A"
+        ]
+      },
+      "control_en": "Processes and procedures should be defined and implemented to manage the information security risks associated with the use of supplier’s products or services.",
+      "purpose_en": "To maintain an agreed level of information security in supplier relationships.",
+      "id_text": [
+        "Kebijakan keamanan informasi terkait hubungan dengan pemasok;",
+        "Persyaratan keamanan informasi untuk mitigasi risiko terkait akses pemasok ke aset organisasi harus disetujui dengan pemasok dan didokumentasikan",
+        "Kebijakan dan Prosedur",
+        "Akse ke tipe informasi sesuai dengan jenis pemasok",
+        "Persyaratan keamanan informasi terkait akses ke data organisasi",
+        "Mengevaluasi background pemasok",
+        "Validasi dan mekanisme pemeriksaan integritas informasi dari pemasok",
+        "Aturan dalam penanganan insiden dan kontigensi",
+        "Awareness terkait keamanan informasi",
+        "Perjanjian terdokumentasi dengan pemasok",
+        "Mekanisme pertukaran informasi"
+      ],
+      "examples": []
+    },
+    "5.20": {
+      "slides": [
+        32
+      ],
+      "attr_cells": {
+        "top": [
+          "P",
+          "",
+          ""
+        ],
+        "bottom": [
+          "C",
+          "I",
+          "A"
+        ]
+      },
+      "control_en": "Relevant information security requirements should be established and agreed with each supplier based on the type of supplier relationship.",
+      "purpose_en": "To maintain an agreed level of information security in supplier relationships.",
+      "id_text": [
+        "Klausul kerahasiaan informasi pada kontrak perjanjian",
+        "NDA organisasi pemasok atau setiap personil",
+        "Menerapkan keamanan pada perjanjian dengan pemasok;",
+        "Persyaratan keamanan informasi yang relevan harus ditetapkan dan disetujui dengan setiap pemasok yang mengakses, memproses, menyimpan, mengkomunikasikan, atau menyediakan komponen infrastruktur TI terhadap informasi organisasi.",
+        "Gambar contoh klausul kontrak: PASAL 14 KERAHASIAAN",
+        "1. Semua informasi yang diberikan atau disediakan oleh PIHAK PERTAMA untuk PIHAK KEDUA berdasarkan Perjanjian ini harus diperlakukan secara rahasia setiap saat oleh PIHAK KEDUA,.",
+        "2. Ketentuan kerahasiaan dalam Pasal ini akan tetap berlaku walaupun Perjanjian ini berakhir atau diputuskan lebih awal berdasarkan Perjanjian ini.",
+        "3. Selama dan setelah berakhirnya masa berlakunya Perjanjian ini, PIHAK KEDUA menyetujui untuk melarang para anggota atau pegawainya (baik yang masih dan atau yang sudah tidak terikat sebagai pegawai PIHAK KEDUA) untuk menyampaikan kepada pihak-pihak manapun mengenai Informasi Rahasia yang diperoleh dari PIHAK PERTAMA berkaitan dengan dan/atau hasil dari Perjanjian ini, yang diketahuinya dalam masa pelaksanaan Perjanjian ini, dan PIHAK KEDUA tidak akan mempergunakan untuk kepentingannya sendiri maupun kepentingan orang lain tanpa persetujuan tertulis terlebih dahulu dari PIHAK PERTAMA.",
+        "4. PIHAK KEDUA wajib mengganti kerugian yang diderita oleh PIHAK PERTAMA yang diakibatkan karena kelalaian PIHAK KEDUA termasuk pegawai-pegawainya dan pihak lain yang menjadi tanggung jawab PIHAK KEDUA dalam merahasiakan data/informasi tersebut pada angka 1 pasal ini."
+      ],
+      "examples": [
+        "NDA organisasi pemasok atau setiap personil",
+        "Klausul kerahasiaan informasi pada kontrak perjanjian (PASAL 14 KERAHASIAAN)"
+      ],
+      "note": "Contract image text is rotated and was read from an upscaled crop; slide title is partly overlapped by the attribute grid."
+    },
+    "5.21": {
+      "slides": [
+        33
+      ],
+      "attr_cells": {
+        "top": [
+          "P",
+          "",
+          ""
+        ],
+        "bottom": [
+          "C",
+          "I",
+          "A"
+        ]
+      },
+      "control_en": "Processes and procedures should be defined and implemented to manage the information security risks associated with the ICT products and services supply chain.",
+      "purpose_en": "To maintain an agreed level of information security in supplier relationships.",
+      "id_text": [
+        "Rantai pasok pada teknologi informasi dan komunikasi;",
+        "Perjanjian dengan pemasok harus termasuk persyaratan untuk mempertimbangkan risiko keamanan informasi pada layanan TI dan komunikasi dan produk rantai pasok.",
+        "Rantai pasok TIK pada pemasok",
+        "Penjabaran:",
+        "Kebutuhan keamanan informasi untuk menerapkan produk TI dan komunikasi sebagai bagian dari kerjasama dengan pemasok;",
+        "Memperhatikan keamanan informasi pada produk yang disediakan sub kontraktor;",
+        "Proses monitoring dan metode validasi terhadap produk TI dan komunikasi terkait spesifikasi keamanan;",
+        "Kepastian kualitas terhadap fungsional dari produk;",
+        "Proses untuk menjamin siklus hidup produk yang digunakan;"
+      ],
+      "examples": [],
+      "discrepancy": "Slide title reads 'A.5.21 MANAGING INFORMATION SECURITY IN THE ICT SUPPLY CHAIN', a shortened form of the annex.json title (which spells out 'information and communication technology (ICT)')."
+    },
+    "5.22": {
+      "slides": [
+        34,
+        35
+      ],
+      "attr_cells": {
+        "top": [
+          "P",
+          "",
+          ""
+        ],
+        "bottom": [
+          "C",
+          "I",
+          "A"
+        ]
+      },
+      "control_en": "The organization should regularly monitor, review, evaluate and manage change in supplier information security practices and service delivery.",
+      "purpose_en": "To maintain an agreed level of information security and service delivery in line with supplier agreements.",
+      "id_text": [
+        "Pemantauan dan mengkaji layanan pemasok;",
+        "Organisasi harus memonitor, mengkaji, dan mengaudit layanan pemasok secara berkala.",
+        "Monitor Supplier",
+        "SLA",
+        "Produk",
+        "Kapabilitas / performa",
+        "Jadwal",
+        "Audit Suplier",
+        "Designated individual / team",
+        "PERUBAHAN PADA:",
+        "Perjanjian dengan pemasok",
+        "Akibat implementasi di organisasi seperti: - Pengembangan aplikasi dan sistem - Update / modifikasi kebijakan atau prosedur - perubahan kontrol karena tindak lanjut insiden",
+        "Akibat perubahan layanan pemasok seperti: - penggunaan teknologi baru - Penggunaan produk dengan versi / rilis baru - tools / lingkungan pengembangan baru - perubahan lokasi terkait pemberian fasilitas layanan - Penggantian pemasok - adanya sub kontraktor dengan pemasok lain",
+        "Mengelola perubahan pada layanan pemasok;",
+        "Perubahan pada penyediaan layanan oleh pemasok, termasuk memelihara dan memperbaiki kebijakan keamanan informasi yang ada, harus dikelola, dengan mempertimbangkan kritikalitas informasi bisnis, informasi dan sistem ke dalam penilaian ulang risiko."
+      ],
+      "examples": [
+        "SLA",
+        "Produk",
+        "Kapabilitas / performa",
+        "Jadwal",
+        "Audit Suplier oleh Designated individual / team",
+        "penggunaan teknologi baru",
+        "Penggunaan produk dengan versi / rilis baru",
+        "tools / lingkungan pengembangan baru",
+        "Penggantian pemasok",
+        "sub kontraktor dengan pemasok lain"
+      ],
+      "note": "Slide 34 title 'A.5.22 MONITORING, REVIEW AND CHANGE MANAGEMENT OF SUPPLIER SERVICES'; slide 35 adds '(2)'."
+    },
+    "5.23": {
+      "slides": [
+        36
+      ],
+      "attr_cells": {
+        "top": [
+          "P",
+          "",
+          ""
+        ],
+        "bottom": [
+          "C",
+          "I",
+          "A"
+        ]
+      },
+      "control_en": "Processes for acquisition, use, management and exit from cloud services should be established",
+      "purpose_en": "To specify and manage information security for the use of cloud services.",
+      "id_text": [],
+      "examples": [],
+      "other_text": [
+        "Organization need to:",
+        "1. Establish and communicate topic-specific policy on the use of cloud services",
+        "2. Define and communicate how it intends to manage information security risks with the use of cloud services",
+        "3. Identified shared responsibility for information security and collaborative effort between the CSC and CSC",
+        "4. Established An agreement between the CSC and CSP"
+      ],
+      "discrepancy": "Slide title is '5.23 INFORMATION SECURITY FOR USE OF CLOUD SERVICE' (no 'A.', 'SERVICE' singular). The unlabelled control sentence stops at 'should be established' and omits 'in accordance with the organization’s information security requirements' from annex.json 5.23. The slide has no Indonesian text; item 3 prints 'CSC and CSC' as written."
+    },
+    "5.24": {
+      "slides": [
+        37
+      ],
+      "attr_cells": {
+        "top": [
+          "",
+          "",
+          "C"
+        ],
+        "bottom": [
+          "C",
+          "I",
+          "A"
+        ]
+      },
+      "control_en": "The organization should plan and prepare for managing information security incidents by defining, establishing and communicating information security incident management processes, roles and responsibilities.",
+      "purpose_en": "To ensure quick, effective, consistent and orderly response to information security incidents, including communication on information security events.",
+      "id_text": [
+        "Tanggung jawab dan prosedur;",
+        "Tanggung jawab dan prosedur pengelolaan harus ditetapkan untuk memastikan respon yang cepat, efektif dan tertata terhadap insiden keamanan informasi.",
+        "Responsibility (English label)",
+        "Related procedures (English label)",
+        "Manajemen Puncak",
+        "Koordinator Manajemen Insiden",
+        "Pelaksana penanganan insiden",
+        "Prosedur untuk penilaian dan keputusan terkait kejadian keamanan informasi dan penilaian kelemahan keamanan informasi",
+        "Prosedur perencanaan dan persiapan respon insiden",
+        "Prosedur untuk monitoring, deteksi, analisa dan pelaporan kejadian dan insiden keamanan informasi",
+        "Prosedur untuk pencatatan aktivitas manajemen",
+        "Prosedur untuk penanganan bukti foreksik",
+        "Prosedur untuk respon termasuk eskalasi, kontrol pemulihan dari insiden, dan komunikasi kepada pihak internal atau eksternal."
+      ],
+      "examples": [
+        "Manajemen Puncak",
+        "Koordinator Manajemen Insiden",
+        "Pelaksana penanganan insiden"
+      ],
+      "attr_note": "Top row: first two cells blank, only the right cell carries C."
+    },
+    "5.25": {
+      "slides": [
+        38,
+        39
+      ],
+      "attr_cells": {
+        "top": [
+          "",
+          "D",
+          ""
+        ],
+        "bottom": [
+          "C",
+          "I",
+          "A"
+        ]
+      },
+      "control_en": "The organization should assess information security events and decide if they are to be categorized as information security incidents.",
+      "purpose_en": "To ensure effective categorization and prioritization of information security events.",
+      "id_text": [
+        "Penilaian dan keputusan pada kejadian keamanan informasi;",
+        "Kejadian keamanan informasi harus dinilai dan harus diputuskan apakah diklasifikasikan sebagai insiden keamanan informasi.",
+        "Kriteria penilaian insiden terhadap dampak dan prioritas",
+        "Contoh jalur keputusan jika terdapat Information Security Incident Response Team (ISIRT)"
+      ],
+      "examples": [
+        "Priority 1 Major Incident: Target Response 10 minutes, Target Resolution 4 hours",
+        "Priority 2 High: 30 minutes, 8 hours",
+        "Priority 3 Medium: 1 hour, 2 days",
+        "Priority 4 Low: 4 hours, 5 days",
+        "Priority 5 Planning: 2 days, 10 days",
+        "ISIRT, Gov-CSIRT (KOMINFO), ID-SIRTII/CC (National CERT), ID-CERT (Volunteers), Academic-CERT (Universities)"
+      ],
+      "other_text": [
+        "Impact/ Urgency matrix (English): High row: High 1, Medium 2, Low 3; Medium row: High 2, Medium 3, Low 4; Low row: High 3, Medium 4, Low 5",
+        "Priority table (English): Priority | Definition | Target Response | Target Resolution; 1 | Major Incident | 10 minutes | 4 hours; 2 | High | 30 minutes | 8 hours; 3 | Medium | 1 hour | 2 days; 4 | Low | 4 hours | 5 days; 5 | Planning | 2 days | 10 days",
+        "Diagram labels (English): International CERT; OVERSEAS; INDONESIA; Ministry CSIRT; ID-SIRTII/CC (National CERT); ID-CERT (Volunteers); Academic-CERT (Universities); Gov-CSIRT (KOMINFO); City Government CSIRT; Provincial Government CSIRT",
+        "Printed page number: 48"
+      ],
+      "attr_note": "Top row: only the middle cell carries D; first and third are blank.",
+      "note": "Slide 38 has only control and purpose; slide 39 (title '(2)') carries the Indonesian text and the tables."
+    },
+    "5.26": {
+      "slides": [
+        40
+      ],
+      "attr_cells": {
+        "top": [
+          "",
+          "",
+          "C"
+        ],
+        "bottom": [
+          "C",
+          "I",
+          "A"
+        ]
+      },
+      "control_en": "Information security incidents should be responded to in accordance with the documented procedures.",
+      "purpose_en": "To ensure efficient and effective response to information security incidents.",
+      "id_text": [
+        "Respon terhadap insiden keamanan informasi;",
+        "Insiden keamanan informasi harus direspon sesuai dengan dokumen prosedur.",
+        "Incident Response",
+        "Mengumpulkan bukti sesaat terjadinya insiden",
+        "Analisa insiden untuk mencari sumber insiden. Jika dibutuhkan dapat melakukan Analisis forensik,",
+        "Proses eskalasi penanganan insiden",
+        "Komunikasi dengan pihak terkait",
+        "Penanganan terhadap kelemahan yang terkait dengan terjadinya insiden",
+        "Proses closing dan pencatatan"
+      ],
+      "examples": [
+        "Analisis forensik"
+      ],
+      "attr_note": "Top row: only the right cell carries C."
+    },
+    "5.27": {
+      "slides": [
+        41
+      ],
+      "attr_cells": {
+        "top": [
+          "P",
+          "",
+          ""
+        ],
+        "bottom": [
+          "C",
+          "I",
+          "A"
+        ]
+      },
+      "control_en": "Knowledge gained from information security incidents should be used to strengthen and improve the information security controls.",
+      "purpose_en": "To reduce the likelihood or consequences of future incidents.",
+      "id_text": [
+        "Pembelajaran dari insiden keamanan informasi;",
+        "Pengetahuan yang diperoleh dari analisa dan penyelesaian insiden keamanan informasi harus digunakan untuk mengurangi kemungkinan dan dampak insiden di masa datang.",
+        "Evaluasi Insiden",
+        "Frekuensi Kejadian",
+        "Dampak kerusakan yang ditimbulkan",
+        "Biaya yang dikeluarkan (kerugian maupun akibat penanganan insiden)"
+      ],
+      "examples": [
+        "Frekuensi Kejadian",
+        "Dampak kerusakan yang ditimbulkan",
+        "Biaya yang dikeluarkan (kerugian maupun akibat penanganan insiden)"
+      ]
+    },
+    "5.28": {
+      "slides": [
+        42
+      ],
+      "attr_cells": {
+        "top": [
+          "",
+          "",
+          "C"
+        ],
+        "bottom": [
+          "C",
+          "I",
+          "A"
+        ]
+      },
+      "control_en": "The organization should establish and implement procedures for the identification, collection, acquisition and preservation of evidence related to information security events.",
+      "purpose_en": "To ensure a consistent and effective management of evidence related to information security incidents for the purposes of disciplinary and legal actions.",
+      "id_text": [
+        "Pengumpulan bukti;",
+        "Organisasi harus mendefinisikan dan menerapkan prosedur untuk identifikasi, pengumpulan, akuisisi dan pencegahan terhadap informasi, dimana yang dapat menjadi bukti.",
+        "Prosedur",
+        "Menyediakan proses untuk:",
+        "1. Melalukan proses identifikasi bukti;",
+        "2. Mekanisme pengumpulan bukti;",
+        "3. Akuisisi dan menjaga bukti;",
+        "Contoh bukti dilihat dari:",
+        "Media",
+        "Alat",
+        "Status dari alat (on/off)"
+      ],
+      "examples": [
+        "Contoh bukti dilihat dari: Media; Alat; Status dari alat (on/off)"
+      ],
+      "attr_note": "Top row: only the right cell carries C."
+    },
+    "5.29": {
+      "slides": [
+        43
+      ],
+      "attr_cells": {
+        "top": [
+          "P",
+          "",
+          "C"
+        ],
+        "bottom": [
+          "C",
+          "I",
+          "A"
+        ]
+      },
+      "control_en": "The organization should plan how to maintain information security at an appropriate level during disruption.",
+      "purpose_en": "To protect information and other associated assets during disruption.",
+      "id_text": [
+        "Perencanaan keberlangsungan keamanan informasi;",
+        "Organisasi harus menentukan persyaratan untuk keamanan informasi dan pengelolaan kelangsungan keamanan informasi dalam setiap situasi, contoh: selama krisis atau bencana.",
+        "Setiap perencanaan merupakan tahapan penting dalam penyusunan dan pengembangan BCP di organisasi. Tahapan kritikal dalam pengembangan BCMS yang baik adalah pada fase penentuan Business Impact Analysis (BIA) dimana akan ditentukan proses bisnis kritikal yang perlu dilakukan pemulihan dalam kondisi darurat"
+      ],
+      "examples": [
+        "selama krisis atau bencana",
+        "Business Impact Analysis (BIA) menentukan proses bisnis kritikal yang perlu dilakukan pemulihan dalam kondisi darurat"
+      ],
+      "other_text": [
+        "Flow (English): Risk Assessment > Business Impact Analysis (highlighted purple) > Recovery Strategy Development > DRP Development > Implementation > Testing& Training > Plan Maintenance"
+      ],
+      "note": "Slide 43 text may be cropped at the bottom edge (last line 'darurat')."
+    },
+    "5.30": {
+      "slides": [
+        44
+      ],
+      "attr_cells": {
+        "top": [
+          "",
+          "",
+          "C"
+        ],
+        "bottom": [
+          "",
+          "",
+          "A"
+        ]
+      },
+      "control_en": "ICT readiness should be planned, implemented, maintained and tested based on business continuity objectives and ICT continuity requirements",
+      "purpose_en": "To ensure the availability of the organization’s information and other associated assets during disruption",
+      "id_text": [],
+      "examples": [
+        "recovery time objective (RTO)",
+        "business impact analysis (BIA)"
+      ],
+      "other_text": [
+        "Organization need to:",
+        "1. Create a business impact analysis (BIA) as ICT continuity requirements outcome",
+        "2. The magnitude and duration of the resulting impact should be used to identify prioritized activities which should be assigned a recovery time objective (RTO)",
+        "3. Determine which resources are needed",
+        "4. Identify and select ICT continuity strategies before, during and after disruption."
+      ],
+      "attr_note": "Only the right-hand cells carry letters: top row third cell C, bottom row third cell A; the first two cells of both rows are blank (the bottom C and I are not printed).",
+      "discrepancy": "Slide title is '5.30 ICT READINESS FOR BUSINESS CONTINUITY' (no 'A.'). The slide has no Indonesian text and no 'Control:' label; the control sentence is printed unlabelled. Unlike every other per-control slide, the bottom row of the attribute grid shows only A."
+    },
+    "5.31": {
+      "slides": [
+        45
+      ],
+      "attr_cells": {
+        "top": [
+          "P",
+          "",
+          ""
+        ],
+        "bottom": [
+          "C",
+          "I",
+          "A"
+        ]
+      },
+      "control_en": "Legal, statutory, regulatory and contractual requirements relevant to information security and the organization’s approach to meet these requirements should be identified, documented and kept up to date",
+      "purpose_en": "To ensure compliance with legal, statutory, regulatory and contractual requirements related to information security.",
+      "id_text": [
+        "Identifikasi persyaratan perundangan dan kontraktual yang berlaku;",
+        "Semua hukum legislatif yang relevan, peraturan, persyaratan kontrak dan pendekatan organisasi untuk memenuhi persyaratan ini harus secara eksplisit diidentifikasi, didokumentasikan dan terus dikinikan untuk setiap sistem informasi dan organisasi."
+      ],
+      "examples": []
+    },
+    "5.32": {
+      "slides": [
+        46
+      ],
+      "attr_cells": {
+        "top": [
+          "P",
+          "",
+          ""
+        ],
+        "bottom": [
+          "C",
+          "I",
+          "A"
+        ]
+      },
+      "control_en": "The organization should implement appropriate procedures to protect intellectual property rights.",
+      "purpose_en": "To ensure compliance with legal, statutory, regulatory and contractual requirements related to intellectual property rights and use of proprietary products.",
+      "id_text": [
+        "Hak properti intelektual;",
+        "Prosedur yang tepat harus dilaksanakan untuk memastikan kepatuhan dengan persyaratan legislatif, peraturan dan kontrak yang terkait dengan hak kekayaan intelektual dan penggunaan produk perangkat lunak.",
+        "Kesesuaian produk berlisensi",
+        "IPR",
+        "Kontrol untuk memastikan maksimum pengguna lisensi",
+        "Mekanisme penyimpanan sertifikat lisensi",
+        "Identifikasi perangkat yang membutuhkan lisensi",
+        "Pemusnahan dan pengalihan lisensi"
+      ],
+      "examples": [
+        "Kontrol untuk memastikan maksimum pengguna lisensi",
+        "Mekanisme penyimpanan sertifikat lisensi",
+        "Identifikasi perangkat yang membutuhkan lisensi",
+        "Pemusnahan dan pengalihan lisensi"
+      ]
+    },
+    "5.33": {
+      "slides": [
+        47
+      ],
+      "attr_cells": {
+        "top": [
+          "P",
+          "",
+          ""
+        ],
+        "bottom": [
+          "C",
+          "I",
+          "A"
+        ]
+      },
+      "control_en": "Records should be protected from loss, destruction, falsification, unauthorized access and unauthorized release.",
+      "purpose_en": "To ensure compliance with legal, statutory, regulatory and contractual requirements, as well as community or societal expectations related to the protection and availability of records.",
+      "id_text": [
+        "Perlindungan arsip;",
+        "Arsip harus dilindungi dari kehilangan, kerusakan, pemalsuan, akses tidak sah dan tidak sah rilis, sesuai dengan persyaratan legislatif, peraturan, kontrak dan bisnis.",
+        "ARSIP",
+        "HARDCOPY",
+        "Penanganan: -Mekanisme penyimpanan arsip (meliputi: tata ruang arsip, kardus arsip, index arsip) - Identifikasi masa retensi - Mekanisme pemusnahan arsip - Cek suhu dan kelembaban - Fumigasi berkala",
+        "SOFTCOPY",
+        "Penanganan: -Mekanisme penyimpanan arsip (meliputi: folder, naming convension, dll) - Identifikasi masa retensi - Mekanisme pemusnahan arsip - Backup - Maintenance media penyimpan"
+      ],
+      "examples": [
+        "Hardcopy: tata ruang arsip, kardus arsip, index arsip, identifikasi masa retensi, cek suhu dan kelembaban, fumigasi berkala",
+        "Softcopy: folder, naming convension, identifikasi masa retensi, backup, maintenance media penyimpan"
+      ]
+    },
+    "5.34": {
+      "slides": [
+        48,
+        49,
+        50
+      ],
+      "attr_cells": {
+        "top": [
+          "P",
+          "",
+          ""
+        ],
+        "bottom": [
+          "C",
+          "I",
+          "A"
+        ]
+      },
+      "control_en": "The organization should identify and meet the requirements regarding the preservation of privacy and protection of PII according to applicable laws and regulations and contractual requirements.",
+      "purpose_en": "To ensure compliance with legal, statutory, regulatory and contractual requirements related to the information security aspects of the protection of PII.",
+      "id_text": [
+        "Organisasi harus mengembangkan dan menerapkan prosedur untuk menjaga privasi dan perlindungan PII.",
+        "PII membutuhkan peran, tanggung jawab, dan kontrol yang sesuai.",
+        "Tanggung jawab untuk menangani PII harus ditangani dengan mempertimbangkan undang-undang dan peraturan yang relevan."
+      ],
+      "examples": [],
+      "other_text": [
+        "Slide 49 (English): ISO/IEC 27701 PRIVACY INFORMATION MANAGEMENT",
+        "This standard defines requirements and provides guidance for Privacy Information Management Systems (PIMS).",
+        "Standard requirements (clauses) are written using the imperative verb “SHALL”",
+        "This standard is an extension of ISO/IEC 27001 and ISO/IEC 27002 for privacy information management.",
+        "Organizations can obtain certification against this standard.",
+        "Slide 50 (English): IDENTIFYING PII: 1 Identity identifier; 2 Other distinguishing characteristics; 3 Information Containing or possibly related to PII principles; 4 Incognito data; 5 Metadata; 6 Unsolicited PII; 7 Sensitive PII",
+        "Infographic: COMMON TYPES OF PII (PERSONALLY IDENTIFIABLE INFORMATION): IP ADDRESS; EMAIL ADDRESS; NAME; DRIVER'S LICENSE; ACCOUNT NUMBERS; BIRTHDATE, BIRTHPLACE; POSTAL ADDRESS; FULL FACE PHOTOS; SS NUMBER; BIOMETRIC IDENTIFIERS; PASSPORT NUMBER; PHONE NUMBER, DEVICE ID OR SERIAL NUMBER; MEDICAL RECORDS INFO"
+      ],
+      "discrepancy": "Slide title and the overview slide 5 print 'PRIVACY AND PROTECTION OF PII', while annex.json spells out 'Privacy and protection of personal identifiable information (PII)'. Slides 49 and 50 are supporting slides (ISO/IEC 27701, identifying PII) placed after A.5.34 with no A.5.x code of their own.",
+      "note": "Slide 48 has an attribute grid and a contract image; slides 49 and 50 have no grid."
+    },
+    "5.35": {
+      "slides": [
+        51
+      ],
+      "attr_cells": {
+        "top": [
+          "P",
+          "",
+          "C"
+        ],
+        "bottom": [
+          "C",
+          "I",
+          "A"
+        ]
+      },
+      "control_en": "The organization’s approach to managing information security and its implementation including people, processes and technologies should be reviewed independently at planned intervals, or when significant changes occur.",
+      "purpose_en": "To ensure the continuing suitability, adequacy and effectiveness of the organization’s approach to managing information security.",
+      "id_text": [
+        "Manajemen harus memulai tinjauan independen. Kajian independen tersebut diperlukan untuk memastikan kesesuaian, kecukupan dan efektivitas pendekatan organisasi untuk mengelola keamanan informasi.",
+        "Tinjauan tersebut harus mencakup penilaian peluang perbaikan dan kebutuhan untuk perubahan pendekatan keamanan, termasuk kebijakan dan tujuan.",
+        "Contoh kajian independen:",
+        "-Internal Audit",
+        "- Audit Sertifikasi",
+        "- IT Audit oleh pihak kedua"
+      ],
+      "examples": [
+        "Internal Audit",
+        "Audit Sertifikasi",
+        "IT Audit oleh pihak kedua"
+      ]
+    },
+    "5.36": {
+      "slides": [
+        52
+      ],
+      "attr_cells": {
+        "top": [
+          "P",
+          "",
+          ""
+        ],
+        "bottom": [
+          "C",
+          "I",
+          "A"
+        ]
+      },
+      "control_en": "",
+      "purpose_en": "",
+      "id_text": [
+        "Kepatuhan dengan standard dan kebijakan keamanan;",
+        "Manajer harus secara rutin meninjau kepatuhan pengolahan informasi dan prosedur dalam area tanggung jawab mereka dengan kebijakan keamanan yang sesuai, standar dan persyaratan keamanan lainnya.",
+        "Manajemen Puncak harus melakukan tinjauan bahwa bahwa persyaratan keamanan informasi didefinisikan dalam kebijakan, standar dan peraturan yang berlaku lainnya telah terpenuhi.",
+        "Pengukuran otomatis dan alat (sistem) pelaporan harus dipertimbangkan untuk tinjauan rutin yang efisien."
+      ],
+      "examples": [
+        "Manajer meninjau kepatuhan secara rutin",
+        "Manajemen Puncak melakukan tinjauan",
+        "Pengukuran otomatis dan alat (sistem) pelaporan"
+      ],
+      "note": "The slide prints no English control or purpose sentence. The second box repeats 'bahwa bahwa' as printed."
+    },
+    "5.37": {
+      "slides": [
+        53
+      ],
+      "attr_cells": {
+        "top": [
+          "P",
+          "",
+          "C"
+        ],
+        "bottom": [
+          "C",
+          "I",
+          "A"
+        ]
+      },
+      "control_en": "",
+      "purpose_en": "",
+      "id_text": [
+        "Prosedur operasional yang terdokumentasi",
+        "Prosedur operasional harus terdokumentasi dan tersedia bagi semua pengguna yang memerlukannya",
+        "Proses pembuatan, otorisasi, penyimpanan dan distribusi dokumen.",
+        "Proses peninjauan dan perubahan dokumen",
+        "Dokumentasi prosedur operasional sistem informasi",
+        "Instalasi dan konfigurasi sistem.",
+        "Pemrosesan dan penanganan informasi dan media storage.",
+        "Backup",
+        "Scheduling operasional sistem",
+        "Penanganan error atau kejadian yang tidak normal",
+        "Prosedur restart, recovery, startup & shutdown (kondisi normal / darurat)",
+        "Prosedur penanganan log & audit trail",
+        "Prosedur system monitoring"
+      ],
+      "examples": [
+        "Instalasi dan konfigurasi sistem",
+        "Pemrosesan dan penanganan informasi dan media storage",
+        "Backup",
+        "Scheduling operasional sistem",
+        "Penanganan error atau kejadian yang tidak normal",
+        "Prosedur restart, recovery, startup & shutdown (kondisi normal / darurat)",
+        "Prosedur penanganan log & audit trail",
+        "Prosedur system monitoring"
+      ],
+      "note": "The slide prints no English control or purpose sentence."
+    }
+  }
+}

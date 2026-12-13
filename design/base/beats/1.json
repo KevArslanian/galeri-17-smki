@@ -1,0 +1,13 @@
+{"desk": 1, "room": "B1",
+ "note": "ExtendTray stays at its end state on this desk, so every beat lists it. cycle = number of PDCA segments of B16 open (0..4).",
+ "beats": [
+  [ {"cam": "CAM_B11_s01", "play": ["ExtendTray"], "why": "rack front: five level labels quote the five forms of information (Week 1 hlm. 4), each level holds one form"},
+    {"cam": "CAM_B11_s02", "play": ["ExtendTray"], "why": "open tray: life-cycle strip (hlm. 37), card Stored: Hardcopy · Drawer, practice record in the folder"} ],
+  [ {"cam": "CAM_B1_s01", "play": ["ExtendTray"], "why": "counter top: the three stations C · Kerahasiaan, I · Integritas, A · Ketersediaan side by side"},
+    {"cam": "CAM_B16_s01", "play": ["ExtendTray"], "set": {"cycle": 4}, "why": "PDCA wheel: clauses 4 to 10 on the four segments, context tabs 4.1 to 4.4 on PLAN, all segments open"} ],
+  [ {"cam": "CAM_B12_s01", "play": ["ExtendTray", "RotateFilter"], "set": {"cycle": 0}, "why": "filter turned over the copy: names and grades hidden behind the sticker pihak yang tidak berhak"} ],
+  [ {"cam": "CAM_B13_s01", "play": ["ExtendTray", "AlignRecords"], "why": "revision film at the stop: row 3 marked, reference 78 against revision 87"} ],
+  [ {"cam": "CAM_B14_s01", "play": ["ExtendTray", "StallReader"], "why": "reader stalled short of the stop while the needle passes the service-time mark; two requests wait in the queue"} ],
+  [ {"cam": "CAM_B1_s01", "play": ["ExtendTray", "RotateFilter", "AlignRecords", "StallReader"], "why": "the three stations each show their failure: who can read (C), what changed (I), not usable in time (A)"},
+    {"cam": "CAM_B1_s01", "play": ["ExtendTray", "RotateFilter", "AlignRecords"], "why": "access and alteration together: filter and revision film both active on the same counter"} ]
+ ]}

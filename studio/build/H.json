@@ -1,0 +1,358 @@
+{
+ "room": "H",
+ "unitsPerMm": 0.032,
+ "glb": "models/H.glb",
+ "blend": "studio/H.blend",
+ "clips": {
+  "ReleaseCard": 1200,
+  "PeelCorner": 620,
+  "ExplodeContact": 720
+ },
+ "ids": {
+  "H01": {
+   "engine": "GLB",
+   "clip": "ReleaseCard",
+   "durationMs": 1200,
+   "targetNode": "H01_Card",
+   "nodes": {
+    "H01_Card": {
+     "pivot": [
+      0.0,
+      0.512,
+      -0.0
+     ],
+     "motion": "translation -Y (glTF) 16 mm = 0.512 units, 160-640 ms, smootherstep, no bounce; held 9 mm above the guide bar"
+    },
+    "H01_Jaw": {
+     "pivot": [
+      0.0,
+      2.608,
+      -0.0
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "motion": "rotation about X: opens 12 deg (front lip moves +Z) 0-180 ms, holds, closes 760-1200 ms with one small spring overshoot"
+    },
+    "H01_Stand": {
+     "static": true
+    }
+   },
+   "rest": "card held in the clip, bottom edge 16 mm above the table",
+   "end": "card standing in the guide slot on the table, jaw closed on air",
+   "reset": "play the clip backwards or set time 0; time 0 is the held pose"
+  },
+  "H02": {
+   "engine": "GLB",
+   "clip": "PeelCorner",
+   "durationMs": 620,
+   "targetNode": "H02_Peel1",
+   "nodes": {
+    "H02_Rig": {
+     "parent": "H01_Card > H02"
+    },
+    "H02_Flap": {
+     "skinned": true,
+     "bones": [
+      "H02_Peel0",
+      "H02_Peel1",
+      "H02_Peel2",
+      "H02_Peel3",
+      "H02_Peel4",
+      "H02_Peel5"
+     ]
+    },
+    "H02_Peel0": {
+     "pivot": [
+      -0.59384,
+      1.4636,
+      0.01856
+     ],
+     "axis": "bone local X = hinge line direction"
+    },
+    "H02_Peel1": {
+     "pivot": [
+      -0.7296,
+      1.59936,
+      0.01856
+     ],
+     "axis": "bone local X = hinge line direction"
+    },
+    "H02_Peel2": {
+     "pivot": [
+      -0.85135,
+      1.72111,
+      0.01856
+     ],
+     "axis": "bone local X = hinge line direction"
+    },
+    "H02_Peel3": {
+     "pivot": [
+      -0.97311,
+      1.84287,
+      0.01856
+     ],
+     "axis": "bone local X = hinge line direction"
+    },
+    "H02_Peel4": {
+     "pivot": [
+      -1.09486,
+      1.96462,
+      0.01856
+     ],
+     "axis": "bone local X = hinge line direction"
+    },
+    "H02_Peel5": {
+     "pivot": [
+      -1.21662,
+      2.08638,
+      0.01856
+     ],
+     "axis": "bone local X = hinge line direction"
+    }
+   },
+   "motion": "Front skin corner (u+v < 48.5 mm from the top-left corner) peels: tip first, release ends on a 6 mm band beyond the adhesive line (u+v = 40). Final pose: band 10 deg, then the flap stands at 90 to 110 deg from the card (edge-on from the front camera); its reach over the card is at most 5.9 mm from the hinge, so it never hangs over the contact module.",
+   "rest": "flat on the card",
+   "end": "curled back, contact module exposed",
+   "reset": "reverse plays the re-adhesion"
+  },
+  "H03": {
+   "engine": "GLB",
+   "clip": "ExplodeContact",
+   "durationMs": 720,
+   "targetNode": "H03_Contact",
+   "nodes": {
+    "H03_Contact": {
+     "pivot": [
+      -0.9568,
+      1.80096,
+      0.01136
+     ],
+     "motion": "+Z 5 mm, 0-480 ms"
+    },
+    "H03_Substrate": {
+     "pivot": [
+      -0.9568,
+      1.80096,
+      0.00816
+     ],
+     "motion": "+Z 3 mm, 120-600 ms"
+    },
+    "H03_Die": {
+     "pivot": [
+      -0.9568,
+      1.80096,
+      -0.0008
+     ],
+     "motion": "+Z 1 mm, 240-720 ms"
+    }
+   },
+   "rest": "module seated in its cavity",
+   "end": "three layers separated 1, 3 and 5 mm in front of the card",
+   "reset": "reverse closes in the opposite order",
+   "requires": "Play after PeelCorner has finished (or with the flap hidden); the flap clears the module only when peeled."
+  },
+  "H04": {
+   "engine": "RT",
+   "track": "sweepFoil",
+   "nodes": {
+    "H04_Foil": {
+     "pivot": [
+      -1.0816,
+      0.98816,
+      0.01312
+     ],
+     "material": "P17_Foil (metallic, anisotropy 0.8)"
+    },
+    "H04_Light": {
+     "pivot": [
+      -2.24,
+      3.04,
+      1.92
+     ]
+    }
+   },
+   "note": "Runtime drives the foil sheen and the edge light; drag limit +-12 deg about Y on the card front."
+  },
+  "H05": {
+   "engine": "RT",
+   "track": "cutTitle",
+   "nodes": {
+    "H05_Title": {
+     "pivot": [
+      0.6144,
+      1.69536,
+      0.01216
+     ]
+    },
+    "H05_Line": {
+     "pivot": [
+      -1.2256,
+      1.27936,
+      0.01216
+     ]
+    },
+    "H05_Date": {
+     "pivot": [
+      0.6144,
+      0.79936,
+      0.01216
+     ]
+    }
+   },
+   "note": "Anchors on the card front at rest (held). They move with H01_Card. H05_Line marks the start of the printed orange line."
+  },
+  "H06": {
+   "engine": "RT",
+   "track": "reconcileClock",
+   "nodes": {
+    "H06_Mark0": {
+     "pivot": [
+      -1.44,
+      0.0288,
+      1.2032
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ]
+    },
+    "H06_Mark1": {
+     "pivot": [
+      -1.44,
+      0.0288,
+      1.088
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ]
+    },
+    "H06_Mark2": {
+     "pivot": [
+      -1.44,
+      0.0288,
+      0.9728
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ]
+    },
+    "H06_Ruler": {
+     "static": true
+    }
+   },
+   "unitsPerHour": 0.096,
+   "hourZeroX": -1.44,
+   "note": "Markers rest at 0 h in three lanes (z = -3.6, 0, +3.6 mm). Runtime sets local x = hourZeroX + hours * unitsPerHour (0, 2, 28). Ruler (100 x 18 mm, glTF z -12..6 mm in H06 space) is printed 0 to 30 h with lane labels Surat keluar (Mark0), Persetujuan (Mark1), Log akun (Mark2), the 24 h limit line, hatching 24 to 30 h and the dates 3 Mei pukul 08.00 / 4 Mei pukul 08.00. The 4 h label stays a runtime overlay: printing it would give away the answer."
+  }
+ },
+ "notes": {
+  "orientation": "glTF +Y up; the card front faces +Z (towards a camera at 0,0,5); room centred on X, table at y = 0.",
+  "scale": "Real millimetres times 0.032. Card 85.60 x 53.98 x 0.76 mm = 2.739 x 1.727 x 0.024 units.",
+  "lights": "No lights in the GLB. Key: large area light from upper left front (-0.55, 0.75, 0.38 direction to light); rim: thin strip from upper right behind for the edge sweep (H04_Light marks its start).",
+  "camera": {
+   "start": {
+    "lens_mm_equiv": 50,
+    "vfov_deg": 27.0,
+    "target": [
+     0.0,
+     1.37536,
+     0.01216
+    ],
+    "dir_to_camera": [
+     0.0,
+     0.14,
+     0.99
+    ]
+   },
+   "macro_date": {
+    "lens_mm_equiv": 95,
+    "vfov_deg": 14.4,
+    "target": [
+     0.6144,
+     0.28736,
+     0.01216
+    ],
+    "note": "after ReleaseCard; date \"31.12.2027\""
+   },
+   "contact": {
+    "lens_mm_equiv": 95,
+    "vfov_deg": 14.4,
+    "target": [
+     -0.9568,
+     1.28896,
+     0.01216
+    ],
+    "dir_to_camera": [
+     -0.42,
+     0.18,
+     0.89
+    ]
+   }
+  },
+  "content": "Fictional print only: ORGANISASI FIKTIF, KARTU AKSES, P-17, ID 0017-2025, Pegawai P-17, Biro Administrasi, Staf Arsip, BERLAKU S/D 31.12.2027, LATIHAN FIKTIF P-17, ITF barcode 00172025. Ruler (H06): 0 6 12 18 24 30, Log akun, Persetujuan, Surat keluar, 3 Mei pukul 08.00, 4 Mei pukul 08.00, BATAS 24 JAM. No 4 Mei 12.00, 28 jam or 4 jam anywhere.",
+  "shots": {
+   "CAM_H_s01": {
+    "camera": [
+     0.0,
+     2.51206,
+     1.98544
+    ],
+    "target": [
+     0.0,
+     0.66856,
+     0.32554
+    ],
+    "distance_mm": 77.5,
+    "radius": 1.14545,
+    "azimuth_deg": 0,
+    "elevation_deg": 48,
+    "parent": "H",
+    "paragraphs": "0.0: card fields (Pegawai P-17, Staf Arsip, Biro Administrasi) and the ruler dates 3 Mei pukul 08.00 / 4 Mei pukul 08.00 with BATAS 24 JAM"
+   },
+   "CAM_H06_s01": {
+    "camera": [
+     0.0,
+     2.02916,
+     1.64615
+    ],
+    "target": [
+     0.0,
+     0.28249,
+     0.55471
+    ],
+    "distance_mm": 64.4,
+    "radius": 0.95103,
+    "azimuth_deg": 0,
+    "elevation_deg": 58,
+    "parent": "H06",
+    "paragraphs": "1.0: the three lanes Surat keluar, Persetujuan, Log akun with the markers parked at 0 h; the card field rows stay at the top edge of the frame"
+   },
+   "CAM_H_s02": {
+    "camera": [
+     -2.13187,
+     2.83662,
+     3.6293
+    ],
+    "target": [
+     -0.21101,
+     1.06867,
+     0.55527
+    ],
+    "distance_mm": 126.0,
+    "radius": 1.86223,
+    "azimuth_deg": -32,
+    "elevation_deg": 26,
+    "parent": "H",
+    "paragraphs": "2.0: whole room, card, guide and ruler (rule, record, time)"
+   }
+  }
+ }
+}

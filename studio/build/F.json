@@ -1,0 +1,142 @@
+{
+ "room": "F",
+ "unitsPerMm": 0.015,
+ "glb": "models/F.glb",
+ "blend": "studio/F.blend",
+ "clips": {
+  "ReturnCard": 850
+ },
+ "ids": {
+  "F01": {
+   "engine": "GLB",
+   "clip": "ReturnCard",
+   "durationMs": 850,
+   "targetNode": "F01_Card",
+   "nodes": {
+    "F01_Card": {
+     "pivot": [
+      -0.675,
+      0.0,
+      -0.0
+     ],
+     "motion": "lift 72 mm (0-260 ms), turn 180 deg about the vertical (160-620 ms), lay back (top edge away from the camera, 380-760 ms), move onto the reader (300-850 ms), land 850 ms; back face up"
+    },
+    "F01_Guide": {
+     "static": true
+    },
+    "F01_Reader": {
+     "static": true
+    }
+   },
+   "rest": "card upright in the slot, front to the camera",
+   "end": "card lying on the reader, back face up and readable from the front camera"
+  },
+  "F02": {
+   "engine": "RT",
+   "track": "closeCase",
+   "nodes": {
+    "F02_Anchor": {
+     "pivot": [
+      -1.515,
+      0.0045,
+      1.32
+     ]
+    },
+    "F02_Timeline": {
+     "static": true
+    }
+   },
+   "note": "Runtime builds the decision list. F02_Timeline is one static mesh: the closing line and the A7 evidence index card in front of the guide (x -97..8 mm, z 11..85 mm in glTF), which prints the lesson 8 timeline (3 Mei pukul 08.00, 10.00, 4 Mei pukul 08.00, 4 Mei pukul 12.00, 4 jam, 28 jam) and the finding in four elements."
+  }
+ },
+ "notes": {
+  "shots": {
+   "CAM_F02_s01": {
+    "camera": [
+     -0.6675,
+     0.84796,
+     0.85207
+    ],
+    "target": [
+     -0.6675,
+     -0.00074,
+     0.57631
+    ],
+    "distance_mm": 59.5,
+    "radius": 0.41205,
+    "azimuth_deg": 0,
+    "elevation_deg": 72,
+    "parent": "F",
+    "paragraphs": "0.0: index card GARIS WAKTU: 3 Mei pukul 08.00, 3 Mei pukul 10.00, 4 Mei pukul 08.00 (Batas 24 jam), 4 Mei pukul 12.00, 4 jam, 28 jam"
+   },
+   "CAM_F01_s01": {
+    "camera": [
+     1.26,
+     0.72977,
+     0.83773
+    ],
+    "target": [
+     1.26,
+     0.17525,
+     0.61369
+    ],
+    "distance_mm": 39.9,
+    "radius": 0.27616,
+    "azimuth_deg": 0,
+    "elevation_deg": 68,
+    "parent": "F",
+    "paragraphs": "1.0: card back on the reader after ReturnCard: Kembalikan kartu saat hubungan kerja berakhir. / Menyerahkan kartu tidak sama dengan menonaktifkan akun."
+   },
+   "CAM_F02_s02": {
+    "camera": [
+     -0.6675,
+     0.85453,
+     1.31934
+    ],
+    "target": [
+     -0.6675,
+     -0.00188,
+     1.04107
+    ],
+    "distance_mm": 60.0,
+    "radius": 0.4158,
+    "azimuth_deg": 0,
+    "elevation_deg": 72,
+    "parent": "F",
+    "paragraphs": "2.0: index card RUMUSAN TEMUAN: Kriteria, Kondisi, Bukti, Kesenjangan"
+   }
+  },
+  "orientation": "glTF +Y up, front +Z; table at y = 0. Card starts upright (front to +Z) in the slot on the left; the reader is on the right, nearer the camera.",
+  "scale": "Real millimetres times 0.015. Card 85.60 x 53.98 mm = 1.284 x 0.810 units. Same card build as room H (lib/card.py), print and materials identical.",
+  "lights": "Same as H: key from upper left front, thin rim from upper right behind.",
+  "camera": {
+   "start": {
+    "target": [
+     0.15,
+     0.375,
+     0.15
+    ],
+    "dir_to_camera": [
+     0.0,
+     0.35,
+     0.94
+    ],
+    "lens_mm_equiv": 50
+   },
+   "end": {
+    "target": [
+     1.05,
+     0.18,
+     0.45
+    ],
+    "dir_to_camera": [
+     0.0,
+     0.72,
+     0.69
+    ],
+    "lens_mm_equiv": 70,
+    "note": "reads the back text: Menyerahkan kartu tidak sama dengan menonaktifkan akun."
+   }
+  }
+ }
+}

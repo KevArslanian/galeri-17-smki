@@ -1,0 +1,1 @@
+{"type":"module","private":true,"scripts":{"build":"python3 build.py"},"dependencies":{"three":"0.187.0"},"devDependencies":{"esbuild":"^0.25.0"}}

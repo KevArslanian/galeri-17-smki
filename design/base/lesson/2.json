@@ -1,0 +1,140 @@
+{
+ "id": 2,
+ "title": "Penilaian Risiko dan Matriks Skor 5 × 5",
+ "inti": "Penilaian risiko menilai kemungkinan dan dampak setiap risiko, mengalikannya menjadi skor, lalu menempatkan skor itu pada salah satu dari empat kategori yang menentukan batas waktu tindakan. Risiko kemudian ditangani menurut klausul 6.1.3. Bagian akhir membahas klausul 6.1.1, 6.3, dan klausul 7 sampai 10 beserta informasi terdokumentasi yang wajib disimpan.",
+ "bagian": [
+  {
+   "h": "Penilaian risiko menurut klausul 6.1.2",
+   "kind": "dosen",
+   "part": null,
+   "p": [
+    "Klausul 6.1.2 meminta organisasi menetapkan proses penilaian risiko. Prosesnya dimulai dengan kriteria risiko, yang memuat kriteria penerimaan risiko dan kriteria waktu atau kondisi penilaian, dan harus memberi hasil yang konsisten, valid, dan dapat dibandingkan. Tahap identifikasi mencari risiko kehilangan kerahasiaan, integritas, dan ketersediaan informasi dalam ruang lingkup SMKI serta menentukan pemilik risiko. Tahap analisis menilai dampak dan kemungkinan, lalu menentukan nilai risiko. Tahap evaluasi membandingkan hasil analisis dengan kriteria dan menyusun prioritas penanganan.",
+    "Slide analisis risiko merinci bahan penilaian: aset, ancaman, kontrol yang sudah ada, kelemahan, konsekuensi, dan kemungkinan terjadinya insiden. Risiko timbul bila ancaman memanfaatkan kelemahan sehingga informasi terganggu. Contoh slide: tidak adanya *logout* saat meninggalkan komputer adalah kelemahan yang membuka penyalahgunaan hak akses, dan jaringan listrik yang tidak stabil membuka kehilangan pasokan daya."
+   ],
+   "sumber": [
+    {
+     "k": "week2",
+     "at": "hlm. 7 sampai 9, 15 sampai 16"
+    },
+    {
+     "k": "iso27001",
+     "at": "hlm. 4"
+    }
+   ]
+  },
+  {
+   "h": "Matriks 5 × 5 dan perhitungan skor",
+   "kind": "dosen",
+   "part": 0,
+   "p": [
+    "Contoh dosen memakai matriks dengan lima tingkat kemungkinan: *Very rare* (1), *Rare* (2), *Moderate* (4), *Often* (8), dan *Very often* (10). Dampak juga lima tingkat: *Insignificant* (1), *Minor* (10), *Medium* (50), *Large* (100), dan *Very large* (200). Setiap sel berisi hasil kali nilai kemungkinan dan nilai dampak, sehingga skor terkecil 1 dan terbesar 2000. Nilai ini berlaku untuk contoh slide; organisasi menetapkan kriteria sendiri melalui kriteria risiko. Pada panel, atur kenop kemungkinan dan dampak atau sentuh sel matriks, lalu bandingkan skornya dengan tabel slide."
+   ],
+   "contoh": "Kemungkinan *Often* (8) dengan dampak *Minor* (10) menghasilkan skor 80, dan skor itu termasuk kategori Medium.",
+   "sumber": [
+    {
+     "k": "week2",
+     "at": "hlm. 10"
+    }
+   ]
+  },
+  {
+   "h": "Empat kategori skor dan batas waktu tindakan",
+   "kind": "dosen",
+   "part": 3,
+   "p": [
+    "Skor dikelompokkan dalam empat kategori: *Low* untuk skor 1 sampai 50, Medium untuk di atas 50 sampai 200, *High* untuk di atas 200 sampai 500, dan *Very High* untuk di atas 500 sampai 2000. Batas atas tiap rentang termasuk dalam kategorinya, sehingga skor 50 masih Low. Slide status risiko menyebut kategori Medium dengan nama Moderate.",
+    "Setiap kategori memiliki status dan batas waktu. Very High berarti risiko tidak diinginkan dan perlu tindakan korektif yang paling mendesak, dalam 2 hari. High memerlukan tindakan korektif segera dalam 3 sampai 14 hari, tetapi pimpinan dapat mengambil keputusan lain. Moderate memerlukan tindakan korektif jangka menengah, yaitu lebih dari 14 hari. Low dapat diterima dengan tetap menjalankan atau memperbaiki kontrol yang ada. Slide ditutup dengan catatan pengecualian untuk risiko di atas Low yang tidak dapat ditangani dalam batas waktunya. Isi catatan itu tidak diuraikan di sini karena menjadi bahan latihan pada meja ini; bacalah langsung pada slide."
+   ],
+   "sumber": [
+    {
+     "k": "week2",
+     "at": "hlm. 10 sampai 11"
+    }
+   ]
+  },
+  {
+   "h": "Penanganan risiko menurut klausul 6.1.3",
+   "kind": "dosen",
+   "part": null,
+   "p": [
+    "Hasil penilaian menjadi dasar klausul 6.1.3. Organisasi memilih cara penanganan, menentukan kontrol yang diperlukan, membandingkannya dengan Annex A agar tidak ada yang terlewat, lalu menyusun *Statement of Applicability* (SoA). Organisasi juga merumuskan rencana penanganan risiko, dan pemilik risiko menyetujui rencana itu serta menerima risiko sisa (*residual risk*). Catatan standar menyebut kontrol dapat dirancang sendiri atau diambil dari sumber mana pun, dan daftar Annex A tidak lengkap sehingga kontrol lain boleh ditambahkan.",
+    "Contoh dosen membagi cara penanganan menjadi empat. Menghindari risiko berarti menghentikan kegiatan yang menimbulkan risiko, misalnya tidak memakai *flash drive* atau menutup jaringan dari akses publik. Mengurangi risiko berarti memasang kontrol seperti antivirus, *firewall*, berkas berkata sandi, dan pemantauan log akses jaringan. Memindahkan risiko berarti mengasuransikan kerugian kepada pihak lain. Menerima risiko berarti membiarkan risiko terjadi karena kerugiannya tidak signifikan."
+   ],
+   "sumber": [
+    {
+     "k": "week2",
+     "at": "hlm. 12 sampai 14"
+    },
+    {
+     "k": "iso27001",
+     "at": "hlm. 4 sampai 5"
+    }
+   ]
+  },
+  {
+   "h": "Sasaran keamanan informasi dan prinsip SMART",
+   "kind": "dosen",
+   "part": null,
+   "p": [
+    "Klausul 6.2 meminta organisasi menetapkan sasaran keamanan informasi pada fungsi dan tingkat yang relevan. Sasaran itu harus konsisten dengan kebijakan, terukur bila memungkinkan, memperhitungkan hasil penilaian dan penanganan risiko, dipantau, dikomunikasikan, diperbarui, dan tersedia sebagai informasi terdokumentasi. Slide merumuskan sasaran dengan prinsip SMART: *Specific* (spesifik dan tidak bermakna ganda), *Measurable* (terukur sehingga diketahui apakah tercapai), *Assignable* (dapat ditugaskan kepada individu atau kelompok), *Realistic* (layak menurut sumber daya yang ada), dan *Time* (memiliki rentang waktu)."
+   ],
+   "sumber": [
+    {
+     "k": "week2",
+     "at": "hlm. 21, 23"
+    }
+   ]
+  }
+ ],
+ "istilah": [
+  {
+   "t": "Penilaian risiko (*risk assessment*)",
+   "d": "Proses mengidentifikasi, menganalisis, dan mengevaluasi risiko keamanan informasi sesuai klausul 6.1.2.",
+   "k": "week2",
+   "at": "hlm. 7 sampai 8"
+  },
+  {
+   "t": "Kriteria risiko (*risk criteria*)",
+   "d": "Ukuran yang ditetapkan organisasi, memuat kriteria penerimaan risiko dan kriteria waktu atau kondisi penilaian.",
+   "k": "week2",
+   "at": "hlm. 7"
+  },
+  {
+   "t": "Pemilik risiko (*risk owner*)",
+   "d": "Pihak yang diidentifikasi untuk setiap risiko, yang menyetujui rencana penanganan dan penerimaan risiko sisa.",
+   "k": "iso27001",
+   "at": "hlm. 4 sampai 5"
+  },
+  {
+   "t": "Kemungkinan (*likelihood*)",
+   "d": "Peluang risiko terjadi. Skala contoh dosen: 1, 2, 4, 8, 10.",
+   "k": "week2",
+   "at": "hlm. 10"
+  },
+  {
+   "t": "Dampak (*impact*)",
+   "d": "Akibat bila risiko terjadi. Skala contoh dosen: 1, 10, 50, 100, 200.",
+   "k": "week2",
+   "at": "hlm. 10"
+  },
+  {
+   "t": "Skor risiko (*risk score*)",
+   "d": "Hasil kali kemungkinan dan dampak. Pada contoh dosen skornya berkisar dari 1 sampai 2000.",
+   "k": "week2",
+   "at": "hlm. 10"
+  },
+  {
+   "t": "Penanganan risiko (*risk treatment*)",
+   "d": "Pilihan menghindari, mengurangi, memindahkan, atau menerima risiko.",
+   "k": "week2",
+   "at": "hlm. 14"
+  },
+  {
+   "t": "Risiko sisa (*residual risk*)",
+   "d": "Risiko yang masih ada setelah penanganan; penerimaannya disetujui pemilik risiko.",
+   "k": "iso27001",
+   "at": "hlm. 5"
+  }
+ ],
+ "lanjut": "Meja berikutnya membahas Annex A dan *Statement of Applicability*: 93 kontrol dibandingkan dengan kontrol yang dipilih, lalu keputusan keberlakuan setiap kontrol dicatat beserta alasannya."
+}

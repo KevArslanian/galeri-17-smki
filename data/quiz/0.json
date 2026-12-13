@@ -1,0 +1,140 @@
+[
+ {
+  "id": "w7-001",
+  "desk": 0,
+  "bagian": "Pegawai P–17 dan batas 24 jam",
+  "type": "pg",
+  "q": "Pegawai P–17 berhenti pukul 08.00 tanggal 3 Mei, dan kebijakan simulasi memberi waktu 24 jam untuk menonaktifkan akunnya. Kapan batas waktu penonaktifan akun itu?",
+  "o": [
+   "Pukul 08.00 tanggal 4 Mei",
+   "Pukul 10.00 tanggal 3 Mei",
+   "Pukul 10.00 tanggal 4 Mei",
+   "Pukul 08.00 tanggal 3 Mei"
+  ],
+  "a": 0,
+  "e": "Waktu 24 jam dihitung sejak hubungan kerja berakhir, yaitu pukul 08.00 tanggal 3 Mei, sehingga batasnya pukul 08.00 tanggal 4 Mei. Pukul 10.00 adalah waktu persetujuan atasan, bukan awal hitungan. Angka 24 jam berasal dari kebijakan simulasi, bukan dari ISO/IEC 27001.",
+  "src": [
+   {
+    "k": "annexa",
+    "at": "hlm. 2"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru"
+ },
+ {
+  "id": "w7-002",
+  "desk": 0,
+  "bagian": "Pegawai P–17 dan batas 24 jam",
+  "type": "bs",
+  "q": "Batas 24 jam untuk menonaktifkan akun pegawai yang berhenti tercantum di Annex A.5.18 ISO/IEC 27001.",
+  "o": [
+   "Benar",
+   "Salah"
+  ],
+  "a": 1,
+  "e": "A.5.18 meminta hak akses diberikan, ditinjau, diubah, dan dicabut sesuai kebijakan dan aturan kendali akses organisasi, tanpa menyebut batas jam. Angka 24 jam berasal dari kebijakan simulasi pada kasus ini.",
+  "src": [
+   {
+    "k": "annexa",
+    "at": "hlm. 2"
+   },
+   {
+    "k": "annex5",
+    "at": "slide 29 sampai 30"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w7-003",
+  "desk": 0,
+  "bagian": "Tiga catatan dan hal yang perlu diketahui",
+  "type": "pg",
+  "q": "Untuk menilai apakah akun P–17 dinonaktifkan dalam 24 jam, catatan mana yang menunjukkan kapan status akun berubah di sistem?",
+  "o": [
+   "Log perubahan akun",
+   "Surat keluar dari SDM",
+   "Persetujuan atasan pukul 10.00",
+   "Daftar hadir pelatihan awareness"
+  ],
+  "a": 0,
+  "e": "Pada triangulasi bukti pencabutan akses, data pegawai keluar dari SDM menunjukkan kapan hubungan kerja berakhir, formulir pencabutan menunjukkan persetujuannya, dan log sistem menunjukkan kapan akun dinonaktifkan. Surat SDM dan persetujuan atasan tidak membuktikan perubahan status di sistem.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 21"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru"
+ },
+ {
+  "id": "w7-004",
+  "desk": 0,
+  "bagian": "Tiga catatan dan hal yang perlu diketahui",
+  "type": "pg",
+  "q": "Surat SDM menyatakan P–17 berhenti pukul 08.00 tanggal 3 Mei, dan atasan menyetujui pencabutan akses pukul 10.00 tanggal 3 Mei. Apa yang masih perlu dicari sebelum auditor menyimpulkan batas 24 jam terpenuhi?",
+  "o": [
+   "Waktu status akun berubah di sistem",
+   "Waktu hubungan kerja berakhir",
+   "Nama atasan yang menyetujui pencabutan",
+   "Isi kebijakan kendali akses organisasi"
+  ],
+  "a": 0,
+  "e": "Dua waktu pertama sudah diketahui dari surat SDM dan persetujuan atasan, tetapi waktu perubahan di sistem belum. Slide 12 menyebut dua pemeriksaan yang relevan: apakah catatan pencabutan akses tersedia dan apakah praktik aktual sesuai prosedur.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 12"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru"
+ },
+ {
+  "id": "w7-005",
+  "desk": 0,
+  "bagian": "Pertanyaan yang dibawa ke tujuh meja berikutnya",
+  "type": "pg",
+  "q": "Kebijakan menyatakan akun karyawan yang keluar harus dinonaktifkan. Bukti implementasi yang paling tepat untuk menunjukkan kebijakan itu dijalankan adalah ...",
+  "o": [
+   "Formulir terminasi dan log penonaktifan akun",
+   "Salinan kebijakan akses yang sudah disahkan",
+   "Daftar hadir pelatihan awareness",
+   "Hasil uji restore backup"
+  ],
+  "a": 0,
+  "e": "Slide perbandingan menyandingkan kebijakan dengan bukti implementasinya: akun karyawan yang keluar harus dinonaktifkan, dibuktikan oleh formulir terminasi dan log penonaktifan akun. Salinan kebijakan hanya membuktikan aturan itu ada, bukan dijalankan.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 13"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w7-006",
+  "desk": 0,
+  "bagian": "Pertanyaan yang dibawa ke tujuh meja berikutnya",
+  "type": "bs",
+  "q": "Dokumen kebijakan yang mencantumkan batas 24 jam sudah cukup untuk membuktikan bahwa akun P–17 dinonaktifkan tepat waktu.",
+  "o": [
+   "Benar",
+   "Salah"
+  ],
+  "a": 1,
+  "e": "Pemeriksaan dokumen mencakup tiga hal: dokumen tersedia (existence), isinya memadai (adequacy), dan dijalankan (implementation). Kebijakan hanya membuktikan hal pertama dan kedua, sedangkan penerapannya perlu catatan seperti log perubahan akun.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 11 sampai 13"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru"
+ }
+]

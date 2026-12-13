@@ -1,0 +1,32 @@
+{
+  "1": [
+    "Istilah dasar menurut ISO/IEC 27000",
+    "Keluarga ISO/IEC 27000 dan regulasi di Indonesia",
+    "Klausul 4 dan 5 dalam siklus PDCA"
+  ],
+  "2": [
+    "Klausul 6.1.1 dan 6.3 · Tindakan umum dan perencanaan perubahan",
+    "Klausul 7 · Dukungan",
+    "Klausul 8 · Operasi",
+    "Klausul 9 · Evaluasi kinerja",
+    "Klausul 10 · Peningkatan"
+  ],
+  "3": [
+    "A.5.1 sampai A.5.8 · Kebijakan, peran, dan pihak luar",
+    "A.5.9 sampai A.5.14 · Aset dan pertukaran informasi",
+    "A.5.15 sampai A.5.18 · Akses dan identitas",
+    "A.5.19 sampai A.5.23 · Pemasok dan layanan cloud",
+    "A.5.24 sampai A.5.30 · Insiden dan keberlangsungan",
+    "A.5.31 sampai A.5.37 · Kepatuhan dan prosedur",
+    "A.6.1 sampai A.6.8 · Kontrol orang",
+    "A.7.1 sampai A.7.14 · Kontrol fisik",
+    "A.8.1 sampai A.8.8 · Perangkat, akses teknis, dan kerentanan",
+    "A.8.9 sampai A.8.19 · Konfigurasi, data, log, dan pemantauan",
+    "A.8.20 sampai A.8.24 · Jaringan dan kriptografi",
+    "A.8.25 sampai A.8.34 · Pengembangan dan pengujian"
+  ],
+  "4": [
+    "Persiapan sebelum audit dan kajian dokumen",
+    "Daftar periksa audit dan pembagian tugas auditor"
+  ]
+}

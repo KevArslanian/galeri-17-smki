@@ -1,0 +1,30 @@
+{"desk": 4, "room": "B4",
+ "note": "Every beat sets play and set explicitly: stageOf() would otherwise leak sheet = part + 1, session [0, 2, 6][part] and OpenFolder from the last part. CAM_B42_* are children of their sheet and assume the matching sheet value.",
+ "beats": [
+  [
+   {"cam": "overview", "play": [], "set": {"sheet": 0, "session": 0}, "why": "definition of an audit; no single object carries it, whole desk at rest"},
+   {"cam": "overview", "play": [], "set": {"sheet": 0, "session": 0}, "why": "same subject as the previous paragraph, the view stays"},
+   {"cam": "CAM_B41_s01", "play": ["UnrollPlan"], "set": {"sheet": 0, "session": 0}, "why": "UDN case: the plan unrolls, column Studi kasus (SIA, 1.500 akun, tiga administrator, pegawai keluar)"}
+  ],
+  [
+   {"cam": "CAM_B45_s01", "play": ["UnrollPlan", "OpenFolder"], "set": {"sheet": 0, "session": 0}, "why": "audit programme definition on the PROGRAM folder sheet"},
+   {"cam": "CAM_B45_s02", "play": ["UnrollPlan", "OpenFolder"], "set": {"sheet": 0, "session": 0}, "why": "audit procedure and audit plan definitions on the PROSEDUR and RENCANA folder sheets"}
+  ],
+  [
+   {"cam": "CAM_B42_s01", "part": 0, "play": ["UnrollPlan"], "set": {"sheet": 1, "session": 0}, "why": "TUJUAN sheet pulled: TOUR line and the slide 9 examples"},
+   {"cam": "CAM_B42_s02", "part": 0, "play": ["UnrollPlan"], "set": {"sheet": 1, "session": 0}, "why": "slide 10 kurang tepat / lebih tepat (backup row)"}
+  ],
+  [
+   {"cam": "CAM_B42_s03", "part": 1, "play": ["UnrollPlan"], "set": {"sheet": 2, "session": 0}, "why": "LINGKUP sheet pulled: the slide 29 scope elements"},
+   {"cam": "CAM_B42_s04", "part": 1, "play": ["UnrollPlan"], "set": {"sheet": 2, "session": 0}, "why": "slide 30 table: Januari–Oktober 2026, pusat data dan kantor UPT TIK, no penetration test"}
+  ],
+  [
+   {"cam": "CAM_B42_s05", "part": 2, "play": ["UnrollPlan"], "set": {"sheet": 3, "session": 0}, "why": "KRITERIA sheet pulled: the slide 32 criteria sources"},
+   {"cam": "CAM_B42_s06", "part": 2, "play": ["UnrollPlan"], "set": {"sheet": 3, "session": 0}, "why": "slide 33 table per area, last row Hak istimewa"}
+  ],
+  [
+   {"cam": "CAM_B41_s02", "play": ["UnrollPlan"], "set": {"sheet": 0, "session": 0}, "why": "plan column: interview, observation, document review and the four sampling techniques"},
+   {"cam": "CAM_B41_s03", "play": ["UnrollPlan"], "set": {"sheet": 0, "session": 0}, "why": "plan column: 10, 10, 5, 5 = 30 akun plus the 12 pegawai yang sudah tidak bekerja"},
+   {"cam": "CAM_B43_s01", "play": ["UnrollPlan"], "set": {"sheet": 0, "session": 0}, "why": "schedule: the clock reads 08.00, start of the opening session"}
+  ]
+ ]}

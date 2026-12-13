@@ -1,0 +1,15 @@
+{
+ "wood": 2.4,
+ "plaster": 4.0,
+ "weave": 1.2,
+ "knit": 2.0,
+ "cork": 1.6,
+ "card": 3.0,
+ "nylon": 1.6,
+ "clay": 1.5,
+ "leaf": 1.4,
+ "fur": 0.8,
+ "brushed": 1.0,
+ "paint": 1.5,
+ "paper": 1.0
+}

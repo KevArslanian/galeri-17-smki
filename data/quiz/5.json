@@ -1,0 +1,380 @@
+[
+ {
+  "id": "w6-032",
+  "desk": 5,
+  "bagian": "Dari informasi menjadi bukti audit",
+  "type": "pg",
+  "q": "Auditee menyatakan bahwa database selalu dicadangkan setiap hari. Menurut slide dosen, pernyataan itu berstatus ...",
+  "o": [
+   "Bukti audit yang cukup untuk menyimpulkan kesesuaian",
+   "Temuan audit berkategori conformity",
+   "Kriteria audit untuk area pencadangan",
+   "Informasi awal yang masih perlu diverifikasi"
+  ],
+  "a": 3,
+  "e": "Slide dosen menyebut pernyataan auditee itu sebagai informasi awal; informasi baru menjadi bukti audit bila relevan dengan kriteria dan dapat diverifikasi, misalnya melalui backup log. Temuan adalah hasil evaluasi bukti terhadap kriteria, sehingga belum ada temuan pada tahap ini.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 15 sampai 16"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w6-033",
+  "desk": 5,
+  "bagian": "Dari informasi menjadi bukti audit",
+  "type": "temuan",
+  "q": "Paket Kelompok 7 UCD memuat ringkasan job backup 30 hari terakhir: 30 job, 29 berhasil, dan 1 gagal dengan nomor tiket tanpa status retry. Apa yang dapat dibuktikan oleh ringkasan ini?",
+  "o": [
+   "Data SIAKAD dapat dipulihkan karena hampir semua job berhasil",
+   "Kegagalan satu job sudah ditindaklanjuti dan diulang sesuai kebijakan backup",
+   "Aktivitas backup berjalan, tetapi kemampuan pemulihan belum terbukti",
+   "Ketentuan restore test setiap enam bulan sudah terpenuhi"
+  ],
+  "a": 2,
+  "e": "Seperti contoh backup log pada slide dosen, ringkasan job membuktikan aktivitas pencadangan dan belum membuktikan data dapat dipulihkan. Tindak lanjut job yang gagal juga belum terbukti karena status retry tidak ditampilkan, sehingga auditor perlu meminta detailnya.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 16"
+   },
+   {
+    "k": "buktiaudit",
+    "at": "bagian 1"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "tugas Simulasi Audit paket 7"
+ },
+ {
+  "id": "w6-034",
+  "desk": 5,
+  "bagian": "Dari informasi menjadi bukti audit",
+  "type": "bs",
+  "q": "Menurut slide dosen, temuan audit adalah segala keterangan atau data yang diperoleh auditor selama pemeriksaan.",
+  "o": [
+   "Benar",
+   "Salah"
+  ],
+  "a": 1,
+  "e": "Salah. Segala keterangan atau data yang diperoleh auditor disebut informasi. Temuan audit adalah hasil evaluasi bukti audit terhadap kriteria audit.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 15"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w6-035",
+  "desk": 5,
+  "bagian": "Ciri bukti audit yang kuat",
+  "type": "pg",
+  "q": "Karakteristik bukti audit yang berarti bukti dapat ditelusuri ke sumber, waktu, dan proses asalnya disebut ...",
+  "o": [
+   "Traceability",
+   "Relevance",
+   "Objectivity",
+   "Sufficiency"
+  ],
+  "a": 0,
+  "e": "Slide dosen mendefinisikan traceability sebagai bukti yang dapat ditelusuri ke sumber, waktu, dan proses asalnya. Relevance berarti bukti berkaitan langsung dengan kriteria yang diperiksa.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 22"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w6-036",
+  "desk": 5,
+  "bagian": "Ciri bukti audit yang kuat",
+  "type": "pg",
+  "q": "Auditor memeriksa kriteria 'akun pegawai yang keluar dinonaktifkan paling lambat 1×24 jam', tetapi bukti yang ia kumpulkan hanya daftar inventaris laptop kantor. Karakteristik bukti yang paling jelas tidak terpenuhi adalah ...",
+  "o": [
+   "Ketertelusuran",
+   "Objektivitas",
+   "Keandalan",
+   "Relevansi"
+  ],
+  "a": 3,
+  "e": "Relevansi menuntut bukti berkaitan langsung dengan kriteria yang diperiksa, sedangkan daftar inventaris laptop tidak menunjukkan status akun. Daftar itu bisa saja tertelusur dan berasal dari sumber resmi, tetapi tetap tidak menjawab kriteria penonaktifan akun.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 22"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru"
+ },
+ {
+  "id": "w6-037",
+  "desk": 5,
+  "bagian": "Ciri bukti audit yang kuat",
+  "type": "temuan",
+  "q": "Paket Kelompok 3 UCD memuat rekap kehadiran pelatihan HR-02 untuk sampel 100 pegawai: 72 memiliki catatan hadir dan 28 belum. Seorang anggota tim langsung menulis kesimpulan tentang seluruh 300 dosen dan tenaga kependidikan UCD. Karakteristik bukti yang paling perlu dipertimbangkan adalah ...",
+  "o": [
+   "Relevansi, karena catatan hadir tidak berkaitan dengan kriteria pelatihan",
+   "Keandalan, karena rekap disusun oleh staf pengembangan SDM sendiri",
+   "Kecukupan, karena rekap hanya mencakup sampel 100 dari 300 pegawai",
+   "Objektivitas, karena jumlah pegawai tanpa catatan hadir terlalu besar"
+  ],
+  "a": 2,
+  "e": "Kecukupan menanyakan apakah jumlah dan kualitas bukti memadai untuk mendukung kesimpulan, dan rekap 100 pegawai hanya mendukung kesimpulan tentang sampel itu. Catatan hadir tetap relevan dengan kriteria pelatihan A.6.3, sehingga relevansi tidak bermasalah.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 22"
+   },
+   {
+    "k": "buktiaudit",
+    "at": "bagian 1"
+   },
+   {
+    "k": "studiaudit",
+    "at": "bagian 1"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "tugas Simulasi Audit paket 3"
+ },
+ {
+  "id": "w6-038",
+  "desk": 5,
+  "bagian": "Ciri bukti audit yang kuat",
+  "type": "bs",
+  "q": "Bukti yang hanya bersandar pada opini atau asumsi auditor tidak memenuhi karakteristik objektivitas.",
+  "o": [
+   "Benar",
+   "Salah"
+  ],
+  "a": 0,
+  "e": "Benar. Slide dosen mendefinisikan objektivitas sebagai bukti yang tidak hanya berdasarkan opini atau asumsi auditor.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 22"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w6-039",
+  "desk": 5,
+  "bagian": "Empat metode mengumpulkan bukti",
+  "type": "pg",
+  "q": "Dengan izin yang sesuai, auditor memeriksa konfigurasi MFA dan status akun langsung pada sistem. Metode pengumpulan bukti ini disebut ...",
+  "o": [
+   "Technical testing",
+   "Observation",
+   "Document inspection",
+   "Interview"
+  ],
+  "a": 0,
+  "e": "Slide dosen memberi contoh technical testing berupa pemeriksaan konfigurasi MFA, status akun, dan pengaturan firewall dengan izin yang sesuai. Document inspection memeriksa dokumen dan catatan seperti access log atau backup log.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 18"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w6-040",
+  "desk": 5,
+  "bagian": "Empat metode mengumpulkan bukti",
+  "type": "bs",
+  "q": "Dalam technical testing, auditor boleh mengubah konfigurasi server bila perubahan itu diperlukan untuk membuktikan adanya kelemahan.",
+  "o": [
+   "Benar",
+   "Salah"
+  ],
+  "a": 1,
+  "e": "Salah. Technical testing dilakukan sesuai ruang lingkup dan kewenangan audit, dan auditor tidak boleh melakukan tindakan yang berpotensi merusak sistem atau mengganggu layanan. Slide dosen secara khusus melarang auditor mengubah konfigurasi server.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 18, 41"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w6-041",
+  "desk": 5,
+  "bagian": "Empat metode mengumpulkan bukti",
+  "type": "pg",
+  "q": "Auditor berdiri di depan ruang server kampus dan mencatat apakah pintunya terkunci serta siapa saja yang masuk selama satu jam. Metode yang dipakai adalah ...",
+  "o": [
+   "Interview",
+   "Document inspection",
+   "Observation",
+   "Technical testing"
+  ],
+  "a": 2,
+  "e": "Observation adalah mengamati langsung bagaimana aktivitas keamanan dilakukan, dan slide dosen mencontohkannya dengan mengamati apakah ruang server dikunci dan akses masuk dibatasi. Technical testing memeriksa konfigurasi atau status pada sistem.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 17"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru"
+ },
+ {
+  "id": "w6-042",
+  "desk": 5,
+  "bagian": "Memeriksa dokumen: ada, memadai, diterapkan",
+  "type": "pg",
+  "q": "Auditor sudah memastikan Access Control Policy tersedia dan isinya mengatur pencabutan akses. Ia lalu mencocokkan catatan pencabutan akses dengan daftar pegawai yang keluar. Langkah terakhir ini menguji aspek ...",
+  "o": [
+   "Existence (tersedia)",
+   "Implementation (diterapkan)",
+   "Adequacy (memadai)",
+   "Traceability (ketertelusuran)"
+  ],
+  "a": 1,
+  "e": "Implementation menanyakan apakah dokumen dijalankan dalam praktik, dan catatan pencabutan akses menunjukkan praktik itu. Existence dan adequacy sudah diperiksa ketika auditor memastikan kebijakan tersedia dan isinya memadai.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 11 sampai 12"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w6-043",
+  "desk": 5,
+  "bagian": "Memeriksa dokumen: ada, memadai, diterapkan",
+  "type": "temuan",
+  "q": "Paket Kelompok 1 UCD: kebijakan AC-01 mewajibkan hak akses ditinjau setiap enam bulan. Ringkasan AC-04 per 1 Oktober 2026 mencatat peninjauan terakhir 1 Februari 2026, peninjauan berikutnya direncanakan Agustus 2026, dan ringkasan hasil tidak dilampirkan. Kesimpulan awal yang tepat adalah ...",
+  "o": [
+   "Calon ketidaksesuaian; minta catatan peninjauan Agustus dari koordinator",
+   "Kesesuaian, karena kebijakan peninjauan enam bulanan sudah tersedia",
+   "Ketidaksesuaian mayor, karena UCD tidak pernah meninjau hak akses penggunanya",
+   "Peluang peningkatan, karena peninjauan berikutnya sudah dijadwalkan"
+  ],
+  "a": 0,
+  "e": "Adanya kebijakan hanya membuktikan existence, sedangkan implementasinya belum terlihat karena peninjauan Agustus tidak tercatat dan wawancara menyebut catatan review disimpan koordinator. Kategori mayor tidak tepat karena peninjauan Februari menunjukkan prosesnya pernah berjalan.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 11, 30"
+   },
+   {
+    "k": "buktiaudit",
+    "at": "bagian 1"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "tugas Simulasi Audit paket 1"
+ },
+ {
+  "id": "w6-044",
+  "desk": 5,
+  "bagian": "Memeriksa dokumen: ada, memadai, diterapkan",
+  "type": "bs",
+  "q": "Saat memeriksa dokumen, auditor tidak berhenti pada ketersediaan dokumen; ia juga menilai kecukupan isinya dan penerapannya dalam praktik.",
+  "o": [
+   "Benar",
+   "Salah"
+  ],
+  "a": 0,
+  "e": "Benar. Slide dosen menyebut tiga pemeriksaan dokumen: existence, adequacy, dan implementation. Auditor juga diminta menghindari anggapan bahwa prosedur telah berjalan hanya karena dokumennya tersedia.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 11, 42"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w6-045",
+  "desk": 5,
+  "bagian": "Triangulasi tiga sumber bukti",
+  "type": "pg",
+  "q": "Untuk memastikan akun pegawai yang keluar sudah dinonaktifkan, contoh triangulasi pada slide dosen membandingkan ...",
+  "o": [
+   "Wawancara administrator, wawancara atasan, dan wawancara pegawai",
+   "Kebijakan akses, SOP akun, dan laporan audit tahun sebelumnya",
+   "Data pegawai keluar dari HR, formulir pencabutan akses, dan log sistem",
+   "Daftar hadir pelatihan, kontrak kerja, dan exit checklist milik pegawai yang keluar"
+  ],
+  "a": 2,
+  "e": "Slide dosen memakai tiga sumber yang berbeda jenis, yaitu data HR, formulir pencabutan akses, dan log sistem, lalu memverifikasi silang konsistensinya. Tiga wawancara tetap satu jenis sumber, sehingga tidak memberi keyakinan yang setara.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 20 sampai 21"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ },
+ {
+  "id": "w6-046",
+  "desk": 5,
+  "bagian": "Triangulasi tiga sumber bukti",
+  "type": "temuan",
+  "q": "Paket Kelompok 1 UCD: AC-03 mencatat EMP-031 dari Biro Keuangan berhenti efektif 26 Agustus 2026. Daftar akun AC-02 per 1 Oktober 2026 masih menampilkan Staf-031 Biro Keuangan berstatus Active. Kebijakan AC-01 mewajibkan penonaktifan maksimal 1×24 jam. Langkah auditor yang paling tepat adalah ...",
+  "o": [
+   "Menetapkan ketidaksesuaian mayor atas seluruh proses akses UCD",
+   "Mencocokkan EMP-031 dengan Staf-031, lalu meminta log atau tiket pencabutan",
+   "Menyatakan kesesuaian karena status EMP-031 di data SDM sudah tercatat Selesai",
+   "Menonaktifkan akun Staf-031 sendiri agar risiko akses segera hilang"
+  ],
+  "a": 1,
+  "e": "Kode SDM dan User ID berbeda, sehingga kecocokan identitas harus dipastikan, lalu data SDM, log atau tiket pencabutan, dan status akun dibandingkan seperti triangulasi pada slide dosen. Bila terbukti, kondisi ini menjadi calon ketidaksesuaian terhadap AC-01 dan A.5.18, dan auditor tetap tidak boleh mengubah sistem sendiri.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 21, 41"
+   },
+   {
+    "k": "buktiaudit",
+    "at": "bagian 1"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "tugas Simulasi Audit paket 1"
+ },
+ {
+  "id": "w6-047",
+  "desk": 5,
+  "bagian": "Triangulasi tiga sumber bukti",
+  "type": "bs",
+  "q": "Bila data HR, formulir pencabutan akses, dan log sistem menunjukkan hasil yang konsisten, auditor memperoleh bukti yang lebih meyakinkan dibandingkan hanya mengandalkan wawancara.",
+  "o": [
+   "Benar",
+   "Salah"
+  ],
+  "a": 0,
+  "e": "Benar. Ini kesimpulan contoh triangulasi pada slide dosen: tiga sumber yang konsisten memberi keyakinan lebih baik daripada satu sumber.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 21"
+   }
+  ],
+  "kind": "dosen",
+  "asal": "baru"
+ }
+]

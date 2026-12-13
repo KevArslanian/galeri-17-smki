@@ -1,0 +1,1292 @@
+{
+ "tugas": [
+  {
+   "name": "Pertanyaan Annex 5",
+   "source": "Lampiran Tugas/Latihan Annex 5/Pertanyaan Annex 5.docx (teks sama di work/notes/12.txt)",
+   "format": "Tabel 4 kolom: No. | Situasi | Tidak Sesuai dengan Annex: | Alasan (sesuai annex). Setiap baris berisi satu situasi pendek berupa kelemahan atau pelanggaran keamanan informasi. Mahasiswa memutuskan kontrol Annex A grup 5 (Organizational, A.5.x) mana yang tidak dipenuhi dan menulis alasannya dengan merujuk isi kontrol tersebut. Dokumen tidak memuat kunci; kolom jawaban kosong. Catatan sumber: situasi no. 23 dan no. 25 bertuliskan sama persis.",
+   "items": [
+    {
+     "no": 1,
+     "text": "Perusahaan belum memiliki kebijakan keamanan informasi",
+     "expected": null
+    },
+    {
+     "no": 2,
+     "text": "Kebijakan tidak pernah ditinjau selama 5 tahun",
+     "expected": null
+    },
+    {
+     "no": 3,
+     "text": "Pegawai dapat mengakses semua data perusahaan",
+     "expected": null
+    },
+    {
+     "no": 4,
+     "text": "Tidak ada yang bertanggung jawab atas keamanan informasi",
+     "expected": null
+    },
+    {
+     "no": 5,
+     "text": "Departemen saling menyalahkan saat terjadi insiden",
+     "expected": null
+    },
+    {
+     "no": 6,
+     "text": "Tidak ada klasifikasi informasi publik/rahasia",
+     "expected": null
+    },
+    {
+     "no": 7,
+     "text": "Dokumen rahasia dikirim melalui email tanpa prosedur",
+     "expected": null
+    },
+    {
+     "no": 8,
+     "text": "Menggunakan cloud tanpa aturan keamanan",
+     "expected": null
+    },
+    {
+     "no": 9,
+     "text": "Kontrak vendor tidak mencantumkan persyaratan keamanan",
+     "expected": null
+    },
+    {
+     "no": 10,
+     "text": "Vendor masih memiliki akses setelah pekerjaan selesai",
+     "expected": null
+    },
+    {
+     "no": 11,
+     "text": "Tidak pernah mengevaluasi keamanan layanan vendor",
+     "expected": null
+    },
+    {
+     "no": 12,
+     "text": "Karyawan tidak tahu kepada siapa melaporkan phishing",
+     "expected": null
+    },
+    {
+     "no": 13,
+     "text": "Ransomware terjadi tetapi tidak ada prosedur penanganan insiden",
+     "expected": null
+    },
+    {
+     "no": 14,
+     "text": "Setelah insiden tidak dilakukan evaluasi",
+     "expected": null
+    },
+    {
+     "no": 15,
+     "text": "Tidak ada prosedur mengumpulkan bukti insiden",
+     "expected": null
+    },
+    {
+     "no": 16,
+     "text": "Tidak ada rencana keamanan informasi ketika terjadi bencana",
+     "expected": null
+    },
+    {
+     "no": 17,
+     "text": "Business Continuity Plan ada tetapi kesiapan ICT tidak pernah diuji",
+     "expected": null
+    },
+    {
+     "no": 18,
+     "text": "Proyek aplikasi baru tidak melakukan pertimbangan keamanan",
+     "expected": null
+    },
+    {
+     "no": 19,
+     "text": "Perubahan sistem pembayaran tidak mempertimbangkan keamanan",
+     "expected": null
+    },
+    {
+     "no": 20,
+     "text": "Tidak mengetahui regulasi yang harus dipatuhi",
+     "expected": null
+    },
+    {
+     "no": 21,
+     "text": "Software digunakan tanpa memeriksa hak cipta/lisensi",
+     "expected": null
+    },
+    {
+     "no": 22,
+     "text": "Tidak ada perlindungan terhadap intellectual property perusahaan",
+     "expected": null
+    },
+    {
+     "no": 23,
+     "text": "Tidak ada aturan penggunaan layanan online yang menyimpan data perusahaan",
+     "expected": null
+    },
+    {
+     "no": 24,
+     "text": "Karyawan WFH menggunakan perangkat pribadi untuk mengakses data",
+     "expected": null
+    },
+    {
+     "no": 25,
+     "text": "Tidak ada aturan penggunaan layanan online yang menyimpan data perusahaan",
+     "expected": null
+    },
+    {
+     "no": 26,
+     "text": "Data pribadi pelanggan disimpan lebih lama dari yang diperlukan",
+     "expected": null
+    },
+    {
+     "no": 27,
+     "text": "Dokumen berisi data pelanggan dibuang ke tempat sampah biasa",
+     "expected": null
+    },
+    {
+     "no": 28,
+     "text": "Data yang tidak diperlukan masih tersimpan",
+     "expected": null
+    },
+    {
+     "no": 29,
+     "text": "Karyawan menggunakan informasi perusahaan untuk kepentingan pribadi",
+     "expected": null
+    },
+    {
+     "no": 30,
+     "text": "Tidak pernah melakukan review kepatuhan terhadap kebijakan keamanan",
+     "expected": null
+    }
+   ]
+  },
+  {
+   "name": "Latihan Annex 6-8",
+   "source": "04 Pertemuan 4-6/Latihan Annex 6-8/LATIHAN ANNEX 6.docx (teks sama di work/notes/06.txt)",
+   "format": "Tabel 4 kolom: No. | Situasi Audit | C/NC | Annex A. Setiap baris adalah temuan singkat dari audit. Mahasiswa memutuskan dua hal: (1) apakah situasi itu Conformity (C) atau Nonconformity (NC), dan (2) kontrol Annex A mana (grup 6 People, 7 Physical, 8 Technological) yang menjadi dasar. Teks situasi memuat kondisi yang tampak sesuai maupun yang tampak tidak sesuai; penilaian itu keputusan mahasiswa. Dokumen tidak memuat kunci; kolom jawaban kosong.",
+   "items": [
+    {
+     "no": 1,
+     "text": "Administrator database menggunakan satu akun “admin” yang sama untuk mengelola seluruh server sehingga aktivitas masing-masing administrator tidak dapat dibedakan.",
+     "expected": null
+    },
+    {
+     "no": 2,
+     "text": "Perusahaan memberikan security awareness training setiap tahun dan menyimpan daftar peserta serta hasil evaluasinya. Namun, 15 karyawan baru belum mengikuti training.",
+     "expected": null
+    },
+    {
+     "no": 3,
+     "text": "Dokumen yang berisi data pribadi pelanggan ditinggalkan di meja pegawai setelah jam kerja.",
+     "expected": null
+    },
+    {
+     "no": 4,
+     "text": "Organisasi telah menetapkan bahwa MFA wajib digunakan untuk seluruh sistem yang memproses data pribadi. Namun, hasil audit menunjukkan bahwa sistem HR masih menggunakan username dan password saja. IT manager mengatakan bahwa MFA belum diterapkan karena sistem tersebut sudah lama digunakan.",
+     "expected": null
+    },
+    {
+     "no": 5,
+     "text": "Seorang pegawai mengundurkan diri pada hari Jumat. Akun VPN, email, dan sistem ERP miliknya masih aktif pada hari Senin.",
+     "expected": null
+    },
+    {
+     "no": 6,
+     "text": "UPS tersedia untuk server utama dan dilakukan pemeriksaan berkala terhadap kondisi baterainya.",
+     "expected": null
+    },
+    {
+     "no": 7,
+     "text": "Sistem HR yang berisi data pribadi karyawan dapat diakses dari internet hanya menggunakan username dan password, padahal organisasi menetapkan MFA untuk sistem berisi data pribadi.",
+     "expected": null
+    },
+    {
+     "no": 8,
+     "text": "Cleaning service dapat memasuki ruang kantor yang berisi dokumen pelanggan tanpa pendampingan setelah jam kerja.",
+     "expected": null
+    },
+    {
+     "no": 9,
+     "text": "Kontrak kerja karyawan mencantumkan kewajiban menjaga kerahasiaan informasi perusahaan dan aturan penggunaan aset TI.",
+     "expected": null
+    },
+    {
+     "no": 10,
+     "text": "Dua puluh komputer perusahaan belum melakukan patch keamanan selama lebih dari enam bulan. IT mengetahui kondisi tersebut tetapi belum melakukan tindakan.",
+     "expected": null
+    },
+    {
+     "no": 11,
+     "text": "Seorang vendor diperbolehkan membawa laptop perusahaan keluar dari gedung untuk diperbaiki tanpa adanya prosedur pengamanan data.",
+     "expected": null
+    },
+    {
+     "no": 12,
+     "text": "Perusahaan melakukan background verification hanya untuk direktur, sedangkan karyawan yang menangani data pelanggan tidak pernah diperiksa.",
+     "expected": null
+    },
+    {
+     "no": 13,
+     "text": "Perusahaan memiliki prosedur untuk bekerja secara remote yang mengatur penggunaan Wi-Fi, perangkat, penyimpanan data, dan akses ke sistem perusahaan.",
+     "expected": null
+    },
+    {
+     "no": 14,
+     "text": "Backup database dilakukan setiap malam. Namun, perusahaan tidak memiliki bukti bahwa backup pernah diuji untuk proses restore selama satu tahun terakhir.",
+     "expected": null
+    },
+    {
+     "no": 15,
+     "text": "Ruang server memiliki pintu dengan akses kartu. Namun, kartu milik tiga mantan karyawan masih aktif.",
+     "expected": null
+    },
+    {
+     "no": 16,
+     "text": "Semua laptop perusahaan telah menggunakan screen lock otomatis setelah 5 menit tidak aktif.",
+     "expected": null
+    },
+    {
+     "no": 17,
+     "text": "Seorang programmer baru memperoleh akses ke database pelanggan sebelum menyelesaikan security awareness training.",
+     "expected": null
+    },
+    {
+     "no": 18,
+     "text": "Aplikasi baru dikembangkan langsung di server produksi. Programmer dapat mengubah kode aplikasi produksi tanpa melalui proses testing dan approval.",
+     "expected": null
+    },
+    {
+     "no": 19,
+     "text": "Ruang server berada di dekat area yang rawan kebocoran air. Tidak tersedia sensor atau mekanisme untuk mendeteksi kebocoran tersebut.",
+     "expected": null
+    },
+    {
+     "no": 20,
+     "text": "Setelah karyawan pindah ke departemen lain, hak akses sistem lamanya tetap aktif karena bagian IT tidak diberitahu mengenai perubahan tersebut.",
+     "expected": null
+    },
+    {
+     "no": 21,
+     "text": "Perusahaan memiliki CCTV di ruang server, tetapi tidak pernah melakukan pengecekan apakah kamera berfungsi dengan baik.",
+     "expected": null
+    },
+    {
+     "no": 22,
+     "text": "Perusahaan memindahkan server ke lokasi lain. Perangkat dikirim menggunakan jasa kurir biasa tanpa pengamanan atau dokumentasi kondisi perangkat.",
+     "expected": null
+    },
+    {
+     "no": 23,
+     "text": "Mahasiswa dalam sistem akademik dapat melihat data mahasiswa lain karena pengaturan role tidak dikonfigurasi dengan benar.",
+     "expected": null
+    },
+    {
+     "no": 24,
+     "text": "Karyawan yang bekerja dari rumah menggunakan laptop pribadi untuk mengakses data perusahaan tanpa adanya aturan keamanan untuk perangkat pribadi.",
+     "expected": null
+    },
+    {
+     "no": 25,
+     "text": "Seorang karyawan yang melanggar kebijakan keamanan informasi hanya mendapat teguran lisan. Tidak ada prosedur atau catatan formal mengenai tindakan disipliner.",
+     "expected": null
+    },
+    {
+     "no": 26,
+     "text": "Server sering menggunakan kapasitas CPU lebih dari 95% pada jam kerja. IT tidak memiliki proses capacity monitoring atau capacity planning.",
+     "expected": null
+    },
+    {
+     "no": 27,
+     "text": "Laptop perusahaan hilang. Perusahaan tidak memiliki catatan mengenai siapa yang terakhir menggunakan laptop tersebut.",
+     "expected": null
+    },
+    {
+     "no": 28,
+     "text": "Hak akses administrator database tidak pernah direview karena IT manager menganggap administrator tersebut sudah lama bekerja di perusahaan.",
+     "expected": null
+    },
+    {
+     "no": 29,
+     "text": "Komputer bagian keuangan tetap menampilkan data gaji ketika pegawai meninggalkan meja untuk makan siang.",
+     "expected": null
+    },
+    {
+     "no": 30,
+     "text": "Perusahaan telah memasang antivirus pada seluruh komputer, tetapi 10 komputer menunjukkan antivirus sudah tidak aktif selama beberapa bulan. IT mengetahui kondisi tersebut tetapi belum melakukan tindakan.",
+     "expected": null
+    }
+   ]
+  },
+  {
+   "name": "Studi Kasus SoA FintechPintar dan Template SoA",
+   "source": "Lampiran Tugas/Latihan SoA/Studi Kasus Perancangan Statement of Applicability.pdf dan Template SoA.xlsx (teks sama di work/notes/14.txt dan 15.txt)",
+   "format": "Studi kasus lima skenario kondisi riil sebuah perusahaan fintech. Mahasiswa bertindak sebagai konsultan: memilih kontrol Lampiran A (93 kontrol, 4 tema) yang mewakili keempat tema, lalu mengisi template SoA dengan kolom: No. Kontrol | Tema Kontrol | Nama Kontrol (ISO 27001:2022) | Status (Applicable / Not Applicable) | Justifikasi Kelayakan (Rationale) | Status Implementasi Saat Ini (Belum Diterapkan, Sebagian Diterapkan, atau Sudah Diterapkan Penuh). Keputusan per kontrol: Applicable atau Not Applicable, alasan yang mengaitkan langsung ke kondisi perusahaan, dan tingkat implementasi saat ini. Template berisi sheet SoA (93 baris kontrol, kolom jawaban kosong) dan sheet Contoh yang menjawab satu kontrol (A.8.5) sebagai contoh pengisian; contoh itu dicatat di template_example, bukan sebagai kunci.",
+   "context_raw": "FintechPintar adalah perusahaan startup teknologi finansial (peer-to-peer lending) yang sedang berkembang pesat di Jakarta. Perusahaan ini menghubungkan pemberi pinjaman (lenders) dan peminjam (borrowers) melalui aplikasi berbasis seluler dan web. Dalam operasionalnya sehari-hari, FintechPintar menghadapi berbagai tantangan keamanan karena memproses data pribadi sensitif (KTP, NPWP, slip gaji, rekam jejak keuangan) serta transaksi finansial bernilai tinggi yang terintegrasi dengan berbagai bank mitra dan layanan cloud pihak ketiga. Manajemen puncak telah memutuskan untuk mengadopsi standar ISO/IEC 27001:2022 untuk membangun Sistem Manajemen Keamanan Informasi (SMKI / ISMS) guna meningkatkan kepercayaan nasabah dan mematuhi regulasi Otoritas Jasa Keuangan (OJK).\n2. Profil Aset dan Infrastruktur Teknologi Arsitektur Sistem: Menggunakan pendekatan cloud-native dengan menumpang pada infrastruktur AWS (Amazon Web Services) di region Jakarta. Tim Internal: o 35 orang karyawan bekerja dengan model hybrid (kantor dan remote dari rumah). o Tim pengembang (developers) sebanyak 12 orang menggunakan laptop pribadi maupun inventaris kantor. o Tim Customer Service (CS) sebanyak 8 orang melayani aduan nasabah melalui kanal chat dan telepon. Pengembangan Perangkat Lunak: Menerapkan siklus hidup pengembangan perangkat lunak (SDLC) secara Agile, dengan merilis fitur baru setiap dua minggu sekali melalui CI/CD pipeline (GitHub Actions). Mitra Pihak Ketiga: Menggunakan vendor pihak ketiga untuk pemrosesan gateway pembayaran, sistem scoring kredit berbasis AI, dan layanan SMS Blast/OTP.",
+   "template_example": {
+    "no_kontrol": "A.8.5",
+    "tema": "Technological Controls",
+    "nama": "Secure authentication",
+    "status": "Applicable",
+    "justifikasi": [
+     "1. Terjadi gap keamanan di mana beberapa akun administratif (root account) AWS belum menggunakan Multi-Factor Authentication (MFA).",
+     "2. Ditemukan insiden pengembang mengunggah API Keys ke repositori publik, yang menunjukkan kelemahan manajemen identitas dan kredensial akses.",
+     "3. FintechPintar memproses data sensitif nasabah dan transaksi finansial, sehingga mekanisme autentikasi yang kuat menjadi syarat wajib untuk mencegah akses tanpa hak (unauthorized access)."
+    ],
+    "implementasi": "Sebagian Diterapkan (MFA sudah aktif pada beberapa layanan internal seperti email, tetapi belum diwajibkan di tingkat AWS root dan repositori GitHub)"
+   },
+   "template_rows_note": "Pada sheet SoA urutan kolom data adalah No, Nama, Tema, sedangkan baris judul menulis Tema lalu Nama (terbalik); nilai di bawah mengikuti isi sel sebenarnya.",
+   "template_rows": [
+    {
+     "no_kontrol": "A.5.1",
+     "nama": "Kebijakan keamanan informasi",
+     "tema": "Organizational"
+    },
+    {
+     "no_kontrol": "A.5.2",
+     "nama": "Peran dan tanggung jawab keamanan informasi",
+     "tema": "Organizational"
+    },
+    {
+     "no_kontrol": "A.5.3",
+     "nama": "Pemisahan tugas (segregation of duties)",
+     "tema": "Organizational"
+    },
+    {
+     "no_kontrol": "A.5.4",
+     "nama": "Tanggung jawab manajemen",
+     "tema": "Organizational"
+    },
+    {
+     "no_kontrol": "A.5.5",
+     "nama": "Hubungan atau komunikasi dengan otoritas terkait",
+     "tema": "Organizational"
+    },
+    {
+     "no_kontrol": "A.5.6",
+     "nama": "Hubungan dengan kelompok atau komunitas khusus yang relevan",
+     "tema": "Organizational"
+    },
+    {
+     "no_kontrol": "A.5.7",
+     "nama": "Intelijen ancaman (threat intelligence)",
+     "tema": "Organizational"
+    },
+    {
+     "no_kontrol": "A.5.8",
+     "nama": "Keamanan informasi dalam manajemen proyek",
+     "tema": "Organizational"
+    },
+    {
+     "no_kontrol": "A.5.9",
+     "nama": "Inventarisasi informasi dan aset terkait lainnya",
+     "tema": "Organizational"
+    },
+    {
+     "no_kontrol": "A.5.10",
+     "nama": "Penggunaan informasi dan aset terkait yang dapat diterima",
+     "tema": "Organizational"
+    },
+    {
+     "no_kontrol": "A.5.11",
+     "nama": "Pengembalian aset",
+     "tema": "Organizational"
+    },
+    {
+     "no_kontrol": "A.5.12",
+     "nama": "Klasifikasi informasi",
+     "tema": "Organizational"
+    },
+    {
+     "no_kontrol": "A.5.13",
+     "nama": "Pelabelan informasi",
+     "tema": "Organizational"
+    },
+    {
+     "no_kontrol": "A.5.14",
+     "nama": "Transfer informasi",
+     "tema": "Organizational"
+    },
+    {
+     "no_kontrol": "A.5.15",
+     "nama": "Pengendalian akses",
+     "tema": "Organizational"
+    },
+    {
+     "no_kontrol": "A.5.16",
+     "nama": "Manajemen identitas",
+     "tema": "Organizational"
+    },
+    {
+     "no_kontrol": "A.5.17",
+     "nama": "Informasi autentikasi",
+     "tema": "Organizational"
+    },
+    {
+     "no_kontrol": "A.5.18",
+     "nama": "Hak akses",
+     "tema": "Organizational"
+    },
+    {
+     "no_kontrol": "A.5.19",
+     "nama": "Keamanan informasi dalam hubungan dengan pemasok",
+     "tema": "Organizational"
+    },
+    {
+     "no_kontrol": "A.5.20",
+     "nama": "Penanganan keamanan informasi dalam perjanjian dengan pemasok",
+     "tema": "Organizational"
+    },
+    {
+     "no_kontrol": "A.5.21",
+     "nama": "Pengelolaan keamanan informasi dalam rantai pasok teknologi informasi dan komunikasi (TIK)",
+     "tema": "Organizational"
+    },
+    {
+     "no_kontrol": "A.5.22",
+     "nama": "Pemantauan, peninjauan, dan pengelolaan perubahan layanan pemasok",
+     "tema": "Organizational"
+    },
+    {
+     "no_kontrol": "A.5.23",
+     "nama": "Keamanan informasi untuk penggunaan layanan cloud",
+     "tema": "Organizational"
+    },
+    {
+     "no_kontrol": "A.5.24",
+     "nama": "Perencanaan dan persiapan manajemen insiden keamanan informasi",
+     "tema": "Organizational"
+    },
+    {
+     "no_kontrol": "A.5.25",
+     "nama": "Penilaian dan keputusan atas peristiwa keamanan informasi",
+     "tema": "Organizational"
+    },
+    {
+     "no_kontrol": "A.5.26",
+     "nama": "Respons terhadap insiden keamanan informasi",
+     "tema": "Organizational"
+    },
+    {
+     "no_kontrol": "A.5.27",
+     "nama": "Pembelajaran dari insiden keamanan informasi",
+     "tema": "Organizational"
+    },
+    {
+     "no_kontrol": "A.5.28",
+     "nama": "Pengumpulan bukti",
+     "tema": "Organizational"
+    },
+    {
+     "no_kontrol": "A.5.29",
+     "nama": "Keamanan informasi selama gangguan",
+     "tema": "Organizational"
+    },
+    {
+     "no_kontrol": "A.5.30",
+     "nama": "Kesiapan TIK untuk kelangsungan bisnis",
+     "tema": "Organizational"
+    },
+    {
+     "no_kontrol": "A.5.31",
+     "nama": "Persyaratan hukum, peraturan, regulasi, dan kontrak",
+     "tema": "Organizational"
+    },
+    {
+     "no_kontrol": "A.5.32",
+     "nama": "Hak kekayaan intelektual",
+     "tema": "Organizational"
+    },
+    {
+     "no_kontrol": "A.5.33",
+     "nama": "Perlindungan rekaman atau arsip",
+     "tema": "Organizational"
+    },
+    {
+     "no_kontrol": "A.5.34",
+     "nama": "Privasi dan perlindungan informasi pribadi",
+     "tema": "Organizational"
+    },
+    {
+     "no_kontrol": "A.5.35",
+     "nama": "Peninjauan independen terhadap keamanan informasi",
+     "tema": "Organizational"
+    },
+    {
+     "no_kontrol": "A.5.36",
+     "nama": "Kepatuhan terhadap kebijakan, aturan, dan standar keamanan informasi",
+     "tema": "Organizational"
+    },
+    {
+     "no_kontrol": "A.5.37",
+     "nama": "Prosedur operasional terdokumentasi",
+     "tema": "Organizational"
+    },
+    {
+     "no_kontrol": "A.6.1",
+     "nama": "Penyaringan atau pemeriksaan latar belakang (screening)",
+     "tema": "People"
+    },
+    {
+     "no_kontrol": "A.6.2",
+     "nama": "Syarat dan ketentuan kerja",
+     "tema": "People"
+    },
+    {
+     "no_kontrol": "A.6.3",
+     "nama": "Kesadaran, pendidikan, dan pelatihan keamanan informasi",
+     "tema": "People"
+    },
+    {
+     "no_kontrol": "A.6.4",
+     "nama": "Proses disipliner",
+     "tema": "People"
+    },
+    {
+     "no_kontrol": "A.6.5",
+     "nama": "Tanggung jawab keamanan setelah berakhirnya atau berubahnya hubungan kerja",
+     "tema": "People"
+    },
+    {
+     "no_kontrol": "A.6.6",
+     "nama": "Perjanjian kerahasiaan atau nondisclosure agreement (NDA)",
+     "tema": "People"
+    },
+    {
+     "no_kontrol": "A.6.7",
+     "nama": "Kerja jarak jauh (remote working)",
+     "tema": "People"
+    },
+    {
+     "no_kontrol": "A.6.8",
+     "nama": "Pelaporan peristiwa keamanan informasi",
+     "tema": "People"
+    },
+    {
+     "no_kontrol": "A.7.1",
+     "nama": "Batas keamanan fisik",
+     "tema": "Physical"
+    },
+    {
+     "no_kontrol": "A.7.2",
+     "nama": "Pengendalian akses masuk fisik",
+     "tema": "Physical"
+    },
+    {
+     "no_kontrol": "A.7.3",
+     "nama": "Pengamanan kantor, ruangan, dan fasilitas",
+     "tema": "Physical"
+    },
+    {
+     "no_kontrol": "A.7.4",
+     "nama": "Pemantauan keamanan fisik",
+     "tema": "Physical"
+    },
+    {
+     "no_kontrol": "A.7.5",
+     "nama": "Perlindungan terhadap ancaman fisik dan lingkungan",
+     "tema": "Physical"
+    },
+    {
+     "no_kontrol": "A.7.6",
+     "nama": "Bekerja di area aman",
+     "tema": "Physical"
+    },
+    {
+     "no_kontrol": "A.7.7",
+     "nama": "Meja bersih dan layar bersih (clear desk and clear screen)",
+     "tema": "Physical"
+    },
+    {
+     "no_kontrol": "A.7.8",
+     "nama": "Penempatan dan perlindungan peralatan",
+     "tema": "Physical"
+    },
+    {
+     "no_kontrol": "A.7.9",
+     "nama": "Keamanan aset di luar lokasi organisasi",
+     "tema": "Physical"
+    },
+    {
+     "no_kontrol": "A.7.10",
+     "nama": "Media penyimpanan",
+     "tema": "Physical"
+    },
+    {
+     "no_kontrol": "A.7.11",
+     "nama": "Utilitas pendukung",
+     "tema": "Physical"
+    },
+    {
+     "no_kontrol": "A.7.12",
+     "nama": "Keamanan pengabelan",
+     "tema": "Physical"
+    },
+    {
+     "no_kontrol": "A.7.13",
+     "nama": "Pemeliharaan peralatan",
+     "tema": "Physical"
+    },
+    {
+     "no_kontrol": "A.7.14",
+     "nama": "Pembuangan atau penggunaan kembali peralatan secara aman",
+     "tema": "Physical"
+    },
+    {
+     "no_kontrol": "A.8.1",
+     "nama": "Perangkat endpoint pengguna",
+     "tema": "Technological"
+    },
+    {
+     "no_kontrol": "A.8.2",
+     "nama": "Hak akses istimewa (privileged access rights)",
+     "tema": "Technological"
+    },
+    {
+     "no_kontrol": "A.8.3",
+     "nama": "Pembatasan akses terhadap informasi",
+     "tema": "Technological"
+    },
+    {
+     "no_kontrol": "A.8.4",
+     "nama": "Akses ke kode sumber",
+     "tema": "Technological"
+    },
+    {
+     "no_kontrol": "A.8.5",
+     "nama": "Autentikasi yang aman",
+     "tema": "Technological"
+    },
+    {
+     "no_kontrol": "A.8.6",
+     "nama": "Manajemen kapasitas",
+     "tema": "Technological"
+    },
+    {
+     "no_kontrol": "A.8.7",
+     "nama": "Perlindungan terhadap malware",
+     "tema": "Technological"
+    },
+    {
+     "no_kontrol": "A.8.8",
+     "nama": "Manajemen kerentanan teknis",
+     "tema": "Technological"
+    },
+    {
+     "no_kontrol": "A.8.9",
+     "nama": "Manajemen konfigurasi",
+     "tema": "Technological"
+    },
+    {
+     "no_kontrol": "A.8.10",
+     "nama": "Penghapusan informasi",
+     "tema": "Technological"
+    },
+    {
+     "no_kontrol": "A.8.11",
+     "nama": "Penyamaran data (data masking)",
+     "tema": "Technological"
+    },
+    {
+     "no_kontrol": "A.8.12",
+     "nama": "Pencegahan kebocoran data (data leakage prevention)",
+     "tema": "Technological"
+    },
+    {
+     "no_kontrol": "A.8.13",
+     "nama": "Pencadangan informasi (information backup)",
+     "tema": "Technological"
+    },
+    {
+     "no_kontrol": "A.8.14",
+     "nama": "Redundansi fasilitas pemrosesan informasi",
+     "tema": "Technological"
+    },
+    {
+     "no_kontrol": "A.8.15",
+     "nama": "Pencatatan log (logging)",
+     "tema": "Technological"
+    },
+    {
+     "no_kontrol": "A.8.16",
+     "nama": "Pemantauan aktivitas (monitoring activities)",
+     "tema": "Technological"
+    },
+    {
+     "no_kontrol": "A.8.17",
+     "nama": "Sinkronisasi jam (clock synchronization)",
+     "tema": "Technological"
+    },
+    {
+     "no_kontrol": "A.8.18",
+     "nama": "Penggunaan program utilitas dengan hak istimewa",
+     "tema": "Technological"
+    },
+    {
+     "no_kontrol": "A.8.19",
+     "nama": "Instalasi perangkat lunak pada sistem operasional",
+     "tema": "Technological"
+    },
+    {
+     "no_kontrol": "A.8.20",
+     "nama": "Keamanan jaringan",
+     "tema": "Technological"
+    },
+    {
+     "no_kontrol": "A.8.21",
+     "nama": "Keamanan layanan jaringan",
+     "tema": "Technological"
+    },
+    {
+     "no_kontrol": "A.8.22",
+     "nama": "Pemisahan jaringan (network segregation)",
+     "tema": "Technological"
+    },
+    {
+     "no_kontrol": "A.8.23",
+     "nama": "Penyaringan web (web filtering)",
+     "tema": "Technological"
+    },
+    {
+     "no_kontrol": "A.8.24",
+     "nama": "Penggunaan kriptografi",
+     "tema": "Technological"
+    },
+    {
+     "no_kontrol": "A.8.25",
+     "nama": "Siklus hidup pengembangan yang aman (secure development life cycle)",
+     "tema": "Technological"
+    },
+    {
+     "no_kontrol": "A.8.26",
+     "nama": "Persyaratan keamanan aplikasi",
+     "tema": "Technological"
+    },
+    {
+     "no_kontrol": "A.8.27",
+     "nama": "Prinsip arsitektur dan rekayasa sistem yang aman",
+     "tema": "Technological"
+    },
+    {
+     "no_kontrol": "A.8.28",
+     "nama": "Pengodean yang aman (secure coding)",
+     "tema": "Technological"
+    },
+    {
+     "no_kontrol": "A.8.29",
+     "nama": "Pengujian keamanan dalam pengembangan dan penerimaan",
+     "tema": "Technological"
+    },
+    {
+     "no_kontrol": "A.8.30",
+     "nama": "Pengembangan yang dialihdayakan (outsourced development)",
+     "tema": "Technological"
+    },
+    {
+     "no_kontrol": "A.8.31",
+     "nama": "Pemisahan lingkungan pengembangan, pengujian, dan produksi",
+     "tema": "Technological"
+    },
+    {
+     "no_kontrol": "A.8.32",
+     "nama": "Manajemen perubahan",
+     "tema": "Technological"
+    },
+    {
+     "no_kontrol": "A.8.33",
+     "nama": "Informasi untuk pengujian",
+     "tema": "Technological"
+    },
+    {
+     "no_kontrol": "A.8.34",
+     "nama": "Perlindungan sistem informasi selama pengujian audit",
+     "tema": "Technological"
+    }
+   ],
+   "items": [
+    {
+     "no": 1,
+     "text": "Kasus Kendali Akses & Perangkat Bergerak (Remote Working): Kondisi: Karyawan sering bekerja dari kafe menggunakan jaringan Wi-Fi publik, dan beberapa staf pemasaran membawa perangkat tablet pribadi yang berisi data kontak prospek nasabah tanpa perlindungan enkripsi disk penuh.",
+     "expected": null
+    },
+    {
+     "no": 2,
+     "text": "Kasus Keamanan Cloud & Manajemen Aset: Kondisi: Sebagian besar server dan basis data berada di AWS. Beberapa akun administratif (root accounts) tidak menggunakan autentikasi multifaktor (MFA), dan kunci akses (API Keys) pernah tidak sengaja terunggah ke repositori publik di GitHub oleh pengembang junior.",
+     "expected": null
+    },
+    {
+     "no": 3,
+     "text": "Kasus Keamanan Fisik: Kondisi: Kantor pusat FintechPintar menyewa satu lantai di gedung perkantoran bersama (coworking space). Area server utama dikunci, tetapi pintu masuk ruang kerja terbuka bebas untuk umum pada jam operasional, dan staf kebersihan (cleaning service) memiliki akses tanpa pengawasan ke meja kerja di luar jam kantor.",
+     "expected": null
+    },
+    {
+     "no": 4,
+     "text": "Kasus Manajemen Insiden & Kepatuhan Hukum: Kondisi: Tahun lalu, perusahaan pernah mengalami kebocoran data ringan akibat serangan phishing yang menargetkan staf CS, namun manajemen tidak melaporkannya kepada otoritas karena menganggap dampaknya kecil. Perusahaan juga belum memiliki prosedur formal untuk menangani permintaan penghapusan data sesuai UU Pelindungan Data Pribadi (UU PDP).",
+     "expected": null
+    },
+    {
+     "no": 5,
+     "text": "Kasus Keamanan Hubungan dengan Pemasok (Supplier): Kondisi: FintechPintar mengintegrasikan API dari 4 vendor pihak ketiga yang berbeda. Tidak ada perjanjian tingkat layanan (SLA) atau klausul audit keamanan siber yang mengikat dalam kontrak kerja sama dengan para vendor tersebut.",
+     "expected": null
+    }
+   ]
+  },
+  {
+   "name": "Pemahaman Klausul 6-10",
+   "source": "Lampiran Tugas/Pemahaman Klausul 6-10/PERTANYAAN KLAUSUL 6-10.pdf (teks sama di work/notes/17.txt)",
+   "format": "Daftar 20 pertanyaan terbuka, dikelompokkan per klausul (Klausul 6: 5 pertanyaan, Klausul 7: 5, Klausul 8: 2, Klausul 9: 5, Klausul 10: 3). Tidak ada tabel atau pilihan; mahasiswa menjawab dari teks standar ISO/IEC 27001:2022 (ISO-IEC 27001-2022_2.pdf di folder yang sama): apa yang direncanakan, dokumen apa yang wajib, tujuan suatu kegiatan, kapan suatu kegiatan dilakukan. Tidak ada kunci di dokumen. Catatan sumber: pertanyaan Klausul 10 no. 3 menulis 'klausul 9' padahal seharusnya klausul 10; teks dipertahankan apa adanya.",
+   "items": [
+    {
+     "no": 1,
+     "group": "Klausul 6",
+     "text": "Apa saja yang direncanakan menurut klausul 6?",
+     "expected": null
+    },
+    {
+     "no": 2,
+     "group": "Klausul 6",
+     "text": "Dokumen-dokumen apa saja yang harus dimiliki oleh organisasi menurut klausul 6?",
+     "expected": null
+    },
+    {
+     "no": 3,
+     "group": "Klausul 6",
+     "text": "Apa saja yang dilakukan dalam proses risk assessment?",
+     "expected": null
+    },
+    {
+     "no": 4,
+     "group": "Klausul 6",
+     "text": "Apa isi dari Statement of Applicability (SoA)?",
+     "expected": null
+    },
+    {
+     "no": 5,
+     "group": "Klausul 6",
+     "text": "Apa saja yang harus ditentukan dalam merencanakan bagaimana mencapai tujuan keamanan informasi?",
+     "expected": null
+    },
+    {
+     "no": 6,
+     "group": "Klausul 7",
+     "text": "Apa yang harus dilakukan oleh organisasi untuk memastikan kompetensi sumber daya manusia yang dimiliki?",
+     "expected": null
+    },
+    {
+     "no": 7,
+     "group": "Klausul 7",
+     "text": "SDM dalam organisasi harus memiliki kesadaran tentang apa saja?",
+     "expected": null
+    },
+    {
+     "no": 8,
+     "group": "Klausul 7",
+     "text": "Dokumen-dokumen apa saja yang harus disiapkan oleh organisasi menurut klausul 7?",
+     "expected": null
+    },
+    {
+     "no": 9,
+     "group": "Klausul 7",
+     "text": "Berkaitan dengan pengendalian dokumen, kegiatan-kegiatan apa saja yang harus ditangani organisasi?",
+     "expected": null
+    },
+    {
+     "no": 10,
+     "group": "Klausul 7",
+     "text": "Pengendalian dokumen dibutuhkan dengan tujuan apa?",
+     "expected": null
+    },
+    {
+     "no": 11,
+     "group": "Klausul 8",
+     "text": "Kapan risk assessment harus dilakukan menurut klausul 8?",
+     "expected": null
+    },
+    {
+     "no": 12,
+     "group": "Klausul 8",
+     "text": "Dokumen-dokumen apa saja yang harus dimiliki oleh organisasi menurut klausul 8?",
+     "expected": null
+    },
+    {
+     "no": 13,
+     "group": "Klausul 9",
+     "text": "Apa saja yang harus ditentukan oleh organisasi terkait pemantauan, pengukuran, analisis, dan evaluasi?",
+     "expected": null
+    },
+    {
+     "no": 14,
+     "group": "Klausul 9",
+     "text": "Apa tujuan audit internal?",
+     "expected": null
+    },
+    {
+     "no": 15,
+     "group": "Klausul 9",
+     "text": "Apa saja yang harus dilakukan organisasi terkait audit internal?",
+     "expected": null
+    },
+    {
+     "no": 16,
+     "group": "Klausul 9",
+     "text": "Apa tujuan dari review manajemen?",
+     "expected": null
+    },
+    {
+     "no": 17,
+     "group": "Klausul 9",
+     "text": "Dokumen-dokumen apa saja yang harus disiapkan oleh organisasi terkait klausul 9?",
+     "expected": null
+    },
+    {
+     "no": 18,
+     "group": "Klausul 10",
+     "text": "Apa tujuan dari perbaikan berkelanjutan?",
+     "expected": null
+    },
+    {
+     "no": 19,
+     "group": "Klausul 10",
+     "text": "Apa yang harus dilakukan organisasi saat menemui ketidaksesuaian (nonconformity)?",
+     "expected": null
+    },
+    {
+     "no": 20,
+     "group": "Klausul 10",
+     "text": "Dokumen-dokumen apa saja yang harus disiapkan oleh organisasi terkait klausul 9?",
+     "expected": null
+    }
+   ]
+  },
+  {
+   "name": "Latihan Audit Plan (kasus UDN)",
+   "source": "Lampiran Tugas/Latihan Audit Plan/Latihan Audit Plan.docx (teks sama di work/notes/13.txt); teks kasus UDN ada di work/notes/10.txt slide 4 dan 5",
+   "format": "Latihan kelompok bermain peran sebagai tim auditor. Tiga tugas bertahap, semua dijawab dalam bentuk tabel: Tugas 1 Pre-audit Management (5 pertanyaan: alasan audit, pemohon dan auditee, tujuan, pihak terkait, hambatan). Tugas 2 Document Review (daftar minimal enam dokumen; per dokumen ditentukan informasi yang dicari, hal yang diperiksa, risiko bila tidak tersedia, pertanyaan klarifikasi). Tugas 3 Detailed Planning (tujuan, ruang lingkup, kriteria; minimal empat area periksa; metode per area; narasumber; metode dan jumlah sampel beserta alasan; jadwal satu hari; checklist minimal delapan pertanyaan). Mahasiswa memutuskan isi rencana audit dari situasi kasus dan informasi tambahan. Tidak ada kunci di dokumen tugas.",
+   "context_raw": [
+    "Studi kasus: Audit Keamanan Informasi SIA Universitas Digital Nusantara Universitas Digital Nusantara (UDN) menggunakan Sistem Informasi Akademik (SIA) untuk mengelola data mahasiswa, dosen, nilai, jadwal kuliah, dan administrasi akademik. SIA dikelola oleh UPT Teknologi Informasi dengan dukungan tiga administrator. Saat ini terdapat sekitar 1.500 akun pengguna yang terdiri dari mahasiswa, dosen, staf, dan administrator.",
+    "Studi kasus: Audit Keamanan Informasi SIA Universitas Digital Nusantara Pihak manajemen meminta audit internal karena terdapat beberapa kondisi: Seorang pegawai yang sudah mengundurkan diri diduga masih memiliki akun aktif. Belum diketahui apakah seluruh akun administrator telah ditinjau secara berkala. Organisasi memiliki SOP pengelolaan akun, tetapi belum diketahui apakah pelaksanaannya konsisten. Catatan backup tersedia, tetapi belum diketahui apakah proses pemulihan data pernah diuji. Audit sebelumnya pernah mencatat masalah penonaktifan akun pegawai. Auditor diberi waktu satu hari untuk melakukan pemeriksaan awal di UPT TIK."
+   ],
+   "items": [
+    {
+     "no": 1,
+     "group": "Informasi tambahan",
+     "text": "Gunakan studi kasus UDN. Informasi tambahan yang didapatkan:",
+     "expected": null
+    },
+    {
+     "no": 2,
+     "group": "Informasi tambahan",
+     "text": "Terdapat 12 pegawai yang telah keluar dari organisasi dalam enam bulan terakhir.",
+     "expected": null
+    },
+    {
+     "no": 3,
+     "group": "Informasi tambahan",
+     "text": "Dua akun administrator digunakan bersama oleh beberapa staf.",
+     "expected": null
+    },
+    {
+     "no": 4,
+     "group": "Informasi tambahan",
+     "text": "Belum ada bukti pengujian pemulihan backup selama satu tahun.",
+     "expected": null
+    },
+    {
+     "no": 5,
+     "group": "Informasi tambahan",
+     "text": "Pengelola SIA menyatakan bahwa seluruh prosedur sudah dilaksanakan dengan baik, tetapi belum dapat menunjukkan seluruh catatan pelaksanaannya.",
+     "expected": null
+    },
+    {
+     "no": 6,
+     "group": "Tugas 1: Pre-audit Management",
+     "text": "Apa alasan utama dilakukannya audit?",
+     "expected": null
+    },
+    {
+     "no": 7,
+     "group": "Tugas 1: Pre-audit Management",
+     "text": "Siapa pihak yang meminta audit dan siapa auditee?",
+     "expected": null
+    },
+    {
+     "no": 8,
+     "group": "Tugas 1: Pre-audit Management",
+     "text": "Apa tujuan audit yang paling tepat?",
+     "expected": null
+    },
+    {
+     "no": 9,
+     "group": "Tugas 1: Pre-audit Management",
+     "text": "Siapa saja pihak yang perlu dilibatkan?",
+     "expected": null
+    },
+    {
+     "no": 10,
+     "group": "Tugas 1: Pre-audit Management",
+     "text": "Apa saja kemungkinan hambatan dalam audit ini?",
+     "expected": null
+    },
+    {
+     "no": 11,
+     "group": "Tugas 2: Document Review",
+     "text": "Susun daftar minimal enam dokumen yang harus diminta sebelum audit.",
+     "expected": null
+    },
+    {
+     "no": 12,
+     "group": "Tugas 2: Document Review",
+     "text": "Informasi yang ingin diperoleh.",
+     "expected": null
+    },
+    {
+     "no": 13,
+     "group": "Tugas 2: Document Review",
+     "text": "Hal yang akan diperiksa.",
+     "expected": null
+    },
+    {
+     "no": 14,
+     "group": "Tugas 2: Document Review",
+     "text": "Risiko apabila dokumen tidak tersedia.",
+     "expected": null
+    },
+    {
+     "no": 15,
+     "group": "Tugas 2: Document Review",
+     "text": "Pertanyaan klarifikasi yang perlu disiapkan.",
+     "expected": null
+    },
+    {
+     "no": 16,
+     "group": "Tugas 3: Detailed Planning",
+     "text": "Tentukan tujuan, ruang lingkup, dan kriteria audit.",
+     "expected": null
+    },
+    {
+     "no": 17,
+     "group": "Tugas 3: Detailed Planning",
+     "text": "Tentukan minimal empat area pemeriksaan.",
+     "expected": null
+    },
+    {
+     "no": 18,
+     "group": "Tugas 3: Detailed Planning",
+     "text": "Tentukan metode audit untuk masing-masing area.",
+     "expected": null
+    },
+    {
+     "no": 19,
+     "group": "Tugas 3: Detailed Planning",
+     "text": "Tentukan narasumber yang akan diwawancarai.",
+     "expected": null
+    },
+    {
+     "no": 20,
+     "group": "Tugas 3: Detailed Planning",
+     "text": "Tentukan metode dan jumlah sampel yang akan diperiksa serta alasannya.",
+     "expected": null
+    },
+    {
+     "no": 21,
+     "group": "Tugas 3: Detailed Planning",
+     "text": "Susun jadwal audit satu hari.",
+     "expected": null
+    },
+    {
+     "no": 22,
+     "group": "Tugas 3: Detailed Planning",
+     "text": "Susun checklist dengan minimal delapan pertanyaan audit.",
+     "expected": null
+    }
+   ]
+  },
+  {
+   "name": "Simulasi Audit UCD",
+   "source": "Lampiran Tugas/Simulasi Audit/Studi Kasus Simulasi Audit.docx, Dokumen_Awal_Bukti_Audit_8_Kelompok_dengan_Wawancara.docx, TEMPLATE KERTAS KERJA AUDIT.docx (teks sama di work/notes/19.txt, 18.txt, 20.txt)",
+   "format": "Simulasi audit internal bermain peran di Universitas Cendekia Digital (fiktif). Delapan kelompok, masing-masing satu fokus audit (tabel Tim | Area | Kriteria rujukan awal). Auditor menerima paket dokumen awal (kebijakan atau prosedur, ekstrak register, ringkasan log) dan ringkasan wawancara pendahuluan, lalu menentukan sendiri bukti tambahan yang diminta (Lembar Permintaan Bukti Tambahan: No. | Bukti yang diminta | Alasan / hal yang diverifikasi | Kriteria terkait | Respons auditee) dan mengisi Kertas Kerja Audit E1 sampai E7: E1 Audit Plan (elemen: nama kelompok, organisasi, objective, scope, criteria, tanggal, metode, sampel, pembagian tugas, batasan), E2 Audit Checklist (No. | Kriteria / pertanyaan audit | Bukti yang diharapkan | Hasil / catatan, 8 baris), E3 Audit Evidence Log (ID bukti | Sumber / narasumber | Metode | Uraian bukti objektif | Verifikasi / catatan, EV-01 sampai EV-06), E4 Audit Finding Report (Finding ID, area, kategori Conformity / Nonconformity / OFI, kriteria, bukti objektif, pernyataan temuan, konfirmasi auditee), E5 Audit Summary Report, E6 catatan opening meeting, E7 catatan closing meeting. Keputusan utama: bukti mana yang cukup, apakah sebuah kondisi Conformity, Nonconformity (kriteria tidak dipenuhi dengan bukti objektif) atau OFI (peluang peningkatan, bukan pelanggaran). Dokumen secara eksplisit tidak memuat kunci; paket bukti sengaja berisi celah (kolom kosong, tanggal lama, sampel sebagian) yang harus ditelusuri, dan tidak boleh disimpulkan tanpa bukti lanjutan.",
+   "case_rules": [
+    "Aturan fasilitasi",
+    "Auditor hanya boleh menggunakan bukti yang disediakan atau diperoleh melalui pertanyaan selama simulasi.",
+    "Auditee tidak boleh mengarang bukti atau mengubah isi dokumen.",
+    "Auditee boleh memberikan jawaban bertahap; jangan membuka seluruh informasi tanpa ditanya.",
+    "Auditor harus melakukan triangulasi bila memungkinkan: membandingkan wawancara, dokumen, dan observasi.",
+    "Jangan menyimpulkan ketidaksesuaian hanya karena praktik dianggap kurang ideal. Harus ada kriteria yang tidak dipenuhi.",
+    "KASUS AUDITEE",
+    "1. Latar belakang organisasi",
+    "Universitas Cendekia Digital (UCD) adalah universitas swasta fiktif dengan 5.000 mahasiswa, 300 dosen dan tenaga kependidikan, satu pusat data, lima laboratorium komputer, jaringan Wi-Fi kampus, Sistem Informasi Akademik (SIAKAD), Learning Management System (LMS), serta sistem keuangan dan pembayaran mahasiswa.",
+    "UCD menyatakan telah menerapkan Information Security Management System (ISMS) berdasarkan ISO/IEC 27001:2022. Universitas menyelenggarakan audit internal untuk menilai apakah pengendalian keamanan informasi yang relevan telah diterapkan dan dijalankan sesuai kriteria yang ditetapkan.",
+    "2. Informasi awal organisasi",
+    "Dalam enam bulan terakhir terdapat beberapa keluhan terkait pengelolaan akun dan akses.",
+    "Sebagian perangkat kerja digunakan di luar kampus, termasuk perangkat pribadi.",
+    "Pengelolaan patch, log, backup, dan pelatihan keamanan dilakukan oleh unit TI.",
+    "Dokumen kebijakan dan prosedur tersedia, tetapi auditor perlu memverifikasi implementasinya.",
+    "Auditor tidak diberi tahu sebelumnya apakah terdapat ketidaksesuaian.",
+    "3. Aturan simulasi",
+    "Jalankan peran sesuai pembagian kelompok.",
+    "Auditor harus menjaga independensi, objektivitas, kerahasiaan, dan pendekatan berbasis bukti.",
+    "Auditee menjawab berdasarkan kartu rahasia dan bukti yang tersedia.",
+    "Auditor tidak boleh mengarahkan auditee untuk membuat bukti baru selama audit.",
+    "Setiap temuan harus menyebutkan kriteria, bukti objektif, dan pernyataan temuan.",
+    "Auditor harus mengonfirmasi fakta temuan kepada auditee sebelum closing meeting.",
+    "Auditor tidak bertanggung jawab merancang atau menentukan solusi teknis bagi auditee.",
+    "4. Delapan fokus audit",
+    "| Tim | Area | Kriteria rujukan awal |",
+    "| 1 | Access control & user management | Annex A.5.15, A.5.16, A.5.18 |",
+    "| 2 | Asset management | Annex A.5.9, A.5.10, A.5.11 |",
+    "| 3 | Human resource security | Annex A.6.2, A.6.3, A.6.5 |",
+    "| 4 | Physical security | Annex A.7.1, A.7.2, A.7.4 |",
+    "| 5 | Endpoint & malware protection | Annex A.8.1, A.8.7, A.8.8 |",
+    "| 6 | Logging & monitoring | Annex A.8.15, A.8.16 |",
+    "| 7 | Backup & business continuity | Annex A.8.13, A.5.30 |",
+    "| 8 | Network security & data protection | Annex A.8.20, A.8.21, A.8.24 |",
+    "Catatan: Nomor Annex A merupakan referensi kontrol yang mungkin relevan, bukan bukti otomatis bahwa suatu persyaratan telah dilanggar. Tim harus mengidentifikasi kriteria yang tepat, termasuk kebijakan/prosedur internal yang diberikan dalam paket kasus.",
+    "5. Tugas dan produk akhir",
+    "Audit Plan: tujuan, ruang lingkup, kriteria, metode, sampel, dan pembagian tugas.",
+    "Audit Checklist: pertanyaan audit dan bukti yang diharapkan.",
+    "Audit Evidence Log: sumber bukti, waktu, uraian, dan hasil verifikasi.",
+    "Audit Finding Report: conformity, nonconformity, dan OFI yang didukung bukti.",
+    "Audit Summary Report: ringkasan proses, batasan, kesimpulan, dan tindak lanjut proses audit.",
+    "6. Panduan klasifikasi hasil",
+    "| Kategori | Makna dalam latihan |",
+    "| Conformity | Bukti menunjukkan kriteria yang diperiksa telah dipenuhi. |",
+    "| Nonconformity (NC) | Bukti objektif menunjukkan persyaratan/kriteria audit tidak dipenuhi. |",
+    "| Opportunity for Improvement (OFI) | Peluang peningkatan yang tidak dinyatakan sebagai pelanggaran persyaratan. |",
+    "Dalam simulasi ini, target latihan adalah mengidentifikasi sekurang-kurangnya dua contoh conformity, dua calon nonconformity, dan satu OFI. Target ini bukan ketentuan ISO. Jangan memaksakan jumlah temuan apabila bukti tidak mendukung.",
+    "7. Contoh pertanyaan wawancara",
+    "Bisakah Bapak/Ibu menjelaskan proses yang berlaku?",
+    "Siapa yang bertanggung jawab dan siapa yang menyetujui proses tersebut?",
+    "Bagaimana organisasi memastikan proses dilakukan secara konsisten?",
+    "Bisakah ditunjukkan catatan atau bukti pelaksanaannya?",
+    "Seberapa sering aktivitas ini dilakukan dan bagaimana frekuensinya ditetapkan?",
+    "Bagaimana organisasi menangani pengecualian atau kejadian yang tidak sesuai prosedur?",
+    "Apakah catatan ini mewakili seluruh populasi atau hanya sampel?"
+   ],
+   "worksheet_template": [
+    "No Kelompok:",
+    "Anggota Kelompok:",
+    "…….",
+    "KERTAS KERJA AUDIT",
+    "E1. Audit Plan",
+    "| Elemen | Isian tim |",
+    "| Nama kelompok / auditor |  |",
+    "| Organisasi / unit yang diaudit | Universitas Cendekia Digital / __________________ |",
+    "| Audit objective |  |",
+    "| Audit scope |  |",
+    "| Audit criteria (termasuk dokumen internal) |  |",
+    "| Tanggal / waktu simulasi |  |",
+    "| Metode audit | ☐ Interview  ☐ Document review  ☐ Observation  ☐ Sampling |",
+    "| Sampel yang akan diperiksa |  |",
+    "| Pembagian tugas auditor |  |",
+    "| Batasan audit |  |",
+    "E2. Audit Checklist",
+    "| No. | Kriteria / pertanyaan audit | Bukti yang diharapkan | Hasil / catatan |",
+    "| 1 |  |  |  |",
+    "| 2 |  |  |  |",
+    "| 3 |  |  |  |",
+    "| 4 |  |  |  |",
+    "| 5 |  |  |  |",
+    "| 6 |  |  |  |",
+    "| 7 |  |  |  |",
+    "| 8 |  |  |  |",
+    "E3. Audit Evidence Log",
+    "| ID bukti | Sumber / narasumber | Metode | Uraian bukti objektif | Verifikasi / catatan |",
+    "| EV-01 |  |  |  |  |",
+    "| EV-02 |  |  |  |  |",
+    "| EV-03 |  |  |  |  |",
+    "| EV-04 |  |  |  |  |",
+    "| EV-05 |  |  |  |  |",
+    "| EV-06 |  |  |  |  |",
+    "E4. Audit Finding Report",
+    "| Komponen | Isian |",
+    "| Finding ID |  |",
+    "| Area / proses |  |",
+    "| Kategori | ☐ Conformity  ☐ Nonconformity  ☐ OFI |",
+    "| Kriteria / persyaratan |  |",
+    "| Bukti objektif |  |",
+    "| Pernyataan temuan (condition) |  |",
+    "| Konfirmasi auditee |  |",
+    "| Catatan auditor |  |",
+    "Panduan menulis NC: tuliskan kriteria yang berlaku, kondisi yang ditemukan, dan bukti objektif yang menunjukkan kesenjangan. Hindari kata-kata penilaian seperti 'buruk', 'tidak profesional', atau 'seharusnya lebih baik' tanpa kriteria dan bukti.",
+    "E5. Audit Summary Report",
+    "| Bagian | Isian |",
+    "| Tujuan dan ruang lingkup audit |  |",
+    "| Kriteria audit |  |",
+    "| Aktivitas audit yang dilakukan |  |",
+    "| Ringkasan conformity |  |",
+    "| Ringkasan nonconformity |  |",
+    "| Ringkasan OFI (jika ada) |  |",
+    "| Keterbatasan / sampling |  |",
+    "| Kesimpulan audit |  |",
+    "| Hal yang perlu ditindaklanjuti melalui proses organisasi |  |",
+    "E6. Catatan opening meeting",
+    "Perkenalan tim dan auditee",
+    "Tujuan dan ruang lingkup",
+    "Kriteria audit",
+    "Metode dan jadwal",
+    "Kerahasiaan dan akses bukti",
+    "Konfirmasi narahubung dan kesiapan",
+    "E7. Catatan closing meeting",
+    "Ringkasan proses audit dan batasan",
+    "Penyampaian temuan berbasis bukti",
+    "Kesempatan klarifikasi auditee",
+    "Kesimpulan audit",
+    "Penjelasan proses tindak lanjut dan batas waktu sesuai prosedur organisasi"
+   ],
+   "items": [
+    {
+     "no": 1,
+     "focus_row": "| 1 | Access control & user management | Annex A.5.15, A.5.16, A.5.18 |",
+     "text": "KELOMPOK 1 — ACCESS CONTROL & USER MANAGEMENT\nRuang lingkup: Pengelolaan identitas, pemberian, peninjauan, dan pencabutan akses SIAKAD.\nKriteria awal: Access Control Policy; Annex A.5.15, A.5.16, A.5.18\nAC-01 — Access Control Policy\n| Identitas | Informasi |\n| Organisasi | Universitas Cendekia Digital (UCD), fiktif |\n| Pemilik dokumen | Kepala Unit TI |\n| Versi/tanggal | 1.0 / 1 Oktober 2026 |\n| Status | Salinan simulasi |\n1) Akun dibuat berdasarkan permintaan resmi. 2) Hak akses mengikuti kebutuhan pekerjaan. 3) Akun pegawai berhenti dinonaktifkan maksimal 1×24 jam setelah tanggal efektif berhenti. 4) Hak akses ditinjau setiap enam bulan. 5) Akun administrator harus disetujui Kepala TI dan pemilik sistem.\nAC-02 — User Account List\n| Identitas | Informasi |\n| Organisasi | Universitas Cendekia Digital (UCD), fiktif |\n| Pemilik dokumen | Administrator SIAKAD |\n| Versi/tanggal | 1.0 / 1 Oktober 2026 |\n| Status | Salinan simulasi |\nUser ID\nUnit\nJenis akun\nStatus daftar\nCatatan\nDosen-014\nFakultas A\nDosen\nActive\nDitandai untuk pemeriksaan\nStaf-022\nBiro Akademik\nStaf\nActive\nDitandai untuk pemeriksaan\nStaf-031\nBiro Keuangan\nStaf\nActive\nDitandai untuk pemeriksaan\nAdmin-001\nUnit TI\nAdministrator\nActive\nPersetujuan tercatat\nAdmin-002\nUnit TI\nAdministrator\nActive\nPersetujuan tercatat\nAC-03 — HR Termination Summary\n| Identitas | Informasi |\n| Organisasi | Universitas Cendekia Digital (UCD), fiktif |\n| Pemilik dokumen | Unit SDM |\n| Versi/tanggal | 1.0 / 1 Oktober 2026 |\n| Status | Salinan simulasi |\nEmployee ID\nUnit\nTanggal efektif berhenti\nStatus\nEMP-014\nFakultas A\n21 September 2026\nSelesai\nEMP-022\nBiro Akademik\n14 September 2026\nSelesai\nEMP-031\nBiro Keuangan\n26 Agustus 2026\nSelesai\nAC-04 — Access Review Summary\n| Identitas | Informasi |\n| Organisasi | Universitas Cendekia Digital (UCD), fiktif |\n| Pemilik dokumen | Koordinator Keamanan Informasi |\n| Versi/tanggal | 1.0 / 1 Oktober 2026 |\n| Status | Salinan simulasi |\nElemen\nInformasi\nPeninjauan terakhir\n1 Februari 2026\nCakupan\nAkun SIAKAD dan administrator\nPelaksana\nAdministrator SIAKAD dan pemilik sistem\nJadwal berikutnya\nDirencanakan Agustus 2026\nHasil\nRingkasan hasil tidak dilampirkan pada salinan ini\nCatatan untuk auditor: Paket awal ini tidak memuat seluruh bukti operasional. Tentukan bukti tambahan yang diperlukan, alasan permintaan, dan kriteria yang ingin diverifikasi.",
+     "interview": "KELOMPOK 1 — ACCESS CONTROL & USER MANAGEMENT\n| Pihak | Pernyataan / pertanyaan |\n| Auditor | Bagaimana proses pemberian dan pencabutan akses pengguna SIAKAD dilakukan? |\n| IT Manager | Akses baru diberikan setelah ada permintaan dari unit kerja dan persetujuan pemilik sistem. Untuk pegawai yang berhenti, Unit SDM menyampaikan informasi kepada TI agar akun dinonaktifkan. |\n| Auditor | Bagaimana Unit TI memastikan informasi pegawai berhenti diterima tepat waktu? |\n| IT Manager | Informasi biasanya diterima melalui rekap dari SDM. Kami menindaklanjuti berdasarkan informasi yang masuk. |\n| Auditor | Apakah peninjauan hak akses dilakukan secara berkala? |\n| IT Staff | Peninjauan dilakukan dengan melihat daftar akun dan konfirmasi kepada pemilik sistem. Pelaksanaannya mengikuti jadwal unit, dan catatan review disimpan oleh koordinator. |\n| Catatan awal auditor | Wawancara belum membuktikan status akun terkini atau waktu pencabutan akses. Perlu meminta bukti status akun, log/tiket pencabutan, alur notifikasi SDM–TI, serta catatan review terbaru. |\nPengingat bagi auditor: catat siapa yang diwawancarai, waktu wawancara, konteks jawaban, dan bukti yang perlu diverifikasi. Jangan memperlakukan pernyataan wawancara sebagai bukti tunggal apabila diperlukan konfirmasi tambahan.",
+     "expected": null
+    },
+    {
+     "no": 2,
+     "focus_row": "| 2 | Asset management | Annex A.5.9, A.5.10, A.5.11 |",
+     "text": "KELOMPOK 2 — ASSET MANAGEMENT\nRuang lingkup: Inventaris, pemilik, peminjaman, penggunaan, dan pengembalian aset TI.\nKriteria awal: Asset Management Procedure; Annex A.5.9, A.5.10, A.5.11\nAM-01 — Asset Management Procedure\n| Identitas | Informasi |\n| Organisasi | Universitas Cendekia Digital (UCD), fiktif |\n| Pemilik dokumen | Manajer Infrastruktur TI |\n| Versi/tanggal | 1.0 / 1 Oktober 2026 |\n| Status | Salinan simulasi |\n1) Seluruh aset TI harus dicatat dalam register. 2) Setiap aset memiliki ID, pemilik, lokasi, dan status. 3) Perubahan pengguna/lokasi diperbarui maksimal lima hari kerja. 4) Peminjaman memakai formulir yang disetujui. 5) Pengembalian aset pegawai keluar diverifikasi.\nAM-02 — Asset Register Extract\n| Identitas | Informasi |\n| Organisasi | Universitas Cendekia Digital (UCD), fiktif |\n| Pemilik dokumen | Administrator Aset |\n| Versi/tanggal | 1.0 / 1 Oktober 2026 |\n| Status | Salinan simulasi |\nAsset ID\nJenis/serial\nPemilik/unit\nLokasi\nStatus\nLT-001\nLaptop/UCD-LT-1001\nBiro Akademik\nKampus\nDigunakan\nLT-002\nLaptop/UCD-LT-1002\nFakultas A\nKampus\nDigunakan\nLT-003\nLaptop/UCD-LT-1003\nUnit TI\nKampus\nDigunakan\nLT-004\nLaptop/UCD-LT-1004\nBiro Keuangan\nKampus\nDigunakan\nLT-005\nLaptop/UCD-LT-1005\nFakultas B\nKampus\nDipinjamkan\nLT-006\nLaptop/UCD-LT-1006\nUnit TI\nKampus\nCadangan\nAM-03 — Loan Register Extract\n| Identitas | Informasi |\n| Organisasi | Universitas Cendekia Digital (UCD), fiktif |\n| Pemilik dokumen | Petugas Inventaris |\n| Versi/tanggal | 1.0 / 1 Oktober 2026 |\n| Status | Salinan simulasi |\nFormulir\nSerial number\nPeminjam\nTanggal pinjam\nRencana kembali\nLOAN-026\nUCD-LT-1005\nDosen Fak. B\n3 Okt 2026\n17 Okt 2026\nLOAN-027\nUCD-LT-1011\nDosen Fak. A\n5 Okt 2026\n19 Okt 2026\nLOAN-028\nUCD-LT-1012\nStaf Akademik\n6 Okt 2026\n20 Okt 2026\nAM-04 — Employee Exit Checklist\n| Identitas | Informasi |\n| Organisasi | Universitas Cendekia Digital (UCD), fiktif |\n| Pemilik dokumen | Unit SDM |\n| Versi/tanggal | 1.0 / 1 Oktober 2026 |\n| Status | Salinan simulasi |\nPegawai\nPengembalian laptop\nKartu akses\nVerifikasi TI\nEMP-044\nDitandatangani\nDitandatangani\nDitandatangani\nEMP-052\nBelum ditandatangani\nDitandatangani\nBelum ditandatangani\nEMP-061\nBelum ditandatangani\nDitandatangani\nBelum ditandatangani\nCatatan untuk auditor: Paket awal ini tidak memuat seluruh bukti operasional. Tentukan bukti tambahan yang diperlukan, alasan permintaan, dan kriteria yang ingin diverifikasi.",
+     "interview": "KELOMPOK 2 — ASSET MANAGEMENT\n| Pihak | Pernyataan / pertanyaan |\n| Auditor | Bagaimana universitas memastikan seluruh perangkat TI tercatat dalam inventaris? |\n| IT Manager | Unit TI memiliki register aset utama. Beberapa unit juga mengelola daftar peminjaman atau daftar kerja untuk memantau perangkat yang sedang digunakan. |\n| Auditor | Bagaimana perubahan pengguna atau lokasi perangkat diperbarui? |\n| IT Staff | Biasanya pengguna menghubungi petugas inventaris ketika perangkat berpindah. Informasi tersebut kemudian diperbarui pada daftar yang digunakan petugas. |\n| Auditor | Bagaimana proses pengembalian aset ketika pegawai berhenti? |\n| IT Manager | SDM menggunakan exit checklist dan meminta konfirmasi dari TI untuk perangkat yang menjadi tanggung jawab pegawai. |\n| Catatan awal auditor | Perlu memastikan apakah daftar lokal direkonsiliasi dengan register utama, memeriksa keberadaan aset yang tercantum pada loan register, dan memverifikasi status pengembalian aset pegawai keluar. |\nPengingat bagi auditor: catat siapa yang diwawancarai, waktu wawancara, konteks jawaban, dan bukti yang perlu diverifikasi. Jangan memperlakukan pernyataan wawancara sebagai bukti tunggal apabila diperlukan konfirmasi tambahan.",
+     "expected": null
+    },
+    {
+     "no": 3,
+     "focus_row": "| 3 | Human resource security | Annex A.6.2, A.6.3, A.6.5 |",
+     "text": "KELOMPOK 3 — HUMAN RESOURCE SECURITY\nRuang lingkup: Kesadaran, pelatihan keamanan informasi, onboarding, dan proses pegawai keluar.\nKriteria awal: HR Security Procedure; Annex A.6.2, A.6.3, A.6.5\nHR-01 — Security Awareness Procedure\n| Identitas | Informasi |\n| Organisasi | Universitas Cendekia Digital (UCD), fiktif |\n| Pemilik dokumen | Manajer SDM |\n| Versi/tanggal | 1.0 / 1 Oktober 2026 |\n| Status | Salinan simulasi |\n1) Seluruh pegawai wajib mengikuti pelatihan keamanan minimal sekali setahun. 2) Pegawai baru mendapat pengarahan keamanan saat onboarding. 3) SDM menyimpan catatan peserta, materi, tanggal, dan evaluasi. 4) Atasan unit memantau penyelesaian pelatihan.\nHR-02 — Annual Training Attendance\n| Identitas | Informasi |\n| Organisasi | Universitas Cendekia Digital (UCD), fiktif |\n| Pemilik dokumen | Staf Pengembangan SDM |\n| Versi/tanggal | 1.0 / 1 Oktober 2026 |\n| Status | Salinan simulasi |\nKategori\nSampel\nAda catatan hadir\nBelum ada catatan\nDosen\n40\n29\n11\nTenaga kependidikan\n60\n43\n17\nTotal\n100\n72\n28\nHR-03 — New Employee Onboarding\n| Identitas | Informasi |\n| Organisasi | Universitas Cendekia Digital (UCD), fiktif |\n| Pemilik dokumen | Staf Rekrutmen |\n| Versi/tanggal | 1.0 / 1 Oktober 2026 |\n| Status | Salinan simulasi |\nID pegawai\nTanggal mulai\nOrientasi umum\nPengarahan keamanan\nNEW-101\n1 Agu 2026\nSelesai\nSelesai\nNEW-102\n15 Agu 2026\nSelesai\nSelesai\nNEW-103\n1 Sep 2026\nSelesai\nBelum tercatat\nNEW-104\n15 Sep 2026\nSelesai\nSelesai\nNEW-105\n1 Okt 2026\nSelesai\nBelum tercatat\nHR-04 — Employment Agreement Clause\n| Identitas | Informasi |\n| Organisasi | Universitas Cendekia Digital (UCD), fiktif |\n| Pemilik dokumen | Unit SDM |\n| Versi/tanggal | 1.0 / 1 Oktober 2026 |\n| Status | Salinan simulasi |\nKlausul pada lima kontrak sampel menyatakan pegawai wajib menjaga kerahasiaan informasi selama bekerja dan setelah hubungan kerja berakhir sesuai perjanjian.\nCatatan untuk auditor: Paket awal ini tidak memuat seluruh bukti operasional. Tentukan bukti tambahan yang diperlukan, alasan permintaan, dan kriteria yang ingin diverifikasi.",
+     "interview": "KELOMPOK 3 — HUMAN RESOURCE SECURITY\n| Pihak | Pernyataan / pertanyaan |\n| Auditor | Bagaimana pelatihan kesadaran keamanan informasi diberikan kepada pegawai? |\n| HR Manager | Pelatihan diselenggarakan secara berkala. Undangan disampaikan kepada seluruh unit dan materi disediakan oleh tim keamanan informasi. |\n| Auditor | Bagaimana universitas memantau pegawai yang belum mengikuti pelatihan? |\n| HR Manager | SDM mengumpulkan daftar kehadiran dari penyelenggara dan unit kerja. Data tersebut menjadi dasar rekap pelatihan tahunan. |\n| Auditor | Bagaimana pengarahan keamanan diberikan kepada pegawai baru? |\n| Staf SDM | Pengarahan termasuk dalam rangkaian onboarding. Checklist onboarding digunakan untuk mencatat penyelesaian setiap materi. |\n| Catatan awal auditor | Undangan pelatihan tidak dengan sendirinya membuktikan penyelesaian pelatihan. Perlu rekonsiliasi daftar pegawai, catatan kehadiran, materi, dan checklist onboarding. |\nPengingat bagi auditor: catat siapa yang diwawancarai, waktu wawancara, konteks jawaban, dan bukti yang perlu diverifikasi. Jangan memperlakukan pernyataan wawancara sebagai bukti tunggal apabila diperlukan konfirmasi tambahan.",
+     "expected": null
+    },
+    {
+     "no": 4,
+     "focus_row": "| 4 | Physical security | Annex A.7.1, A.7.2, A.7.4 |",
+     "text": "KELOMPOK 4 — PHYSICAL SECURITY\nRuang lingkup: Pengamanan ruang server, kontrol akses fisik, pencatatan pengunjung, dan pemantauan.\nKriteria awal: Physical Security Policy; Annex A.7.1, A.7.2, A.7.4\nPS-01 — Data Center Access Procedure\n| Identitas | Informasi |\n| Organisasi | Universitas Cendekia Digital (UCD), fiktif |\n| Pemilik dokumen | Manajer Infrastruktur TI |\n| Versi/tanggal | 1.0 / 1 Oktober 2026 |\n| Status | Salinan simulasi |\n1) Ruang server merupakan area terbatas. 2) Akses hanya bagi personel pada daftar otorisasi. 3) Pengunjung/vendor wajib dicatat dan didampingi personel berwenang. 4) Rekaman akses dan pemantauan ditinjau sesuai jadwal.\nPS-02 — Authorized Access List\n| Identitas | Informasi |\n| Organisasi | Universitas Cendekia Digital (UCD), fiktif |\n| Pemilik dokumen | Manajer Infrastruktur |\n| Versi/tanggal | 1.0 / 1 Oktober 2026 |\n| Status | Salinan simulasi |\nID\nUnit\nStatus otorisasi\nPemberi persetujuan\nIT-001\nUnit TI\nAktif\nKepala Unit TI\nIT-002\nUnit TI\nAktif\nKepala Unit TI\nIT-003\nUnit TI\nAktif\nKepala Unit TI\nSEC-001\nKeamanan\nAktif\nKepala Unit TI\nSEC-002\nKeamanan\nAktif\nKepala Unit TI\nNET-001\nJaringan\nAktif\nKepala Unit TI\nPS-03 — Visitor Log Extract\n| Identitas | Informasi |\n| Organisasi | Universitas Cendekia Digital (UCD), fiktif |\n| Pemilik dokumen | Petugas Keamanan |\n| Versi/tanggal | 1.0 / 1 Oktober 2026 |\n| Status | Salinan simulasi |\nTanggal\nPengunjung/vendor\nTujuan\nPendamping\nMasuk/keluar\n2 Okt\nR. Putra/Vendor A\nPemeliharaan server\nIT-002\n09.00/10.10\n5 Okt\nM. Sari/Vendor B\nPemeriksaan UPS\nKosong\n10.15/11.00\n8 Okt\nA. Wijaya/Vendor A\nPemeriksaan jaringan\nKosong\n13.00/14.20\n11 Okt\nD. Kurnia/Vendor C\nPenggantian perangkat\nKosong\n09.30/10.45\n14 Okt\nT. Hadi/Vendor A\nPemeliharaan server\nIT-001\n14.00/15.00\nPS-04 — CCTV Maintenance Log\n| Identitas | Informasi |\n| Organisasi | Universitas Cendekia Digital (UCD), fiktif |\n| Pemilik dokumen | Petugas Sarana |\n| Versi/tanggal | 1.0 / 1 Oktober 2026 |\n| Status | Salinan simulasi |\nTanggal\nLokasi kamera\nHasil\nPetugas\n1 Agu 2026\nPintu ruang server\nBerfungsi\nTeknisi A\n1 Sep 2026\nPintu ruang server\nBerfungsi\nTeknisi A\n1 Okt 2026\nPintu ruang server\nBerfungsi\nTeknisi B\nCatatan untuk auditor: Paket awal ini tidak memuat seluruh bukti operasional. Tentukan bukti tambahan yang diperlukan, alasan permintaan, dan kriteria yang ingin diverifikasi.",
+     "interview": "KELOMPOK 4 — PHYSICAL SECURITY\n| Pihak | Pernyataan / pertanyaan |\n| Auditor | Bagaimana akses ke ruang server dikendalikan? |\n| IT Manager | Akses diberikan kepada personel yang telah disetujui. Petugas keamanan juga membantu memantau akses ke area pusat data. |\n| Auditor | Bagaimana kunjungan vendor atau pihak eksternal dicatat? |\n| Petugas Keamanan | Pengunjung mengisi visitor log, menyampaikan tujuan kunjungan, dan menghubungi unit yang akan menerima kunjungan. |\n| Auditor | Bagaimana universitas memastikan pengunjung didampingi selama berada di area terbatas? |\n| IT Manager | Unit penerima kunjungan bertanggung jawab mendampingi vendor. Catatan kunjungan tersedia pada petugas keamanan. |\n| Catatan awal auditor | Perlu mencocokkan visitor log dengan bukti pendampingan, daftar otorisasi, dan bila diperlukan catatan akses pintu atau CCTV. Kolom kosong belum otomatis membuktikan tidak ada pendamping. |\nPengingat bagi auditor: catat siapa yang diwawancarai, waktu wawancara, konteks jawaban, dan bukti yang perlu diverifikasi. Jangan memperlakukan pernyataan wawancara sebagai bukti tunggal apabila diperlukan konfirmasi tambahan.",
+     "expected": null
+    },
+    {
+     "no": 5,
+     "focus_row": "| 5 | Endpoint & malware protection | Annex A.8.1, A.8.7, A.8.8 |",
+     "text": "KELOMPOK 5 — ENDPOINT & MALWARE PROTECTION\nRuang lingkup: Perlindungan endpoint, malware, patch, dan kerentanan teknis.\nKriteria awal: Endpoint Security Standard; Annex A.8.1, A.8.7, A.8.8\nEP-01 — Endpoint Security Standard\n| Identitas | Informasi |\n| Organisasi | Universitas Cendekia Digital (UCD), fiktif |\n| Pemilik dokumen | Manajer Infrastruktur TI |\n| Versi/tanggal | 1.0 / 1 Oktober 2026 |\n| Status | Salinan simulasi |\n1) Laptop universitas menggunakan endpoint protection terpusat. 2) Status proteksi dan pembaruan dipantau. 3) Perangkat yang tidak melaporkan status ditindaklanjuti untuk memastikan status keamanannya.\nEP-02 — Endpoint Dashboard Summary\n| Identitas | Informasi |\n| Organisasi | Universitas Cendekia Digital (UCD), fiktif |\n| Pemilik dokumen | Administrator Endpoint |\n| Versi/tanggal | 1.0 / 1 Oktober 2026 |\n| Status | Salinan simulasi |\nStatus\nJumlah dari sampel 50\nCatatan\nProteksi aktif dan melapor\n46\nStatus diterima dalam 30 hari\nTidak melapor >30 hari\n4\nPerlu verifikasi\nTotal\n50\nSampel dashboard\nEP-03 — Patch Report\n| Identitas | Informasi |\n| Organisasi | Universitas Cendekia Digital (UCD), fiktif |\n| Pemilik dokumen | Manajer Infrastruktur |\n| Versi/tanggal | 1.0 / 1 Oktober 2026 |\n| Status | Salinan simulasi |\nServer\nPatch kritis disetujui\nTanggal persetujuan\nStatus\nCatatan\nSRV-01\nPATCH-C-101\n1 Okt 2026\nTerpasang\n—\nSRV-02\nPATCH-C-102\n1 Okt 2026\nTerpasang\n—\nSRV-03\nPATCH-C-103\n1 Okt 2026\nBelum\nJadwal pemeliharaan\nSRV-04\nPATCH-C-104\n25 Sep 2026\nBelum\nMenunggu jadwal\nEP-04 — Vulnerability Scan Summary\n| Identitas | Informasi |\n| Organisasi | Universitas Cendekia Digital (UCD), fiktif |\n| Pemilik dokumen | Analis Keamanan |\n| Versi/tanggal | 1.0 / 1 Oktober 2026 |\n| Status | Salinan simulasi |\nID\nAset\nRisiko\nStatus tiket\nVUL-021\nSRV-01\nTinggi\nAda\nVUL-022\nSRV-02\nSedang\nAda\nVUL-023\nSRV-03\nTinggi\nTidak tercantum\nVUL-024\nSRV-04\nSedang\nTidak tercantum\nCatatan untuk auditor: Paket awal ini tidak memuat seluruh bukti operasional. Tentukan bukti tambahan yang diperlukan, alasan permintaan, dan kriteria yang ingin diverifikasi.",
+     "interview": "KELOMPOK 5 — ENDPOINT & MALWARE PROTECTION\n| Pihak | Pernyataan / pertanyaan |\n| Auditor | Bagaimana status keamanan laptop dan endpoint dipantau? |\n| IT Manager | Tim menggunakan dashboard pengelolaan endpoint untuk memantau status perlindungan dan perangkat yang melapor. |\n| Auditor | Apa tindak lanjut jika perangkat tidak mengirim status? |\n| IT Staff | Kami memeriksa konektivitas dan status perangkat. Perangkat yang lama tidak melapor perlu dikonfirmasi kepada unit pemilik. |\n| Auditor | Bagaimana pembaruan keamanan server dikelola? |\n| IT Manager | Pembaruan mengikuti prosedur patch management. Jadwal pemasangan mempertimbangkan persetujuan perubahan dan jadwal pemeliharaan. |\n| Catatan awal auditor | Perlu memeriksa status aktual endpoint yang tidak melapor, tenggat patch yang berlaku, bukti pengecualian/penundaan, serta tiket tindak lanjut vulnerability. |\nPengingat bagi auditor: catat siapa yang diwawancarai, waktu wawancara, konteks jawaban, dan bukti yang perlu diverifikasi. Jangan memperlakukan pernyataan wawancara sebagai bukti tunggal apabila diperlukan konfirmasi tambahan.",
+     "expected": null
+    },
+    {
+     "no": 6,
+     "focus_row": "| 6 | Logging & monitoring | Annex A.8.15, A.8.16 |",
+     "text": "KELOMPOK 6 — LOGGING & MONITORING\nRuang lingkup: Pembuatan, penyimpanan, peninjauan, dan tindak lanjut log.\nKriteria awal: Logging and Monitoring Procedure; Annex A.8.15, A.8.16\nLM-01 — Logging and Monitoring Procedure\n| Identitas | Informasi |\n| Organisasi | Universitas Cendekia Digital (UCD), fiktif |\n| Pemilik dokumen | Koordinator Keamanan |\n| Versi/tanggal | 1.0 / 1 Oktober 2026 |\n| Status | Salinan simulasi |\n1) Sistem kritis menghasilkan log relevan. 2) Log ditinjau setiap minggu. 3) Hasil review, anomali, dan eskalasi dicatat. 4) Gangguan sumber log dilaporkan dan ditindaklanjuti.\nLM-02 — Log Review Checklist Register\n| Identitas | Informasi |\n| Organisasi | Universitas Cendekia Digital (UCD), fiktif |\n| Pemilik dokumen | Petugas Monitoring |\n| Versi/tanggal | 1.0 / 1 Oktober 2026 |\n| Status | Salinan simulasi |\nPeriode\nChecklist tersedia\nReviewer\nCatatan\nMinggu 1 Jan\nYa\nAnalis A\nLengkap\nMinggu 2 Jan\nYa\nAnalis A\nLengkap\nMinggu 3 Jan\nYa\nAnalis B\nLengkap\nMinggu 4 Jan\nYa\nAnalis B\nLengkap\nFebruari\nTidak tercantum\n—\n—\nMaret\nTidak tercantum\n—\n—\nLM-03 — SIEM Source Status\n| Identitas | Informasi |\n| Organisasi | Universitas Cendekia Digital (UCD), fiktif |\n| Pemilik dokumen | Administrator SIEM |\n| Versi/tanggal | 1.0 / 1 Oktober 2026 |\n| Status | Salinan simulasi |\nSumber\nStatus ringkasan\nCatatan\nSIAKAD\nTerhubung\nLog diterima\nFirewall\nTerhubung\nLog diterima\nLMS\nTerputus\nGangguan tercatat 18 hari\nDatabase\nTerhubung\nLog diterima\nLM-04 — Security Event Ticket Summary\n| Identitas | Informasi |\n| Organisasi | Universitas Cendekia Digital (UCD), fiktif |\n| Pemilik dokumen | Koordinator Keamanan |\n| Versi/tanggal | 1.0 / 1 Oktober 2026 |\n| Status | Salinan simulasi |\nTicket\nKejadian\nTanggal\nStatus\nSEC-101\nAnomali login berulang\n8 Okt 2026\nDitutup setelah verifikasi\nSEC-104\nLogin dari lokasi tidak biasa\n10 Okt 2026\nDitutup setelah verifikasi\nCatatan untuk auditor: Paket awal ini tidak memuat seluruh bukti operasional. Tentukan bukti tambahan yang diperlukan, alasan permintaan, dan kriteria yang ingin diverifikasi.",
+     "interview": "KELOMPOK 6 — LOGGING & MONITORING\n| Pihak | Pernyataan / pertanyaan |\n| Auditor | Bagaimana log sistem kritis ditinjau? |\n| IT Manager | Log dikumpulkan melalui sistem monitoring. Tim melakukan pemeriksaan berkala dan menindaklanjuti aktivitas yang dianggap tidak biasa. |\n| Auditor | Bagaimana hasil pemeriksaan didokumentasikan? |\n| IT Staff | Hasil review dicatat menggunakan checklist atau tiket jika ditemukan kejadian yang perlu ditindaklanjuti. |\n| Auditor | Apa yang dilakukan jika salah satu sumber log tidak mengirimkan data? |\n| IT Manager | Tim perlu memeriksa koneksi sumber log dan melakukan tindak lanjut kepada pengelola sistem terkait. |\n| Catatan awal auditor | Pernyataan bahwa review dilakukan berkala perlu diverifikasi dengan checklist, jadwal dan penugasan reviewer, tiket gangguan sumber log, serta bukti tindak lanjut. |\nPengingat bagi auditor: catat siapa yang diwawancarai, waktu wawancara, konteks jawaban, dan bukti yang perlu diverifikasi. Jangan memperlakukan pernyataan wawancara sebagai bukti tunggal apabila diperlukan konfirmasi tambahan.",
+     "expected": null
+    },
+    {
+     "no": 7,
+     "focus_row": "| 7 | Backup & business continuity | Annex A.8.13, A.5.30 |",
+     "text": "KELOMPOK 7 — BACKUP & BUSINESS CONTINUITY\nRuang lingkup: Backup, pengamanan salinan, uji pemulihan, dan kesinambungan layanan.\nKriteria awal: Backup Procedure dan BCP; Annex A.8.13, A.5.30\nBC-01 — Backup and Restore Policy\n| Identitas | Informasi |\n| Organisasi | Universitas Cendekia Digital (UCD), fiktif |\n| Pemilik dokumen | Manajer Infrastruktur |\n| Versi/tanggal | 1.0 / 1 Oktober 2026 |\n| Status | Salinan simulasi |\n1) Database SIAKAD dibackup setiap hari. 2) Salinan mingguan disimpan di lokasi/media terpisah. 3) Restore test dilakukan minimal setiap enam bulan. 4) Kegagalan backup dicatat dan ditindaklanjuti.\nBC-02 — Backup Job Summary\n| Identitas | Informasi |\n| Organisasi | Universitas Cendekia Digital (UCD), fiktif |\n| Pemilik dokumen | Administrator Sistem |\n| Versi/tanggal | 1.0 / 1 Oktober 2026 |\n| Status | Salinan simulasi |\nPeriode\nJumlah job\nBerhasil\nGagal\nCatatan\n30 hari terakhir\n30\n29\n1\nAda nomor tiket; status retry tidak ditampilkan\nBC-03 — Restore Test Register\n| Identitas | Informasi |\n| Organisasi | Universitas Cendekia Digital (UCD), fiktif |\n| Pemilik dokumen | Administrator Database |\n| Versi/tanggal | 1.0 / 1 Oktober 2026 |\n| Status | Salinan simulasi |\nTanggal uji terakhir\nSistem\nHasil register\nCatatan\n11 Nov 2025\nDatabase SIAKAD\nBerhasil\nLaporan detail tidak dilampirkan\nBC-04 — Offsite Backup Register\n| Identitas | Informasi |\n| Organisasi | Universitas Cendekia Digital (UCD), fiktif |\n| Pemilik dokumen | Petugas Pusat Data |\n| Versi/tanggal | 1.0 / 1 Oktober 2026 |\n| Status | Salinan simulasi |\nMinggu\nTanggal kirim\nLokasi\nBukti penerimaan\n1\n4 Okt 2026\nLokasi terpisah\nAda\n2\n11 Okt 2026\nLokasi terpisah\nAda\n3\n18 Okt 2026\nLokasi terpisah\nAda\n4\n25 Okt 2026\nLokasi terpisah\nAda\nCatatan untuk auditor: Paket awal ini tidak memuat seluruh bukti operasional. Tentukan bukti tambahan yang diperlukan, alasan permintaan, dan kriteria yang ingin diverifikasi.",
+     "interview": "KELOMPOK 7 — BACKUP & BUSINESS CONTINUITY\n| Pihak | Pernyataan / pertanyaan |\n| Auditor | Bagaimana backup sistem akademik dilaksanakan? |\n| IT Manager | Backup database dijalankan terjadwal. Tim memantau laporan job dan menindaklanjuti jika ada kegagalan. |\n| Auditor | Bagaimana universitas memastikan backup dapat dipulihkan? |\n| IT Staff | Tim melakukan restore test sesuai jadwal. Hasilnya dicatat dan disimpan oleh administrator sistem. |\n| Auditor | Apakah salinan backup disimpan terpisah? |\n| IT Manager | Salinan tertentu dikirim ke lokasi penyimpanan terpisah dan penerimaannya dicatat. |\n| Catatan awal auditor | Keberhasilan job backup belum membuktikan pemulihan dapat dilakukan. Perlu meminta detail job gagal/retry, laporan restore test terbaru, bukti penyimpanan terpisah, dan catatan latihan kesinambungan. |\nPengingat bagi auditor: catat siapa yang diwawancarai, waktu wawancara, konteks jawaban, dan bukti yang perlu diverifikasi. Jangan memperlakukan pernyataan wawancara sebagai bukti tunggal apabila diperlukan konfirmasi tambahan.",
+     "expected": null
+    },
+    {
+     "no": 8,
+     "focus_row": "| 8 | Network security & data protection | Annex A.8.20, A.8.21, A.8.24 |",
+     "text": "KELOMPOK 8 — NETWORK SECURITY & DATA PROTECTION\nRuang lingkup: Keamanan jaringan, firewall, dokumentasi topologi, dan enkripsi.\nKriteria awal: Network Security Standard; Annex A.8.20, A.8.21, A.8.24\nND-01 — Network Security Standard\n| Identitas | Informasi |\n| Organisasi | Universitas Cendekia Digital (UCD), fiktif |\n| Pemilik dokumen | Manajer Jaringan |\n| Versi/tanggal | 1.0 / 1 Oktober 2026 |\n| Status | Salinan simulasi |\n1) Jaringan dikelola sesuai kebutuhan bisnis dan risiko. 2) Akses dibatasi sesuai kebutuhan. 3) Setiap aturan firewall memiliki pemilik, alasan bisnis, dan persetujuan. 4) Aturan ditinjau berkala. 5) Diagram diperbarui setelah perubahan signifikan.\nND-02 — Firewall Rule Export\n| Identitas | Informasi |\n| Organisasi | Universitas Cendekia Digital (UCD), fiktif |\n| Pemilik dokumen | Administrator Jaringan |\n| Versi/tanggal | 1.0 / 1 Oktober 2026 |\n| Status | Salinan simulasi |\nRule\nSumber/tujuan\nTujuan bisnis\nPemilik\nReview terakhir\nFW-001\nInternet→Portal\nPortal publik\nUnit Aplikasi\n1 Sep 2026\nFW-002\nAdmin→Server\nAdministrasi server\nUnit TI\n1 Sep 2026\nFW-003\nLab→Internet\nInternet lab\nKosong\n1 Sep 2026\nFW-004\nStaff→SIAKAD\nAplikasi akademik\nBiro Akademik\nKosong\nFW-005\nVendor VPN→Server\nPemeliharaan\nKosong\nKosong\nFW-006\nFinance→Payment\nPembayaran\nBiro Keuangan\n1 Sep 2026\nND-03 — Network Diagram Register\n| Identitas | Informasi |\n| Organisasi | Universitas Cendekia Digital (UCD), fiktif |\n| Pemilik dokumen | Manajer Jaringan |\n| Versi/tanggal | 1.0 / 1 Oktober 2026 |\n| Status | Salinan simulasi |\nDokumen\nTanggal revisi\nPerubahan terakhir\nCatatan\nNetwork Topology UCD\n18 April 2025\nSegmentasi lab Agustus 2026\nDiagram belum menunjukkan segmentasi terbaru\nND-04 — TLS Configuration Summary\n| Identitas | Informasi |\n| Organisasi | Universitas Cendekia Digital (UCD), fiktif |\n| Pemilik dokumen | Administrator Aplikasi |\n| Versi/tanggal | 1.0 / 1 Oktober 2026 |\n| Status | Salinan simulasi |\nRingkasan konfigurasi portal SIAKAD menyatakan penggunaan konfigurasi TLS sesuai baseline keamanan internal. Rincian teknis dan hasil pengujian tidak dilampirkan pada salinan awal.\nCatatan untuk auditor: Paket awal ini tidak memuat seluruh bukti operasional. Tentukan bukti tambahan yang diperlukan, alasan permintaan, dan kriteria yang ingin diverifikasi.",
+     "interview": "KELOMPOK 8 — NETWORK SECURITY & DATA PROTECTION\n| Pihak | Pernyataan / pertanyaan |\n| Auditor | Bagaimana aturan firewall dibuat dan disetujui? |\n| Network Manager | Perubahan aturan diajukan melalui proses change management. Aturan seharusnya memiliki alasan bisnis dan persetujuan. |\n| Auditor | Bagaimana aturan firewall ditinjau dan dipastikan masih diperlukan? |\n| Network Staff | Tim jaringan melakukan pemeriksaan aturan berdasarkan kebutuhan layanan dan perubahan yang terjadi. |\n| Auditor | Bagaimana diagram jaringan diperbarui ketika ada perubahan topologi? |\n| Network Manager | Perubahan jaringan didokumentasikan oleh tim. Diagram digunakan sebagai referensi konfigurasi dan pemeliharaan. |\n| Catatan awal auditor | Perlu meminta daftar rule lengkap, pemilik dan alasan bisnis, bukti review, tiket perubahan, serta diagram terkini. Ringkasan konfigurasi TLS juga perlu didukung hasil pemeriksaan yang sesuai. |\nPengingat bagi auditor: catat siapa yang diwawancarai, waktu wawancara, konteks jawaban, dan bukti yang perlu diverifikasi. Jangan memperlakukan pernyataan wawancara sebagai bukti tunggal apabila diperlukan konfirmasi tambahan.",
+     "expected": null
+    }
+   ]
+  }
+ ]
+}

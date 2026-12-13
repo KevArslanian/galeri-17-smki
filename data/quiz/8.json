@@ -1,0 +1,71 @@
+[
+ {
+  "id": "w6-084",
+  "desk": 8,
+  "bagian": "Menuliskan kasus sebagai temuan audit",
+  "type": "temuan",
+  "q": "Kasus P–17: pegawai berhenti 3 Mei pukul 08.00, dan log sistem mencatat akun nonaktif 4 Mei pukul 12.00, padahal kebijakan simulasi membatasi 24 jam. Bila disusun dengan empat unsur temuan, kalimat 'log mencatat penonaktifan setelah 28 jam' adalah unsur ...",
+  "o": [
+   "Kriteria",
+   "Bukti",
+   "Kesenjangan",
+   "Kondisi"
+  ],
+  "a": 3,
+  "e": "Kondisi adalah fakta yang ditemukan auditor dari pemeriksaan, yaitu penonaktifan setelah 28 jam. Kriteria adalah batas 24 jam, buktinya data SDM dan log akun, dan kesenjangannya keterlambatan 4 jam.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 27 sampai 28"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru"
+ },
+ {
+  "id": "w6-085",
+  "desk": 8,
+  "bagian": "Alasan persetujuan dan kartu belum cukup",
+  "type": "temuan",
+  "q": "Untuk temuan kasus P–17, bukti mana yang paling tepat dicantumkan agar waktu penonaktifan akun dapat dipertanggungjawabkan?",
+  "o": [
+   "Persetujuan atasan pukul 10.00 dan bukti pengembalian kartu fisik",
+   "Pernyataan administrator bahwa akun sudah nonaktif tepat waktu",
+   "Data SDM tentang waktu berhenti dan log perubahan status akun",
+   "Kebijakan simulasi yang membatasi penonaktifan dalam 24 jam"
+  ],
+  "a": 2,
+  "e": "Waktu berhenti dicatat data SDM dan waktu perubahan status akun dicatat log sistem, seperti bukti pada contoh temuan slide dosen. Persetujuan atasan dan kartu fisik tidak menunjukkan kapan akun nonaktif, sedangkan batas 24 jam adalah kriteria.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 21, 28"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru"
+ },
+ {
+  "id": "w6-086",
+  "desk": 8,
+  "bagian": "Hitungan waktu pada kasus P–17",
+  "type": "temuan",
+  "q": "Data kasus P–17: pegawai berhenti 3 Mei pukul 08.00, persetujuan atasan pukul 10.00, akun nonaktif 4 Mei pukul 12.00, dan batas kebijakan 24 jam sejak pegawai berhenti. Kesenjangan yang tepat ditulis adalah ...",
+  "o": [
+   "Akun terlambat 28 jam dari batas kebijakan",
+   "Akun terlambat 4 jam dari batas 24 jam",
+   "Akun terlambat 2 jam karena batas dihitung dari persetujuan atasan",
+   "Tidak ada kesenjangan karena akun nonaktif pada hari berikutnya"
+  ],
+  "a": 1,
+  "e": "Batas 24 jam dihitung dari saat pegawai berhenti, sehingga jatuh pada 4 Mei pukul 08.00, dan akun yang nonaktif pukul 12.00 terlambat 4 jam. Angka 28 jam adalah lama total sampai penonaktifan dan termasuk kondisi.",
+  "src": [
+   {
+    "k": "audit11",
+    "at": "slide 27 sampai 28"
+   }
+  ],
+  "kind": "latihan",
+  "asal": "baru"
+ }
+]

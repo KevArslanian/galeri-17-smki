@@ -1,0 +1,162 @@
+{
+ "id": 3,
+ "title": "Annex A dan Statement of Applicability",
+ "inti": "Annex A memuat 93 kontrol dalam empat tema sebagai daftar periksa untuk klausul 6.1.3. *Statement of Applicability* (SoA) mencatat setiap kontrol yang berlaku atau tidak berlaku, alasannya, dan sejauh mana kontrol itu sudah diterapkan. Keempat tema dibahas satu kontrol demi satu kontrol, dari A.5.1 sampai A.8.34.",
+ "bagian": [
+  {
+   "h": "Annex A sebagai daftar periksa klausul 6.1.3",
+   "kind": "dosen",
+   "part": null,
+   "p": [
+    "Annex A adalah lampiran normatif ISO/IEC 27001:2022 yang berisi Tabel A.1, yaitu rujukan kontrol keamanan informasi yang diturunkan dari ISO/IEC 27002:2022 klausul 5 sampai 8 dan dipakai bersama klausul 6.1.3. Pada klausul itu organisasi lebih dahulu menentukan kontrol yang diperlukan, lalu membandingkannya dengan Annex A untuk memastikan tidak ada kontrol penting yang terlewat. Daftar Annex A tidak lengkap, sehingga kontrol tambahan boleh dimasukkan. Seluruhnya terdapat 93 kontrol dalam empat tema: *Organizational*, *People*, *Physical*, dan *Technological*."
+   ],
+   "sumber": [
+    {
+     "k": "annexa",
+     "at": "hlm. 1"
+    },
+    {
+     "k": "iso27001",
+     "at": "hlm. 4"
+    },
+    {
+     "k": "week2",
+     "at": "hlm. 13"
+    },
+    {
+     "k": "studisoa",
+     "at": "hlm. 2"
+    }
+   ]
+  },
+  {
+   "h": "Tema Organisasi dan tema Orang",
+   "kind": "dosen",
+   "part": 0,
+   "p": [
+    "Tema Organisasi (nomor 5) mencakup kontrol 5.1 sampai 5.37, antara lain kebijakan, peran dan tanggung jawab, inventaris aset, klasifikasi informasi, pengendalian akses, hubungan dengan pemasok, penggunaan layanan *cloud*, penanganan insiden, kelangsungan bisnis, dan kepatuhan hukum. Tema Orang (nomor 6) mencakup kontrol 6.1 sampai 6.8: penyaringan calon pegawai, syarat kerja, pelatihan, proses disipliner, tanggung jawab setelah hubungan kerja berakhir, perjanjian kerahasiaan, kerja jarak jauh, dan pelaporan peristiwa."
+   ],
+   "sumber": [
+    {
+     "k": "annexa",
+     "at": "hlm. 1 sampai 4"
+    }
+   ]
+  },
+  {
+   "h": "Tema Fisik dan tema Teknologi",
+   "kind": "dosen",
+   "part": 2,
+   "p": [
+    "Tema Fisik (nomor 7) mencakup kontrol 7.1 sampai 7.14: batas keamanan fisik, akses masuk, pengamanan ruangan, pemantauan, perlindungan dari ancaman lingkungan, meja bersih dan layar bersih, penempatan peralatan, media penyimpanan, utilitas pendukung, pemeliharaan, dan pembuangan peralatan. Tema Teknologi (nomor 8) mencakup kontrol 8.1 sampai 8.34, antara lain perangkat pengguna, hak akses istimewa, autentikasi, perlindungan terhadap *malware*, pencadangan, pencatatan log, keamanan jaringan, kriptografi, pengembangan yang aman, dan manajemen perubahan."
+   ],
+   "sumber": [
+    {
+     "k": "annexa",
+     "at": "hlm. 4 sampai 8"
+    }
+   ]
+  },
+  {
+   "h": "Isi dan dasar penyusunan SoA",
+   "kind": "dosen",
+   "part": 3,
+   "p": [
+    "Menurut klausul 6.1.3 d, SoA memuat kontrol yang diperlukan, alasan pemilihannya, status penerapannya, dan alasan bila ada kontrol Annex A yang tidak dipilih. Slide Pertemuan 7 menyebut SoA sebagai dokumen yang mendaftar seluruh kontrol Annex A dan menyatakan apakah tiap kontrol berlaku, dengan pembenaran untuk yang berlaku maupun yang tidak, serta apakah kontrol itu sudah diterapkan penuh, sebagian, atau belum sama sekali. Penyusunannya mempertimbangkan klausul 4.1 dan 4.2, hasil penilaian risiko, kebutuhan bisnis, dan kebutuhan hukum."
+   ],
+   "sumber": [
+    {
+     "k": "soa",
+     "at": "hlm. 2, 4"
+    },
+    {
+     "k": "iso27001",
+     "at": "hlm. 4 sampai 5"
+    }
+   ]
+  },
+  {
+   "h": "Templat SoA dan kasus FintechPintar",
+   "kind": "dosen",
+   "part": 3,
+   "p": [
+    "FintechPintar adalah perusahaan rintisan *peer-to-peer lending* di Jakarta yang memproses data pribadi sensitif seperti KTP, NPWP, dan slip gaji, dengan sistem yang berjalan di infrastruktur AWS. Perusahaan memiliki 35 karyawan, termasuk 12 pengembang dan 8 staf layanan pelanggan, dan memutuskan mengadopsi ISO/IEC 27001:2022. Kasusnya memuat lima kondisi: kerja jarak jauh, keamanan cloud dan aset, keamanan fisik, insiden dan kepatuhan hukum, serta hubungan dengan pemasok.",
+    "Mahasiswa memilih kontrol Annex A yang mewakili keempat tema, lalu mengisi templat dengan nomor dan judul kontrol, status penerapan, justifikasi yang dikaitkan langsung dengan kondisi perusahaan, dan status implementasi: Belum Diterapkan, Sebagian Diterapkan, atau Sudah Diterapkan Penuh. Sheet pertama templat memuat satu baris contoh yang sudah terisi, dengan justifikasi berupa tiga butir bernomor yang masing-masing menyebut kondisi nyata perusahaan. Sheet kedua memuat nama Indonesia seluruh kontrol."
+   ],
+   "sumber": [
+    {
+     "k": "studisoa",
+     "at": "hlm. 1 sampai 2"
+    },
+    {
+     "k": "templatesoa",
+     "at": "sheet 1 sampai 2"
+    }
+   ]
+  },
+  {
+   "h": "Dari kondisi nyata ke baris SoA",
+   "kind": "penalaran",
+   "part": 3,
+   "p": [
+    "Keberlakuan dan status implementasi menjawab dua pertanyaan yang berbeda. Keberlakuan menjawab apakah organisasi memerlukan kontrol itu, berdasarkan risiko, kebutuhan bisnis, dan kewajiban hukum. Status implementasi menjawab sejauh mana kontrol itu sudah berjalan saat ini. Karena itu kontrol yang diperlukan tetapi belum dijalankan tetap dicatat berlaku dengan status Belum Diterapkan.",
+    "Sebagai contoh, kontrol 8.17 meminta jam sistem pengolahan informasi diselaraskan dengan sumber waktu yang disetujui, agar peristiwa keamanan dari banyak sistem dapat dikorelasikan dan dianalisis, menurut slide Annex 8. Bila dua server sebuah organisasi memiliki jam berbeda sehingga urutan kejadian pada log tidak pasti, barisnya ditulis *Applicable*, justifikasinya menyebut kondisi itu, dan statusnya Belum Diterapkan sampai ada sumber waktu bersama. Kasus FintechPintar dikerjakan dengan langkah yang sama: baca kondisi, cari laci tema, baca teks dan tujuan kontrol, lalu isi keempat kolom."
+   ],
+   "sumber": [
+    {
+     "k": "annexa",
+     "at": "hlm. 6"
+    },
+    {
+     "k": "annex68",
+     "at": "hlm. 52"
+    }
+   ]
+  }
+ ],
+ "istilah": [
+  {
+   "t": "Annex A",
+   "d": "Lampiran normatif ISO/IEC 27001:2022 berisi Tabel A.1, rujukan kontrol keamanan informasi yang dipakai bersama klausul 6.1.3.",
+   "k": "annexa",
+   "at": "hlm. 1"
+  },
+  {
+   "t": "Kontrol (*control*)",
+   "d": "Satu butir pada Tabel A.1 yang menyatakan apa yang harus dilakukan organisasi, misalnya 5.1 tentang kebijakan keamanan informasi.",
+   "k": "annexa",
+   "at": "hlm. 1"
+  },
+  {
+   "t": "Tema kontrol",
+   "d": "Pengelompokan kontrol Annex A: Organizational (5), People (6), Physical (7), dan Technological (8).",
+   "k": "annexa",
+   "at": "hlm. 1 sampai 8"
+  },
+  {
+   "t": "SoA (*Statement of Applicability*)",
+   "d": "Dokumen yang mendaftar kontrol Annex A, keberlakuannya, pembenarannya, dan status penerapannya, sesuai klausul 6.1.3 d.",
+   "k": "soa",
+   "at": "hlm. 2"
+  },
+  {
+   "t": "*Applicable* dan *Not Applicable*",
+   "d": "Keputusan apakah suatu kontrol berlaku bagi organisasi. Keduanya wajib disertai pembenaran.",
+   "k": "soa",
+   "at": "hlm. 2"
+  },
+  {
+   "t": "Justifikasi kelayakan (*rationale*)",
+   "d": "Alasan memilih kontrol, dikaitkan langsung dengan kondisi nyata organisasi.",
+   "k": "studisoa",
+   "at": "hlm. 2"
+  },
+  {
+   "t": "Status implementasi",
+   "d": "Sejauh mana kontrol berjalan: Belum Diterapkan, Sebagian Diterapkan, atau Sudah Diterapkan Penuh.",
+   "k": "studisoa",
+   "at": "hlm. 2"
+  }
+ ],
+ "lanjut": "Meja berikutnya memulai bagian audit: setelah SMKI dirancang, audit memeriksa apakah kontrol dijalankan sesuai pernyataannya, dimulai dari rencana audit yang berisi tujuan, ruang lingkup, dan kriteria."
+}

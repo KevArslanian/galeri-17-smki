@@ -1,0 +1,1820 @@
+{
+ "desk": 3,
+ "room": "B3",
+ "note": "OpenRail and LiftFolio stay at their end state on this desk, so every beat lists them. sel = folio index (annex.json order, -1 none), impl = B35 status 0/1/2 (omit = parked), cmp = B36 folio 0 closed to 1 open.",
+ "beats": [
+  [
+   {
+    "cam": "CAM_B31_s01",
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": -1
+    },
+    "why": "four rail cards A.5 to A.8 with 37, 8, 14 and 34 controls; 93 controls in four themes"
+   }
+  ],
+  [
+   {
+    "cam": "CAM_B31_s02",
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 0
+    },
+    "why": "rails A.5 and A.6: spine codes 5.1 to 5.37 and 6.1 to 6.8; A.5.1 raised",
+    "part": 0
+   }
+  ],
+  [
+   {
+    "cam": "CAM_B31_s03",
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 59
+    },
+    "why": "rails A.7 and A.8: spine codes 7.1 to 7.14 and 8.1 to 8.34; A.8.1 raised",
+    "part": 3
+   }
+  ],
+  [
+   {
+    "cam": "CAM_B31_s02",
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": -1
+    },
+    "why": "rail overview for a section lead"
+   },
+   {
+    "frame": "B32_Folio_000",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 0
+    },
+    "why": "folio A.5.1 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_001",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 1
+    },
+    "why": "folio A.5.2 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_002",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 2
+    },
+    "why": "folio A.5.3 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_003",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 3
+    },
+    "why": "folio A.5.4 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_004",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 4
+    },
+    "why": "folio A.5.5 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_005",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 5
+    },
+    "why": "folio A.5.6 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_006",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 6
+    },
+    "why": "folio A.5.7 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_007",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 7
+    },
+    "why": "folio A.5.8 lifted and framed"
+   }
+  ],
+  [
+   {
+    "frame": "B32_Folio_008",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 8
+    },
+    "why": "folio A.5.9 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_009",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 9
+    },
+    "why": "folio A.5.10 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_010",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 10
+    },
+    "why": "folio A.5.11 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_011",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 11
+    },
+    "why": "folio A.5.12 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_012",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 12
+    },
+    "why": "folio A.5.13 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_013",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 13
+    },
+    "why": "folio A.5.14 lifted and framed"
+   }
+  ],
+  [
+   {
+    "cam": "CAM_B31_s02",
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": -1
+    },
+    "why": "rail overview for a section lead"
+   },
+   {
+    "frame": "B32_Folio_014",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 14
+    },
+    "why": "folio A.5.15 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_015",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 15
+    },
+    "why": "folio A.5.16 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_016",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 16
+    },
+    "why": "folio A.5.17 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_017",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 17
+    },
+    "why": "folio A.5.18 lifted and framed"
+   }
+  ],
+  [
+   {
+    "cam": "CAM_B31_s02",
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": -1
+    },
+    "why": "rail overview for a section lead"
+   },
+   {
+    "frame": "B32_Folio_018",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 18
+    },
+    "why": "folio A.5.19 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_019",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 19
+    },
+    "why": "folio A.5.20 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_020",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 20
+    },
+    "why": "folio A.5.21 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_021",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 21
+    },
+    "why": "folio A.5.22 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_022",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 22
+    },
+    "why": "folio A.5.23 lifted and framed"
+   }
+  ],
+  [
+   {
+    "frame": "B32_Folio_023",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 23
+    },
+    "why": "folio A.5.24 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_023",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 23
+    },
+    "why": "folio A.5.24 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_024",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 24
+    },
+    "why": "folio A.5.25 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_025",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 25
+    },
+    "why": "folio A.5.26 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_026",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 26
+    },
+    "why": "folio A.5.27 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_027",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 27
+    },
+    "why": "folio A.5.28 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_028",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 28
+    },
+    "why": "folio A.5.29 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_029",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 29
+    },
+    "why": "folio A.5.30 lifted and framed"
+   }
+  ],
+  [
+   {
+    "frame": "B32_Folio_030",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 30
+    },
+    "why": "folio A.5.31 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_030",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 30
+    },
+    "why": "folio A.5.31 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_031",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 31
+    },
+    "why": "folio A.5.32 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_032",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 32
+    },
+    "why": "folio A.5.33 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_033",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 33
+    },
+    "why": "folio A.5.34 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_034",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 34
+    },
+    "why": "folio A.5.35 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_035",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 35
+    },
+    "why": "folio A.5.36 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_036",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 36
+    },
+    "why": "folio A.5.37 lifted and framed"
+   }
+  ],
+  [
+   {
+    "cam": "CAM_B31_s02",
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": -1
+    },
+    "why": "rail overview for a section lead"
+   },
+   {
+    "frame": "B32_Folio_037",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 37
+    },
+    "why": "folio A.6.1 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_038",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 38
+    },
+    "why": "folio A.6.2 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_039",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 39
+    },
+    "why": "folio A.6.3 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_040",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 40
+    },
+    "why": "folio A.6.4 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_041",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 41
+    },
+    "why": "folio A.6.5 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_042",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 42
+    },
+    "why": "folio A.6.6 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_043",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 43
+    },
+    "why": "folio A.6.7 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_044",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 44
+    },
+    "why": "folio A.6.8 lifted and framed"
+   }
+  ],
+  [
+   {
+    "cam": "CAM_B31_s03",
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": -1
+    },
+    "why": "rail overview for a section lead"
+   },
+   {
+    "frame": "B32_Folio_045",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 45
+    },
+    "why": "folio A.7.1 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_046",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 46
+    },
+    "why": "folio A.7.2 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_047",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 47
+    },
+    "why": "folio A.7.3 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_048",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 48
+    },
+    "why": "folio A.7.4 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_049",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 49
+    },
+    "why": "folio A.7.5 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_050",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 50
+    },
+    "why": "folio A.7.6 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_051",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 51
+    },
+    "why": "folio A.7.7 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_052",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 52
+    },
+    "why": "folio A.7.8 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_053",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 53
+    },
+    "why": "folio A.7.9 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_054",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 54
+    },
+    "why": "folio A.7.10 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_055",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 55
+    },
+    "why": "folio A.7.11 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_056",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 56
+    },
+    "why": "folio A.7.12 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_057",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 57
+    },
+    "why": "folio A.7.13 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_058",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 58
+    },
+    "why": "folio A.7.14 lifted and framed"
+   }
+  ],
+  [
+   {
+    "cam": "CAM_B31_s03",
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": -1
+    },
+    "why": "rail overview for a section lead"
+   },
+   {
+    "frame": "B32_Folio_059",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 59
+    },
+    "why": "folio A.8.1 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_060",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 60
+    },
+    "why": "folio A.8.2 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_061",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 61
+    },
+    "why": "folio A.8.3 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_062",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 62
+    },
+    "why": "folio A.8.4 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_063",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 63
+    },
+    "why": "folio A.8.5 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_064",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 64
+    },
+    "why": "folio A.8.6 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_065",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 65
+    },
+    "why": "folio A.8.7 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_066",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 66
+    },
+    "why": "folio A.8.8 lifted and framed"
+   }
+  ],
+  [
+   {
+    "frame": "B32_Folio_067",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 67
+    },
+    "why": "folio A.8.9 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_068",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 68
+    },
+    "why": "folio A.8.10 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_069",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 69
+    },
+    "why": "folio A.8.11 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_070",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 70
+    },
+    "why": "folio A.8.12 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_071",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 71
+    },
+    "why": "folio A.8.13 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_072",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 72
+    },
+    "why": "folio A.8.14 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_073",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 73
+    },
+    "why": "folio A.8.15 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_074",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 74
+    },
+    "why": "folio A.8.16 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_075",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 75
+    },
+    "why": "folio A.8.17 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_076",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 76
+    },
+    "why": "folio A.8.18 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_077",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 77
+    },
+    "why": "folio A.8.19 lifted and framed"
+   }
+  ],
+  [
+   {
+    "frame": "B32_Folio_078",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 78
+    },
+    "why": "folio A.8.20 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_079",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 79
+    },
+    "why": "folio A.8.21 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_080",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 80
+    },
+    "why": "folio A.8.22 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_081",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 81
+    },
+    "why": "folio A.8.23 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_082",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 82
+    },
+    "why": "folio A.8.24 lifted and framed"
+   }
+  ],
+  [
+   {
+    "frame": "B32_Folio_083",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 83
+    },
+    "why": "folio A.8.25 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_084",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 84
+    },
+    "why": "folio A.8.26 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_085",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 85
+    },
+    "why": "folio A.8.27 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_086",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 86
+    },
+    "why": "folio A.8.28 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_087",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 87
+    },
+    "why": "folio A.8.29 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_088",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 88
+    },
+    "why": "folio A.8.30 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_089",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 89
+    },
+    "why": "folio A.8.31 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_090",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 90
+    },
+    "why": "folio A.8.32 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_091",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 91
+    },
+    "why": "folio A.8.33 lifted and framed"
+   },
+   {
+    "frame": "B32_Folio_092",
+    "dir": [
+     0.951,
+     0.49,
+     0.309
+    ],
+    "pad": 1.15,
+    "play": [
+     "OpenRail",
+     "LiftFolio"
+    ],
+    "set": {
+     "sel": 92
+    },
+    "why": "folio A.8.34 lifted and framed"
+   }
+  ],
+  [
+   {
+    "cam": "CAM_B34_s01",
+    "play": [
+     "OpenRail",
+     "LiftFolio",
+     "SlideDecision"
+    ],
+    "set": {
+     "sel": -1
+    },
+    "why": "SoA sheet: six columns, decision column marked by the plate, status scale beside it"
+   }
+  ],
+  [
+   {
+    "cam": "CAM_B36_s01",
+    "play": [
+     "OpenRail",
+     "LiftFolio",
+     "SlideDecision"
+    ],
+    "set": {
+     "cmp": 1
+    },
+    "why": "practice folio open: FintechPintar profile and the five case conditions, quoted"
+   },
+   {
+    "cam": "CAM_B34_s02",
+    "play": [
+     "OpenRail",
+     "LiftFolio",
+     "SlideDecision"
+    ],
+    "set": {
+     "impl": 1
+    },
+    "why": "example row A.8.5: Applicable, three numbered justifications, marker on Sebagian Diterapkan"
+   }
+  ],
+  [
+   {
+    "cam": "CAM_B34_s02",
+    "play": [
+     "OpenRail",
+     "LiftFolio",
+     "SlideDecision"
+    ],
+    "set": {
+     "impl": 1
+    },
+    "why": "same view: two separate devices, the plate on Applicable (keberlakuan) and the marker on the quoted row's Sebagian Diterapkan (status implementasi)"
+   },
+   {
+    "cam": "CAM_B33_s01",
+    "play": [
+     "OpenRail",
+     "LiftFolio",
+     "SlideDecision"
+    ],
+    "set": {
+     "sel": 75
+    },
+    "why": "control sheet A.8.17 flat on the clipboard: control text, purpose and the Annex 8 slide note; sel 75 also raises folio A.8.17 in rail A.8, outside this frame",
+    "part": 3
+   }
+  ]
+ ]
+}

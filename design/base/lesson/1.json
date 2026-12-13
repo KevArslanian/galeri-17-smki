@@ -1,0 +1,155 @@
+{
+ "id": 1,
+ "title": "Rekam Akademik dan Tiga Aspek Keamanan Informasi",
+ "inti": "Rekam akademik mahasiswa adalah aset informasi yang dijaga dari tiga sisi: siapa yang boleh mengaksesnya (kerahasiaan), apakah isinya tetap benar (integritas), dan apakah dapat dipakai saat diperlukan (ketersediaan). SMKI mengatur penjagaan itu dengan proses manajemen risiko. Materi ini juga memuat istilah dasar ISO/IEC 27000, keluarga standarnya, regulasi di Indonesia, serta klausul 4 dan 5.",
+ "bagian": [
+  {
+   "h": "Informasi adalah aset yang punya siklus hidup",
+   "kind": "dosen",
+   "part": null,
+   "p": [
+    "Slide Pertemuan 1 menyebut informasi sebagai pengetahuan atau data yang bernilai bagi organisasi, sehingga harus dilindungi seperti aset bisnis penting lainnya. Informasi memiliki lima bentuk: tercetak di kertas, tersimpan secara elektronik di komputer, tablet, atau ponsel, dikirim lewat pos atau email, tampil dalam audio, video, atau gambar, dan diucapkan dalam percakapan. Standar ISO 27002 yang dikutip slide menuntut perlindungan yang memadai apa pun bentuknya, selama siklus hidup informasi itu.",
+    "Siklus hidup informasi adalah alur kegiatan sejak informasi dibuat sampai dibuang. Di sepanjang alur itu informasi disimpan, diproses, dikirim, disalin, dan akhirnya dihapus. Penyimpanannya dapat berupa *softcopy* atau *hardcopy*, termasuk di *cloud*, hard disk, dan laci. Informasi juga dapat dipakai untuk tujuan yang sah maupun yang tidak sah, dan pada akhirnya dapat hilang atau rusak."
+   ],
+   "sumber": [
+    {
+     "k": "week1",
+     "at": "hlm. 4, 37"
+    }
+   ]
+  },
+  {
+   "h": "SMKI menjaga tiga aspek melalui pengelolaan risiko",
+   "kind": "dosen",
+   "part": null,
+   "p": [
+    "Sistem manajemen keamanan informasi (SMKI, atau *information security management system*) menjaga kerahasiaan, integritas, dan ketersediaan informasi dengan menerapkan proses manajemen risiko, sekaligus memberi keyakinan kepada pihak berkepentingan bahwa risiko dikelola secara memadai. Slide menegaskan bahwa ISO/IEC 27001 pada dasarnya berurusan dengan risiko. Tujuan penerapannya adalah menghindari kegagalan keamanan yang merugikan operasional, keuangan, reputasi, dan hukum, serta menumbuhkan keyakinan pemangku kepentingan.",
+    "Persyaratan ISO/IEC 27001:2022 tersusun dalam tujuh komponen yang disebut *high level structure* (HLS): konteks organisasi, kepemimpinan, perencanaan, dukungan, operasi, evaluasi kinerja, dan peningkatan. Klausul 4 meminta organisasi mengenali isu internal dan eksternal, kebutuhan pihak berkepentingan, serta ruang lingkup SMKI. Klausul 5 meminta pimpinan puncak menunjukkan komitmen, menetapkan kebijakan keamanan informasi, dan membagi tugas serta wewenang. Slide struktur menempatkan ketujuh komponen itu pada empat tahap siklus PDCA (*Plan*, *Do*, *Check*, *Act*); pemetaan tiap klausul dijabarkan pada bagian klausul 4 dan 5 di bawah."
+   ],
+   "sumber": [
+    {
+     "k": "week1",
+     "at": "hlm. 10, 25, 27"
+    },
+    {
+     "k": "week1",
+     "at": "hlm. 44 sampai 45, 47 sampai 59"
+    }
+   ]
+  },
+  {
+   "h": "Kerahasiaan menyangkut siapa yang boleh mengakses",
+   "kind": "dosen",
+   "part": 0,
+   "p": [
+    "Slide kegagalan keamanan memakai data mahasiswa sebagai contoh. Pada aspek kerahasiaan, dampaknya berupa data mahasiswa yang dapat diakses pihak yang tidak berwenang dan dapat dipakai tanpa persetujuan. Slide istilah melengkapinya: *confidential information* adalah informasi yang tidak dimaksudkan untuk tersedia atau dibuka bagi individu, entitas, atau proses yang tidak berwenang. Kerahasiaan karenanya berkaitan dengan siapa yang boleh membaca dan memakai informasi."
+   ],
+   "sumber": [
+    {
+     "k": "week2",
+     "at": "hlm. 20"
+    },
+    {
+     "k": "week1",
+     "at": "hlm. 15"
+    }
+   ]
+  },
+  {
+   "h": "Integritas dan pengubahan informasi",
+   "kind": "dosen",
+   "part": 1,
+   "p": [
+    "Pada aspek integritas, dosen menuliskan dampak berupa turunnya tingkat kepercayaan mahasiswa yang berujung pada kerusakan reputasi institusi atau perusahaan. Definisi pelanggaran keamanan informasi pada slide istilah menyebut pengubahan (*alteration*) informasi yang dilindungi sebagai salah satu bentuknya, di samping penghancuran, kehilangan, pengungkapan, dan akses."
+   ],
+   "sumber": [
+    {
+     "k": "week2",
+     "at": "hlm. 20"
+    },
+    {
+     "k": "week1",
+     "at": "hlm. 15"
+    }
+   ]
+  },
+  {
+   "h": "Ketersediaan menyangkut informasi yang dapat dipakai",
+   "kind": "dosen",
+   "part": 2,
+   "p": [
+    "Pada aspek ketersediaan, contoh dosen menyebut data mahasiswa yang tidak diperbarui dan data mahasiswa yang tidak tersedia. Slide istilah mendefinisikan *disruption* sebagai kejadian, terduga atau tidak, yang menyebabkan penyimpangan negatif dari penyampaian produk dan layanan sesuai tujuan organisasi. Slide ancaman umum menyebut sejumlah sumber gangguan, antara lain kegagalan sistem atau jaringan, bencana alam, kebakaran, dan perangkat lunak berbahaya."
+   ],
+   "sumber": [
+    {
+     "k": "week2",
+     "at": "hlm. 20"
+    },
+    {
+     "k": "week1",
+     "at": "hlm. 5 sampai 7, 15"
+    }
+   ]
+  },
+  {
+   "h": "Menentukan aspek yang terganggu pada satu kejadian",
+   "kind": "penalaran",
+   "part": null,
+   "p": [
+    "Penentuan aspek dimulai dari pertanyaan apa yang berubah pada informasi. Bila yang berubah adalah siapa yang dapat membaca atau memakainya, aspek utamanya kerahasiaan. Bila isinya menjadi berbeda dari data yang sah karena diubah tanpa hak, aspek utamanya integritas. Slide tidak merumuskan integritas dalam satu kalimat, sehingga rumusan ini adalah pembacaan buku ini dari dampak kepercayaan dan definisi pelanggaran pada slide. Bila informasi ada tetapi tidak dapat dipakai saat diperlukan, aspek utamanya ketersediaan.",
+    "Satu kejadian dapat mengenai lebih dari satu aspek. Akses tanpa hak, misalnya, sering disusul perubahan data, sehingga kerahasiaan dan integritas terganggu bersama. Karena itu pilih satu aspek utama berdasarkan akibat yang paling langsung, lalu catat aspek lain yang mungkin ikut terdampak. Pada latihan meja ini, pilih C, I, atau A untuk setiap kejadian lalu periksa pilihan itu. Di meja layanan arsip, filter privasi berputar untuk kerahasiaan, lembar rekaman disejajarkan untuk integritas, dan pembaca arsip tersendat untuk ketersediaan."
+   ]
+  }
+ ],
+ "istilah": [
+  {
+   "t": "Aset informasi",
+   "d": "Pengetahuan atau data yang bernilai bagi organisasi, baik tercetak, elektronik, dikirim, tampil sebagai media, maupun lisan.",
+   "k": "week1",
+   "at": "hlm. 4"
+  },
+  {
+   "t": "SMKI (*ISMS*)",
+   "d": "Bagian dari sistem manajemen yang menjaga kerahasiaan, integritas, dan ketersediaan informasi melalui proses manajemen risiko.",
+   "k": "week1",
+   "at": "hlm. 10, 25"
+  },
+  {
+   "t": "Kerahasiaan (*confidentiality*)",
+   "d": "Informasi tidak dibuka bagi pihak yang tidak berwenang. Contoh dosen: data mahasiswa diakses pihak yang tidak berwenang.",
+   "k": "week2",
+   "at": "hlm. 20"
+  },
+  {
+   "t": "Integritas (*integrity*)",
+   "d": "Terjaganya isi informasi dari perubahan tanpa hak, menurut pembacaan buku ini. Contoh dosen: kepercayaan mahasiswa turun dan reputasi institusi rusak.",
+   "k": "week2",
+   "at": "hlm. 20"
+  },
+  {
+   "t": "Ketersediaan (*availability*)",
+   "d": "Informasi dapat dipakai saat diperlukan. Contoh dosen: data mahasiswa tidak diperbarui atau tidak tersedia.",
+   "k": "week2",
+   "at": "hlm. 20"
+  },
+  {
+   "t": "Ancaman (*threat*)",
+   "d": "Penyebab potensial kejadian yang tidak diinginkan dan dapat merugikan sistem atau organisasi.",
+   "k": "week1",
+   "at": "hlm. 15"
+  },
+  {
+   "t": "Kerentanan (*vulnerability*)",
+   "d": "Titik lemah yang dapat dimanfaatkan oleh ancaman.",
+   "k": "week1",
+   "at": "hlm. 15"
+  },
+  {
+   "t": "Siklus hidup informasi",
+   "d": "Alur kegiatan dari pembuatan sampai pemusnahan informasi, termasuk penyimpanan, pemrosesan, pengiriman, dan penyalinan.",
+   "k": "week1",
+   "at": "hlm. 37"
+  }
+ ],
+ "lanjut": "Meja berikutnya membahas penilaian risiko: kemungkinan dan dampak suatu kejadian diberi angka, dikalikan menjadi skor, lalu dikelompokkan ke dalam kategori yang menentukan batas waktu tindakan."
+}
