@@ -1,3 +1,4 @@
+import {modelBytes} from '../js/model-bytes.js'
 import * as T from 'three'
 import {Reflector} from 'three/addons/objects/Reflector.js'
 import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js'
@@ -208,7 +209,7 @@ export function hall(scene,renderer){
  const motor=group(scene,0,3.08,0),shell=group(motor),halo=group(motor)
  const power=bright(0xff5b12,1.5)
  const ball=mesh(shell,new T.SphereGeometry(1.285,80,48),power)
- const skins=[],rings=[]
+ const skins=[],rings=[],inclination=[.32,-.55,.12]
  for(let i=0;i<19;i++){
   let a=(i+.55)/19*PI,rad=1.42*Math.sin(a),y=1.42*Math.cos(a)
   let p=group(shell,0,y,0)
@@ -225,7 +226,7 @@ export function hall(scene,renderer){
  }
  for(let i=0;i<3;i++){
   let r=group(halo),rad=1.75+i*.242
-  r.rotation.x=[.32,-.55,.12][i];r.rotation.y=[-.92,.77,-.1][i]
+  r.rotation.x=inclination[i];r.rotation.y=[-.92,.77,-.1][i]
   arc(r,i===2?steel:obsidian,rad,i===2?.036:.073)
   arc(r,i===2?line:tungsten,rad+.043,.017,.12,PI*1.41)
   for(let j=0;j<42;j++){
@@ -314,7 +315,7 @@ export function hall(scene,renderer){
  scene.add(far)
  let picked=''
  // Blender-baked surfaces (studio/hall_bake.py). The canvases above stay until they decode, or for good if the model is absent.
- if(window.models?.HW)new GLTFLoader().parseAsync(Uint8Array.from(atob(window.models.HW),c=>c.charCodeAt(0)).buffer,'').then(gl=>{
+ if(window.models?.HW)new GLTFLoader().parseAsync(modelBytes(window.models.HW),'').then(gl=>{
   delete window.models.HW
   const books=gl.scene.getObjectByName('module'),rock=gl.scene.getObjectByName('stone').material,b=books.material
   for(const t of [rock.map,rock.normalMap,rock.roughnessMap,b.map,b.normalMap,b.roughnessMap])t.anisotropy=4
@@ -353,11 +354,24 @@ export function hall(scene,renderer){
  }
  const core=mesh(scene,new T.SphereGeometry(2.17,32,20),new T.MeshBasicMaterial({visible:false}),0,3.12,0)
  core.userData.index=0;targets.push(core)
- function animate(t,progress,skim){
+ let aligned=0
+ function animate(t,progress,skim,map=false,step=0){
+  // The three axes settle into concentric rings under the map camera.
+  aligned=T.MathUtils.damp(aligned,map?1:0,2.8,step)
+  const level=T.MathUtils.smootherstep(aligned,0,1)
   motor.position.y=3.17+.093*Math.sin(t*.89)
-  shell.rotation.set(.2*Math.sin(t*.32),t*.26,.45+.2*Math.sin(t*.39))
-  skins.forEach((s,i)=>{s.rotation.y=t*.082*i;s.position.y=1.42*Math.cos((i+.55)/19*PI)*(1+.14*(.5+.5*Math.sin(t*1.1)))})
-  rings.forEach((r,i)=>{r.rotation.z=t*(i%2?-.17:.14);r.rotation.y=Math.sin(t*(.22+i*.065)+i*2.05)*1.43})
+  shell.rotation.set(.2*Math.sin(t*.32)*(1-level),t*.26+level*1.4,(.45+.2*Math.sin(t*.39))*(1-level))
+  skins.forEach((s,i)=>{
+   const y=Math.cos((i+.55)/19*PI)
+   s.rotation.y=t*.082*i+level*(i%2?-.9:.9)
+   s.position.y=1.42*y*(1+.09*(.5+.5*Math.sin(t*1.1)))+.09*level*Math.sign(y)
+  })
+  rings.forEach((r,i)=>{
+   const u=T.MathUtils.smootherstep(aligned,i*.12,.76+i*.12)
+   r.rotation.x=T.MathUtils.lerp(inclination[i],PI/2,u)
+   r.rotation.y=Math.sin(t*(.22+i*.065)+i*2.05)*1.43*(1-u)
+   r.rotation.z=t*(i%2?-.17:.14)+(i%2?-1:1)*u*1.45
+  })
   badges.forEach((b,i)=>b.material=progress.has(i+1)?tungsten:ash)
   lamp.intensity=32+Math.sin(t*1.1)*5;dust.rotation.y=t*.0091;dust.position.y=Math.sin(t*.25)*.45
   floor.visible=!skim

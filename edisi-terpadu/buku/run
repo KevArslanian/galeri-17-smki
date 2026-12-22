@@ -1,0 +1,5 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+BLENDER="${BLENDER:-/Applications/Blender.app/Contents/MacOS/Blender}"
+"$BLENDER" -b --factory-startup -t 4 --python-exit-code 1 -P blender/build.py -- "$@"

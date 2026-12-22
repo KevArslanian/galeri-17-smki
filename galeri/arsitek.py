@@ -89,7 +89,8 @@ for i in range(7):
   # Dark wood behind the slats instead of the black roof, so the gaps stay recessed without a hard stripe that shimmers.
   b('umber',j*2.43,Y,6.095,1.66,5.6,.02)
  for y in [Y-2.8]:
-  for r,m,w,d in [(3.1,'walnut',.2,.21),(3,'brass',.025,.235),(3.18,'bronze',.081,.21)]:arch(m,0,y,2.79,r,w,d)
+  # Both metal trims must stand proud of the wood on each face to avoid z-fighting.
+  for r,m,w,d in [(3.1,'walnut',.2,.21),(3,'brass',.025,.235),(3.18,'bronze',.081,.235)]:arch(m,0,y,2.79,r,w,d)
   for s in [-1,1]:
    b('bronze',3.23*s,y,4.57,.22,.32,2.68)
  lamp(0,Y,5.85,600,3.7,'d4eaff')

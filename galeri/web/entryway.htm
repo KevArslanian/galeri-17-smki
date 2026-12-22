@@ -1,0 +1,61 @@
+<style>
+.entry{--size:min(72vh,130vw,920px);--mid:43%;--gate:url(data:image/webp;base64,__ART__);position:fixed;inset:0;z-index:12;isolation:isolate;overflow:hidden;color:#fff0d2;touch-action:none;text-align:center;perspective:var(--size);perspective-origin:50% var(--mid)}
+.entry-sky,.entry-sky canvas,.entry-arch,.entry-glint{position:absolute;inset:0;width:100%;height:100%}
+.entry-sky{transform-origin:50% var(--mid);background:radial-gradient(ellipse at 50% var(--mid),#502d15 0,#21170e 29%,#0e0e0b 57%,#080907 91%)}
+.entry-sky canvas{animation:approach 6s linear infinite;transform-origin:50% var(--mid)}
+.entry-sky canvas+canvas{animation-delay:-3s}
+.entry-scene{position:absolute;width:var(--size);height:var(--size);left:50%;top:var(--mid);margin:calc(var(--size)*-.5);transform-style:preserve-3d}
+.entry-arch{background:var(--gate) center/contain no-repeat;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,0 25%,33.4% 25%,33.4% 75%,66.6% 75%,66.6% 25%,0 25%)}
+.entry-door{position:absolute;top:25%;height:50%;width:16.667%;left:33.333%;background:var(--gate) 40% 50%/600% 200%;transform-origin:left;--turn:103deg;backface-visibility:hidden}
+.entry-door.right{left:50%;background-position:60% 50%;transform-origin:right;--turn:-103deg}
+.entry-glint{top:0;height:50%;animation:trace 3.9s ease-in-out infinite;transform-origin:center}
+.entry-glint:after{content:'';position:absolute;top:-5.5%;left:43%;width:14%;height:28%;background:radial-gradient(#fffbdd 2%,#ffd28080 10%,#f6983700 66%)}
+.entry-seam{position:absolute;top:25%;height:50%;left:48%;width:4%;background:radial-gradient(ellipse,#fff8cd 2%,#ffd58187 24%,transparent 72%);animation:gleam 1.75s ease-in-out infinite alternate}
+.entry-type{position:absolute;top:calc(var(--mid) + var(--size)*.354);left:50%;transform:translateX(-50%);width:min(320px,80vw)}
+.entry-title{margin:0 0 clamp(14px,2.65vh,32px);font:normal clamp(34px,min(6.7vh,11vw),72px)/1 Georgia,serif;letter-spacing:-.045em}
+.entry-track{height:2px;background:#f5c77c36}
+.entry-track i{display:block;height:100%;background:#f9c477;transform-origin:left;transform:scaleX(0);transition:transform .28s ease-out}
+.entry-status{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-top:12px;color:#e4d4bb;text-align:left;font:14px/1.35 -apple-system,BlinkMacSystemFont,Arial,sans-serif}
+#load-value{font:14px Menlo,monospace;color:#ffcf86}
+#skip,#retry{margin-top:8px;padding:6px 9px;min-height:42px;color:inherit;text-decoration:underline;text-underline-offset:4px}
+@keyframes approach{0%{transform:scale(.42);opacity:0}36%,65%{opacity:.9}100%{transform:scale(1.42);opacity:0}}
+@keyframes gleam{from{opacity:.3;transform:scaleX(.45)}to{opacity:1;transform:scaleX(1.24)}}
+@keyframes trace{0%,100%{transform:rotate(-86deg);opacity:0}12%,68%{opacity:1}80%,99%{transform:rotate(86deg);opacity:0}}
+@keyframes stepIn{0%{transform:scale(1)}100%{transform:scale(12)}}
+@keyframes swing{to{transform:rotateY(var(--turn))}}
+@keyframes vanish{to{opacity:0}}
+.entry[data-leaving] .entry-type,.entry[data-leaving] .entry-glint,.entry[data-leaving] .entry-seam{animation:vanish .28s .32s ease-in both}
+.entry[data-leaving] .entry-sky{--x:calc(var(--size)/6 - 1px);--y:calc(var(--size)/4 - 1px);
+ clip-path:polygon(evenodd,0 0,100% 0,100% 100%,0 100%,0 0,calc(50% - var(--x)) calc(var(--mid) - var(--y)),calc(50% + var(--x)) calc(var(--mid) - var(--y)),calc(50% + var(--x)) calc(var(--mid) + var(--y)),calc(50% - var(--x)) calc(var(--mid) + var(--y)),calc(50% - var(--x)) calc(var(--mid) - var(--y)));
+ animation:stepIn 1.2s .41s cubic-bezier(.78,0,.986,.094) both}
+.entry[data-leaving] .entry-door{animation:swing 1.08s .39s cubic-bezier(.55,.05,.22,1) both}
+.entry[data-leaving] .entry-scene{animation:stepIn 1.2s .41s cubic-bezier(.78,0,.986,.094) both}
+.entry[data-leaving]{animation:vanish .14s 1.49s both}
+@media(max-height:620px){.entry{--size:61vh;--mid:36%}.entry-title{font-size:32px;margin-bottom:12px}.entry-status{margin-top:8px}#skip,#retry{margin:0}}
+@media(max-height:400px){.entry{--size:53vh;--mid:31%}.entry-title{font-size:26px;margin-bottom:8px}.entry-status{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.entry,.entry *{animation:none!important;transition:none!important}.entry-sky canvas+canvas,.entry-glint{display:none}}
+</style>
+<div class="entry" id="__ID__">
+ <div class="entry-sky" aria-hidden="true"><canvas></canvas><canvas></canvas></div>
+ <div class="entry-scene" aria-hidden="true"><div class="entry-arch"></div><div class="entry-door"></div><div class="entry-door right"></div><div class="entry-glint"></div><div class="entry-seam"></div></div>
+ <div class="entry-type">
+  <div class="entry-title">__TITLE__</div>
+  <div class="entry-track" role="progressbar" aria-label="Persiapan ruang" aria-valuenow="0"><i id="fill"></i></div>
+  <div class="entry-status"><div id="load-text" role="status">Menyiapkan ruang</div><div id="load-value">0%</div></div>
+  <button id="retry" hidden>Coba lagi</button><button id="skip" hidden>Masuk tanpa menunggu</button>
+ </div>
+</div>
+<script>
+{
+ // Paint once, then let the compositor carry the particles while WebGL compiles.
+ for(const c of document.querySelectorAll('.entry-sky canvas')){
+  const ctx=c.getContext('2d'),w=c.width=Math.min(1540,innerWidth*1.35),h=c.height=Math.min(1100,innerHeight*1.35)
+  for(let i=0;i<1000;i++){
+   const x=Math.random()*w,y=Math.random()*h,r=Math.random()**5*2+.75
+   ctx.fillStyle='rgba(255,199,121,'+(.22+Math.random()*.7)+')'
+   ctx.fillRect(x,y,r,r)
+   if(r>2){ctx.strokeStyle='#e699453d';ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x+(x-w*.5)*.045,y+(y-h*.43)*.045);ctx.stroke()}
+  }
+ }
+}
+</script>

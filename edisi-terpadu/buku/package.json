@@ -1,0 +1,1 @@
+{"name":"galeri-xvii-hukum-siber","private":true,"type":"module","dependencies":{"three":"0.187.0"},"devDependencies":{"esbuild":"0.28.2","playwright":"1.66.0"},"scripts":{"build":"node compile.cjs","gallery":"node compile.cjs && node gallery.cjs"}}

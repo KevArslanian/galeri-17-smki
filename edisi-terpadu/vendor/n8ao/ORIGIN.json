@@ -1,0 +1,8 @@
+{
+  "package": "n8ao",
+  "version": "2.1.1",
+  "license": "CC0-1.0 file in the package (package.json says ISC), both permissive",
+  "source": "npm pack n8ao@2.1.1 (dist/N8AO.js, unmodified)",
+  "why": "ambient occlusion pass (contact darkening where objects meet desks and walls)",
+  "peer": "postprocessing >=6.30, three >=0.137; imports are resolved to the vendored postprocessing with an esbuild alias in world/build.py"
+}

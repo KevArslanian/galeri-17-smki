@@ -1,3 +1,5 @@
+import {loadModel} from '../../js/model-bytes.js'
+import {warpField,crossingTime,runUp,extra} from './warp.js'
 import {gild} from './foil.js'
 import * as T from 'three'
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js'
@@ -9,31 +11,69 @@ const smooth=T.MathUtils.smoothstep,V=()=>new T.Vector3()
 // pixel for pixel, and the live world can replace it without a cut. The still is display-ready, so no tone mapping.
 function cover(){
  return new T.ShaderMaterial({
-  uniforms:{archive:{value:0},dest:{value:null},reveal:{value:0},screen:{value:0},area:{value:new T.Vector4(0,0,1,1)}},
-  vertexShader:'varying vec2 vUv;void main(){vUv=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
-  fragmentShader:`uniform sampler2D dest;uniform float reveal,screen,archive;uniform vec4 area;varying vec2 vUv;
+  uniforms:{pivot:{value:V()},origin:{value:new T.Vector2()},archive:{value:0},dest:{value:null},reveal:{value:0},screen:{value:0},area:{value:new T.Vector4(0,0,1,1)}},
+  vertexShader:`varying vec2 vUv;uniform vec3 pivot;uniform float reveal,archive;
+  void main(){
+   vUv=uv;
+   float lift=archive*smoothstep(.04,.67,reveal);
+   vec3 corner=pivot+(position-pivot)*(1.+lift*.83);
+   vec4 eye=modelViewMatrix*vec4(corner,1.);
+   eye.z*=1.-lift*.21;
+   gl_Position=projectionMatrix*eye;
+   // Once the pixels leave the paper, they must also clear the raised frame around it.
+   gl_Position.z-=archive*smoothstep(.01,.24,reveal)*.32*gl_Position.w;
+  }`,
+  fragmentShader:`uniform sampler2D dest;uniform float reveal,screen,archive;uniform vec4 area;uniform vec2 origin;varying vec2 vUv;
+  float rand2(vec2 p){
+   vec3 a=fract(p.xyx*vec3(.1031,.1030,.0973));
+   a+=dot(a,a.yzx+33.33);
+   return fract((a.x+a.y)*a.z);
+  }
+  float field(vec2 p){
+   vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);
+   return mix(mix(rand2(i),rand2(i+vec2(1,0)),f.x),mix(rand2(i+vec2(0,1)),rand2(i+1.),f.x),f.y)-.5;
+  }
   void main(){
    vec2 s=(gl_FragCoord.xy-area.xy)/area.zw;
    vec2 uv=vec2(vUv.x,1.-vUv.y);
+   if(archive>.5){
+    if(reveal<=0.)discard;
+    vec2 xy=(s-origin)*vec2(area.z/area.w,1.);
+    float start=smoothstep(.0,.40,reveal),rush=smoothstep(.52,1.,reveal);
+    vec2 q=abs(uv-.5)*vec2(1.54,1.19);
+    float radius=pow(dot(q*q,q*q),.25);
+    vec2 scatter=xy*(1.-.42*reveal)+vec2(.013,-.052)*reveal;
+    float grain=.125*field(scatter*11.)+.052*field(scatter*42.)+.035*field(scatter*139.);
+    float dist=radius-.38*start-.083*reveal-.62*rush+.08*(1.-start)+grain;
+    float rim=1.-smoothstep(.0,.112,abs(dist));
+    vec2 cell=xy*clamp(area.w*.52,180.,440.);
+    float seed=rand2(floor(cell));
+    float fleck=1.-smoothstep(.16,.49,length(fract(cell)-.5));
+    float spray=fleck*step(.49,seed)*rim;
+    float coat=smoothstep(-.013,.013,-dist+rim*.064*(seed-.5));
+    float opacity=mix(coat,1.,spray)*smoothstep(.0,.095,reveal);
+    vec2 ray=s-mix(origin,vec2(.5),rush);
+    float pull=1.-smoothstep(.11,.96,reveal);
+    vec2 offset=ray*(1.+.86*pull+rim*(seed-.5)*.055);
+    vec2 soft=sign(offset)*(.3+.2*(1.-exp(-5.*max(abs(offset)-.3,0.))));
+    vec2 pos=mix(offset,soft,smoothstep(.3,.45,abs(offset)));
+    vec3 room=texture2D(dest,.5+mix(pos,ray,rush)).rgb;
+    room+=vec3(1.,.51,.17)*(.78*spray+.17*exp(-abs(dist)*74.))*(1.-smoothstep(.86,1.,reveal));
+    gl_FragColor=vec4(room,opacity);
+    return;
+   }
    vec2 d=min(uv,1.-uv);
    float border=min(d.x,d.y);
    float wave=sin(3.14159265*reveal)*(1.-screen);
    float arc=length((uv-.5)*vec2(1.32,1.));
    float spark=wave*exp(-abs(arc-reveal*.89)*46.);
    vec2 pos=mix(uv,s,screen);
-   float ratio=area.z/area.w;
-   float gateRatio=length(dFdy(uv))/max(.00001,length(dFdx(uv)));
-   float aspect=gateRatio/ratio;
-   vec2 crop=min(vec2(aspect,1./aspect),1.);
-   pos=mix(pos,mix(.5+(uv-.5)*crop,s,screen),archive);
-   float rim=sin(3.14159265*screen)*archive;
-   pos-=rim*(pos-.5)*dot(pos-.5,pos-.5)*.16;
    vec2 bend=(pos-.5)*(.055*wave+.018*spark);
    vec3 col=texture2D(dest,pos-bend).rgb;
-   col.r=mix(col.r,texture2D(dest,pos-bend*1.18).r,wave);
-   col.b=mix(col.b,texture2D(dest,pos-bend*.82).b,wave);
+   col.r=mix(col.r,texture2D(dest,pos-bend*1.24).r,wave);
+   col.b=mix(col.b,texture2D(dest,pos-bend*.76).b,wave);
    float gleam=exp(-border*67.)*.84+exp(-border*12.)*.19;
-   col+=mix(vec3(1.,.68,.32),vec3(.93,.51,.33),archive)*(wave*gleam+.16*spark);
+   col+=vec3(1.,.68,.32)*(wave*gleam+.16*spark);
    float front=clamp(1.-border*2.,0.,1.);
    float opacity=smoothstep(front*.72,.28+front*.72,reveal);
    float seal=exp(-abs(reveal-(.14+front*.72))*40.)*wave;
@@ -47,10 +87,11 @@ function cover(){
 function rig(gltf){
  const root=gltf.scene,clip=gltf.animations.find(a=>a.name==='gate'),mixer=new T.AnimationMixer(root)
  mixer.clipAction(clip).play()
- let cam,win,info
+ let cam,win,info,paper
  root.traverse(o=>{
   if(o.name==='CAM'&&o.isCamera)cam=o
   if(o.name==='WINDOW'&&o.isMesh)win=o
+  if(o.material?.name==='S07_Map')paper=o.material
   if(o.userData.gate)info=typeof o.userData.gate==='string'?JSON.parse(o.userData.gate):o.userData.gate
  })
  // Leave the editor visible as soon as the lid clears sleep glass.
@@ -58,6 +99,17 @@ function rig(gltf){
  if(boot)boot.visible=false
  win.material=win.material.clone();const face=cover()
  win.add(new T.Mesh(win.geometry,face))
+ // The centre half of the folded map must match WINDOW before the final sheet lies flat.
+ if(paper)paper.onBeforeCompile=shader=>{
+  shader.uniforms.inset=face.uniforms.dest
+  shader.uniforms.viewport=face.uniforms.area
+  shader.fragmentShader='uniform sampler2D inset;uniform vec4 viewport;\n'+shader.fragmentShader.replace('#include <dithering_fragment>',`#include <dithering_fragment>
+   vec2 photo=(vMapUv-.5)*vec2(2.,-2.);
+   if(max(abs(photo.x),abs(photo.y))<.5){
+    float aspect=(16./9.)*viewport.w/viewport.z;
+    gl_FragColor.rgb=texture2D(inset,.5+photo*min(vec2(aspect,1./aspect),1.)).rgb;
+   }`)
+ }
  // Solve one triangle's positions against its UVs: the face's centre and the vectors spanning u and v from 0 to 1.
  const g=win.geometry,ix=g.index?[0,1,2].map(i=>g.index.getX(i)):[0,1,2]
  const P=ix.map(i=>new T.Vector3().fromBufferAttribute(g.attributes.position,i)),U=ix.map(i=>new T.Vector2().fromBufferAttribute(g.attributes.uv,i))
@@ -67,12 +119,14 @@ function rig(gltf){
  const down=e2.clone().multiplyScalar(du1).addScaledVector(e1,-du2).divideScalar(det)
  const centre=P[0].clone().addScaledVector(right,.5-U[0].x).addScaledVector(down,.5-U[0].y)
  mixer.setTime(0)
+ face.uniforms.pivot.value.copy(centre)
  // glTF UVs run downward, so the face's up is the negative v span.
  return {root,mixer,cam,win,face,info,duration:info.duration,local:{centre,right:centre.clone().add(right),up:centre.clone().sub(down)}}
 }
 
 export function portalFX(renderer){
  const ink=gild()
+ let warp
  const loader=new GLTFLoader(),gates={},buf=new T.Vector2()
  const composite=new T.Scene(),lens=new T.OrthographicCamera(-1,1,1,-1,0,2)
  const blurU={outside:{value:null},speed:{value:0}}
@@ -91,11 +145,17 @@ export function portalFX(renderer){
   }
   renderer.copyFramebufferToTexture(tex)
  }
- async function load(list){
-  for(const [code,b64] of Object.entries(list)){
-   const bin=Uint8Array.from(atob(b64),c=>c.charCodeAt(0))
-   gates[code]=rig(await loader.parseAsync(bin.buffer,''))
+ async function load(list,progress){
+  warp=await warpField()
+  const queue=Object.entries(list),count=queue.length
+  async function next(){
+   while(queue.length){
+    const [code,source]=queue.shift()
+    gates[code]=rig(await loadModel(loader,source))
+    progress(Object.keys(gates).length/count)
+   }
   }
+  await Promise.all([next(),next(),next(),next()])
   return gates
  }
  // Draw everything once into a small target with culling off, so every program, buffer and texture is on the GPU
@@ -107,6 +167,7 @@ export function portalFX(renderer){
   scene.traverse(o=>{if(!o.visible){off.push(o);o.visible=true}if(o.frustumCulled){culled.push(o);o.frustumCulled=false}})
   faces.forEach(f=>f.reveal.value=.5)
   renderer.render(scene,cam)
+  warp(renderer,.5,false)
   faces.forEach(f=>f.reveal.value=0)
   off.forEach(o=>o.visible=false);culled.forEach(o=>o.frustumCulled=true)
  }
@@ -119,7 +180,8 @@ export function portalFX(renderer){
   r.copy(g.local.right).applyMatrix4(w).sub(c)
   u.copy(g.local.up).applyMatrix4(w).sub(c)
   n.crossVectors(r,u).normalize()
-  const d=Math.min(u.length(),r.length()/cam.aspect)/(2*Math.tan(cam.fov*Math.PI/360))*.985
+  // The risk matrix leaves a narrow aperture in front of the photograph.
+  const d=Math.min(u.length(),r.length()/cam.aspect)/(2*Math.tan(cam.fov*Math.PI/360))*(g.info.code==='S02'?.81:.985)
   fit.p.copy(c).addScaledVector(n,d)
   look.lookAt(fit.p,c,u.normalize());fit.q.setFromRotationMatrix(look)
  }
@@ -128,9 +190,13 @@ export function portalFX(renderer){
  function steer(g,t,cam,from,hold){
   g.mixer.setTime(Math.min(t,g.duration-1e-4));g.root.updateMatrixWorld(true)
   g.cam.matrixWorld.decompose(pose.p,pose.q,pose.s)
-  if(from){const k=T.MathUtils.smootherstep(t,0,g.duration*.17);pose.p.lerpVectors(from.p,pose.p,k);pose.q.slerpQuaternions(from.q,pose.q,k)}
+  // Start from the sampled rotation. slerpQuaternions would overwrite its own destination here.
+  if(from&&t<g.duration*.17){
+   const weight=1-T.MathUtils.smootherstep(t,0,g.duration*.17)
+   pose.p.lerp(from.p,weight);pose.q.slerp(from.q,weight)
+  }
   fitPose(g,cam)
-  const k=T.MathUtils.smootherstep(t,g.duration*.66,g.duration)
+  const k=T.MathUtils.smootherstep(t,g.duration*.71,g.duration)
   cam.position.lerpVectors(pose.p,fit.p,k);cam.quaternion.slerpQuaternions(pose.q,fit.q,k)
   // Held back, the camera also turns to face the centre of WINDOW, as far as it was held back.
   if(hold){
@@ -140,85 +206,48 @@ export function portalFX(renderer){
   }
   cam.updateMatrixWorld(true)
  }
- function shade(g,t,dest){
+ function shade(g,t,dest,cam){
   renderer.getDrawingBufferSize(buf)
   const f=g.face.uniforms,[a,b]=g.info.reveal
-  f.archive.value=g.archive?1:0;f.dest.value=dest;f.reveal.value=T.MathUtils.smootherstep(t,a,b);f.screen.value=T.MathUtils.smootherstep(t,g.duration*.72,g.duration*.982)
+  f.archive.value=g.archive?1:0;f.dest.value=dest
+  if(g.archive){
+   const center=c.copy(g.local.centre).applyMatrix4(g.win.matrixWorld).project(cam)
+   f.origin.value.set(.5+.5*center.x,.5+.5*center.y)
+   f.reveal.value=T.MathUtils.clamp((t-a)/(g.duration+extra-a),0,1)
+  }else f.reveal.value=T.MathUtils.smootherstep(t,a,b)
+  f.screen.value=T.MathUtils.smootherstep(t,g.duration*.72,g.duration*.982)
   f.area.value.set(0,0,buf.x,buf.y)
  }
  // Every door is one leg: from the corridor into the gate's face, which holds the destination's own frame. From the
  // moment the face starts to show, the destination's opening move is already playing in it (see arcade's crossing).
- function live(code){if(code==='E00')return 2.15;const g=gates[code];return code[0]==='E'?g.info.reveal[0]:g.duration*.67}
- function length(code){if(code==='E00')return 2.42;return code[0]==='S'?live(code)+3.25:gates[code].duration}
- const layer=new T.Scene(),outer={value:null}
- const aperture={outside:outer,inside:{value:null},phase:{value:0},aspect:{value:1}}
- const bloom=new T.ShaderMaterial({uniforms:aperture,depthTest:false,depthWrite:false,toneMapped:false,
-  vertexShader:blur.vertexShader,
-  fragmentShader:`varying vec2 v;
-  uniform sampler2D outside,inside;
-  uniform float phase,aspect;
-  float rand2(vec2 p){
-   vec3 a=fract(p.xyx*vec3(.1031,.1030,.0973));
-   a+=dot(a,a.yzx+33.33);
-   return fract((a.x+a.y)*a.z);
-  }
-  float field(vec2 p){
-   vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);
-   return mix(mix(rand2(i),rand2(i+vec2(1,0)),f.x),mix(rand2(i+vec2(0,1)),rand2(i+1.),f.x),f.y)-.5;
-  }
-  void main(){
-   float t=phase;
-   vec2 d=v-.5;
-   vec2 xy=d*vec2(aspect,1.);
-   float start=smoothstep(0.,.29,t),rush=smoothstep(.66,1.,t);
-   float size=.265*start+.115*t+.315*rush;
-   vec2 q=abs(d)*vec2(mix(min(aspect,1.6),1.,start),1.+.4*(1.-start));
-   float radius=pow(dot(q*q,q*q),.25);
-   vec2 scatter=xy*(1.-.42*t)+vec2(.013,-.052)*t;
-   float grain=.09*field(scatter*11.)+.044*field(scatter*42.)+.026*field(scatter*139.);
-   float dist=radius-size+.074*(1.-start)+grain;
-   float rim=1.-smoothstep(.0,.092,abs(dist));
-   vec2 cell=xy*vec2(304.,365.);
-   float r=rand2(floor(cell));
-   float fleck=1.-smoothstep(.17,.49,length(fract(cell)-.5));
-   float coat=smoothstep(-.012,.013,-dist+rim*.043*(r-.5));
-   float spray=fleck*step(.57,r)*rim;
-   float mask=mix(coat,1.,spray)*smoothstep(0.,.10,t);
-   vec2 uv=.5+d*(1.+.57*(1.-smoothstep(.14,.97,t)))+rim*(r-.5)*.047*d;
-   vec3 room=texture2D(inside,uv).rgb;
-   vec3 base=texture2D(outside,v+d*rim*.021).rgb;
-   vec3 col=mix(base,room,mask);
-   col+=vec3(1.,.52,.19)*(.64*spray+.155*exp(-abs(dist)*96.))*smoothstep(.03,.24,t)*(1.-smoothstep(.89,1.,t));
-   gl_FragColor=vec4(col,1.);
-  }`})
- const sheet=new T.Mesh(screen.geometry,bloom);sheet.frustumCulled=false;layer.add(sheet)
+ function live(code){return code==='E00'?2.15:gates[code].info.reveal[0]}
+ function length(code){return code==='E00'?2.42:gates[code].duration+(code[0]==='S'?extra:0)}
  function draw(code,t,scene,cam,from,still,hold){
-  const g=gates[code],begin=live(code)
-  const p=T.MathUtils.clamp((t-begin)/3.25,0,1)
+  const g=gates[code]
   g.archive=code[0]==='S'
-  const time=g.archive&&t>begin?begin+.105*g.duration*(1-Math.exp(-(t-begin)/(.105*g.duration)))+.215*g.duration*T.MathUtils.smootherstep(p,.63,1):t
   if(ink.group.parent!==g.root)g.root.add(ink.group)
-  ink.play(code,time/g.duration)
-  steer(g,time,cam,from,hold);shade(g,time,still)
-  if(g.archive){
-   g.face.uniforms.reveal.value=0
-   const mat=g.win.material
-   if(mat.color){
-    g.originalTint??=mat.color.clone()
-    const shade=1-.975*T.MathUtils.smootherstep(t,begin*.55,begin)
-    mat.color.copy(g.originalTint).multiplyScalar(shade)
-   }
+  ink.play(code,t/g.duration)
+  let time=t
+  if(g.archive&&t>live(code)){
+   // Let the object open fully before the camera catches up with the expanding face.
+   const a=live(code),span=g.duration-a,dt=t-a
+   const coast=.32*span*(1-Math.exp(-dt/(.32*span)))
+   time=a+coast+(span-coast)*T.MathUtils.smootherstep(dt/(span+extra),.54,1)
   }
+  steer(g,time,cam,from,hold);shade(g,t,still,cam)
   renderer.render(scene,cam)
-  if(g.archive&&p>0){
-   copy(outer);aperture.inside.value=still;aperture.phase.value=p;aperture.aspect.value=buf.x/buf.y
-   renderer.render(layer,lens)
-  }
+ }
+ function rush(code,t,cam,lancar){
+  const g=gates[code],phase=crossingTime*(1+(t-length(code))/runUp)
+  if(phase<=0)return
+  const center=c.copy(g.local.centre).applyMatrix4(g.win.matrixWorld).project(cam)
+  center.multiplyScalar(1-smooth(phase,.22,crossingTime))
+  warp(renderer,phase,lancar,center)
  }
  // A gate is closed whenever the corridor shows it outside a crossing.
- function rest(code){ink.group.visible=false;const g=gates[code];if(g){g.mixer.setTime(0);if(g.originalTint)g.win.material.color.copy(g.originalTint);g.face.uniforms.reveal.value=0}}
+ function rest(code){ink.group.visible=false;const g=gates[code];if(g){g.mixer.setTime(0);g.face.uniforms.reveal.value=0}}
  function smudge(speed){
   copy(corridor);blurU.outside.value=corridor.value;blurU.speed.value=speed;renderer.render(composite,lens)
  }
- return {load,warm,draw,length,live,rest,smudge,gates}
+ return {load,warm,draw,rush,length,live,rest,smudge,gates}
 }

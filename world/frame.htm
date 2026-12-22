@@ -1,9 +1,14 @@
 <!doctype html>
-<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#0c1112"><title>SMKI / Atrium 17</title>
+<html lang="id"><head><link rel="icon" href="data:,"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#0c1112"><title>SMKI / Atrium 17</title>
 <style>__CSS__</style></head>
 <body><canvas id="world" aria-label="Atrium 17, ruang arsip tiga dimensi" tabindex="0"></canvas>
 <div id="veil"></div>
 <div id="hud">
+<div id="desk-view" role="group" aria-label="Tampilan meja">
+<button data-zoom="-1"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M6 10h8m1 5 6 6"/></svg>Perkecil</button>
+<button data-zoom="1"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M6 10h8m-4-4v8m5 1 6 6"/></svg>Perbesar</button>
+<button data-back>Ke Atrium</button>
+</div>
 <div id="badge"><i></i><strong>SMKI</strong><span>ATRIUM &nbsp; 17</span></div>
 <div id="menu">
 <div class="grafis" role="group" aria-label="Mode grafis"><button data-grafis="imersif">Super imersif</button><button data-grafis="lancar">Lancar</button></div>
@@ -21,5 +26,6 @@
 <aside id="reader" tabindex="-1" inert aria-hidden="true" aria-label="Materi penjelasan"></aside>
 <div id="notice" role="status"></div>
 <dialog id="pad"><button id="shut" aria-label="Tutup">×</button><div id="sheet"></div></dialog>
-<div id="loading"><b>17</b><span>Menyiapkan ruang arsip…</span></div>
+<button id="skipIntro" hidden>Lewati animasi</button>
+__LOADER__
 <script>__DATA__</script><script>__APP__</script></body></html>

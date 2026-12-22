@@ -1,3 +1,6 @@
+import {atriumView,exhibit} from './assembly.js'
+import {warpField,crossingTime,runUp,duration} from './warp.js'
+import {loadModel,mobile} from '../../js/model-bytes.js'
 import * as T from 'three'
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js'
 import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js'
@@ -13,11 +16,15 @@ import {search} from '../../js/logic/annex.js'
 import {category} from '../../js/logic/risk.js'
 import {g as damp} from '../../vendor/maath/dist/easing-0f4db1c0.esm.js'
 import {createPost} from './post.js'
+import {zoom,setZoom,zoomKey} from '../../js/desk-zoom.js'
 import {createDrill} from '../../js/drill.js'
 
 const $=s=>document.querySelector(s),world=$('#world'),sheet=$('#sheet'),pad=$('#pad'),body=document.body,book=window.book
-let scene,cam,renderer,room,ray=new T.Raycaster(),timer,page='free',target=null,k=-1,part=0,fly,pan=0,tilt=0,zoom=0,clock=0,walkTime=0,prev=0,now=0,drag,hover=-1,pointer=null,keys={},moving=null,stick=[0,0],lab,active=new Set(),objects=[],pins=[],dt=0,serial=0
-const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,clamp=T.MathUtils.clamp,lerp=T.MathUtils.lerp,exp=(a,b,s=7)=>lerp(a,b,1-Math.exp(-dt*s))
+let scene,cam,renderer,room,ray=new T.Raycaster(),timer,page='free',target=null,k=-1,part=0,fly,pan=0,tilt=0,clock=0,walkTime=0,prev=0,now=0,drag,hover=-1,pointer=null,keys={},moving=null,stick=[0,0],lab,active=new Set(),objects=[],pins=[],dt=0,serial=0
+const motion=matchMedia('(prefers-reduced-motion: reduce)')
+let reduce=motion.matches
+motion.onchange=()=>{reduce=motion.matches;if(reduce&&fly)fly.t=1}
+const clamp=T.MathUtils.clamp,lerp=T.MathUtils.lerp,exp=(a,b,s=7)=>lerp(a,b,1-Math.exp(-dt*s))
 const store=(()=>{try{return localStorage}catch{return null}})()
 TOUR[1].push({sel:{s:2},title:'Uji pemulihan',text:'Sistem sudah menyala kembali. Coba buka daftar nilai terbaru. Apakah dosen sudah bisa memakainya sebelum batas pengumpulan?',src:'Simulasi · Ketersediaan'})
 TOUR[6][3].text='Selisih antara ketentuan dan fakta. Untuk akun P–17, penonaktifan membutuhkan 28 jam, padahal batasnya 24 jam.'
@@ -26,13 +33,18 @@ let altitude=1.73,clean=false,fx=null,tier='low',focusDist=3.6,gov={n:0,sum:0,ba
 const ease=(o,key,to,smooth)=>{if(reduce)o[key]=to;else damp(o,key,to,smooth,dt,Infinity,undefined,.0008)}
 const foc={x:0,y:0,z:0,a:0}
 const walk={x:0,z:0},spin={x:0,y:0},aim={x:0,y:0},drift={x:0,y:0,pan:0,tilt:0},orbit={pan:0,tilt:0,zoom:0}
-const swoop=(()=>{const x1=.4,y1=0,x2=.2,y2=1;return t=>{let s=t;for(let n=0;n<8;n++){const x=3*(1-s)*(1-s)*s*x1+3*(1-s)*s*s*x2+s*s*s-t,dx=3*(1-s)*(1-s)*x1+6*(1-s)*s*(x2-x1)+3*s*s*(1-x2);if(Math.abs(dx)<1e-6)break;s-=x/dx}s=clamp(s,0,1);return 3*(1-s)*(1-s)*s*y1+3*(1-s)*s*s*y2+s*s*s}})()
+const exitRoom=$('#exit-room')
 const syncLook=()=>{spin.x=aim.x=cam.rotation.x;spin.y=aim.y=cam.rotation.y;drift.x=drift.y=0}
 const cancelFly=()=>{if(fly&&page==='free'&&!fly.air){fly=null;cam.rotation.order='YXZ';syncLook()}}
 let state=P.load(store)
 const done=i=>C[i-1].steps.filter(x=>P.isDone(state,i,x)).length
 const trained=()=>new Set(C.filter(c=>state.quiz?.[c.id]).map(x=>x.id))
-function save(s){state=s;P.save(store,state);stats()}
+let unsaved=false
+function save(s){
+ state=s
+ if(!P.save(store,state)&&!unsaved){unsaved=true;say('Progres hanya tersimpan selama halaman ini terbuka.')}
+ stats()
+}
 function stats(){
  const t=trained()
  $('#stats').innerHTML=`<span>${t.size} / 07</span>`+C.map(c=>`<i class="${t.has(c.id)?'done':''}"></i>`).join('')
@@ -46,22 +58,23 @@ function stats(){
 const lessons=book.lesson||{}
 const drill=createDrill({book,lessons,panel,getState:()=>state,save,tone,onClose:()=>pad.close()})
 let reading=false,autoRead=false,spyFrame=0,viewed=false,beatKey='',beatWant='',beatAt=0,shotSpec=null
-const shot={w:0,px:0,py:0,pz:0,lx:0,ly:0,lz:0},beats=book.beats||{}
+const shot={w:0,pos:V(),look:V()},beats=book.beats||{}
 const readShift={x:0,y:0,s:1}
 const md=t=>e(t).replace(/\*\*([^*\n]+)\*\*/g,'<b>$1</b>').replace(/\*([^*\n]+)\*/g,'<em>$1</em>')
 const minutes=L=>Math.max(1,Math.round([L.inti,...L.bagian.flatMap(b=>[b.h,...b.p,...(b.poin||[]),b.contoh||''])].join(' ').split(/\s+/).length/170))
 function readerHTML(i){
  const L=lessons[i]
- return `<header><small>Materi · ${minutes(L)} menit baca</small><button class="x" data-unread aria-label="Tutup materi">×</button></header><i id="rbar"></i><h2>${e(L.title)}</h2><p class="inti">${md(L.inti)}</p>${L.bagian.length>8?`<details class="toc"><summary>Daftar bagian (${L.bagian.length})</summary>${L.bagian.map((b,j)=>`<button data-jump="${j}">${e(b.h)}</button>`).join('')}</details>`:''}`
+ const action=room?'<button class="go" data-unread>Lihat peragaan 3D</button>':i>0&&i<8?'<button class="go" data-lab>Latihan bab</button>':'<button class="go" data-journal>Jurnal</button>'
+ return `<header><small>${room?'Materi':'Mode baca'} · ${minutes(L)} menit baca</small>${room?'<button class="x" data-unread aria-label="Tutup materi"><span>Tutup materi</span> ×</button>':i<8?`<button data-go="${i+1}">Berikutnya →</button>`:'<button data-go="0">Kartu P–17</button>'}</header><i id="rbar"></i><h2>${e(L.title)}</h2><p class="inti">${md(L.inti)}</p>${L.bagian.length>8?`<details class="toc"><summary>Daftar bagian (${L.bagian.length})</summary>${L.bagian.map((b,j)=>`<button data-jump="${j}">${e(b.h)}</button>`).join('')}</details>`:''}`
  +L.bagian.map((b,j)=>`<section data-part="${b.part??''}"${j?'':' class="on"'}><h3>${e(b.h)}</h3>${b.p.map((t,m)=>`<p data-b="${j}.${m}">${md(t)}</p>`).join('')}${b.poin?.length?`<ul>${b.poin.map(t=>`<li>${md(t)}</li>`).join('')}</ul>`:''}${b.contoh?`<p class="contoh"><b>Contoh</b> ${md(b.contoh.replace(/^Contoh[^:.]{0,40}:\s*/i,''))}</p>`:''}<footer><span class="${b.kind}">${b.kind==='dosen'?'Penjelasan dosen':'Penalaran buku ini'}</span>${(b.sumber||[]).map(x=>`<span>${e(SOURCES[x.k]?.file||x.k)} · ${e(x.at)}</span>`).join('')}</footer>${drill.sectionButton(i,j)}</section>`).join('')
- +`<h3 class="t">Istilah</h3><dl>${L.istilah.map(x=>`<dt>${md(x.t)}</dt><dd>${md(x.d)}${x.k?` <span>${e(SOURCES[x.k]?.file||x.k)} · ${e(x.at||'')}</span>`:''}</dd>`).join('')}</dl>${L.lanjut?`<p class="next">${md(L.lanjut)}</p>`:''}<nav><button class="go" data-unread>Lihat peragaan 3D</button>${i>=1&&i<=7?'<button data-quiz>Uji dengan kasus</button>':''}${drill.forDesk(i).length?`<button data-drill="${i}.-1" data-n="10">Latihan 10 soal</button>`:''}</nav>`
+ +`<h3 class="t">Istilah</h3><dl>${L.istilah.map(x=>`<dt>${md(x.t)}</dt><dd>${md(x.d)}${x.k?` <span>${e(SOURCES[x.k]?.file||x.k)} · ${e(x.at||'')}</span>`:''}</dd>`).join('')}</dl>${L.lanjut?`<p class="next">${md(L.lanjut)}</p>`:''}<nav>${action}${i>=1&&i<=7?'<button data-quiz>Uji dengan kasus</button>':''}${drill.forDesk(i).length?`<button data-drill="${i}.-1" data-n="10">Latihan 10 soal</button>`:''}</nav>`
 }
 function openReader(i,focus){
  if(!lessons[i]||page!=='inspect')return
  const box=$('#reader');box.innerHTML=readerHTML(i);box.scrollTop=0;beatKey=beatWant='';shotSpec=null
  reading=true;body.classList.add('reading');box.inert=false;box.setAttribute('aria-hidden','false')
  const first=lessons[i].bagian[0]?.part
- if(Number.isInteger(first)&&first!==part){part=first;showPart()}
+ if(room&&Number.isInteger(first)&&first!==part){part=first;showPart()}
  spy();sfx.play('open')
  if(focus)box.focus({preventScroll:true})
 }
@@ -72,20 +85,22 @@ function closeReader(quiet){
  if(box.contains(document.activeElement))$('#world').focus({preventScroll:true})
  box.inert=true;box.setAttribute('aria-hidden','true')
  if(!quiet)sfx.play('close')
- if(page==='inspect')readout()
+ if(room&&page==='inspect')readout()
 }
 function spy(){
+ if(!reading)return
  const box=$('#reader'),max=box.scrollHeight-box.clientHeight
  $('#rbar').style.transform=`scaleX(${max>0?clamp(box.scrollTop/max,0,1):1})`
- if((max<=0||box.scrollTop>=max-40)&&k>=0&&!state.read?.[k]){save({...state,read:{...state.read,[k]:1}});readout()}
+ if((max<=0||box.scrollTop>=max-40)&&k>=0&&!state.read?.[k])save({...state,read:{...state.read,[k]:1}})
  let on=null;const mid=box.scrollTop+box.clientHeight*.38
- const list=[...box.querySelectorAll('section')]
+ const list=box.querySelectorAll('section')
  for(const x of list)if(x.offsetTop<=mid)on=x
  list.forEach(x=>x.classList.toggle('on',x===on))
+ if(!room)return
  if(beats[k]){
   // Paragraph beats: the last paragraph whose top passed the reading line drives the shot.
-  const top=box.getBoundingClientRect().top,line=box.clientHeight*.38,ps=[...box.querySelectorAll('p[data-b]')]
-  let cur=ps[0];for(const x of ps)if(x.getBoundingClientRect().top-top<=line)cur=x
+  const ps=box.querySelectorAll('p[data-b]')
+  let cur=ps[0];for(const x of ps){if(x.offsetTop>mid)break;cur=x}
   ps.forEach(x=>x.classList.toggle('on',x===cur))
   if(cur&&cur.dataset.b!==beatWant){beatWant=cur.dataset.b;beatAt=performance.now()}
   return
@@ -110,8 +125,16 @@ function beatTick(){
  const st=stageOf(k,part)
  animate(k,b.play??st.ids,{...st.params,...b.set})
  // On the risk desk the readout follows the cell the shot shows, so the caption and the gauge never disagree.
- if(k===2&&b.set&&'a' in b.set&&!b.set.clause)cellText(b.set.a,b.set.b)
- shotSpec=shotOf(b);pan=tilt=zoom=0
+ const section=lessons[k].bagian[j]
+ if(k===2&&b.set&&'a' in b.set&&!b.set.clause){
+  $('#readout small').textContent=section.h
+  cellText(b.set.a,b.set.b)
+ }else{
+  $('#readout h2').textContent=section.h
+  $('#readout p').textContent=''
+  $('#readout small').textContent=topics[k]+' · '+(j+1)+' / '+lessons[k].bagian.length
+ }
+ shotSpec=shotOf(b);pan=tilt=0;setZoom(0)
 }
 // A shot is either a camera empty authored in Blender (name and name_t) or a node framed from a direction in model space.
 function shotOf(b){
@@ -123,10 +146,10 @@ function shotOf(b){
 const SHOT_FOV=55*PI/180,box3=new T.Box3(),sph=new T.Sphere()
 // The part of the screen left for the scene: beside the drawer on desktop and above the readout, above the sheet on phones.
 function freeArea(){
- const W=innerWidth,H=innerHeight,wide=W>820
+ const W=innerWidth,H=innerHeight,wide=W>820||W>H&&H<=510
  if(!reading)return {vw:W,vh:H,tx:0,ty:0}
  const r=$('#readout').getBoundingClientRect(),right=wide?W-Math.min(520,W*.42):W
- const top=wide?92:100,bottom=wide?(r.height?Math.min(H,r.top-8):H):H*.44
+ const top=H<=510?58:96,bottom=wide?(r.height&&H>510?Math.min(H,r.top-8):H):H*.44
  return {vw:right,vh:Math.max(120,bottom-top),tx:(W-right)/2,ty:H/2-(top+bottom)/2}
 }
 const zone={part:-1,spec:null}
@@ -140,19 +163,35 @@ function activeShot(){
 function shotStep(){
  const s=activeShot()
  ease(shot,'w',s?1:0,.3)
- if(!s)return
+ if(!s){if(shot.w===0)shot.ready=false;return}
  const L=V(),P=V()
  // hv is the half height to keep in view; ar is how much wider than tall the subject is.
  let hv,ar=1
- if(s.c){s.t.getWorldPosition(L);s.c.getWorldPosition(P);hv=P.distanceTo(L)*Math.tan(SHOT_FOV/2);ar=1.45;P.sub(L).normalize()}
+ if(s.c){
+  s.t.getWorldPosition(L);s.c.getWorldPosition(P)
+  hv=P.distanceTo(L)*Math.tan(SHOT_FOV/2);ar=1.45;P.sub(L).normalize()
+  // Fit both columns of the clause card into the space beside the lesson.
+  if(/^CAM_B26_s0[23]$/.test(s.c.name)){
+   box3.setFromObject(objects[k].r.parts.B26_Layer6).getBoundingSphere(sph)
+   L.copy(sph.center);hv=sph.radius*.64;ar=1.5
+  }
+ }
  else{box3.setFromObject(s.n).getBoundingSphere(sph);L.copy(sph.center);hv=sph.radius*(s.pad||1.06);P.copy(s.dir).applyQuaternion(objects[k].r.model.getWorldQuaternion(new T.Quaternion()))}
  // Shots are authored 16:9 but the area beside the drawer is near square, so the width is fitted too.
  // Keeping 1.45 of the 1.78 width trims only the outer margins of the authored frame.
  const H=innerHeight,{vw,vh}=freeArea(),t=Math.tan(cam.fov*PI/360)
  const d=Math.max(hv/(t*vh/H),hv*ar/(t*vw/H))*1.03/(1+orbit.zoom)
- P.applyAxisAngle(V(0,1,0),orbit.pan).multiplyScalar(d).add(L)
- const first=shot.w<.02,k6=['px','py','pz','lx','ly','lz'],v=[P.x,P.y,P.z,L.x,L.y,L.z]
- k6.forEach((key,n)=>first?shot[key]=v[n]:ease(shot,key,v[n],.24))
+ // Travel around the exhibit instead of cutting through it between two close-ups.
+ const yaw=Math.atan2(P.x,P.z)+orbit.pan,pitch=Math.acos(clamp(P.y,-1,1))
+ if(!shot.ready||shot.w<.02){
+  shot.yaw=yaw;shot.pitch=pitch;shot.distance=d;shot.look.copy(L);shot.ready=true
+ }else{
+  const turn=yaw-shot.yaw
+  ease(shot,'yaw',shot.yaw+Math.atan2(Math.sin(turn),Math.cos(turn)),.24)
+  ease(shot,'pitch',pitch,.24);ease(shot,'distance',d,.24)
+  for(const key of ['x','y','z'])ease(shot.look,key,L[key],.24)
+ }
+ shot.pos.setFromSphericalCoords(shot.distance,shot.pitch,shot.yaw).add(shot.look)
 }
 const flowOf=i=>{const len=TOUR[i]?.length||3;return [['baca','Baca',!lessons[i]||!!state.read?.[i],'data-read'],['lihat','Lihat',(state.seen?.[i]||[]).length>=len,'data-step="1"'],['uji','Uji',!!state.quiz?.[i],'data-quiz'],['latihan','Latihan',done(i)>=C[i-1].steps.length,'data-lab']]}
 function say(s){$('#notice').textContent=s;clearTimeout(timer);timer=setTimeout(()=>$('#notice').textContent='',3000)}
@@ -221,7 +260,10 @@ function makeProxy(r){
 function tickLod(){
  for(let i=0;i<objects.length;i++){
   const a=objects[i];if(!a?.lod)continue
-  const far=!(page==='inspect'&&k===i)&&cam.position.distanceTo(room.terminals[i].g.getWorldPosition(V()))>4.2
+  const far=!(page==='inspect'&&k===i)&&!(window.portalHold&&gateDesk===i)&&cam.position.distanceTo(room.terminals[i].g.getWorldPosition(V()))>4.2
+  const arriving=fly?.bell&&k===i&&fly.sec>.1&&!reduce
+  if(arriving||a.lit)a.assemble(arriving?T.MathUtils.smoothstep(fly.t,.36,1):1,true)
+  a.lit=arriving
   if(far===a.lod.far)continue
   a.lod.far=far;a.lod.proxy.visible=far;a.lod.parts.forEach(o=>o.visible=!far)
  }
@@ -269,6 +311,7 @@ function guardAnisotropy(root){
   o.material=m.clone();o.material.anisotropy=0
  })
 }
+let warp
 // Every texture is uploaded and every material compiled behind the loading screen; otherwise the first visit to each
 // desk pays for it in the middle of its opening (measured 60 to 345 ms frames).
 function warmAll(){
@@ -276,15 +319,25 @@ function warmAll(){
  const off=[],culled=[];scene.traverse(o=>{if(!o.visible){off.push(o);o.visible=true}if(o.frustumCulled){culled.push(o);o.frustumCulled=false}})
  scene.traverse(o=>{for(const m of [o.material].flat())if(m)for(const v of Object.values(m))if(v?.isTexture)renderer.initTexture(v)})
  renderer.compile(scene,cam);if(fx)fx.warm();else renderer.render(scene,cam)
+ warp?.(renderer,.5,true)
  off.forEach(o=>o.visible=false);culled.forEach(o=>o.frustumCulled=true)
 }
 async function loadModels(){
  const loader=new GLTFLoader()
  // All nine files are parsed at once so their images decode in parallel; they are still mounted in the order below.
- const order=[...new Set([parent.chapter||0,0,1,7,2,6,3,5,4,8])],parsed=order.map(i=>{const key=focusKey(i),buf=Uint8Array.from(atob(window.models[key]),x=>x.charCodeAt(0)).buffer;delete window.models[key];return loader.parseAsync(buf,'')})
+ const order=[0,1,7,2,6,3,5,4,8]
+ let decoded=0
+ const parsed=await Promise.all(order.map(async i=>{
+  const key=focusKey(i),model=loadModel(loader,window.models[key])
+  delete window.models[key]
+  const result=await model
+  parent.portalProgress?.(window,.12+.5*++decoded/order.length)
+  return result
+ }))
  for(let [j,i] of order.entries()){
   let key=focusKey(i)
-  const gl=await parsed[j]
+  const gl=parsed[j]
+  if(!room)return
   guardAnisotropy(gl.scene)
   // Skinned sheets unroll and unfold outside their bind-pose bounds, so culling by that sphere would make them vanish mid-clip.
   gl.scene.traverse(o=>{if(o.isSkinnedMesh)o.frustumCulled=false})
@@ -299,15 +352,22 @@ async function loadModels(){
   r.root.position.y=-b.min.y+.012
   mount.add(r.root);r.root.updateMatrixWorld(true)
   objects[i]={r,values:{},params:{a:0,b:0,sel:-1,doc:-1,impl:-1},next:{},want:{},height:r.root.position.y,lod:makeProxy(r)}
+  objects[i].assemble=exhibit(r)
   if(k===i)showPart()
-  parent.portalProgress?.(window,objects.filter(Boolean).length/9)
+  parent.portalProgress?.(window,.62+.26*(j+1)/order.length)
   await new Promise(resolve=>requestAnimationFrame(resolve))
  }
  // The gallery loads this hall once, before any door is opened; from here it sleeps until a door asks for a desk.
+ if(!room)return
+ await Promise.all([room.ready,room.surfaces])
+ if(!room)return
  if(parent.portalLoaded){
   warmAll()
+  // Allocate the cross-frame canvas and its texture before the first camera move.
+  if(!reduce)assemble(0,0,true)
+  await new Promise(resolve=>requestAnimationFrame(resolve))
  }
- parent.portalLoaded?.(window);if(parent.portalLoaded)window.portalHold=true
+ parent.portalLoaded?.(window)
 }
 // On the campus desk the camera drifts toward the selected building; the offset and zoom ease, so changing building never snaps.
 function focusStep(){
@@ -321,21 +381,28 @@ function focusStep(){
 }
 function desired(){
  const w=innerWidth,h=innerHeight,ratio=w/h
- if(page==='map')return {pos:V(0,10.86,1.68),look:V(0,0,1.67),fov:Math.min(137,2*Math.atan(Math.max(1.52,1.12/ratio))*180/PI)}
- if(page==='inspect'){
-  let low=[2,4,7,8].includes(k),height=k===0?1.72:low?1.30:k===1?1.60:1.49
-  let factor=ratio<1?1.15:1
-  let distance=(k===0?1.72:k===1?2.36:2.14)*factor*Math.max(1,.69/ratio)/(1+orbit.zoom+.5*foc.a)
-  let pitch=clamp((low?.83:k===0?.09:.42)+orbit.tilt,-.08,1.29)
-  let y=height+distance*Math.sin(pitch),z=distance*Math.cos(pitch)
-  let pos=point(k,z*Math.sin(orbit.pan),y,z*Math.cos(orbit.pan))
-  let look=point(k,0,height-(ratio<1?.215:.157)*distance,0)
-  if(low)look.add(point(k,0,0,distance*.15).sub(point(k,0,0,0)))
-  if(foc.a>.001){const o=V(foc.x,foc.y,foc.z);pos.add(o);look.add(o)}
-  if(shot.w>.001){pos.lerp(V(shot.px,shot.py,shot.pz),shot.w);look.lerp(V(shot.lx,shot.ly,shot.lz),shot.w)}
-  return {pos,look,fov:ratio<.7?64:55}
+ if(page==='map'){
+  // Reserve space above desk 04 for the toolbar and below 08 for the exit.
+  const margin=h<=520?80:111
+  const fit=Math.max(1.52,1.12/ratio,1.105*h/Math.max(100,h-2*margin))
+  return {pos:V(0,10.86,1.68),look:V(0,0,1.67),fov:Math.min(137,2*Math.atan(fit)*180/PI)}
  }
+ if(page==='inspect')return deskView(k,orbit,foc,shot)
  return {pos:V(0,1.74,10.15),look:V(0,2.26,0),fov:ratio<.8?78:63}
+}
+function deskView(k,orbit,foc,shot){
+ const ratio=innerWidth/innerHeight
+ let low=[2,4,7,8].includes(k),height=k===0?1.72:low?1.30:k===1?1.60:1.49
+ let factor=ratio<1?1.15:1
+ let distance=(k===0?1.72:k===1?2.36:2.14)*factor*Math.max(1,.69/ratio)/(1+orbit.zoom+.5*foc.a)
+ let pitch=clamp((low?.83:k===0?.09:.42)+orbit.tilt,-.08,1.29)
+ let y=height+distance*Math.sin(pitch),z=distance*Math.cos(pitch)
+ let pos=point(k,z*Math.sin(orbit.pan),y,z*Math.cos(orbit.pan))
+ let look=point(k,0,height-(ratio<1?.215:.157)*distance,0)
+ if(low)look.add(point(k,0,0,distance*.15).sub(point(k,0,0,0)))
+ if(foc.a>.001){const o=V(foc.x,foc.y,foc.z);pos.add(o);look.add(o)}
+ if(shot.w>.001){pos.lerp(shot.pos,shot.w);look.lerp(shot.look,shot.w)}
+ return {pos,look,fov:ratio<.7?64:55}
 }
 let elevation=0,guide
 function guideLight(value,index){
@@ -415,7 +482,7 @@ function moveTo(to,via=true,sec){
  moving=null;keys={};stick=[0,0];pointer=null;drag=null;target=to;walk.x=walk.z=0;drift.x=drift.y=drift.pan=drift.tilt=0
 }
 function cameraTick(){
- if(fly&&fly!==heardFly){heardFly=fly;sfx.play('flight',fly.sec,fly.air)}
+ if(!reduce&&fly&&fly!==heardFly){heardFly=fly;sfx.play('flight',fly.sec,fly.air)}
  if(fly){
   let f=fly;f.t+=dt/f.sec
   let t=clamp(f.t,0,1),u=t*t*(3-2*t)
@@ -431,7 +498,7 @@ function cameraTick(){
   }
   // The curve is nearly settled at 80%, so the mechanism starts while the camera is still gliding in.
   if(t>(f.air?.88:.8)&&!f.shown){f.shown=true;if(page==='inspect'){showPart();if(f.restore){
-    reading=true;body.classList.add('reading');const box=$('#reader')
+    beatKey='';reading=true;body.classList.add('reading');const box=$('#reader')
     box.inert=false;box.setAttribute('aria-hidden','false');box.scrollTop=f.restore.scroll;spy()
    }else if(autoRead){autoRead=false;openReader(k)}}}
   if(t===1){fly=null;cam.rotation.order='YXZ';syncLook();if(f.bell)sfx.play('arrive')}
@@ -493,17 +560,22 @@ function cameraTick(){
 function mode(m){page=m;if(m!=='inspect')closeReader(true);body.classList.toggle('mapping',m==='map');body.classList.toggle('study',m==='inspect');$('#map').lastChild.nodeValue=m==='map'?'Kembali':'Denah';$('#compass').textContent=m==='map'?'Pilih ruang pemeriksaan':'';$('#readout').classList.remove('swap');$('#readout').classList.toggle('wait',m==='inspect');goal();stats()}
 function focus(i){
  const fromMap=page==='map'
- if(fromMap){last=null;shot.w=0;foc.a=foc.x=foc.y=foc.z=0}
+ if(fromMap)last=null
 
- if(!room){openLab(i);return}
+ if(!room){
+  if(pad.open)pad.close()
+  k=i;part=0;page='inspect';stats();openReader(i,true);return
+ }
  if(pad.open)pad.close();world.focus();closeReader(true);shotSpec=null;beatKey=beatWant=''
  if(k>=0&&k!==i)animate(k)
- k=i;autoRead=!!lessons[i]&&!state.read?.[i];part=0;pan=tilt=zoom=0;orbit.pan=orbit.tilt=orbit.zoom=0;mode('inspect');moveTo(desired());if(fromMap)planFlight(false,i);fly.bell=true
+ shot.w=0;shot.ready=false;foc.a=foc.x=foc.y=foc.z=0
+ delete shot.__damp;delete shot.look.__damp;delete foc.__damp;delete orbit.__damp
+ k=i;autoRead=!!lessons[i]&&!state.read?.[i];part=0;pan=tilt=0;setZoom(0);orbit.pan=orbit.tilt=orbit.zoom=0;mode('inspect');moveTo(desired());if(fromMap)planFlight(false,i);fly.bell=true
 }
 function goal(){
  const n=C.find(c=>!state.quiz?.[c.id])?.id||8
  const index=state.p17?n:0
- $('#goal').innerHTML=page==='map'?'<button data-home>Turun ke lantai</button>':`<button data-go="${index}">${index===0?'Mulai dari kartu P–17':index===8?'Lihat kesimpulan':`Lanjut ke meja ${index}, ${topics[index]}`}</button>`
+ $('#goal').innerHTML=page==='map'?`<button data-home>${last?.reading?'Kembali ke materi':last?.k>=0?'Kembali ke meja':'Kembali ke Atrium'}</button>`:`<button data-go="${index}">${index===0?'Mulai dari kartu P–17':index===8?'Lihat kesimpulan':`Lanjut ke meja ${index}, ${topics[index]}`}</button>`
 }
 function leave(){
  if(page==='map'&&last){let x=last;last=null;world.focus();if(x.k>=0){
@@ -511,7 +583,7 @@ function leave(){
    moveTo(x.pending?desired():x,false);if(x.reading)fly.restore=x
   }else{mode('free');k=-1;moveTo(x,false)}
   planFlight(false,k);return}
- altitude=1.73;closeReader(true);autoRead=false;let past=k
+ altitude=1.73;autoRead=false;let past=k
  if(past>=0)animate(past)
  k=-1;world.focus();mode('free')
  if(past>=0)moveTo({pos:point(past,0,1.73,3.12),look:point(past,0,1.83,0),fov:desired().fov},false,.89)
@@ -521,12 +593,11 @@ let last
 function map(){
  if(!room)return journal()
  if(page==='map')return leave()
- if(fly?.air&&!fly.air.up&&fly.restore)reading=true
- last={k,part,reading,scroll:$('#reader').scrollTop,pending:!!fly,pos:cam.position.clone(),look:cam.getWorldDirection(V()).add(cam.position),fov:cam.fov}
+ last={k,part,reading:reading||!!fly?.restore,scroll:$('#reader').scrollTop,pending:!!fly,pos:cam.position.clone(),look:cam.getWorldDirection(V()).add(cam.position),fov:cam.fov}
  mode('map');moveTo(desired(),false);planFlight(true,k)
 }
 function readout(){
- if(page!=='inspect')return
+ if(!room||page!=='inspect')return
  let info=TOUR[k]?.[part],title=info?.title,desc=info?.text,unit=info?.src
  if(k===0){
  title=['Siapa yang masih punya akses?','Izin sudah diberikan. Selesai?','Cari waktu eksekusi.'][part]
@@ -540,7 +611,7 @@ function readout(){
  const next=k<8?`<button${fl&&!nx?' class="go"':''} data-go="${k+1}">Meja ${num(k+1)} ↗</button>`:''
  const read=lessons[k]&&(k===0||k===8)?`<button${state.read?.[k]?'':' class="go"'} data-read>Baca materi</button>`:''
  const main=fl?(nx?`<button class="go" ${nx[3]}>${label[nx[0]]}</button>`:''):k===0&&part===2?'<button data-proof="0">Surat keluar</button><button data-proof="1">Log akun</button><button data-proof="0">Persetujuan</button>':k===8?'<button data-journal>Jurnal</button><button data-exam>Simulasi UAS</button><button data-start>Ke pintu masuk</button>':`<button data-step="1">${part<len-1?'Lihat lagi →':'Ulangi ↺'}</button>`
- box.innerHTML=`<small>${e(unit)} ${k&&k<8?' · '+(part+1)+' / '+len:''}</small><h2>${e(title)}</h2><p>${e(desc)}</p>${fl?`<ol class="flow">${fl.map(([n,l,d,a],j)=>`<li class="${d?'ok':x_is(nx,n)?'now':''}"><button ${a}><b>${j+1}</b>${l}</button></li>`).join('')}</ol>`:''}<div><button class="back" data-back>↙ Berjalan</button>${part?'<button data-step="-1">←</button>':''}${read}${main}${next}</div>`
+ box.innerHTML=`<small>${e(unit)} ${k&&k<8?' · '+(part+1)+' / '+len:''}</small><h2>${e(title)}</h2><p>${e(desc)}</p>${fl?`<ol class="flow">${fl.map(([n,l,d,a],j)=>`<li class="${d?'ok':x_is(nx,n)?'now':''}"><button ${a}><b>${j+1}</b>${l}</button></li>`).join('')}</ol>`:''}<div>${part?'<button data-step="-1">←</button>':''}${read}${main}${next}</div>`
 }
 const x_is=(a,n)=>a&&a[0]===n
 function step(n){const len=TOUR[k]?.length||3;part=(part+n+len)%len;showPart()}
@@ -580,7 +651,7 @@ function hud(){
  let occupied=[]
  for(let [i,el] of pins.entries()){
   const show=page==='map'?elevation>.84+.011*i:page==='free'&&!fly
-  let pos=point(i,0,page==='map'?1.4:i===0?2.63:2.48,0)
+  let pos=point(i,0,page==='map'?1.4:room.terminals[i].pinY,0)
   let d=pos.distanceTo(cam.position),v=pos.clone().project(cam),x=(v.x*.5+.5)*innerWidth,y=(.5-.5*v.y)*innerHeight
   let visible=show&&v.z<1&&v.z>0&&x>21&&x<innerWidth-21&&y>65&&y<innerHeight-70
   if(page==='free'&&visible){
@@ -604,7 +675,7 @@ function panel(title,txt){
  sheet.scrollTop=0;if(!pad.open)pad.showModal()
 }
 function advice(){
- panel('Kendali ruangan',`<p>Mulailah dari kartu P–17, lalu kunjungi tujuh meja menurut nomor di bagian atas layar. Di tiap meja ada empat langkah: <b>1 Baca</b> materi singkat dari berkas dosen, <b>2 Lihat</b> peragaan 3D, <b>3 Uji</b> dengan tes kasus, <b>4 Latihan</b>. Tombol terang selalu menunjukkan langkah berikutnya. Tombol R membuka dan menutup materi. Setiap bagian materi diakhiri tombol <b>Latihan bagian ini</b>, dan Simulasi UAS dapat dibuka dari Jurnal.</p><p><b>Jalan</b> &nbsp; W A S D, klik lantai, atau pakai stik sentuh. Shift untuk berjalan cepat. Tekan dan tahan spasi untuk terbang, C untuk turun.</p><p><b>Lihat</b> &nbsp; Seret layar atau gunakan panah. Di meja, seret untuk mengitari alat dan gulir untuk memperbesar.</p><p><b>Periksa</b> &nbsp; Klik nomor meja atau benda. E untuk melihat objek di tengah pandangan. Tekan 0–8 untuk langsung menuju lokasi.</p><p><b>H</b> &nbsp; Sembunyikan atau munculkan antarmuka<br><b>M</b> &nbsp; Denah dari atas<br><b>J</b> &nbsp; Jurnal dan sumber<br><b>Esc</b> &nbsp; Kembali berjalan</p><p>Di dalam laporan, pilih Latihan untuk soal lengkap. Jurnal menyimpan jawaban di perangkat ini. Atur suara lewat ikon gelombang.</p><button data-go="0">Periksa P–17</button> <button data-start>Pintu masuk</button></p><p>Mode grafis: <button data-grafis="imersif" aria-pressed="${grafisMode==='imersif'}">Super imersif</button> <button data-grafis="lancar" aria-pressed="${grafisMode==='lancar'}">Lancar</button><br>Super imersif memakai bayangan lembut, cahaya berpendar, pantulan lantai, dan gambar yang lebih tajam. Lancar mematikan efek tersebut agar gerak tetap ringan di perangkat yang lebih lemah. Pilihan ini juga berlaku di koridor galeri dan buku Etika.</p>`)
+ panel('Kendali ruangan',`<p>Mulailah dari kartu P–17, lalu kunjungi tujuh meja menurut nomor di bagian atas layar. Di tiap meja ada empat langkah: <b>1 Baca</b> materi singkat dari berkas dosen, <b>2 Lihat</b> peragaan 3D, <b>3 Uji</b> dengan tes kasus, <b>4 Latihan</b>. Tombol terang selalu menunjukkan langkah berikutnya. Tombol R membuka dan menutup materi. Setiap bagian materi diakhiri tombol <b>Latihan bagian ini</b>, dan Simulasi UAS dapat dibuka dari Jurnal.</p><p><b>Jalan</b> &nbsp; W A S D, klik lantai, atau pakai stik sentuh. Shift untuk berjalan cepat. Tekan dan tahan spasi untuk terbang, C untuk turun.</p><p><b>Lihat</b> &nbsp; Seret layar atau gunakan panah. Di meja, seret untuk mengitari objek. Pilih <b>Perkecil</b> atau <b>Perbesar</b> untuk mengatur jarak. Pilih <b>Ke Atrium</b> untuk meninggalkan meja. Dari Atrium, pilih <b>Keluar ke Galeri</b> untuk berganti ruang.</p><p><b>Periksa</b> &nbsp; Klik nomor meja atau benda. E untuk melihat objek di tengah pandangan. Tekan 0–8 untuk langsung menuju lokasi.</p><p><b>H</b> &nbsp; Sembunyikan atau munculkan antarmuka<br><b>M</b> &nbsp; Denah dari atas<br><b>J</b> &nbsp; Jurnal dan sumber<br><b>Esc</b> &nbsp; Tutup materi atau denah. Saat melihat meja, tekan Esc untuk kembali ke Atrium.</p><p>Di dalam laporan, pilih Latihan untuk soal lengkap. Jurnal menyimpan jawaban di perangkat ini. Atur suara lewat ikon gelombang.</p><button data-go="0">Periksa P–17</button> <button data-start>Pintu masuk</button></p><p>Mode grafis: <button data-grafis="imersif" aria-pressed="${grafisMode==='imersif'}">Super imersif</button> <button data-grafis="lancar" aria-pressed="${grafisMode==='lancar'}">Lancar</button><br>Super imersif memakai bayangan lembut, cahaya berpendar, pantulan lantai, dan gambar yang lebih tajam. Lancar mematikan efek tersebut agar gerak tetap ringan di perangkat yang lebih lemah. Pilihan ini juga berlaku di koridor galeri dan buku Etika.</p>`)
 }
 function journal(){
  const ex=state.exam,banks=[1,2,3,4,5,6,7].map(i=>[i,drill.deskSummary(i)]).filter(x=>x[1].n)
@@ -640,13 +711,19 @@ function handle(ev){
  let d=b.dataset
  if('resume'in d){drill.resume();return}
  if(drill.click(d))return
- if('gallery'in d){parent.galeriBack?.();return}
- if(d.jump){$('#reader').querySelectorAll('section')[+d.jump]?.scrollIntoView({behavior:reduce?'auto':'smooth'});return}
+ if('gallery'in d){exitRoom.close();parent.galeriBack?.();return}
+ if(d.jump){
+  const box=$('#reader'),section=box.querySelectorAll('section')[+d.jump]
+  b.closest('details').open=false
+  box.focus({preventScroll:true})
+  box.scrollTo({top:section.offsetTop-box.querySelector('header').offsetHeight-14,behavior:reduce?'instant':'smooth'})
+  return
+ }
  if(d.go){focus(+d.go);return}
  if('back'in d||'home'in d)leave()
  if(d.step)step(+d.step)
- if('quiz'in d){closeReader(true);quiz(k)}
- if('read'in d)openReader(k,true)
+ if('quiz'in d){if(room)closeReader(true);quiz(k)}
+ if('read'in d){if(reading)$('#reader').focus({preventScroll:true});else openReader(k,true)}
  if('unread'in d)closeReader()
  if(d.test)quiz(+d.test)
  if('lab'in d)openLab(k)
@@ -655,7 +732,7 @@ function handle(ev){
  if('help'in d)advice()
  if(d.control){openLab(3);lab.open(d.control)}
  if(d.again&&confirm('Kosongkan isian latihan utama bab ini? Progres tetap tersimpan.')){save(P.resetAttempt(state,+d.again));openLab(+d.again)}
- if(d.grafis){try{localStorage.setItem(GRAFIS,d.grafis)}catch{}applyMode(d.grafis);if(!b.closest('.grafis'))advice();say(d.grafis==='lancar'?'Mode Lancar: efek cahaya dan pantulan lantai dimatikan.':'Mode Super imersif: semua efek gambar menyala.')}
+ if(d.grafis&&room&&d.grafis!==grafisMode){try{localStorage.setItem(GRAFIS,d.grafis)}catch{}applyMode(d.grafis);if(!b.closest('.grafis'))advice();say(d.grafis==='lancar'?'Mode Lancar aktif.':'Mode Super imersif aktif.')}
  if('start'in d&&room){pad.close();altitude=1.73;last=null;k=-1;world.focus();mode('free');moveTo(desired())}
  if(d.proof){
   if(d.proof==='1'){save({...state,p17:true});$('#readout h2').textContent='Terlambat 4 jam.';$('#readout p').textContent='Log mencatat 4 Mei pukul 12.00. Selang 28 jam sejak keluar, melewati batas 24 jam.';sfx.play('stamp')}
@@ -674,22 +751,32 @@ document.addEventListener('click',handle)
 sheet.oninput=ev=>{const id=ev.target.dataset.note;if(id)save({...state,notes:{...state.notes,[id]:ev.target.value}})}
 pad.onclick=ev=>{if(ev.target===pad)pad.close()}
 $('#reader').onscroll=()=>{cancelAnimationFrame(spyFrame);spyFrame=requestAnimationFrame(spy)}
+$('#gallery').onclick=event=>{
+ keys={};moving=null;stick=[0,0];drag=null
+ // WebKit doesn't focus a tapped button, so give the dialog a return target.
+ event.currentTarget.focus({preventScroll:true})
+ exitRoom.showModal()
+}
 $('#map').onclick=map;$('#help').onclick=advice;$('#journal').onclick=journal;$('#shut').onclick=()=>pad.close()
 // Practice counts on the section buttons change while the dialog is open; refresh them in place so the reading position stays.
 pad.addEventListener('close',()=>{for(const x of document.querySelectorAll('#reader .drill-open')){const [d,j]=x.dataset.drill.split('.').map(Number);x.outerHTML=drill.sectionButton(d,j)}})
 $('#fs').onclick=async()=>{try{document.fullscreenElement?await document.exitFullscreen():await document.documentElement.requestFullscreen()}catch{say('Layar penuh tidak didukung di sini.')}}
 function controls(){
- world.onpointerdown=ev=>{cancelFly();world.focus();world.setPointerCapture(ev.pointerId);drag={x:ev.clientX,y:ev.clientY,ox:ev.clientX,oy:ev.clientY,t:0,vx:0,vy:0};moving=null;drift.x=drift.y=drift.pan=drift.tilt=0}
+ // The first touch may already be steering the stick, so each control owns its pointer.
+ world.onpointerdown=ev=>{if(drag)return;cancelFly();world.focus();world.setPointerCapture(ev.pointerId);drag={id:ev.pointerId,x:ev.clientX,y:ev.clientY,ox:ev.clientX,oy:ev.clientY,t:0,vx:0,vy:0};moving=null;drift.x=drift.y=drift.pan=drift.tilt=0}
+ const nearStart=ev=>Math.hypot(ev.clientX-drag.ox,ev.clientY-drag.oy)<7
  world.onpointermove=ev=>{
-  if(!drag||page==='map'||fly&&page==='free')return
+  if(drag?.id!==ev.pointerId||page==='map'||fly&&page==='free')return
+  if(!nearStart(ev))drag.moved=true
   const x=ev.clientX-drag.x,y=ev.clientY-drag.y,now=performance.now(),span=Math.max(8,now-(drag.t||now-16))
   drag.x=ev.clientX;drag.y=ev.clientY;drag.t=now;drag.vx=lerp(drag.vx,x/span*1000,.5);drag.vy=lerp(drag.vy,y/span*1000,.5)
   if(page==='inspect'){pan=clamp(pan-x*.005,-1.27,1.27);tilt=clamp(tilt+y*.004,-.5,1)}
   else{aim.y-=x*.004;aim.x=clamp(aim.x-y*.004,-1.35,1.39)}
  }
  world.onpointerup=ev=>{
-  if(drag&&Math.hypot(ev.clientX-drag.ox,ev.clientY-drag.oy)<7)use(ev.clientX,ev.clientY)
-  else if(drag&&!reduce&&performance.now()-drag.t<90){
+  if(drag?.id!==ev.pointerId)return
+  if(!drag.moved&&nearStart(ev))use(ev.clientX,ev.clientY)
+  else if(!reduce&&performance.now()-drag.t<90){
    // Releasing mid-swipe lets the view coast and settle, like a flick.
    const f=v=>clamp(v,-5,5)
    if(page==='inspect'){drift.pan=f(-drag.vx*.005);drift.tilt=f(drag.vy*.004)}
@@ -697,18 +784,21 @@ function controls(){
   }
   drag=null
  }
- world.onpointercancel=()=>drag=null
+ world.onpointercancel=world.onlostpointercapture=ev=>{if(drag?.id===ev.pointerId)drag=null}
  world.addEventListener('wheel',ev=>{
+  if(ev.ctrlKey)return
   ev.preventDefault()
-  if(page==='inspect')zoom=clamp(zoom-ev.deltaY*.001,-.34,.96)
-  else if(page==='free'&&!fly){let dir=cam.getWorldDirection(V());dir.y=0;moving=cam.position.clone().addScaledVector(dir.normalize(),clamp(-ev.deltaY*.009,-2.3,2.3))}
+  const delta=ev.deltaY*(ev.deltaMode===1?16:ev.deltaMode===2?innerHeight:1)
+  if(page==='inspect')setZoom(zoom-delta*.001)
+  else if(page==='free'&&!fly){let dir=cam.getWorldDirection(V());dir.y=0;moving=cam.position.clone().addScaledVector(dir.normalize(),clamp(-delta*.009,-2.3,2.3))}
  },{passive:false})
  window.addEventListener('keydown',ev=>{
-  if(pad.open||ev.ctrlKey||ev.metaKey||ev.altKey)return
+  if(!room||pad.open||exitRoom.open||ev.ctrlKey||ev.metaKey||ev.altKey)return
   const c=ev.code
+  if(page==='inspect'&&zoomKey(ev))return
   // Inside the lesson, arrow keys and space scroll the text instead of moving the camera.
-  if(reading&&ev.target.closest?.('#reader')&&c!=='Escape'&&c!=='KeyR')return
-  if(c==='Space'&&ev.target.closest('button'))return
+  if(reading&&ev.target.closest?.('#reader')&&!['Escape','KeyR','KeyM','KeyJ'].includes(c))return
+  if(c==='Space'&&ev.target.closest?.('button,summary'))return
   if(c.startsWith('Arrow')||c==='Space')ev.preventDefault()
   if(/^(Key[WASDC]|Arrow|Space)/.test(c))cancelFly()
   keys[c]=true
@@ -724,12 +814,13 @@ function controls(){
   if(page==='inspect'&&!reading&&k<8&&['ArrowLeft','ArrowRight'].includes(c))step(c==='ArrowLeft'?-1:1)
  })
  window.addEventListener('keyup',ev=>delete keys[ev.code])
- window.addEventListener('blur',()=>{keys={};stick=[0,0];drag=null;moving=null})
- let j=$('#stick')
+ let j=$('#stick'),stickId=null
+ function resetStick(){stickId=null;stick=[0,0];j.firstChild.style.transform='none'}
+ window.addEventListener('blur',()=>{keys={};resetStick();drag=null;moving=null})
  function joy(ev){const b=j.getBoundingClientRect(),x=ev.clientX-b.x-b.width/2,y=ev.clientY-b.y-b.height/2,l=Math.max(31,Math.hypot(x,y));stick=[x/l,y/l];j.firstChild.style.transform=`translate(${stick[0]*31}px,${stick[1]*31}px)`}
- j.onpointerdown=ev=>{j.setPointerCapture(ev.pointerId);joy(ev)}
- j.onpointermove=ev=>{if(j.hasPointerCapture(ev.pointerId))joy(ev)}
- j.onpointerup=j.onpointercancel=()=>{stick=[0,0];j.firstChild.style.transform='none'}
+ j.onpointerdown=ev=>{if(stickId!==null)return;j.setPointerCapture(ev.pointerId);stickId=ev.pointerId;joy(ev)}
+ j.onpointermove=ev=>{if(ev.pointerId===stickId)joy(ev)}
+ j.onpointerup=j.onpointercancel=j.onlostpointercapture=ev=>{if(ev.pointerId===stickId)resetStick()}
 }
 // Two graphics modes shared by the gallery's corridor, this hall and the Etika book. One key in localStorage, so a
 // change made in any of them reaches the others through the storage event. Without a choice, phones start in Lancar.
@@ -740,7 +831,6 @@ function applyMode(m){
  grafisMode=m
  // Super imersif sharpens up to about 3.6 million drawn pixels (1.6 times on a 1512 by 945 screen), measured at about
  // 80 frames a second here; Lancar draws one pixel per CSS pixel without the effect chain, about 120.
- renderer.setPixelRatio(Math.min(devicePixelRatio,m==='lancar'?1:clamp(Math.sqrt(3.6e6/(innerWidth*innerHeight)),1,1.75)))
  room.mirror(m==='imersif')
  for(const b of document.querySelectorAll('.grafis button'))b.setAttribute('aria-pressed',b.dataset.grafis===m)
  useTier(m==='lancar'?'low':'high');resize()
@@ -757,7 +847,7 @@ function useTier(t){
 }
 const draw=()=>{if(fx)fx.render(dt);else renderer.render(scene,cam)}
 function govern(){
- if(!fx||document.hidden||dt>=.09)return
+ if(!fx||document.hidden||!dt)return
  if(gov.warm>0){gov.warm--;return}
  gov.sum+=dt;gov.n++
  if(gov.n<90)return
@@ -766,91 +856,141 @@ function govern(){
  if(gov.bad>=2&&!gov.told){gov.told=true;say('Gerak tersendat di perangkat ini. Pilih mode Lancar di panel Kendali ruangan agar lebih ringan.')}
 }
 function resize(){
+ if(!room||!innerHeight||!innerWidth)return
+ const budget=mobile?(grafisMode==='lancar'?520000:880000):grafisMode==='lancar'?2.1e6:3.6e6
+ const density=Math.min(devicePixelRatio,grafisMode==='lancar'?1:mobile?1.35:1.75,Math.sqrt(budget/(innerWidth*innerHeight)))
+ if(renderer.getPixelRatio()!==density)renderer.setPixelRatio(density)
  cam.aspect=innerWidth/innerHeight;if(fx)fx.setSize(innerWidth,innerHeight);else renderer.setSize(innerWidth,innerHeight,false)
- cam.fov=desired().fov;cam.updateProjectionMatrix()
- if(page==='map'){if(fly?.air)fly.next=desired().fov;else guideLight(1,k)}
+ const dest=desired()
+ if(fly){
+  fly.next=dest.fov
+  if(page==='inspect'&&!fly.restore){
+   fly.end.copy(dest.pos)
+   fly.goal.setFromRotationMatrix(new T.Matrix4().lookAt(dest.pos,dest.look,cam.up))
+   fly.r2=Math.hypot(dest.pos.x,dest.pos.z)
+  }
+ }else cam.fov=dest.fov
+ cam.updateProjectionMatrix()
+ if(reading)spy()
+ if(page==='map'&&!fly)guideLight(1,k)
 }
-let errors=0,goTo=null,elapsed=0,formed=false
+let gateDesk=0,elapsed=0,formed=false,stage=0
+const handoff=.265
 const chrome=()=>['hud','nav','path','pins','compass','readout'].map(id=>document.getElementById(id))
 window.portalGo=i=>{
  document.documentElement.classList.remove("forming")
+ readShift.x=readShift.y=0;readShift.s=1;delete readShift.__damp
  guideLight(0,-1);body.classList.remove('flying');last=null;if(pad.open)pad.close();closeReader(true);fly=null;shotSpec=null
  for(const el of chrome())el.style.opacity=0
- mode('free');k=-1;goTo=i>0?i:null;window.portalHold=true
- elapsed=0;formed=false
+ objects[gateDesk]?.assemble?.(1)
+ k=-1;mode('free');gateDesk=i;window.portalHold=true;clean=false;body.classList.remove('clean')
+ elapsed=0;formed=false;stage=0
+ if(i){
+  const start=stageOf(i,0)
+  animate(i,start.ids,start.params)
+ }
  const d=desired();cam.clearViewOffset();viewed=false;cam.position.copy(d.pos);cam.lookAt(d.look);cam.fov=d.fov;cam.updateProjectionMatrix()
- altitude=1.73;moving=null;walk.x=walk.z=0;syncLook();assemble(reduce?1:0,0,true)
+ altitude=1.73;moving=null;walk.x=walk.z=0;syncLook();if(!reduce)assemble(0,0,true)
+}
+// Start on the working side of each device, above flat documents and level with the vertical files.
+const approaches=[null,[.92,2.23],[-1.05,3.89],[.88,2.61],
+ [-.82,4.15],[1.03,2.74],[-.93,2.48],[.76,4.53]]
+const neutral={pan:0,tilt:0,zoom:0,a:0,w:0}
+function landing(p){
+ if(!gateDesk)return atriumView(p)
+ const u=T.MathUtils.smootherstep(p,.12,1),rise=Math.sin(PI*u)
+ const [side,height]=approaches[gateDesk]
+ const dock=deskView(gateDesk,neutral,neutral,neutral)
+ const portrait=innerWidth/innerHeight<.8
+ const low=[2,4,7].includes(gateDesk)
+ const a=side*(portrait?.68:1)*(1-.55*u)
+ const radius=portrait?Math.max(2.35,1.24*innerHeight/innerWidth):low?1.38:1.88
+ const level=low?1.25:1.47
+ const pos=point(gateDesk,Math.sin(a)*radius,level+(height-level)*.65+.18*rise,Math.cos(a)*radius).lerp(dock.pos,u)
+ const look=point(gateDesk,0,level+.085*rise,0).lerp(dock.look,u)
+ return {pos,look,fov:lerp(portrait?70:48,dock.fov,u)}
 }
 function assemble(p,step,copy){
- dt=step;clock+=step
- const u=T.MathUtils.smootherstep(p,0,1),arc=(1-u)*.36
- const radius=7.1+3.05*u
- cam.position.set(Math.sin(arc)*radius,1.74+1.66*Math.sin(u*PI)+.97*(1-u),Math.cos(arc)*radius)
- cam.lookAt(0,2.26+.74*(1-u),0)
- cam.fov=(innerWidth/innerHeight<.8?78:63)+5*Math.sin(PI*u)
- cam.updateProjectionMatrix();cam.updateMatrixWorld()
- room.animate(clock,trained(),false);room.form(p)
- tickObjects();tickLod();draw()
+ dt=step;if(!reduce)clock+=step
+ room.animate(clock,trained(),false)
+ room.form(p,gateDesk)
+ const d=landing(p)
+ cam.position.copy(d.pos);cam.lookAt(d.look);cam.rotateZ(.036*Math.sin(2*PI*p)*Math.sin(PI*p))
+ cam.fov=d.fov;cam.updateProjectionMatrix();cam.updateMatrixWorld()
+ tickObjects();tickLod()
+ objects[gateDesk]?.assemble(gateDesk?p:T.MathUtils.smootherstep(p,.54,.96))
+ draw()
  if(copy)parent.portalShot(window,world)
 }
-window.portalSeek=(t,span)=>{
+window.portalSeek=(t,span,tail)=>{
  const step=clamp(Math.abs(t-elapsed),0,.095);elapsed=t
- // The gallery grows the hall for about one more second after this move, so the swell lasts through both.
- if(!formed&&t>0){formed=true;sfx.play('form',span+1.1)}
- assemble(.744*clamp(t/span,0,1),step,true)
+ if(!formed&&t>0){formed=true;sfx.play('flight',span*1.55);sfx.play('form',span+tail)}
+ assemble(handoff*clamp(t/span,0,1),step,true)
 }
+window.portalLatch=()=>{sfx.mute(false);sfx.play('mech',gateDesk)}
 window.portalMute=on=>sfx.mute(on)
 window.portalGrow=(p,step,copy=false)=>{
  document.documentElement.classList.add('forming')
- assemble(.744+.256*p,step,copy)
+ if(stage===0&&p>.21){stage=1;sfx.play('mech',gateDesk)}
+ if(stage===1&&p>.56){stage=2;sfx.play('stamp')}
+ assemble(lerp(handoff,1,p),step,copy)
+ if(!reduce&&!copy)warp(renderer,crossingTime+p*duration(!gateDesk)*crossingTime/runUp,grafisMode==='lancar')
 }
 window.portalCapture=force=>{
  if(fly&&!force)return false
  window.portalHold=true;fly=null;cam.clearViewOffset();viewed=false;assemble(1,0,false);return true
 }
-window.portalEnter=()=>{
+window.portalEnter=(skip=false)=>{
  document.documentElement.classList.remove("forming")
- resize()
+ if(reduce||skip)assemble(1,0,false)
  if(!fly){cam.rotation.setFromQuaternion(cam.quaternion,'YXZ');syncLook()}
- for(const el of chrome()){el.style.opacity='';el.animate([{opacity:0,filter:"blur(4px)"},{opacity:1,filter:"none"}],{duration:reduce?0:480,delay:reduce?0:130,easing:'cubic-bezier(.22,1,.36,1)',fill:'backwards'})}
- window.portalHold=false;prev=document.timeline.currentTime
- if(goTo){const i=goTo;goTo=null;focus(i)}
+ for(const el of chrome()){el.style.opacity='';if(!reduce)el.animate([{opacity:0},{opacity:1}],{duration:480,delay:130,easing:'cubic-bezier(.22,1,.36,1)',fill:'backwards'})}
+ window.portalHold=false;prev=performance.now()
+ if(gateDesk){
+  focus(gateDesk);autoRead=true
+  // The approach already ends on the desk. Reuse its normal arrival without a second stop.
+  fly.sec=.001;cam.fov=fly.next;cam.updateProjectionMatrix()
+ }else world.focus()
 }
 // Retrace the approach before returning the live camera to the gate.
 window.portalLeave=()=>{
  guideLight(0,-1);body.classList.remove('flying');last=null
- if(pad.open)pad.close();closeReader(true);shotSpec=null
+ if(pad.open)pad.close()
  for(const el of chrome())el.style.opacity=0
- mode('free');k=-1;altitude=1.73
- const d=desired()
- if(!fly&&cam.position.distanceTo(d.pos)<.2)return 0
- moveTo(d,true,1.5);return fly.sec
+ mode('free');shotSpec=null;k=-1;altitude=1.73
+ const d=landing(1),distance=cam.position.distanceTo(d.pos)
+ if(!fly&&!viewed&&distance<.2&&cam.getWorldDirection(V()).dot(d.look.clone().sub(d.pos).normalize())>.999)return 0
+ moveTo(d,true,clamp(.58+distance*.1,.75,1.5));return fly.sec
 }
 function loop(t){
+ if(!room)return
  requestAnimationFrame(loop)
- if(document.hidden||window.portalHold)return
- dt=Math.min(.095,(t-prev)*.001);prev=t
+ if(document.hidden||window.portalHold){prev=t;return}
+ dt=clamp((t-prev)*.001,0,.095);prev=t
+ if(exitRoom.open)return
  if(!pad.open&&!reduce)clock+=dt
  if(pad.open&&!fly&&!active.size&&objects.filter(Boolean).length===9)return
- cameraTick();tickObjects();tickLod();room.animate(clock,trained(),false)
+ cameraTick();tickObjects();tickLod();room.animate(clock,trained(),false,page==='map',reduce?0:dt)
  hud();fx?.focus(page==='inspect'&&(!fly?.air||fly.t>.9),focusDist,dt);draw();govern()
 }
 async function init(){
- renderer=new T.WebGLRenderer({canvas:world,antialias:true,powerPreference:'high-performance',alpha:true})
+ const context=world.getContext('webgl2',{antialias:true,powerPreference:'high-performance',alpha:true})
+ if(!context)return textMode()
+ renderer=new T.WebGLRenderer({canvas:world,context,alpha:true})
  renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1.06
  // The clock crystal and the magnifier are thin clear glass, so their refraction buffer at half size looks the same.
  renderer.transmissionResolutionScale=.5
  scene=new T.Scene();cam=new T.PerspectiveCamera(64,1,.035,80);cam.rotation.order='YXZ'
  cam.layers.enable(1);ray.layers.enable(1)
  room=hall(scene,renderer)
+ room.ready=warpField().then(drawWarp=>{warp=drawWarp})
  // The mirror camera is cloned from the main camera, layers included, so it is told to skip layer 1 (desk models).
  const mirror=room.floor.getReflectionCamera
  if(mirror)room.floor.getReflectionCamera=function(c){const m=mirror.call(this,c);m.layers.disable(1);return m}
  const origin=desired();resize()
  applyMode(chosenMode())
- addEventListener('storage',e=>{if(e.key===GRAFIS)applyMode(chosenMode())})
+ addEventListener('storage',e=>{if(room&&e.key===GRAFIS&&grafisMode!==chosenMode())applyMode(chosenMode())})
  cam.position.copy(origin.pos);cam.lookAt(origin.look);syncLook()
- if(!reduce){cam.position.z=11.04;cam.position.y=2.19;cam.lookAt(0,2.92,0);moveTo(origin,false,2.35)}
  window.addEventListener('resize',resize);controls()
  for(let i=0;i<9;i++){
   const p=document.createElement('button');p.className='pin off';p.dataset.go=i;p.setAttribute('aria-label','Periksa '+topics[i])
@@ -861,9 +1001,23 @@ async function init(){
  // Read-only probe for motion tests; does nothing unless the page is opened with ?qa.
  if(/[?&]qa\b/.test(location.search))window.__atrium={cam,get fly(){return fly},get page(){return page},get k(){return k},get part(){return part},get values(){return objects.map(o=>o&&{...o.values})},get walk(){return {...walk}},get objects(){return objects},get renderer(){return renderer},get shot(){return {...shot,spec:!!shotSpec,beatKey,beatWant,hasBeats:!!beats[k]}},get scene(){return scene},get tier(){return tier},get fx(){return fx},setTier:useTier}
  draw()
+ window.portalHold=!!parent.portalLoaded
  requestAnimationFrame(loop)
  $('#loading').style.opacity=0;setTimeout(()=>$('#loading').hidden=true,550)
  await loadModels()
 }
-init().catch(err=>{console.error(err);$('#loading').hidden=true;parent.portalLoaded?.(window);if(!room){journal();say('WebGL tidak tersedia. Latihan dapat dibuka di jurnal.')}else say('Sebagian model tidak dapat dimuat.')})
-
+function textMode(){
+ if(body.classList.contains('text-only'))return
+ room=null;fly=null;clean=false
+ document.documentElement.classList.remove('forming')
+ body.className='text-only'
+ $('#loading').hidden=true
+ $('#hud').style.opacity=$('#path').style.opacity=''
+ const scroll=reading?$('#reader').scrollTop:0
+ focus(k<0?0:k)
+ $('#reader').scrollTop=scroll
+ window.portalGo=focus;window.portalSeek=window.portalEnter=window.portalCapture=null
+ parent.portalLoaded?.(window)
+}
+world.addEventListener('webglcontextlost',textMode)
+init().catch(err=>{console.warn(err);textMode()})

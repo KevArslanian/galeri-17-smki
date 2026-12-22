@@ -2,6 +2,19 @@
 
 Repositori ini memuat kode sumber situs belajar tiga dimensi untuk mata kuliah Sistem Manajemen Keamanan Informasi (SMKI) dan Etika Profesi Teknologi Informasi. Versi yang sedang berjalan dapat dibuka di https://galeri-17-smki.vercel.app, sedangkan Atrium SMKI tanpa koridor galeri tersedia di https://galeri-17-smki.vercel.app/atrium/.
 
+## Galeri Lengkap dengan Hukum Siber
+
+Untuk membuka kembali ketiga ruang, ikuti [petunjuk edisi terpadu](edisi-terpadu/README.md). Dari folder utama repositori, jalankan perintah berikut.
+
+```sh
+cd edisi-terpadu/buku
+npm ci
+npm run gallery
+python3 -m http.server 8858 --bind 127.0.0.1 --directory build
+```
+
+Buka [Galeri XVII](http://127.0.0.1:8858/) di peramban. Folder `build` memuat versi yang dapat diterbitkan. Simpan kode sumber, alat uji, dan bahan Blender di luar folder penerbitan.
+
 ## Isi Repositori
 
 - `world/` berisi Atrium SMKI, yaitu aula 3D dengan sembilan meja, bacaan per paragraf, latihan, dan efek suara.

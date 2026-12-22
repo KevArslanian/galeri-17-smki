@@ -1,0 +1,16 @@
+{
+ "package": "maath",
+ "version": "0.10.8",
+ "license": "MIT (declared in package.json)",
+ "registry_tarball": "https://registry.npmjs.org/maath/-/maath-0.10.8.tgz",
+ "repository": "https://github.com/pmndrs/maath",
+ "used": "damp() only, from dist/easing-*.esm.js, imported by world/atrium.js",
+ "note": "Copied without modification. Tarball contains no LICENSE file; MIT text fetched separately into LICENSE.",
+ "sha256": {
+  "easing-0f4db1c0.esm.js": "bd5a967021588fd1977049a98aac328252471cea131bd4b1d7edfcdf060c4b95",
+  "isNativeReflectConstruct-5594d075.esm.js": "96ff18e334b190915d274942ad0bc1d31b08c8df6ff9703f55b3103b2365720c",
+  "matrix-baa530bf.esm.js": "242a21f92b9c9d617a57f32c44bb68cb7be827dd7ec9485aa9e527cef45e94e4",
+  "misc-19a3ec46.esm.js": "b59b2b621a4d4a6aaf70c7fd109f2fb05648b792749bdd48366083fc52ca5fdf",
+  "triangle-b62b9067.esm.js": "3172f5474cd8a09ad4042a82866eb61a68c7f7ba6ce57eb5cb9d1cf1b58d5bfd"
+ }
+}

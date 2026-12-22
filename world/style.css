@@ -1,6 +1,6 @@
 
 body{margin:0;background:#0c1112;color:#fbf5e9;font:15px/1.45 'Helvetica Neue',Arial,sans-serif;overflow:hidden;--hot:#ff6e36;--out:cubic-bezier(.22,1,.36,1)}body,button{font-family:"Helvetica Neue",Arial,sans-serif}
-[hidden]{display:none!important}#world,#veil,#loading{position:fixed;inset:0;height:100%;width:100%;outline:none;touch-action:none}
+[hidden]{display:none!important}#world,#veil{position:fixed;inset:0;height:100%;width:100%;outline:none;touch-action:none}
 #world{cursor:grab}#world:active{cursor:grabbing}
 #veil{pointer-events:none}
 #veil::before,#veil::after{content:'';position:absolute;inset:0;transition:opacity .6s var(--out)}
@@ -15,7 +15,7 @@ button:focus-visible{outline:2px solid #fb9a5e;outline-offset:2px}
 #hud{top:max(16px,env(safe-area-inset-top))}#hud button,#nav button,#readout button{pointer-events:auto}
 #badge,#menu,#menu button,#walk,#stats{display:flex;align-items:center;gap:13px}
 #badge i{display:block;background:repeating-linear-gradient(90deg,var(--hot) 0 6px,transparent 6px 9px);width:24px;height:18px;transform:skew(-23deg)}
-#badge strong{font-size:24px;letter-spacing:-1.5px}#badge span,#stats,#walk,#readout small,#compass,#loading span{font:11px/1.35 Menlo,monospace;letter-spacing:.065em;text-transform:uppercase}
+#badge strong{font-size:24px;letter-spacing:-1.5px}#badge span,#stats,#walk,#readout small,#compass{font:11px/1.35 Menlo,monospace;letter-spacing:.065em;text-transform:uppercase}
 #badge span{border-left:1px solid #fffa;padding-left:16px}#menu button{gap:9px;font-size:14px;text-shadow:0 1px 6px #000}#menu svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7}
 #menu #help{font-size:19px}
 /* The mode switch sits in the top bar so it never needs a menu; the chosen side is filled, the other stays outlined. */
@@ -38,7 +38,6 @@ button:focus-visible{outline:2px solid #fb9a5e;outline-offset:2px}
 #readout small{color:#ffac70;font-weight:650}#readout h2{font-size:clamp(25px,2.5vw,42px);letter-spacing:-.045em;margin:6px 0;line-height:1.05}#readout p{font-size:clamp(15px,1.11vw,19px);margin:10px auto;line-height:1.4;max-width:66ch;color:#f1f0ea}
 #readout>div{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:17px;flex-wrap:wrap}#readout button{font-size:14px}
 #readout .go{background:#f4eee4;color:#151d1f;font-weight:600;border:0}#readout .go:hover{background:#ff9e67}
-#readout .back{position:fixed;bottom:0;right:calc(50% + min(37vw,490px));white-space:nowrap}
 #readout button:not(.go){border-bottom:1px solid #fff6;text-shadow:0 1px 4px #151919}
 .study #readout{opacity:1;visibility:visible;transform:translateX(-50%);transition:opacity .4s var(--out) .12s,transform .5s var(--out) .12s,visibility 0s}
 #readout.wait>*{opacity:0;pointer-events:none!important;transition:opacity .16s}
@@ -51,8 +50,7 @@ button:focus-visible{outline:2px solid #fb9a5e;outline-offset:2px}
 #compass{position:fixed;top:11vh;width:100%;pointer-events:none;text-align:center;font-size:12px;letter-spacing:.14em}
 #stick{display:none;position:fixed;left:25px;bottom:88px;border-radius:50%;width:92px;height:92px;touch-action:none;border:1px solid #fff9;background:#1821254d;z-index:4}
 #stick i{display:block;width:34px;height:34px;border-radius:50%;margin:29px;background:#fff9;pointer-events:none}
-#loading{background:#101515;display:flex;align-items:center;justify-content:center;gap:23px;z-index:10;transition:opacity .45s}
-#loading b{font-size:70px;letter-spacing:-.085em;color:var(--hot)}#notice{position:fixed;pointer-events:none;top:13%;text-align:center;width:100%;font-size:15px;text-shadow:0 1px 6px #000}
+#notice{position:fixed;pointer-events:none;top:13%;text-align:center;width:100%;font-size:15px;text-shadow:0 1px 6px #000}
 #pad{background:#171b1c;color:#f0efe8;border:none;border-left:2px solid #fc652e;margin:0 0 0 auto;max-height:none;max-width:100%;height:100dvh;width:min(670px,100%);padding:0;box-shadow:-20px 0 80px #0005}
 #pad{opacity:1;transform:none;transition:opacity .28s var(--out),transform .45s var(--out)}
 #pad{transition:opacity .28s var(--out),transform .45s var(--out),overlay .45s allow-discrete,display .45s allow-discrete}
@@ -76,14 +74,14 @@ button:focus-visible{outline:2px solid #fb9a5e;outline-offset:2px}
 #sheet .calc{font-size:27px}#sheet .linked{display:flex;align-items:center;justify-content:space-between;border:0;border-bottom:1px solid #fff3;width:100%;padding:16px 0}#sheet *{overflow-wrap:anywhere}
 #sheet .notice{padding:12px 0;color:#ffb48a}
 @media(pointer:coarse){body:not(.study,.mapping) #stick{display:block}#walk{visibility:hidden}}
-@media(max-width:880px){#badge span,#walk,#fs svg{display:none}#menu{gap:2px}#menu button{padding:7px}#hud{top:8px}#stats span{display:none}#stats{margin-left:auto}#readout .back{position:static}#readout button,#readout .go{padding:8px;font-size:13px}#readout>div{gap:5px;margin-top:8px}#nav{bottom:17px}#readout{bottom:18px;width:95%}#readout h2{font-size:23px}#readout p{font-size:14px;margin:6px auto}#badge strong{font-size:21px}#badge{gap:8px}.mapping .pin span{font-size:11px;padding:2px 4px}.pin b{width:26px;height:26px}}
+@media(max-width:880px){#badge span,#walk,#fs svg{display:none}#menu{gap:2px}#menu button{padding:7px}#hud{top:8px}#stats span{display:none}#stats{margin-left:auto}#readout button,#readout .go{padding:8px;font-size:13px}#readout>div{gap:5px;margin-top:8px}#nav{bottom:17px}#readout{bottom:18px;width:95%}#readout h2{font-size:23px}#readout p{font-size:14px;margin:6px auto}#badge strong{font-size:21px}#badge{gap:8px}.mapping .pin span{font-size:11px;padding:2px 4px}.pin b{width:26px;height:26px}}
 @media(max-width:560px){#stats,#menu #fs{display:none}#menu button{font-size:13px}#readout small{font-size:10px}#readout p{max-width:92%}.mapping .pin span{display:none}}
 @media(max-height:510px){#readout{bottom:5px}#readout p{font-size:12px}#readout h2{font-size:18px}#readout button{min-height:32px}#hud{top:0}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 
 
 .clean :is(#nav,#hud,#pins,#veil,#readout,#aim,#compass,#stick){display:none!important}
-@media(max-width:1150px){#readout .back{position:static}#walk{font-size:11px;max-width:245px}}
+@media(max-width:1150px){#walk{font-size:11px;max-width:245px}}
 @media(max-width:360px){#badge strong{font-size:15px}#menu button{padding:5px}}
 
 
@@ -143,7 +141,6 @@ body.reading #reader{transform:none;visibility:visible;transition:transform .55s
 #reader nav .go{background:#f4eee4;color:#151d1f;border:0;font-weight:600}#reader nav .go:hover{background:#ff9e67;color:#151d1f}
 
 body.reading #readout{left:3vw;width:min(54vw,calc(100vw - min(520px,42vw) - 6vw));transform:none;text-align:left}
-body.reading #readout .back{position:static}
 body.reading #readout>div,body.reading #readout .flow{justify-content:flex-start}
 body.reading #readout p{margin-left:0;max-width:56ch}
 body.reading #hud #menu{margin-right:min(520px,42vw)}
@@ -196,3 +193,7 @@ body.reading #path{left:calc(50% - min(520px,42vw)/2)}
 #sheet .drill-review{padding-left:22px;max-width:68ch}#sheet .drill-review li{margin:0 0 20px}#sheet .drill-review p{margin:4px 0}
 #sheet .drill-e{font-size:15px;color:#c4cbc7}
 @media(prefers-reduced-motion:reduce){#sheet .drill-why{animation:none}}
+
+.assembling :is(#veil,#hud,#nav,#pins,#path,#aim,#stick,#compass){visibility:hidden}
+.assembling #world{pointer-events:none}
+#skipIntro{position:fixed;left:max(16px,env(safe-area-inset-left));bottom:max(16px,env(safe-area-inset-bottom));min-height:44px;border:1px solid #fff8;background:#0b1115da;padding:10px 16px;z-index:5}

@@ -1,3 +1,6 @@
+import {pixelBuild} from './pixels.js'
+import {corePixels,survey} from './assembly.js'
+import {loadModel} from '../../js/model-bytes.js'
 import * as T from 'three'
 import {Reflector} from 'three/addons/objects/Reflector.js'
 import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js'
@@ -179,10 +182,13 @@ export function hall(scene,renderer){
   for(let j=-1;j<=1;j++)box(a,steel,.68*j,10.38,-13.52,.033,3.15,.089)
   box(a,ash,0,.132,-13.65,2.58,.238,.89)
   if(i%2===0){
-   box(a,wall,1.16,6.14,-12.05,.61,12.57,1.02)
-   box(a,obsidian,.825,5.9,-11.98,.073,11.88,.95)
-   box(a,amber,1.16,.96,-11.53,.61,1.92,.041)
-   box(a,steel,1.16,.07,-11.9,.72,.14,1.27)
+   // Mirror bay 20 across desk 08 so both columns flank the desk and its floor markings.
+   const side=i===18?-1:1,pier=i===18?group(a):a
+   if(i===18)pier.rotation.y=-PI/9
+   box(pier,wall,side*1.16,6.14,-12.05,.61,12.57,1.02)
+   box(pier,obsidian,side*.825,5.9,-11.98,.073,11.88,.95)
+   box(pier,amber,side*1.16,.96,-11.53,.61,1.92,.041)
+   box(pier,steel,side*1.16,.07,-11.9,.72,.14,1.27)
   }
   const top=group(roof);top.rotation.y=a.rotation.y
   const rafter=box(top,wall,0,12.31,-9.02,.4,1.31,10.15);rafter.rotation.x=-.108
@@ -204,11 +210,11 @@ export function hall(scene,renderer){
  for(let i=0;i<3;i++)cyl(centre,[obsidian,steel,black][i],0,[.1,.255,.427][i],0,[2.32,2.14,1.99][i],[.2,.11,.243][i])
  cyl(centre,tungsten,0,.342,0,2.095,.043);cyl(centre,obsidian,0,.584,0,1.42,.11)
  band(centre,line,.553,1.84,.018);band(centre,tungsten,.642,1.4,.084)
- shadow(centre,0,.018,0,9,9)
+ const pedestalShadow=shadow(centre,0,.018,0,9,9)
  const motor=group(scene,0,3.08,0),shell=group(motor),halo=group(motor)
  const power=bright(0xff5b12,1.5)
  const ball=mesh(shell,new T.SphereGeometry(1.285,80,48),power)
- const skins=[],rings=[]
+ const skins=[],rings=[],inclination=[.32,-.55,.12]
  for(let i=0;i<19;i++){
   let a=(i+.55)/19*PI,rad=1.42*Math.sin(a),y=1.42*Math.cos(a)
   let p=group(shell,0,y,0)
@@ -225,7 +231,7 @@ export function hall(scene,renderer){
  }
  for(let i=0;i<3;i++){
   let r=group(halo),rad=1.75+i*.242
-  r.rotation.x=[.32,-.55,.12][i];r.rotation.y=[-.92,.77,-.1][i]
+  r.rotation.x=inclination[i];r.rotation.y=[-.92,.77,-.1][i]
   arc(r,i===2?steel:obsidian,rad,i===2?.036:.073)
   arc(r,i===2?line:tungsten,rad+.043,.017,.12,PI*1.41)
   for(let j=0;j<42;j++){
@@ -276,15 +282,18 @@ export function hall(scene,renderer){
   const p=group(g,0,1.13,0)
   const hit=box(g,new T.MeshBasicMaterial({visible:false}),0,1.17,0,s,2.37,1.8)
   hit.userData.index=i;targets.push(hit)
+  // Only the final sign sits directly beneath the balcony at 4 m.
+  const drop=i===8?.4:0
   if(i>0){
-   for(const x of [-.98,.98])box(base,steel,x,2.16,-1,.032,4.26,.034)
-   fillet(base,sign,0,3.62,-1,2.38,1.26,.094)
-   box(base,lacquer,-1.12,3.62,-.934,.096,1.226,.03)
-   label(base,num(i),.81,-.531,3.73,-.933,'#fff5dc',152,700)
-   label(base,['','ASET','RISIKO','ANNEX A','RENCANA','BUKTI','TEMUAN','SIMULASI','AKHIR'][i],.877,.572,3.78,-.931,'#fff6e0',85)
-   label(base,'S M K I     /     A',.756,.52,3.45,-.931,'#f99157',64)
-   box(base,line,0,3,-1,2.21,.021,.1)
-   const screen=box(g,hit.material,0,3.65,-1,2.48,1.32,.16)
+   const board=group(base,0,-drop,0)
+   for(const x of [-.98,.98])box(base,steel,x,2.16-drop/2,-1,.032,4.26-drop,.034)
+   fillet(board,sign,0,3.62,-1,2.38,1.26,.094)
+   box(board,lacquer,-1.12,3.62,-.934,.096,1.226,.03)
+   label(board,num(i),.81,-.531,3.73,-.933,'#fff5dc',152,700)
+   label(board,['','ASET','RISIKO','ANNEX A','RENCANA','BUKTI','TEMUAN','SIMULASI','AKHIR'][i],.877,.572,3.78,-.931,'#fff6e0',85)
+   label(board,'S M K I     /     A',.756,.52,3.45,-.931,'#f99157',64)
+   box(board,line,0,3,-1,2.21,.021,.1)
+   const screen=box(g,hit.material,0,3.65-drop,-1,2.48,1.32,.16)
    screen.userData.index=i;targets.push(screen)
    const name=label(base,topics[i].toUpperCase(),2.32,0,.026,1.82,'#ddd6c6',112)
    name.rotation.x=-PI/2
@@ -293,9 +302,9 @@ export function hall(scene,renderer){
     box(base,line,1.51*a,.031,1.28,.064,.023,.29)
    }
   }
-  bake(base);terminals.push({g,p,hit,angle:anchor.rotation.y,i})
+  bake(base);terminals.push({g,p,hit,angle:anchor.rotation.y,i,pinY:i===0?2.63:2.48-drop})
  }
- const walltype=group(fixed,0,0,-11.58)
+ const walltype=group(fixed,0,0,-11.35)
  label(walltype,'S M K I',5.28,0,6.48,0,'#fff4d6',182,740)
  label(walltype,'A R S I P    /    K E A M A N A N    I N F O R M A S I',4.87,0,5.61,0,'#ffb478',100,550)
  for(let d of [-1,1]){
@@ -314,7 +323,7 @@ export function hall(scene,renderer){
  scene.add(far)
  let picked=''
  // Blender-baked surfaces (studio/hall_bake.py). The canvases above stay until they decode, or for good if the model is absent.
- if(window.models?.HW)new GLTFLoader().parseAsync(Uint8Array.from(atob(window.models.HW),c=>c.charCodeAt(0)).buffer,'').then(gl=>{
+ const surfaces=window.models?.HW&&loadModel(new GLTFLoader(),window.models.HW).then(gl=>{
   delete window.models.HW
   const books=gl.scene.getObjectByName('module'),rock=gl.scene.getObjectByName('stone').material,b=books.material
   for(const t of [rock.map,rock.normalMap,rock.roughnessMap,b.map,b.normalMap,b.roughnessMap])t.anisotropy=4
@@ -328,6 +337,7 @@ export function hall(scene,renderer){
   // it would only repeat the relief the geometry already has.
   const mat=records.clone();mat.normalMap=null
   const bays=[...new Set(slots.map(s=>s.bay))],zero=new T.Matrix4().makeScale(0,0,0),near=new T.InstancedMesh(books.geometry,mat,12)
+  structure.attach(near,shelvesTiming)
   scene.add(near)
   picked=''
   // Nearest six shelf bays by floor distance. The floor mirror renders from the same x,z, so every pass of a frame agrees.
@@ -353,16 +363,41 @@ export function hall(scene,renderer){
  }
  const core=mesh(scene,new T.SphereGeometry(2.17,32,20),new T.MeshBasicMaterial({visible:false}),0,3.12,0)
  core.userData.index=0;targets.push(core)
- function animate(t,progress,skim){
+ let aligned=0
+ function animate(t,progress,skim,map=false,step=0){
+  // The three axes settle into concentric rings under the map camera.
+  aligned=T.MathUtils.damp(aligned,map?1:0,2.8,step)
+  const level=T.MathUtils.smootherstep(aligned,0,1)
   motor.position.y=3.17+.093*Math.sin(t*.89)
-  shell.rotation.set(.2*Math.sin(t*.32),t*.26,.45+.2*Math.sin(t*.39))
-  skins.forEach((s,i)=>{s.rotation.y=t*.082*i;s.position.y=1.42*Math.cos((i+.55)/19*PI)*(1+.14*(.5+.5*Math.sin(t*1.1)))})
-  rings.forEach((r,i)=>{r.rotation.z=t*(i%2?-.17:.14);r.rotation.y=Math.sin(t*(.22+i*.065)+i*2.05)*1.43})
+  shell.rotation.set(.2*Math.sin(t*.32)*(1-level),t*.26+level*1.4,(.45+.2*Math.sin(t*.39))*(1-level))
+  skins.forEach((s,i)=>{
+   const y=Math.cos((i+.55)/19*PI)
+   s.rotation.y=t*.082*i+level*(i%2?-.9:.9)
+   s.position.y=1.42*y*(1+.09*(.5+.5*Math.sin(t*1.1)))+.09*level*Math.sign(y)
+  })
+  rings.forEach((r,i)=>{
+   const u=T.MathUtils.smootherstep(aligned,i*.12,.76+i*.12)
+   r.rotation.x=T.MathUtils.lerp(inclination[i],PI/2,u)
+   r.rotation.y=Math.sin(t*(.22+i*.065)+i*2.05)*1.43*(1-u)
+   r.rotation.z=t*(i%2?-.17:.14)+(i%2?-1:1)*u*1.45
+  })
   badges.forEach((b,i)=>b.material=progress.has(i+1)?tungsten:ash)
   lamp.intensity=32+Math.sin(t*1.1)*5;dust.rotation.y=t*.0091;dust.position.y=Math.sin(t*.25)*.45
   floor.visible=!skim
  }
- const lightSky=scene.background.clone(),dawn=new T.Color(0x352829),mist=scene.fog.color.clone()
+ const structure=pixelBuild()
+ const shelvesTiming=`
+  float density=23.;
+  float birth=.36+.034*p.y+.07*item+.058*sin(p.x*.74);
+ `
+ for(const {g} of terminals)structure.attach(g,`
+  float density=52.;
+  float birth=.015+.075*p.y+.028*item+.031*(p.x+p.z-pivot.x-pivot.z);
+ `)
+ for(const part of [fixed,roof,far])structure.attach(part,shelvesTiming)
+ const outline=survey(scene)
+ const pixels=corePixels(shell,skins,rings,centre)
+ const lightSky=scene.background.clone(),dawn=new T.Color(0x10151b),mist=scene.fog.color.clone()
  const edge={value:20}
  floor.material.uniforms.front=edge
  floor.material.fragmentShader='uniform float front;\n'+floor.material.fragmentShader.replace('vec3 paint=mix', 'vec3 paint=mix').replace('gl_FragColor=vec4(paint',`
@@ -371,33 +406,59 @@ export function hall(scene,renderer){
  gl_FragColor=vec4(paint`)
  const smooth=(a,b,x)=>T.MathUtils.smootherstep(x,a,b)
  const raise=(o,h,v)=>{o.visible=v>0;o.position.y=-h*(1-v)}
- function form(p){
-  const light=smooth(.18,.86,p)
+ function form(p,desk=0){
+  structure.phase.value=p
+  const light=smooth(.29,.87,p)**2
   scene.background.copy(dawn).lerp(lightSky,light)
   scene.fog.color.copy(dawn).lerp(mist,light)
-  const f=2.3+17.8*smooth(.02,.58,p)
-  edge.value=f-.05
-  floor.scale.setScalar(Math.min(f/16.1,1))
-  ground.visible=p>.08;ground.scale.setScalar(Math.min(1,(f-.28)/11.95))
-  motor.scale.setScalar(.5+.5*smooth(0,.41,p))
-  const plinth=smooth(.08,.4,p)
-  raise(centre,1.6,plinth);raise(plate,1.6,plinth)
-  const stone=smooth(.45,.84,p)
-  raise(fixed,12,stone)
-  roof.visible=p>.53;roof.position.y=6*(1-smooth(.53,.97,p))
+  outline(p)
+  const f=T.MathUtils.lerp(desk?10.5:4.56,16.1,smooth(0,.48,p))
+  edge.value=T.MathUtils.lerp(3,20,smooth(.02,.59,p))
+  floor.scale.set(f/16.1,f/16.1,1)
+  ground.scale.set(Math.min(1,f/12),1,Math.min(1,f/12))
+  ground.rotation.y=(1-smooth(0,.52,p))*.56
+  pixels(p)
+  pedestalShadow.material.opacity=.85*smooth(.15,.43,p)
+  plate.visible=p>.28
+  badges.forEach(b=>b.scale.x=.34*smooth(.28,.45,p))
+  const join=smooth(.04,.45,p)
+  ball.scale.setScalar(.48+.52*join)
+  lamp.intensity*=1+1.25*Math.sin(join*PI)
+  skins.forEach((s,i)=>{
+   s.rotation.y+=(1-smooth(.04,.53,p))*(i-9)*.11
+  })
+  rings.forEach((r,i)=>{
+   const gap=1-smooth(.03+i*.05,.52+i*.065,p)
+   r.rotation.x+=gap*(i===1?-1:1)*1.13
+   r.rotation.z+=gap*1.56
+  })
+  const stone=smooth(.285,.742,p)
+  raise(fixed,12.7,stone)
+  fixed.rotation.y=(1-stone)*.26
+  const cap=smooth(.49,.91,p)
+  roof.visible=cap>0;roof.position.y=7.6*(1-cap);roof.rotation.y=-.64*(1-cap)
   for(const t of terminals){
-   const start=t.i===0?.34:.405+.12*Math.abs(t.angle)/PI
-   raise(t.g,4.8,smooth(start,start+.32,p))
+   const start=t.i===0?.55:.29+.17*Math.abs(t.angle)/PI
+   const u=t.i===desk&&desk?1:smooth(start,start+.34,p)
+   raise(t.g,4.8,u)
+   t.g.rotation.y=(1-u)*.64
   }
   slots.forEach((s,k)=>{
-   const delay=.46+.08*hash(s.bay)+(s.m.elements[13]>4?.045:0)
-   const q=smooth(delay,delay+.4,p)
-   if(q===0)s.at.makeScale(0,0,0);else{s.at.copy(s.m);s.at.elements[13]-=12*(1-q)}
+   const delay=.305+.17*(.5+.5*Math.cos(s.bay*PI/9))+(s.m.elements[13]>4?.083:0)
+   const q=smooth(delay,delay+.29,p)
+   if(q===1&&stone===1)s.at.copy(s.m)
+   else if(!q)s.at.makeScale(0,0,0)
+   else{
+    const angle=s.bay*PI/18+.26*(1-stone)
+    const radius=13.83-1.54*(1-q)
+    s.at.makeRotationY(angle+(1-q)*.56)
+    s.at.setPosition(-radius*Math.sin(angle),s.m.elements[13]-9.2*(1-q),-radius*Math.cos(angle))
+   }
    far.setMatrixAt(k,s.at)
   })
   far.instanceMatrix.needsUpdate=true;far.frustumCulled=false;picked=''
-  dust.material.opacity=.64*smooth(.08,.65,p)
-  beams.forEach(b=>{b.visible=p>.47;b.scale.x=b.scale.z=smooth(.47,.9,p)})
+  dust.material.opacity=.64*smooth(.03,.4,p)
+  beams.forEach(b=>{b.visible=p>.41;b.scale.x=b.scale.z=smooth(.41,.84,p)})
  }
 
  // Lancar mode keeps the stone floor but skips the second scene render that feeds its reflection; the reflection is
@@ -412,5 +473,5 @@ export function hall(scene,renderer){
   const prev=renderer.getRenderTarget(),c=renderer.getClearColor(new T.Color()),alpha=renderer.getClearAlpha()
   renderer.setRenderTarget(floor.getRenderTarget());renderer.setClearColor(0,1);renderer.clear();renderer.setRenderTarget(prev);renderer.setClearColor(c,alpha)
  }
- return {terminals,targets,floor,animate,glow,shadow,mirror,form}
+ return {terminals,targets,floor,animate,glow,shadow,mirror,form,surfaces}
 }

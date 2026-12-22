@@ -1,4 +1,4 @@
-<!doctype html><html lang="id"><head><title>Galeri XVII · Lintasan · SMKI dan Etika Profesi Teknologi Informasi</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>
+<!doctype html><html lang="id"><head><link rel="icon" href="data:,"><title>Galeri XVII · Lintasan · SMKI dan Etika Profesi Teknologi Informasi</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>
 *{box-sizing:border-box}body{margin:0;background:#171610;color:#f7ecd9;font:15px/1.45 -apple-system,BlinkMacSystemFont,Arial,sans-serif;overflow:hidden}
 canvas#walk,main,#shade,iframe{width:100%;height:100%;inset:0;position:fixed;border:0;outline:0}canvas#walk{touch-action:none;cursor:grab}canvas#walk:active{cursor:grabbing}
 main{pointer-events:none;background:linear-gradient(#100c099e,transparent 15%,transparent 78%,#0b0905ba);text-shadow:0 1px 5px #160f0c}
@@ -17,9 +17,7 @@ dialog{width:min(805px,96%);padding:24px;background:#1e211e;color:#efe4ca;border
 @media(max-width:760px){strong{font-size:20px}#hint{font-size:11px}header button{font-size:13px;padding:8px}#pair button{padding:10px 12px}footer{display:block}#pair{margin-top:13px;flex-wrap:wrap}#grid{gap:0 8px;font-size:13px}dialog{padding:16px}#grid button{padding:7px 4px}#grid small{display:block}#full{display:none}#back span{font-size:11px}}
 [hidden]{display:none!important}@media(prefers-reduced-motion:reduce){#shade{transition:none}}
 canvas#walk{z-index:1}main{z-index:2}iframe.preparing{opacity:1;pointer-events:none;z-index:0}iframe.parked{pointer-events:none;z-index:-1}iframe.arrived{opacity:1;z-index:3}iframe.forming{opacity:1;pointer-events:none;z-index:3;background:transparent}
-#loader{position:fixed;inset:0;z-index:7;background:#13120f;display:grid;place-content:center;justify-items:center;gap:16px;padding:24px;text-align:center;transition:opacity .6s}#loader p{margin:0;max-width:34ch;color:#ddc799}#bar{width:min(320px,70vw);height:2px;background:#ebd8aa33}#fill{display:block;height:100%;background:#ebd8aa;transform-origin:left;transform:scaleX(.06);transition:transform .35s}@media(prefers-reduced-motion:reduce){#loader,#fill{transition:none}}#shade:before{display:none}#shade{background:#13120f}
-#loader{background:radial-gradient(ellipse at 50% 52%,#342719,#150f0c 56%,#0f100f);color:#efd29b}#loader svg{filter:drop-shadow(0 1px 9px #e6b3474a);height:min(23vh,175px)}#loader svg path{stroke-dasharray:700;animation:etch 2.1s cubic-bezier(.28,.65,.31,1) both}#loader svg g{animation:dawn 3.6s ease-in-out infinite alternate}#loader strong{font:clamp(32px,5vw,62px)/1 Georgia;letter-spacing:-.048em}#loader p{font-size:13px;line-height:1.55;margin:4px 0 8px;color:#cfbda1}#fill{box-shadow:0 0 16px #ffc36e}#bar{height:1px}
-@keyframes etch{from{stroke-dashoffset:700}to{stroke-dashoffset:0}}@keyframes dawn{from{opacity:.46}to{opacity:1}}
+#shade:before{display:none}#shade{background:#13120f}
 main{background:linear-gradient(#0d0c09b8,transparent 17%,transparent 65%,#0d0b09b3)}
 header strong{font-size:clamp(21px,2.3vw,39px);letter-spacing:-.042em}
 button{transition:color .24s,background-color .3s,border-color .3s,box-shadow .3s}button:hover{text-decoration:none}button:focus-visible{outline:2px solid #f7d393;outline-offset:3px}
@@ -34,12 +32,39 @@ dialog{color:#f9ebd3;background:linear-gradient(126deg,#142420f5,#151613 46%,#30
 @media(max-width:760px){#starts{gap:6px;font-size:13px}#pair{flex-wrap:wrap}#pair button{padding:9px 10px}#hud footer{bottom:2%}}
 @media(min-width:1050px){#hud footer{flex-wrap:nowrap}#pair{gap:8px;flex-shrink:0}#pair button{padding:12px 15px}}
 @media(max-width:760px){#pair{display:grid;grid-template-columns:1fr 1fr}#pair button:nth-child(3){grid-column:1/-1}#pair button{min-height:42px}#name{font-size:24px}}
+#jump,#cancel,#end{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:5;background:#181813ed;color:#fff1d3;border:1px solid #bba57e;min-height:44px;padding:10px 16px}
+#jump{right:auto;left:max(16px,env(safe-area-inset-left))}
+#grid button{overflow-wrap:anywhere}
+@media(max-width:760px){
+ #hud header,#hud footer{background:#12110dec;left:0;right:0;padding-inline:12px}
+ #hud header{top:0;padding-top:max(6px,env(safe-area-inset-top));padding-bottom:6px}
+ #hud footer{bottom:0;padding-top:10px;padding-bottom:max(12px,env(safe-area-inset-bottom))}
+ #hud header nav{gap:0 4px;margin-left:auto}
+ .grafis{margin:0}header button,.grafis button{min-height:36px}
+ #hud header strong{font-size:18px}#hud header nav button{font-size:12px;padding:6px}
+ #pair button{padding:8px 5px}#pair{margin-top:6px}
+ #grid button{min-height:48px}
+}
+@media(max-height:480px){#hud footer{display:flex;flex-wrap:nowrap}#hud footer small,#hint{display:none}#name{font-size:18px}#pair{display:flex;flex-wrap:nowrap;margin:0;gap:5px}#pair button{padding:6px}}
+@media (pointer:coarse){
+ #hud header,#hud footer{left:0;right:0;padding-left:max(12px,env(safe-area-inset-left));padding-right:max(12px,env(safe-area-inset-right))}
+ #hud header{top:0;padding-top:max(6px,env(safe-area-inset-top))}
+ #hud footer{bottom:0;padding-bottom:max(10px,env(safe-area-inset-bottom))}
+ #hud button,#starts button,#close{min-height:44px}
+ button{touch-action:manipulation}
+}
+#preload{position:fixed;z-index:5;left:50%;bottom:max(84px,calc(env(safe-area-inset-bottom) + 70px));transform:translateX(-50%);width:max-content;max-width:85vw;padding:12px 16px;color:#f7ecd9;text-align:center;background:#171610ef;border-bottom:2px solid #eab567}
+#failure{max-width:min(380px,90vw);background:#171610;color:#f7ecd9}
 </style></head><body>
 <canvas id="walk" tabindex="0" aria-label="Koridor 3D dua mata kuliah"></canvas>
 <main id="hud"><header><strong>Galeri XVII</strong><nav><button id="front" hidden>Gerbang utama</button><button id="tour">Tur otomatis</button><button id="directory">Daftar ruang</button><div class="grafis" role="group" aria-label="Mode grafis"><button data-grafis="imersif">Super imersif</button><button data-grafis="lancar">Lancar</button></div><button id="full" aria-label="Layar penuh">⛶</button></nav></header>
 <div id="dot"></div><div id="tip" hidden></div>
 <footer><div><small id="area"></small><h1 id="name"></h1><div id="hint"></div></div><div id="pair"></div></footer></main>
+<div id="preload" role="status" hidden></div>
+<button id="jump" hidden>Lewati animasi</button>
+<button id="cancel" hidden>Batalkan</button>
 <button id="end" hidden>Hentikan tur</button>
 <dialog id="index"><button id="close">Tutup</button><strong>Daftar ruang</strong><div id="starts"><button id="extra">Mulai SMKI dari atrium</button><button id="ethStart">Mulai Etika Profesi dari daftar isi</button></div><div id="grid"></div><p>Gunakan tombol W, A, S, dan D atau tombol panah untuk berjalan, lalu seret layar untuk melihat sekeliling. Klik pintu untuk masuk ke ruangan, atau gulir untuk menyusuri koridor. Tombol H menyembunyikan kendali, sedangkan tombol Esc membawa Anda kembali.</p></dialog>
 
-<div id="shade"></div><div id="loader" role="status"><svg viewBox="0 0 180 170" width="160" aria-hidden="true" fill="none" stroke="currentColor"><path d="M9 155h162m-153-6h144M29 149V74a61 61 0 1 1 122 0v75M36 149V74a54 54 0 1 1 108 0v75M43 149V74a47 47 0 1 1 94 0v75M43 74h94M90 74v75M50 80h34v62H50zM96 80h34v62H96zM77 106v12m26-12v12"/><g><path transform="rotate(-84 90 74)" d="M90 64V30"/><path transform="rotate(-72 90 74)" d="M90 64V30"/><path transform="rotate(-60 90 74)" d="M90 64V30"/><path transform="rotate(-48 90 74)" d="M90 64V30"/><path transform="rotate(-36 90 74)" d="M90 64V30"/><path transform="rotate(-24 90 74)" d="M90 64V30"/><path transform="rotate(-12 90 74)" d="M90 64V30"/><path transform="rotate(0 90 74)" d="M90 64V30"/><path transform="rotate(12 90 74)" d="M90 64V30"/><path transform="rotate(24 90 74)" d="M90 64V30"/><path transform="rotate(36 90 74)" d="M90 64V30"/><path transform="rotate(48 90 74)" d="M90 64V30"/><path transform="rotate(60 90 74)" d="M90 64V30"/><path transform="rotate(72 90 74)" d="M90 64V30"/><path transform="rotate(84 90 74)" d="M90 64V30"/></g><circle cx="90" cy="74" r="8" fill="currentColor"/></svg><strong>Galeri XVII</strong><p id="load-text">Galeri sedang menyiapkan ruang SMKI dan ruang Etika Profesi.</p><div id="bar"><i id="fill"></i></div><button id="skip" hidden>Masuk tanpa menunggu</button></div><script>__CONTENT__</script><script>__GALERY__</script></body></html>
+<dialog id="failure"><form method="dialog"><p>Materi belum dapat dimuat. Periksa koneksi internet, lalu buka kembali pintunya.</p><button>Tutup</button></form></dialog>
+<div id="shade"></div>__LOADER__<script>__CONTENT__</script><script>__GALERY__</script></body></html>

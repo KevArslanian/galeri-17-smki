@@ -19,7 +19,7 @@ button:focus-visible{outline:2px solid #fb9a5e;outline-offset:2px}
 #badge span{border-left:1px solid #fffa;padding-left:16px}#menu button{gap:9px;font-size:14px;text-shadow:0 1px 6px #000}#menu svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7}
 #menu #help{font-size:19px}
 /* Inside the gallery the room's own bar carries the way back and the mode switch, so no second bar is laid over it. */
-#gallery{font-size:14px;margin-right:10px;padding:8px 12px 8px 0;text-shadow:0 1px 6px #000}#badge{margin-right:auto}
+#badge{margin-right:auto}
 .grafis{display:flex;border:1px solid #fff6;border-radius:2px;margin-right:4px}#menu .grafis button{min-height:30px;padding:5px 11px;font-size:13px;white-space:nowrap}
 @media(max-width:560px){#menu .grafis button{padding:5px 7px;font-size:12px}#menu #map,#menu #journal{font-size:0;gap:0}#badge{display:none}}
 .grafis [aria-pressed=true]{background:#f4ede0;color:#12100c;text-shadow:none}.grafis [aria-pressed=true]:hover{color:#12100c}#audio[aria-pressed=false]{opacity:.6}#audio[aria-pressed=true]{color:var(--hot)}
@@ -39,7 +39,6 @@ button:focus-visible{outline:2px solid #fb9a5e;outline-offset:2px}
 #readout small{color:#ffac70;font-weight:650}#readout h2{font-size:clamp(25px,2.5vw,42px);letter-spacing:-.045em;margin:6px 0;line-height:1.05}#readout p{font-size:clamp(15px,1.11vw,19px);margin:10px auto;line-height:1.4;max-width:66ch;color:#f1f0ea}
 #readout>div{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:17px;flex-wrap:wrap}#readout button{font-size:14px}
 #readout .go{background:#f4eee4;color:#151d1f;font-weight:600;border:0}#readout .go:hover{background:#ff9e67}
-#readout .back{position:fixed;bottom:0;right:calc(50% + min(37vw,490px));white-space:nowrap}
 #readout button:not(.go){border-bottom:1px solid #fff6;text-shadow:0 1px 4px #151919}
 .study #readout{opacity:1;visibility:visible;transform:translateX(-50%);transition:opacity .4s var(--out) .12s,transform .5s var(--out) .12s,visibility 0s}
 #readout.wait>*{opacity:0;pointer-events:none!important;transition:opacity .16s}
@@ -77,14 +76,14 @@ button:focus-visible{outline:2px solid #fb9a5e;outline-offset:2px}
 #sheet .calc{font-size:27px}#sheet .linked{display:flex;align-items:center;justify-content:space-between;border:0;border-bottom:1px solid #fff3;width:100%;padding:16px 0}#sheet *{overflow-wrap:anywhere}
 #sheet .notice{padding:12px 0;color:#ffb48a}
 @media(pointer:coarse){body:not(.study,.mapping) #stick{display:block}#walk{visibility:hidden}}
-@media(max-width:880px){#badge span,#walk,#fs svg{display:none}#menu{gap:2px}#menu button{padding:7px}#hud{top:8px}#stats span{display:none}#stats{margin-left:auto}#readout .back{position:static}#readout button,#readout .go{padding:8px;font-size:13px}#readout>div{gap:5px;margin-top:8px}#nav{bottom:17px}#readout{bottom:18px;width:95%}#readout h2{font-size:23px}#readout p{font-size:14px;margin:6px auto}#badge strong{font-size:21px}#badge{gap:8px}.mapping .pin span{font-size:11px;padding:2px 4px}.pin b{width:26px;height:26px}}
+@media(max-width:880px){#badge span,#walk,#fs svg{display:none}#menu{gap:2px}#menu button{padding:7px}#hud{top:8px}#stats span{display:none}#stats{margin-left:auto}#readout button,#readout .go{padding:8px;font-size:13px}#readout>div{gap:5px;margin-top:8px}#nav{bottom:17px}#readout{bottom:18px;width:95%}#readout h2{font-size:23px}#readout p{font-size:14px;margin:6px auto}#badge strong{font-size:21px}#badge{gap:8px}.mapping .pin span{font-size:11px;padding:2px 4px}.pin b{width:26px;height:26px}}
 @media(max-width:560px){#stats,#menu #fs{display:none}#menu button{font-size:13px}#readout small{font-size:10px}#readout p{max-width:92%}.mapping .pin span{display:none}}
 @media(max-height:510px){#readout{bottom:5px}#readout p{font-size:12px}#readout h2{font-size:18px}#readout button{min-height:32px}#hud{top:0}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 
 
 .clean :is(#nav,#hud,#pins,#veil,#readout,#aim,#compass,#stick){display:none!important}
-@media(max-width:1150px){#readout .back{position:static}#walk{font-size:11px;max-width:245px}}
+@media(max-width:1150px){#walk{font-size:11px;max-width:245px}}
 @media(max-width:360px){#badge strong{font-size:15px}#menu button{padding:5px}}
 
 
@@ -144,7 +143,6 @@ body.reading #reader{transform:none;visibility:visible;transition:transform .55s
 #reader nav .go{background:#f4eee4;color:#151d1f;border:0;font-weight:600}#reader nav .go:hover{background:#ff9e67;color:#151d1f}
 
 body.reading #readout{left:3vw;width:min(54vw,calc(100vw - min(520px,42vw) - 6vw));transform:none;text-align:left}
-body.reading #readout .back{position:static}
 body.reading #readout>div,body.reading #readout .flow{justify-content:flex-start}
 body.reading #readout p{margin-left:0;max-width:56ch}
 body.reading #hud #menu{margin-right:min(520px,42vw)}
