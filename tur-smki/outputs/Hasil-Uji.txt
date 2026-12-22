@@ -1,0 +1,203 @@
+Galeri XVII dan Atrium SMKI
+14 Desember 2026
+
+Perjalanan dari Pintu 02 hingga Bacaan Tampil
+---------------------------------------------
+Kami menguji berkas HTML lokal di Chrome pada layar 1280 × 760. Kami membuka bab Penilaian Risiko sekali untuk setiap mode. Waktu mulai dihitung saat memilih pintu dan tidak mencakup pemuatan awal berkas.
+Kolom Perakitan mencakup waktu selama tombol Lewati animasi terlihat. Jumlah sampel, P95, dan maksimum berlaku untuk tahap ini. P95 adalah batas atas 95 persen selang waktu antarpanggilan requestAnimationFrame. Maks. tur mencakup seluruh perjalanan ke bab 02. Seluruh waktu dalam milidetik.
+
+Mode                    Total   Perakitan      Sampel         P95     Maksimum     Maks. tur
+Lancar                  10809        3366         202        16.8         16.8          16.8
+Super imersif           10815        3366         202        16.7         16.8          16.8
+
+Dalam uji sebelumnya, perjalanan penuh memerlukan 8.895 milidetik dalam mode Lancar dan 8.900 milidetik dalam mode Super imersif. Kini, proses perakitan tampil lebih lama dan dapat dilewati. Hasil pengukuran berlaku pada komputer uji. Kami belum menguji perangkat iPhone atau Android fisik.
+
+Model Perakitan Atrium
+----------------------
+Kami memeriksa bahwa model tertanam satu kali dalam masing-masing berkas HTML, serta membuka ulang berkas asli di Blender. Setiap baris mencatat sudut 12 pasang bilah dalam derajat.
+Frame 1 [-86.0, -86.0, -86.0, -86.0, -86.0, -86.0, -86.0, -86.0, -86.0, -86.0, -86.0, -86.0]
+Frame 45 [-41.1, -49.0, -56.7, -63.9, -70.3, -75.7, -4.4, -8.1, -13.0, -18.9, -25.7, -33.2]
+Frame 85 [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+Validated 5.2.2 LTS 30 fps, 24 sectors
+Iris.glb 87324 bytes 24 animated sectors 86 degrees per sector
+Forward, reverse, restore OK
+
+Galeri berukuran 62.417.808 bita, bertambah 121.459 bita. Atrium terpisah berukuran 32.154.526 bita, bertambah 119.531 bita.
+
+Uji Perpindahan dan Pembatalan
+------------------------------
+Kami mencoba rotasi layar, melewati animasi di Atrium dan Galeri, membatalkan perakitan, kembali ke koridor, dan mengaktifkan pengurangan gerak di tengah perjalanan.
+Atrium, rotate, skip, map, desk 02 Penilaian Risiko dan Matriks Skor 5 × 5
+END 0
+S03 cancel
+S02 skip Penilaian Risiko dan Matriks Skor 5 × 5
+S02 reverse
+S07 reduced motion during arrival Simulasi Audit Kampus UCD
+END 0
+tap cancel
+Escape
+E01 reverse
+S04 reverse
+END
+
+Pintu yang Diuji dengan Pengurangan Gerak
+-----------------------------------------
+Setiap pintu pada daftar berikut dibuka dan ditutup tanpa kesalahan yang dilaporkan oleh peramban.
+Peramban       WebGL       Urutan pintu
+Chrome         Aktif       S00, S01, S02, S03, S04, S05, S06, S07, E00, E01, E02, E03, E04, E05, E06, E07, S03
+Chrome         Nonaktif    S00, S01, S02, S03, S04, S05, S06, S07, E00, E01, E02, E03, E04, E05, E06, E07, S03
+WebKit         Aktif       S00, S07, S04, E01, S01
+Firefox        Aktif       S00, S07, S04, E01, S01
+
+Denah dan Materi di Atrium Terpisah
+-----------------------------------
+Posisi gulir sebelum dan setelah membuka Denah tetap di 2.156 piksel. Pengujian ini mencakup pemuatan awal, pergantian ukuran layar, mode grafis, dan simulasi kehilangan grafis 3D. Peramban lain juga berjalan selama uji gabungan ini.
+jump [
+  2,
+  'inspect',
+  2156,
+  'Penanganan risiko menurut klausul 6.1.3',
+  '3.0',
+  'low',
+  true
+]
+restore [
+  2,
+  'inspect',
+  2156,
+  'Penanganan risiko menurut klausul 6.1.3',
+  '3.0',
+  'low',
+  true
+]
+width 320 []
+width 844 []
+width 1024 []
+width 900 []
+width 1366 []
+high [
+  7,
+  'inspect',
+  0,
+  'Kasus UCD dan aturan simulasi',
+  '0.0',
+  'high',
+  true
+]
+result { n: 1427, p50: 16.7, p95: 16.8, worst: 550, over50: 12 }
+result { n: 141, p50: 16.7, p95: 16.8, worst: 16.8, over50: 0 }
+low [
+  7,
+  'inspect',
+  0,
+  'Kasus UCD dan aturan simulasi',
+  '0.0',
+  'low',
+  true
+]
+lost context [ 7, 'inspect', 0, 'Kasus UCD dan aturan simulasi', '', 'low', true ]
+completed []
+
+Materi, Kuis, Model, dan Jalur Kamera
+-------------------------------------
+risk matrix: all 25 cells match the lecturer example (week 2.pdf p. 10) (0.98375ms)
+risk: 4 x 50 = 200 is Sedang, 4 x 100 = 400 is Tinggi; boundaries are inclusive (1.228042ms)
+annex: 93 unique codes, 37/8/14/34, every control has text, page and Indonesian name (0.474916ms)
+annex search: by code in several spellings and by English or Indonesian term (2.27875ms)
+annex search: every example shown in the UI placeholders returns the expected controls (1.338625ms)
+UCD: eight packets, four documents each, interview answers and auditor note (0.100292ms)
+progress: steps, track weights, Ulangi clears only the current attempt (0.36425ms)
+tour: covers all seven rooms, starts at room 05, every focus has a caption source (0.105959ms)
+chapters: every chapter has an application question with feedback for each wrong option (0.116916ms)
+V2 · 30 clips, with actual transforms and timing, no duplicate identifiers (14.475583ms)
+V2 · 80 exercises, 32 documents, 31 activities, 36 tour stops (0.638417ms)
+tests 11
+suites 0
+pass 11
+fail 0
+cancelled 0
+skipped 0
+todo 0
+duration_ms 95.578375
+0: 3 bagian, 4 istilah, about 322 words
+1: 9 bagian, 8 istilah, about 2303 words
+2: 10 bagian, 8 istilah, about 2411 words
+3: 18 bagian, 7 istilah, about 10098 words
+4: 8 bagian, 9 istilah, about 2191 words
+5: 5 bagian, 7 istilah, about 599 words
+6: 5 bagian, 8 istilah, about 723 words
+7: 5 bagian, 6 istilah, about 789 words
+8: 3 bagian, 5 istilah, about 255 words
+LESSON OK
+per desk {"0":6,"1":60,"2":92,"3":218,"4":32,"5":16,"6":18,"7":18,"8":3} total 463
+warn lesson 8 "Hitungan waktu pada kasus P–17": 1 questions
+warn lesson 8 "Alasan persetujuan dan kartu belum cukup": 1 questions
+warn lesson 8 "Menuliskan kasus sebagai temuan audit": 1 questions
+QUIZ OK, 3 warning(s)
+desk 0 OK: 3 beats, 3 distinct shots
+desk 1 OK: 25 beats, 7 distinct shots
+desk 2 OK: 27 beats, 6 distinct shots
+desk 3 OK: 109 beats, 100 distinct shots
+desk 4 OK: 27 beats, 13 distinct shots
+desk 5 OK: 10 beats, 10 distinct shots
+desk 6 OK: 11 beats, 10 distinct shots
+desk 7 OK: 8 beats, 8 distinct shots
+desk 8 OK: 3 beats, 3 distinct shots
+B1: 1.33 MB, 18996 tris, 26 draw calls, 8 materials, 4 images (0.63 MB), 5 clips, 0 skins, extensions: KHR_materials_emissive_strength
+B2: 2.39 MB, 18184 tris, 41 draw calls, 3 materials, 4 images (1.37 MB), 1 clips, 0 skins, extensions: -
+B3: 2.75 MB, 15246 tris, 128 draw calls, 10 materials, 3 images (2.04 MB), 3 clips, 1 skins, extensions: KHR_materials_specular
+B4: 3.23 MB, 29178 tris, 37 draw calls, 23 materials, 14 images (2.22 MB), 2 clips, 1 skins, extensions: KHR_materials_transmission KHR_materials_specular KHR_materials_anisotropy KHR_texture_transform
+B5: 2.25 MB, 11268 tris, 27 draw calls, 15 materials, 8 images (1.55 MB), 3 clips, 1 skins, extensions: KHR_materials_transmission KHR_materials_ior KHR_texture_transform
+B6: 1.88 MB, 12528 tris, 35 draw calls, 3 materials, 4 images (1.36 MB), 2 clips, 1 skins, extensions: -
+B7: 3.01 MB, 38782 tris, 58 draw calls, 4 materials, 6 images (1.45 MB), 10 clips, 2 skins, extensions: -
+F: 1.79 MB, 3260 tris, 19 draw calls, 14 materials, 6 images (1.66 MB), 1 clips, 0 skins, extensions: KHR_materials_specular KHR_materials_anisotropy
+H: 1.91 MB, 12516 tris, 22 draw calls, 15 materials, 7 images (1.48 MB), 3 clips, 1 skins, extensions: KHR_materials_specular KHR_materials_anisotropy
+all clip checks passed
+OK  galeri/models/gate/S00.glb
+OK  galeri/models/gate/S01.glb
+OK  galeri/models/gate/S02.glb
+OK  galeri/models/gate/S03.glb
+OK  galeri/models/gate/S04.glb
+OK  galeri/models/gate/S05.glb
+OK  galeri/models/gate/S06.glb
+OK  galeri/models/gate/S07.glb
+OK  galeri/models/gate/E01.glb
+OK  galeri/models/gate/E02.glb
+OK  galeri/models/gate/E03.glb
+OK  galeri/models/gate/E04.glb
+OK  galeri/models/gate/E05.glb
+OK  galeri/models/gate/E06.glb
+OK  galeri/models/gate/E07.glb
+{
+  n: 1008,
+  big: 0.08202420339540983,
+  ap: 0.027849920216578283,
+  sharp: 6.841657071135393
+}
+All checks complete
+
+Peringatan esbuild dari Pustaka N8AO
+------------------------------------
+[WARNING] Duplicate key "depthBuffer" in object literal [duplicate-object-key]
+
+    vendor/n8ao/N8AO.js:2145:12:
+      2145 │             depthBuffer: false,
+           ╵             ~~~~~~~~~~~
+
+  The original key "depthBuffer" is here:
+
+    vendor/n8ao/N8AO.js:2141:12:
+      2141 │             depthBuffer: false,
+           ╵             ~~~~~~~~~~~
+
+[WARNING] Duplicate key "depthBuffer" in object literal [duplicate-object-key]
+
+    vendor/n8ao/N8AO.js:2964:12:
+      2964 │             depthBuffer: false,
+           ╵             ~~~~~~~~~~~
+
+  The original key "depthBuffer" is here:
+
+    vendor/n8ao/N8AO.js:2960:12:
+      2960 │             depthBuffer: false,
+           ╵             ~~~~~~~~~~~

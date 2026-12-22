@@ -1,0 +1,41 @@
+Uji Galeri XVII pada Layar Ponsel
+14 Desember 2026
+https://galeri-17-smki.vercel.app/
+
+Kami menggunakan Playwright di Mac untuk menyimulasikan ukuran layar, kepadatan piksel, dan sentuhan pada Pixel 7 di Chrome serta iPhone 15 Pro di WebKit. Kami belum menguji perangkat fisik, suhu perangkat, atau jaringan seluler. Setiap angka berasal dari satu kali perjalanan pada mode Lancar.
+
+Pengukuran Situs Vercel
+
+Kami mengukur versi publik sebelum penyesuaian terakhir pada posisi tombol P–17. Penyesuaian tersebut hanya mengubah tampilan tombol. Kami menghitung data awal dari ukuran isi respons halaman dan sumber daya sebelum pintu dipilih. Pemuatan ruang hanya dihitung saat pertama kali dibuka.
+
+Pixel 7
+Data awal Galeri 6.098.944 bita
+Persiapan ruang SMKI 2717 milidetik
+Atrium P–17
+  Koridor                    216 sampel   P95  16,8 ms   Maksimum  16,8 ms
+  Pintu dan lintasan kartu   204 sampel   P95  16,7 ms   Maksimum  33,3 ms
+  Perakitan                  268 sampel   P95  16,8 ms   Maksimum  16,8 ms
+Bab 02, Penilaian Risiko
+  Koridor                    382 sampel   P95  16,8 ms   Maksimum  16,8 ms
+  Pintu dan lintasan kartu   199 sampel   P95  16,7 ms   Maksimum  16,8 ms
+  Perakitan                  202 sampel   P95  16,7 ms   Maksimum  16,8 ms
+
+iPhone 15 Pro
+Data awal Galeri 6.102.940 bita
+Persiapan ruang SMKI 1960 milidetik
+Atrium P–17
+  Koridor                    221 sampel   P95    18 ms   Maksimum    26 ms
+  Pintu dan lintasan kartu   212 sampel   P95    18 ms   Maksimum    45 ms
+  Perakitan                  275 sampel   P95    18 ms   Maksimum    19 ms
+Bab 02, Penilaian Risiko
+  Koridor                    445 sampel   P95    18 ms   Maksimum    26 ms
+  Pintu dan lintasan kartu   202 sampel   P95    18 ms   Maksimum    27 ms
+  Perakitan                  211 sampel   P95    18 ms   Maksimum    18 ms
+
+P95 berarti 95 persen selang waktu antara permintaan gambar berikutnya berada di bawah atau sama dengan nilai tersebut. Angka ini berasal dari pencatatan requestAnimationFrame. Kemampuan layar ponsel fisik untuk menampilkan setiap gambar dapat berbeda.
+
+Pemeriksaan Fungsi
+
+Kami membandingkan berkas Galeri dan Atrium di alamat publik dengan hasil pembuatan lokal. Keduanya sama. Kami mengetuk tombol P–17 hingga kasus pertama terbuka dan memeriksa meja Etika Profesi pada versi publik terakhir. Tombol memiliki tinggi 44 piksel CSS dan menyisakan 14 piksel di bagian bawah pada simulasi layar tegak dan mendatar, termasuk ukuran 320 × 568 dan 844 × 390 piksel.
+
+Pada pengujian lokal, kami membuka 16 pintu melalui Chrome dengan pengurangan gerak aktif. Kami juga menguji mode baca tanpa WebGL, pembatalan saat menyiapkan ruang, pemulihan setelah kegagalan unduh, tombol Lewati animasi, rotasi layar, serta perjalanan kembali ke Galeri dari SMKI dan Etika Profesi. Sebelas pengujian logika lulus. Kami memeriksa 1.008 jalur kamera dan 60 berkas pendukung yang dirujuk situs.
